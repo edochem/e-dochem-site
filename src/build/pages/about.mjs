@@ -1,0 +1,63 @@
+// about.mjs — 关于我们（site-spec §3.1）
+import { fmt } from '../render.mjs';
+import { ctaBar, pointList, factsGrid, breadcrumb } from '../../components/blocks.mjs';
+import * as S from '../schema.mjs';
+
+export function aboutPage(P) {
+  const { i18n, routes, lang } = P;
+  const A = i18n.get('about');
+  const contactHref = routes.navPath('contact', lang);
+
+  const story = `<section class="section">
+  <div class="container">
+    <div class="section__head"><h2>${fmt(i18n.t('about.story.h2'))}</h2></div>
+    <div class="prose">${A.story.paragraphs.map((p, i) =>
+      `<p>${fmt(P.resolveTokens(p, `about.story.paragraphs[${i}]`))}</p>`).join('')}</div>
+  </div>
+</section>`;
+
+  const facts = `<section class="section section--surface">
+  <div class="container">
+    <div class="section__head"><h2>${fmt(i18n.t('about.facts.h2'))}</h2></div>
+    ${factsGrid(A.facts.items.map((it, i) => ({
+      label: it.label,
+      value: P.resolveTokens(it.value, `about.facts.items[${i}].value`),
+    })))}
+  </div>
+</section>`;
+
+  const capabilities = `<section class="section">
+  <div class="container">
+    <div class="section__head"><h2>${fmt(i18n.t('about.capabilities.h2'))}</h2></div>
+    ${pointList(A.capabilities.items)}
+  </div>
+</section>`;
+
+  const markets = `<section class="section section--surface">
+  <div class="container">
+    <div class="section__head"><h2>${fmt(i18n.t('about.markets.h2'))}</h2></div>
+    <div class="market-list">${A.markets.items.map((it) =>
+      `<div class="market"><h3 class="market__region">${fmt(it.region)}</h3>` +
+      `<p class="market__text">${fmt(P.resolveTokens(it.text, 'about.markets.items'))}</p></div>`
+    ).join('')}</div>
+  </div>
+</section>`;
+
+  const body = `${breadcrumb(P, P.breadcrumbItems)}
+<div class="page-head"><div class="container">
+  <h1>${fmt(i18n.t('about.h1'))}</h1>
+  <p class="lead">${fmt(i18n.t('about.intro'))}</p>
+</div></div>
+${story}
+${facts}
+${capabilities}
+${markets}
+${ctaBar(P, A.cta, contactHref)}`;
+
+  const jsonLd = S.serialize(S.buildGraph(P.schemaTypes, {
+    AboutPage: () => S.aboutPage(i18n.t('about.h1'), P.canonical, lang, i18n.t('about.intro')),
+    BreadcrumbList: () => S.breadcrumb(P.breadcrumbItems),
+  }));
+
+  return { body, jsonLd };
+}

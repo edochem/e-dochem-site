@@ -1,0 +1,10 @@
+{
+  "_comment": "【已合并进 deploy/edgeone.json，本文件仅作来源留存】主域规范化（apex → www）。用户已确定主域方向为 www（content/site.json 的 seo.canonical_base 与 contact.website 均为 https://www.e-dochem.com），因此该规则已启用：deploy/edgeone.json 的 redirects 数组第 1 条即本规则。官方文档说明 $host / $wwwhost「仅对自定义域名生效」，平台默认域名下不生效，所以必须部署后对 apex 域名实测（见 deploy/verify-deploy.mjs 的 W-APEX / W-APEX-PATH / W-APEX-CHAIN）。请勿再把本文件当作待合并片段重复合并，否则 edgeone.json 会出现两条相同的 $host 规则。",
+  "redirects": [
+    {
+      "source": "$host",
+      "destination": "$wwwhost",
+      "statusCode": 301
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+/* ==========================================================================
+   tokens.css — 全站唯一样式来源
+   由 docs/design-spec.md §12 生成，请勿手改数值；改数值请先改设计规范。
+   ========================================================================== */
+
+:root {
+
+  /* ---------- 1. 颜色：浅色主题（默认，全站生效） ---------- */
+
+  /* 背景与表面 */
+  --color-bg: #FFFFFF;
+  --color-surface: #F4F6F8;
+  --color-surface-2: #EAEEF2;
+
+  /* 边框 */
+  --color-border: #D5DCE4;          /* 仅装饰性分隔线，1.38:1，禁止用于控件边界 */
+  --color-border-strong: #6E7C8A;   /* 控件边界，4.27:1（对白）/ 3.95:1（对 surface） */
+
+  /* 文字 */
+  --color-text: #0F1A24;            /* 17.59:1 */
+  --color-text-2: #465463;          /* 7.75:1 */
+  --color-text-3: #5A697A;          /* 5.62:1（对 surface-2 4.82:1） */
+
+  /* 品牌（深蓝） */
+  --color-brand: #123C63;           /* 11.34:1 */
+  --color-brand-strong: #0B2A47;    /* 14.62:1 */
+  --color-brand-tint: #E8EFF6;
+  --color-brand-active: #081E33;      /* 主按钮 active 底 */
+  --color-brand-active-tint: #DCE6F0; /* 次按钮 / 文字按钮 / 反白按钮 active 底 */
+
+  /* 强调（青绿，全站唯一强调色；v2 由琥珀橙 #B3541E 改为 #0F766E）
+     硬规则：不得用于任何状态 / 占位标记；不得出现在深蓝底上（配 brand 仅 2.07:1） */
+  --color-accent: #0F766E;          /* 5.47:1（配 surface 5.05，配 surface-2 4.69） */
+  --color-accent-strong: #0B5C56;   /* 7.84:1（配 accent-tint 6.84:1） */
+  --color-accent-tint: #E6F2F1;
+
+  /* 深底区块（CTA 条 / 页脚）上的前景色 */
+  --color-on-brand: #FFFFFF;        /* 11.34:1 */
+  --color-on-brand-2: #C6D4E2;      /* 7.51:1 */
+  --color-on-brand-3: #A9BDD0;      /* 5.87:1 */
+  --color-on-brand-4: #8FA8BF;      /* 4.60:1（仅 ≥18px 使用） */
+  --color-on-brand-divider: #2A5A85; /* 装饰性 */
+
+  /* 语义色（不得用于任何强调用途） */
+  --color-success: #2A6E2D;         /* 6.24:1（配 success-bg 5.55:1）；v2 由 #1F6F43 调整，与 accent 拉开色相 */
+  --color-success-bg: #EAF4EE;
+  --color-success-border: #B6D8C2;
+  --color-warning: #8A5A00;         /* 5.93:1（配 warning-bg 5.39:1） */
+  --color-warning-bg: #FDF3E2;
+  --color-warning-border: #E8CE9B;
+  --color-danger: #B3261E;          /* 6.54:1 */
+  --color-danger-bg: #FDECEA;
+  --color-danger-bg-active: #F9DAD6;
+  --color-danger-border: #F0BDB8;
+  --color-info: #1D4E89;            /* 8.39:1 */
+  --color-info-bg: #E8F0FA;
+  --color-info-border: #BBD3EC;
+
+  /* [TBD] 占位标记（is-tbd）—— 归入 warning 语义族，v2 起不再使用独立文字色
+     硬规则：这是语义色，不得用于任何强调用途；强调色也不得用于 [TBD] */
+  --color-tbd-text: var(--color-warning);      /* #8A5A00，配 tbd-bg 5.39:1 */
+  --color-tbd-bg: var(--color-warning-bg);     /* #FDF3E2 */
+  --color-tbd-border: #C9A227;                  /* 唯一例外色值：虚线「占位」语义载体，装饰性（对白 2.42:1） */
+
+  /* 禁用与焦点 */
+  --color-disabled-text: #8A98A6;
+  --color-focus: #123C63;
+  --color-focus-on-brand: #FFFFFF;
+
+  /* ---------- 2. 字体栈（零 webfont） ---------- */
+
+  --font-latin: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-arabic: "Segoe UI", "Geeza Pro", "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+  --font-japanese: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif;
+  --font-korean: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Nanum Gothic", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* 实际生效的字体族（由 html[lang] 覆盖，见 §12.3） */
+  --font-body: var(--font-latin);
+
+  /* ---------- 3. 字号阶梯（桌面；移动端覆盖见 §12.3） ---------- */
+
+  --text-h1-size: 44px;
+  --text-h1-lh: 1.15;
+  --text-h1-weight: 700;
+  --text-h1-tracking: -0.02em;
+
+  --text-h2-size: 32px;
+  --text-h2-lh: 1.25;
+  --text-h2-weight: 700;
+  --text-h2-tracking: -0.015em;
+
+  --text-h3-size: 24px;
+  --text-h3-lh: 1.35;
+  --text-h3-weight: 600;
+  --text-h3-tracking: -0.01em;
+
+  --text-h4-size: 19px;
+  --text-h4-lh: 1.45;
+  --text-h4-weight: 600;
+
+  --text-lead-size: 18px;
+  --text-lead-lh: 1.7;
+
+  --text-body-size: 16px;
+  --text-body-lh: 1.7;
+
+  --text-small-size: 14px;
+  --text-small-lh: 1.6;
+
+  --text-label-size: 13px;
+  --text-label-lh: 1.4;
+  --text-label-weight: 600;
+  --text-label-tracking: 0.04em;
+
+  --text-caption-size: 12px;
+  --text-caption-lh: 1.5;
+  --text-caption-weight: 500;
+  --text-caption-tracking: 0.02em;
+
+  --text-mono-size: 15px;
+  --text-mono-lh: 1.5;
+
+  /* v5 注释（不引入新 token）：属性速览的「依据标准」用
+     font-size: var(--text-small-size)（14px）+ 默认字体族，**不用** --font-mono。
+     理由：standard 的值常是英文叙述（如 93 字符的
+     "Enterprise standard; EU Fertilising Products Regulation (EU) 2019/1009
+     chelated micronutrient"），等宽字体在 258px 列宽下只有约 30 字符/行、折 4 行，
+     14px 非等宽约 36 字符/行、折 3 行。标准号本身仍需 dir="ltr" + isolate（§9.3），
+     只是不换字体族。**不要为此新增 --text-mono-small 之类的 token。** */
+
+  --text-stat-size: 32px;
+  --text-stat-lh: 1.1;
+  --text-stat-weight: 700;
+  --text-stat-tracking: -0.02em;
+
+  /* ---------- 4. 间距（4px 基数） ---------- */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+  --space-11: 80px;
+  --space-12: 96px;
+  --space-13: 128px;
+
+  /* 区块纵向间距（按断点覆盖，见 §12.3） */
+  --section-gap: 96px;
+  --hero-pad-block: 96px;
+  --cta-pad-block: 80px;
+  --footer-pad-block: 64px;
+  --page-gutter: 24px;
+
+  /* ---------- 5. 容器与栅格 ---------- */
+
+  --container-max: 1200px;
+  --container-prose: 720px;
+  --container-narrow: 880px;
+
+  --grid-cols: 12;
+  --grid-gutter: 24px;
+
+  /* ---------- 6. 圆角与阴影 ---------- */
+
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+
+  --shadow-card: 0 1px 2px rgba(15, 26, 36, 0.06);
+  --shadow-none: none;
+
+  /* ---------- 7. 组件尺寸 ---------- */
+
+  --header-h: 72px;
+  --btn-h-lg: 48px;
+  --btn-h-md: 44px;
+  --input-h: 48px;
+  --input-px: 14px;
+  --input-border-w: 1px;
+  --input-border-w-focus: 2px;
+  --table-row-min-h: 60px;
+  --table-head-h: 48px;
+  --table-cell-px: 16px;
+  --table-cell-py: 12px;
+  --card-pad: 24px;
+  --chip-h: 24px;
+  --chip-h-inline: 22px;
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+  --icon-industry: 48px;
+  --icon-industry-mobile: 40px;
+  --icon-doc: 32px;
+  --tap-min: 44px;
+
+  /* ---------- 8. 层级 ---------- */
+
+  --z-base: 0;
+  --z-table-head: 10;
+  --z-skip-link: 90;
+  --z-header: 100;
+  --z-dropdown: 110;
+  --z-mobile-nav: 120;
+
+  /* ---------- 9. 动效 ---------- */
+
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ---------- 10. 描边与图形 ---------- */
+
+  --stroke-icon: 1.5;
+  --stroke-icon-industry: 2;
+  --stroke-icon-sm: 1.25;
+  --stroke-lattice: 1;
+  --decor-opacity-lattice: 0.08;
+  --decor-opacity-particle: 0.12;
+  --decor-opacity-chamfer: 0.10;
+}
+
+/* ---------- 11. 深色主题（备用，本次不启用） ----------
+   启用需主理人批准（design-spec §3.1 / §13 O2）。
+   前端不要写 @media (prefers-color-scheme: dark)。
+
+:root {
+  --color-bg: #0B1B2B;
+  --color-surface: #12283D;
+  --color-surface-2: #1A3550;
+  --color-border: #2A4159;
+  --color-border-strong: #6B88A6;
+  --color-text: #E8EDF2;
+  --color-text-2: #A8B7C6;
+  --color-text-3: #96A7B8;
+  --color-brand: #7FB2E5;
+  --color-brand-strong: #1A4B7C;
+  --color-brand-tint: #17324C;
+  --color-accent: #5EEAD4;         /* 11.77:1（配 surface 10.16，配 surface-2 8.51） */
+  --color-accent-strong: #5EEAD4;  /* 深底下不需要更暗的变体 */
+  --color-accent-tint: #10343A;    /* accent 配此底 9.02:1 */
+  --color-success: #6FCF97;        /* 9.16:1 */
+  --color-warning: #F2C14E;
+  --color-danger: #FF8A80;
+  --color-info: #7FB2E5;
+  --color-focus: #FFFFFF;
+}
+------------------------------------------------------------------ */
+
+/* 断点（mobile-first，min-width）
+   --bp-sm: 480px    移动 large
+   --bp-md: 640px    平板
+   --bp-lg: 1024px   桌面
+   --bp-xl: 1280px   宽屏
+   --bp-es-nav: 1200px   西语导航专用断点（见 §7.9）
+
+   ⚠ `--bp-es-nav` 只是说明性注释、**不是真 token**（全站无引用）；实际生效值在
+     `src/styles/layout.css` 的 `@media (min-width: 1024px) and (max-width: 1199px)`。
+     改断点**必须**同时改 `layout.css`。
+
+   用法示例：
+   @media (min-width: 640px) { ... }
+   @media (min-width: 1024px) { ... }
+   @media (min-width: 1200px) { html[lang="es"] .site-nav { ... } }
+*/
+
+/* ---------- 移动端覆盖（<640px） ---------- */
+@media (max-width: 639px) {
+  :root {
+    --text-h1-size: 32px;
+    --text-h1-lh: 1.2;
+    --text-h2-size: 26px;
+    --text-h2-lh: 1.3;
+    --text-h3-size: 21px;
+    --text-h3-lh: 1.4;
+    --text-h4-size: 18px;
+    --text-lead-size: 17px;
+    --text-stat-size: 26px;
+    --text-stat-lh: 1.15;
+    --text-mono-size: 14px;
+    --section-gap: 56px;
+    --hero-pad-block: 48px;
+    --cta-pad-block: 48px;
+    --footer-pad-block: 40px;
+    --page-gutter: 16px;
+    --grid-cols: 4;
+    --grid-gutter: 16px;
+    --card-pad: 16px;
+    --header-h: 60px;
+  }
+}
+
+/* ---------- 平板覆盖（640–1023px） ---------- */
+@media (min-width: 640px) and (max-width: 1023px) {
+  :root {
+    --section-gap: 72px;
+    --hero-pad-block: 72px;
+    --cta-pad-block: 64px;
+    --footer-pad-block: 48px;
+    --page-gutter: 20px;
+    --grid-cols: 8;
+    --grid-gutter: 20px;
+    --card-pad: 20px;
+  }
+}
+
+/* ---------- 阿拉伯语调校（行高 +0.2，字距归零，H1 40px 仅桌面） ---------- */
+html[lang="ar"] {
+  --font-body: var(--font-arabic);
+  --text-h1-lh: 1.35;
+  --text-h1-tracking: 0;
+  --text-h2-lh: 1.45;
+  --text-h2-tracking: 0;
+  --text-h3-lh: 1.5;
+  --text-h3-tracking: 0;
+  --text-h4-lh: 1.6;
+  --text-body-lh: 1.9;
+  --text-small-lh: 1.75;
+  --text-lead-lh: 1.9;
+  --text-label-tracking: 0;
+  --text-caption-tracking: 0;
+}
+@media (min-width: 640px) {
+  html[lang="ar"] { --text-h1-size: 40px; }
+}
+
+/* ---------- 日语调校 ---------- */
+html[lang="ja"] {
+  --font-body: var(--font-japanese);
+  --text-h1-tracking: 0;
+  --text-h2-tracking: 0;
+  --text-h3-tracking: 0;
+  --text-body-lh: 1.8;
+  --text-label-tracking: 0;
+  --text-caption-tracking: 0;
+}
+@media (min-width: 640px) {
+  html[lang="ja"] { --text-h1-size: 40px; }
+}
+
+/* ---------- 韩语调校 ---------- */
+html[lang="ko"] {
+  --font-body: var(--font-korean);
+  --text-h1-tracking: 0;
+  --text-h2-tracking: 0;
+  --text-h3-tracking: 0;
+  --text-body-lh: 1.75;
+  --text-label-tracking: 0;
+  --text-caption-tracking: 0;
+}
+@media (min-width: 640px) {
+  html[lang="ko"] { --text-h1-size: 40px; }
+}
+
+/* ---------- 动效降级 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "chem-export-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "B2B basic-chemical export corporate site — zero-dependency static generator",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:preview": "node src/build.mjs --preview",
+    "build:clean": "node src/build.mjs --clean",
+    "check": "node src/build.mjs --check",
+    "check:typical": "node tools/typical-value-check.mjs",
+    "serve": "node src/serve.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,3497 @@
+{
+  "meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "label": "English",
+    "og_locale": "en_US"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "industries": "Industries",
+    "about": "About",
+    "quality": "Quality",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "cta": "Request a Quote",
+    "lang_switch_label": "Language",
+    "main_nav_label": "Main navigation",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu",
+    "skip_to_content": "Skip to content",
+    "breadcrumb_home": "Home",
+    "breadcrumb_collapse_label": "Show full breadcrumb"
+  },
+  "dict": {
+    "appearance": {
+      "white_crystalline_powder": "White crystalline powder",
+      "white_crystalline_powder_or_flakes": "White crystalline powder or flakes",
+      "white_powder_crystals_or_granules": "White powder, crystals or granules",
+      "white_crystals_or_crystalline_powder": "White crystals or crystalline powder",
+      "white_granules_or_powder": "White granules or powder",
+      "yellow_to_brownish_yellow_powder": "Yellow to brownish-yellow powder",
+      "white_powder_or_crystals": "White powder or crystals",
+      "white_powder_or_crystalline_granules": "White powder or crystalline granules",
+      "white_or_light_grey_powder": "White or light grey powder",
+      "slightly_pink_crystalline_powder": "Slightly pink crystalline powder",
+      "rose_red_crystals": "Rose-red crystals",
+      "white_off_white_flakes": "White, off-white flakes",
+      "white_granules_powder_or_lumps": "White granules, powder or lumps",
+      "green_to_reddish_brown_crystalline_powder": "Green to reddish-brown crystalline powder",
+      "dark_red_brown_to_black_micro_granules_or_powder": "Dark red-brown to black micro-granules or powder",
+      "white_powder_or_granules": "White powder or granules",
+      "white_flakes": "White flakes",
+      "white_to_light_yellow_flakes_granules_or_powder": "White to light yellow flakes, granules or powder",
+      "colourless_or_white_crystals_or_crystalline_powder": "Colourless or white crystals or crystalline powder",
+      "colourless_or_white_crystals": "Colourless or white crystals",
+      "white_crystalline_powder_or_granules": "White crystalline powder or granules",
+      "white_powder_or_dense_granules": "White powder or dense granules",
+      "black_granules_or_powder": "Black granules or powder",
+      "grey_to_brownish_lumps": "Grey to brownish lumps"
+    },
+    "grade": {
+      "agricultural_grade": "Agricultural grade",
+      "anionic": "Anionic",
+      "battery_grade": "Battery grade",
+      "cationic": "Cationic",
+      "feed_grade": "Feed grade",
+      "first_grade": "First grade",
+      "food_grade": "Food grade",
+      "industrial_grade": "Industrial grade",
+      "premium_grade": "Premium grade",
+      "reagent_grade": "Reagent grade",
+      "refined_grade": "Refined grade",
+      "special_grade": "Special grade",
+      "water_purification_grade": "Water-purification grade",
+      "water_treatment_grade": "Water-treatment grade",
+      "welding_grade": "Welding grade"
+    },
+    "moq": {
+      "20gp": "One 20GP container",
+      "one_tonne": "One tonne"
+    },
+    "spec_item": {
+      "free_boric_acid_h3bo3_pct": "Free boric acid (H₃BO₃), %",
+      "cobalt_co_pct": "Cobalt (Co), %",
+      "ph_200_g_l_solution": "pH (200 g/L solution)",
+      "ph_10_pct_solution": "pH (10% solution)",
+      "water_insoluble_matter_pct": "Water-insoluble matter, %",
+      "potassium_fluoroborate_kbf4_pct": "Potassium fluoroborate (KBF₄), %",
+      "moisture_h2o_pct": "Moisture (H₂O), %",
+      "lead_pb_pct": "Lead (Pb), %",
+      "iron_salt_mg_kg": "Iron salt, mg/kg",
+      "water_pct": "Water, %",
+      "copper_cu_pct": "Copper (Cu), %",
+      "chelated_iron_fe_pct": "Chelated iron (Fe), %",
+      "dissolution_time_standard_type_min": "Dissolution time (standard type), min",
+      "mercury_hg_pct": "Mercury (Hg), %",
+      "cadmium_cd_mg_kg": "Cadmium (Cd), mg/kg",
+      "iron_mg_kg": "Iron, mg/kg",
+      "fluorine_f_pct": "Fluorine (F), %",
+      "chloride_as_cl_pct": "Chloride (as Cl), %",
+      "chromium_cr_pct": "Chromium (Cr), %",
+      "cryolite_ratio_naf_alf3": "Cryolite ratio (NaF / AlF₃)",
+      "calcium_salt_pct": "Calcium salt, %",
+      "ph_1_pct_aqueous_solution": "pH (1% aqueous solution)",
+      "acidity_or_alkalinity": "Acidity or alkalinity",
+      "hardness_strength_pct": "Hardness (strength), %",
+      "ph_12_6_g_l_25_deg_c": "pH (12.6 g/L, 25 °C)",
+      "degree_of_hydrolysis_pct": "Degree of hydrolysis, %",
+      "lead_pb_mg_kg": "Lead (Pb), mg/kg",
+      "silicon_si_pct": "Silicon (Si), %",
+      "calcium_salt_g_100_g": "Calcium salt, g/100 g",
+      "particle_size_2_4_mm_granule_pct": "Particle size (2 – 4 mm granule), %",
+      "oxalate_pct": "Oxalate, %",
+      "calcium_chloride_cacl2_pct": "Calcium chloride (CaCl₂), %",
+      "arsenic_as_mg_kg": "Arsenic (As), mg/kg",
+      "assay_kh3_c2o4_2_2h2o_pct": "Assay KH₃(C₂O₄)₂·2H₂O, %",
+      "ortho_ortho_isomer_o_o_pct": "Ortho-ortho isomer (o-o), %",
+      "potassium_hydroxide_koh_pct": "Potassium hydroxide (KOH), %",
+      "ph_saturated_solution": "pH (saturated solution)",
+      "water_insoluble_matter": "Water-insoluble matter",
+      "arsenic_as_pct": "Arsenic (As), %",
+      "sodium_chloride_nacl_pct": "Sodium chloride (NaCl), %",
+      "heavy_metals_as_pb_pct": "Heavy metals (as Pb), %",
+      "light_transmittance_pct": "Light transmittance, %",
+      "easy_carbonisable_substances": "Easy carbonisable substances",
+      "aluminium_al_pct": "Aluminium (Al), %",
+      "calcium_formate_pct": "Calcium formate, %",
+      "iodine_adsorption_value_mg_g": "Iodine adsorption value, mg/g",
+      "ionicity_pct": "Ionicity, %",
+      "calcium_ca_pct": "Calcium (Ca), %",
+      "assay_c10h16n2o8_pct": "Assay (C₁₀H₁₆N₂O₈), %",
+      "inactive_phosphate_as_p2o5_pct": "Inactive phosphate (as P₂O₅), %",
+      "loss_on_ignition_pct": "Loss on ignition, %",
+      "iron_fe_pct": "Iron (Fe), %",
+      "particle_size_25_50_mm_pct": "Particle size (25 – 50 mm), %",
+      "chloride_pct": "Chloride, %",
+      "sodium_na_pct": "Sodium (Na), %",
+      "sulphate_so4_pct": "Sulphate (SO₄), %",
+      "formate_hcoo_pct": "Formate (HCOO⁻), %",
+      "particle_size_retained_on_1_00_mm_pct": "Particle size (retained on 1.00 mm), %",
+      "silica_sio2_pct": "Silica (SiO₂), %",
+      "total_arsenic_as_mg_kg": "Total arsenic (As), mg/kg",
+      "basicity_pct": "Basicity, %",
+      "dissolution_time_min": "Dissolution time, min",
+      "total_alkali_as_nahco3_pct": "Total alkali (as NaHCO₃), %",
+      "potassium_formate_dry_basis_pct": "Potassium formate (dry basis), %",
+      "ph_suspension": "pH (suspension)",
+      "calcium_oxide_cao_pct": "Calcium oxide (CaO), %",
+      "fines_below_2_5_mm_pct": "Fines (below 2.5 mm), %",
+      "oxalate_g_100_g": "Oxalate, g/100 g",
+      "magnesium_mg_pct": "Magnesium (Mg), %",
+      "moisture_g_100_g": "Moisture, g/100 g",
+      "ph_50_g_l_solution": "pH (50 g/L solution)",
+      "potassium_k_pct": "Potassium (K), %",
+      "manganese_mn_pct": "Manganese (Mn), %",
+      "moisture_pct": "Moisture, %",
+      "ignition_residue_pct": "Ignition residue, %",
+      "apparent_density_g_ml": "Apparent density, g/mL",
+      "ph_10_g_l_solution": "pH (10 g/L solution)",
+      "alkalinity_as_ca_oh_2_pct": "Alkalinity (as Ca(OH)₂), %",
+      "residual_acrylamide_monomer_pct": "Residual acrylamide monomer, %",
+      "aluminium_oxide_al2o3_pct": "Aluminium oxide (Al₂O₃), %",
+      "boron_b_pct": "Boron (B), %",
+      "sieve_residue_325_mesh_pct": "Sieve residue (325 mesh), %",
+      "particle_size_residue_on_180_um_sieve_pct": "Particle size (residue on 180 μm sieve), %",
+      "chelation_value_mg_caco3_g": "Chelation value (mg CaCO₃/g)",
+      "iron_fe2o3_pct": "Iron (Fe₂O₃), %",
+      "gas_yield_20_deg_c_101_3_kpa_l_kg": "Gas yield (20 °C, 101.3 kPa), L/kg",
+      "effective_ph_range": "Effective pH range",
+      "phosphine_in_acetylene_pct_v_v": "Phosphine in acetylene, % (v/v)",
+      "moisture_free_water_pct": "Moisture (free water), %",
+      "loss_on_heating_pct": "Loss on heating, %",
+      "sulphated_ash_g_100_g": "Sulphated ash, g/100 g",
+      "iron_oxide_fe2o3_pct": "Iron oxide (Fe₂O₃), %",
+      "assay_na2b8o13_4h2o_pct": "Assay (Na₂B₈O₁₃·4H₂O), %",
+      "sulphur_compounds_as_k2so4_pct": "Sulphur compounds (as K₂SO₄), %",
+      "nickel_ni_pct": "Nickel (Ni), %",
+      "sulphate_g_100_g": "Sulphate, g/100 g",
+      "potassium_aluminium_sulphate_pct": "Potassium aluminium sulphate, %",
+      "specific_surface_area_m2_g": "Specific surface area, m²/g",
+      "basicity": "Basicity",
+      "cadmium_cd_pct": "Cadmium (Cd), %",
+      "ph_aqueous_solution": "pH (aqueous solution)",
+      "ammonium_chloride_nh4cl_dry_basis_pct": "Ammonium chloride (NH₄Cl, dry basis), %",
+      "sodium_hydroxide_naoh_pct": "Sodium hydroxide (NaOH), %",
+      "chloride_as_nacl_dry_basis_pct": "Chloride (as NaCl, dry basis), %",
+      "total_alkali_as_na2co3_dry_basis_pct": "Total alkali (as Na₂CO₃, dry basis), %",
+      "potassium_fluoroaluminate_k3alf6_pct": "Potassium fluoroaluminate (K₃AlF₆), %",
+      "ammoniacal_nitrogen_as_n_pct": "Ammoniacal nitrogen (as N), %",
+      "total_phosphate_as_p2o5_pct": "Total phosphate (as P₂O₅), %",
+      "methylene_blue_adsorption_value_mg_g": "Methylene blue adsorption value, mg/g",
+      "total_magnesium_as_mgcl2_pct": "Total magnesium (as MgCl₂), %",
+      "zinc_zn_pct": "Zinc (Zn), %",
+      "total_alkali_chlorides_as_nacl_pct": "Total alkali chlorides (as NaCl), %",
+      "iron_fe_dry_basis_pct": "Iron (Fe, dry basis), %",
+      "loss_on_drying_pct": "Loss on drying, %",
+      "moisture_loss_on_drying_pct": "Moisture (loss on drying), %",
+      "sulphate_pct": "Sulphate, %",
+      "solubility_test": "Solubility test",
+      "ash_pct": "Ash, %",
+      "appearance": "Appearance",
+      "nitrate_no3_pct": "Nitrate (NO₃), %",
+      "hydrogen_sulphide_in_acetylene_pct_v_v": "Hydrogen sulphide in acetylene, % (v/v)",
+      "loss_on_ignition_550_deg_c_30_min_pct": "Loss on ignition (550 °C, 30 min), %",
+      "phosphorus_pentoxide_p2o5_pct": "Phosphorus pentoxide (P₂O₅), %",
+      "sodium_formate_pct": "Sodium formate, %",
+      "boric_oxide_equivalent_b2o3_pct": "Boric oxide equivalent (B₂O₃), %",
+      "particle_size_through_0_5_mm_sieve_pct": "Particle size (through 0.5 mm sieve), %",
+      "sulphate_as_so4_pct": "Sulphate (as SO₄), %",
+      "attached_moisture_pct": "Attached moisture, %",
+      "sulphide_as_na2s_pct": "Sulphide (as Na₂S), %",
+      "total_alkali_as_na2co3_wet_basis_pct": "Total alkali (as Na₂CO₃, wet basis), %",
+      "potassium_carbonate_k2co3_pct": "Potassium carbonate (K₂CO₃), %",
+      "fineness_through_250_um_sieve_pct": "Fineness (through 250 μm sieve), %",
+      "solubility_in_water": "Solubility in water",
+      "particle_size_2_00_0_63_mm_pct": "Particle size (2.00 – 0.63 mm), %",
+      "melting_point_deg_c": "Melting point, °C",
+      "assay_on_dry_basis_pct": "Assay (on dry basis), %",
+      "chloride_cl_pct": "Chloride (Cl), %",
+      "sodium_carbonate_na2co3_pct": "Sodium carbonate (Na₂CO₃), %",
+      "chloride_g_100_g": "Chloride, g/100 g",
+      "manganese_sulphate_mnso4_h2o_pct": "Manganese sulphate (MnSO₄·H₂O), %",
+      "iron_content_fe_pct": "Iron content (Fe), %",
+      "citric_acid_content_g_100_g": "Citric acid content, g/100 g",
+      "viscosity_average_molecular_weight": "Viscosity-average molecular weight",
+      "chloride_as_kcl_pct": "Chloride (as KCl), %",
+      "solid_content_pct": "Solid content, %",
+      "bulk_density_g_ml": "Bulk density, g/mL",
+      "assay_na2moo4_2h2o_pct": "Assay (Na₂MoO₄·2H₂O), %",
+      "molybdenum_mo_pct": "Molybdenum (Mo), %",
+      "ammonium_nh4_pct": "Ammonium (NH₄), %",
+      "phosphate_po4_pct": "Phosphate (PO₄³⁻), %"
+    },
+    "spec_unit_note": "Values are confirmed per grade at quotation; the COA of the shipped batch prevails.",
+    "spec_col_item": "Test item",
+    "spec_col_value": "Specification",
+    "spec_col_method": "Test method"
+  },
+  "home": {
+    "h1": "Basic chemicals supplied to specification, with export documentation.",
+    "hero": {
+      "sub": "We supply powder and crystalline basic chemicals for animal feed, food processing, leather, industrial manufacture, agriculture, water treatment and aluminium. Every quotation is built against your grade and packaging, and COA, MSDS and TDS are provided on request.",
+      "cta_primary": "Send a product inquiry",
+      "cta_secondary": "Browse the product list",
+      "trust_strip": [
+        {
+          "value": "{{site.facts.export_countries}}",
+          "label": "Countries and regions we export to"
+        },
+        {
+          "value": "{{site.facts.lead_time}}",
+          "label": "Lead time after payment (days)"
+        },
+        {
+          "value": "{{site.facts.moq_default}}",
+          "label": "Typical minimum order quantity"
+        },
+        {
+          "value": "{{site.facts.payment_terms}}",
+          "label": "Payment terms"
+        }
+      ]
+    },
+    "industries": {
+      "h2": "Applications by industry",
+      "intro": "Products are grouped by the industry they are used in, so you can find the grade you need without reading a full catalogue.",
+      "cta": "See all seven industries"
+    },
+    "products": {
+      "h2": "Representative products",
+      "intro": "A selection from the product list. Each product page shows CAS number, appearance, packaging and the specification points we confirm before quoting.",
+      "cta": "See the full product list"
+    },
+    "quality": {
+      "h2": "The paperwork your QA and customs teams ask for",
+      "intro": "We treat documentation as part of the delivery, not as a follow-up request.",
+      "cta": "See how we handle documents",
+      "points": [
+        {
+          "title": "COA — Certificate of Analysis",
+          "text": "Batch-specific results for assay and the impurity parameters in the agreed specification."
+        },
+        {
+          "title": "MSDS / SDS — Safety Data Sheet",
+          "text": "Issued on request with your quotation, in the language and format your destination requires."
+        },
+        {
+          "title": "TDS — Technical Data Sheet",
+          "text": "Physical properties, specification limits, handling and storage guidance."
+        },
+        {
+          "title": "Invoice, packing list, bill of lading",
+          "text": "Standard export documents prepared for each shipment."
+        }
+      ]
+    },
+    "process": {
+      "h2": "How an inquiry becomes a shipment",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "faq": {
+      "h2": "Common questions",
+      "cta": "See all questions"
+    },
+    "cta": {
+      "h2": "Tell us what you are buying",
+      "text": "Send the product name, grade, quantity and destination. We will come back with a quotation and the document list for that grade.",
+      "button": "Request a quotation"
+    }
+  },
+  "products": {
+    "h1": "Basic chemical product list",
+    "intro": "Products are grouped by application industry. Each product page lists CAS number, appearance, grade and packaging, together with the specification points we confirm before quoting. The HS code and any value shown as pending are confirmed per grade at quotation.",
+    "table": {
+      "product": "Product",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "action": "Details"
+    },
+    "row_cta": "View details",
+    "industry_nav_label": "Jump to industry",
+    "count_template": "{{count}} products",
+    "cta": {
+      "h2": "Looking for a grade that is not listed?",
+      "text": "Send us the product name and specification. We will tell you whether we can supply it and quote against your parameters.",
+      "button": "Send a specification inquiry"
+    },
+    "empty_state": "No products listed for this industry yet.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "formula": "Chemical formula",
+      "molecular_weight": "Molecular weight",
+      "standard": "Standard",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "documents": {
+      "download": "Download",
+      "updated_label": "Updated",
+      "status_template": "Reference template — not a final document",
+      "count_template": "{{count}} documents"
+    }
+  },
+  "industries": {
+    "h1": "Industries we supply",
+    "intro": "Seven application areas. Each page explains what the chemicals are used for, which products we supply for that use, and which specification points buyers normally confirm first.",
+    "card_cta": "View products for this industry",
+    "product_count_template": "{{count}} products",
+    "cta": {
+      "h2": "Not sure which grade fits your process?",
+      "text": "Describe the application and the parameters you need. We will point you to the right product and grade.",
+      "button": "Ask about an application"
+    }
+  },
+  "industry.feed-additives": {
+    "name": "Feed Additives",
+    "h1": "Chemicals for animal feed and premixes",
+    "intro": "Feed-grade acidifiers, trace-element sources and buffers used in compound feed, premixes and mineral blocks.",
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Compound feed formulation",
+          "text": "Acidifiers and preservatives that lower feed pH and support gut health, quoted against your assay and moisture."
+        },
+        {
+          "title": "Premix and trace element blending",
+          "text": "Manganese and other trace-element sources with heavy-metal limits confirmed per grade."
+        },
+        {
+          "title": "Ruminant diet buffering",
+          "text": "Sodium bicarbonate for rumen buffering, supplied from a separate feed-grade line."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "The products below are supplied for Feed Additives. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Send us your feed specification",
+      "text": "Tell us the assay, particle size and packaging your mill works with. We will quote against them.",
+      "button": "Request a Feed Additives quote"
+    }
+  },
+  "industry.food-additives": {
+    "name": "Food Additives",
+    "h1": "Chemicals for food and beverage processing",
+    "intro": "Acidulants, buffering salts and sequestrants for beverages, dairy, confectionery and processed foods, supplied from dedicated food-grade lines.",
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Beverage and juice processing",
+          "text": "Citric acid and trisodium citrate for acidification and buffering, quoted against your assay and pH."
+        },
+        {
+          "title": "Dairy and processed cheese",
+          "text": "Trisodium citrate as an emulsifying salt, and sodium bicarbonate for buffering and leavening."
+        },
+        {
+          "title": "Preserves, confectionery and bakery",
+          "text": "Acidulants and leavening agents, with food-grade lines supplied separately from the industrial grades listed."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "The products below are supplied for Food Additives. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Tell us the food-grade parameters you need",
+      "text": "Send the standard you buy against and the packaging. We will confirm whether we can supply that grade and quote it.",
+      "button": "Request a Food Additives quote"
+    }
+  },
+  "industry.leather-processing": {
+    "name": "Leather Processing",
+    "h1": "Chemicals for leather beamhouse and tanning",
+    "intro": "Bating acids, tanning salts and dyeing auxiliaries used in beamhouse, tanning and leather dyeing operations.",
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Bating and deliming",
+          "text": "Potassium formate and sodium formate as bating acids, quoted against your assay and moisture."
+        },
+        {
+          "title": "Tanning",
+          "text": "Potash alum for leather tanning, with potassium aluminium sulphate content confirmed per grade."
+        },
+        {
+          "title": "Dyeing and leather processing",
+          "text": "Ammonium chloride for dyeing and leather processing, supplied in the grade your process requires."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "The products below are supplied for Leather Processing. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Send us your leather process requirements",
+      "text": "Tell us the assay, form and packaging you work with. We will quote against them.",
+      "button": "Request a Leather Processing quote"
+    }
+  },
+  "industry.industrial-manufacturing": {
+    "name": "Industrial Manufacturing",
+    "h1": "Basic chemicals for industrial manufacture",
+    "intro": "Alkalis, salts, acids and process aids used as raw materials in chemical manufacture, glass, detergents, textiles, paper, metallurgy and welding.",
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Chemical manufacture",
+          "text": "Formates, oxalates, carbonates and chlorides as raw materials, quoted against your assay and impurity limits."
+        },
+        {
+          "title": "Glass, detergents and textiles",
+          "text": "Soda ash, caustic soda, potassium carbonate and EDTA for glass melting, detergent building and textile processing."
+        },
+        {
+          "title": "Metallurgy, welding and paper",
+          "text": "Calcium carbide for acetylene and steel desulphurisation, fluorides for brazing flux, and process aids for paper."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "The products below are supplied for Industrial Manufacturing. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Send us your process specification",
+      "text": "Tell us the product, the assay and the packaging your plant uses. We will quote against them.",
+      "button": "Request an Industrial Manufacturing quote"
+    }
+  },
+  "industry.agriculture": {
+    "name": "Agriculture",
+    "h1": "Fertiliser raw materials and soil nutrients",
+    "intro": "Chelated micronutrients, boron sources and straight fertiliser salts used in fertiliser manufacture, fertigation and foliar application.",
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Fertiliser manufacture",
+          "text": "Ammonium chloride, potassium carbonate and manganese sulphate as raw materials for fertiliser production."
+        },
+        {
+          "title": "Fertigation and foliar use",
+          "text": "EDDHA-Fe 6% and citric acid chelated iron for alkaline and calcareous soils, with solubility confirmed."
+        },
+        {
+          "title": "Trace element blending",
+          "text": "Disodium octaborate tetrahydrate as a soluble boron source, and manganese sulphate for micronutrient blends."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "The products below are supplied for Agriculture. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Tell us the nutrient analysis you need",
+      "text": "Send the analysis, particle size and packaging. We will quote against them.",
+      "button": "Request an Agriculture quote"
+    }
+  },
+  "industry.water-treatment": {
+    "name": "Water Treatment",
+    "h1": "Chemicals for water and wastewater treatment",
+    "intro": "Coagulants, flocculants, scale inhibitors and adsorbents used in drinking water, wastewater, industrial effluent and cooling water treatment.",
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Coagulation and flocculation",
+          "text": "Polyaluminium chloride, aluminium sulphate and potash alum for clarification, with polyacrylamide for sludge dewatering."
+        },
+        {
+          "title": "Scale and corrosion control",
+          "text": "Sodium hexametaphosphate and EDTA as scale inhibitors and sequestrants in cooling water and boilers."
+        },
+        {
+          "title": "pH adjustment and adsorption",
+          "text": "Caustic soda and soda ash for pH control, and coconut shell activated carbon for colour, odour and organics removal."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "The products below are supplied for Water Treatment. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Send us your dosing requirements",
+      "text": "Tell us the plant type, the active content you dose and the destination. We will quote against it.",
+      "button": "Request a Water Treatment quote"
+    }
+  },
+  "industry.aluminum-industry": {
+    "name": "Aluminium Industry",
+    "h1": "Chemicals for aluminium smelting and processing",
+    "intro": "Fluorides, fluxes and alkalis used in aluminium smelting, casting, brazing, abrasive manufacture and alumina production.",
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Aluminium smelting",
+          "text": "Synthetic cryolite as flux and electrolyte component, quoted against fluorine content and cryolite ratio."
+        },
+        {
+          "title": "Casting, brazing and welding",
+          "text": "Potassium fluoroborate and potassium fluoroaluminate as fluxes for casting, brazing and soldering."
+        },
+        {
+          "title": "Abrasives and alumina production",
+          "text": "Fluorides as active fillers in resin-bonded abrasives, and caustic soda for alumina production."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "The products below are supplied for Aluminium Industry. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Send us your flux or bath requirement",
+      "text": "Tell us the fluorine content, ratio or assay your process needs. We will quote against it.",
+      "button": "Request an Aluminium Industry quote"
+    }
+  },
+  "about": {
+    "h1": "How we work with buyers",
+    "intro": "We supply basic chemicals for industrial and agricultural use, and we organise the work around the specification, the documents and the destination. This page explains what we do, how we quote and what you can expect from an order.",
+    "story": {
+      "h2": "What we do",
+      "paragraphs": [
+        "We source and supply basic chemicals in powder and crystalline form for seven application areas: animal feed, food processing, leather, industrial manufacture, agriculture, water treatment and aluminium. Our role is to match the grade to the buyer's specification, arrange packaging and export documentation, and deliver to the agreed destination.",
+        "The product list on this site is a sample range used to show how we organise supply by application. Send us your specification and we will confirm what we can supply for it."
+      ]
+    },
+    "facts": {
+      "h2": "Company facts",
+      "items": [
+        {
+          "value": "{{site.facts.founded_year}}",
+          "label": "Founded"
+        },
+        {
+          "value": "{{site.facts.export_countries}}",
+          "label": "Countries and regions served"
+        },
+        {
+          "value": "{{site.facts.annual_capacity}}",
+          "label": "Annual capacity (tonnes)"
+        },
+        {
+          "value": "{{site.facts.employees}}",
+          "label": "Employees"
+        },
+        {
+          "value": "{{site.facts.main_ports}}",
+          "label": "Main loading ports"
+        },
+        {
+          "value": "{{site.facts.incoterms}}",
+          "label": "Incoterms supported"
+        }
+      ]
+    },
+    "capabilities": {
+      "h2": "How we work",
+      "items": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "No claims we cannot document",
+          "text": "We do not publish certifications, capacity figures or customer references we cannot support. Where a figure is not confirmed, we say so and confirm it at quotation."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    },
+    "markets": {
+      "h2": "Markets we serve",
+      "items": [
+        {
+          "region": "East Asia",
+          "text": "Japan and Korea — buyers who compare specification detail and document formats closely."
+        },
+        {
+          "region": "Middle East",
+          "text": "Importers and distributors supplying water treatment, agriculture and industrial users."
+        },
+        {
+          "region": "South America",
+          "text": "Feed, agriculture and leather buyers working on container-load volumes."
+        },
+        {
+          "region": "Europe",
+          "text": "Buyers with documentation, labelling and registration requirements to satisfy."
+        },
+        {
+          "region": "Oceania",
+          "text": "Agriculture, water treatment and industrial buyers on mixed-container orders."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Start with a specification",
+      "text": "Send us the product, grade, quantity and destination. We will come back with a quotation and the document set available for that grade.",
+      "button": "Request a quotation"
+    }
+  },
+  "quality": {
+    "h1": "Documents and specification control",
+    "intro": "Buyers of basic chemicals judge a supplier by the specification and the paperwork. This page sets out which documents we can provide and how specification values are confirmed.",
+    "certifications": {
+      "h2": "Certification and registration",
+      "intro": "Certification and registration requirements differ by product and by market, so we do not list certifications on this site as a general claim. Tell us what your market requires — for example a food additive registration, a feed additive registration or a REACH-related requirement — and we will confirm what is available for the product you are buying."
+    },
+    "testing": {
+      "h2": "How specification values are confirmed",
+      "items": [
+        {
+          "title": "Assay and active content",
+          "text": "The main component content, expressed on the basis the buyer uses."
+        },
+        {
+          "title": "Moisture and loss on drying",
+          "text": "Important for products that cake or react with water."
+        },
+        {
+          "title": "Impurity limits",
+          "text": "Chloride, sulfate, iron, heavy metals and other limits set by the application or the destination."
+        },
+        {
+          "title": "Particle size and bulk density",
+          "text": "Affecting flow, dosing, dissolution and blending behaviour."
+        }
+      ]
+    },
+    "documents": {
+      "h2": "Documents we can provide",
+      "items": [
+        {
+          "title": "COA — Certificate of Analysis",
+          "text": "Batch-specific results for assay and the impurity parameters in the agreed specification."
+        },
+        {
+          "title": "MSDS / SDS — Safety Data Sheet",
+          "text": "Issued on request with your quotation, in the language and format the destination requires."
+        },
+        {
+          "title": "TDS — Technical Data Sheet",
+          "text": "Physical properties, specification limits, handling and storage guidance."
+        }
+      ]
+    },
+    "traceability": {
+      "h2": "From inquiry to document set",
+      "text": "The specification is agreed before production or allocation, so the documents issued at shipment match what was ordered."
+    },
+    "cta": {
+      "h2": "Ask which documents come with your grade",
+      "text": "Tell us the product and destination, and we will confirm the document set available for that grade.",
+      "button": "Ask about documents"
+    }
+  },
+  "faq": {
+    "h1": "Frequently asked questions",
+    "intro": "The questions buyers ask most often about samples, documents, commercial terms and export. Where a figure depends on the product or the order, we confirm it in the quotation.",
+    "items": [
+      {
+        "q": "Can you supply samples?",
+        "a": "Yes. Samples can be arranged for grade verification before a first order. Sample quantity, cost and dispatch time are confirmed at inquiry. Tell us the grade you want and the address the sample should go to. Our standard sample policy: free samples are available for testing."
+      },
+      {
+        "q": "Do you provide a certificate of analysis (COA)?",
+        "a": "Yes. A certificate of analysis is issued per batch against the specification we quote. If you need a specific format, or a third-party laboratory report instead of our own, tell us at inquiry. Third-party testing is arranged at the buyer's request and cost."
+      },
+      {
+        "q": "Do you provide an MSDS or SDS?",
+        "a": "Yes, on request. A safety data sheet is issued with your quotation for the grade you are buying. Tell us the language and the format your destination requires, for example an EU-format SDS, so we can send the right version."
+      },
+      {
+        "q": "What is your minimum order quantity?",
+        "a": "Our standard MOQ is one 20GP container. Selected products are available in smaller quantities — the product page states the MOQ for each item. We confirm the final MOQ in the quotation, together with price and lead time."
+      },
+      {
+        "q": "What packaging do you offer?",
+        "a": "Standard options include 25 kg and 50 kg bags, lined bags for moisture-sensitive products, and 25 kg drums. Palletised and full-container arrangements are available. Packaging is agreed before order confirmation."
+      },
+      {
+        "q": "What payment terms do you accept?",
+        "a": "Commonly used export terms such as T/T and L/C can be discussed. The final terms depend on the order value, the destination and our mutual agreement."
+      },
+      {
+        "q": "What are your lead times?",
+        "a": "Lead time depends on the product, the quantity and the packaging, and on whether the material is in stock or produced to order. Most products are in stock and ship within about a week after payment is received. We state the lead time in the quotation and update you if it changes."
+      },
+      {
+        "q": "Which countries do you export to?",
+        "a": "We work with buyers in East Asia, the Middle East, South America, Europe and Oceania. Tell us your destination port and we will confirm the shipping route, the documents and any destination requirements."
+      },
+      {
+        "q": "Can you supply a custom grade or specification?",
+        "a": "Yes. Send us the specification you need, including assay, impurity limits, particle size and packaging. We will tell you whether we can meet it and quote against it. Custom grades may affect MOQ and lead time."
+      },
+      {
+        "q": "Which export documents can you provide?",
+        "a": "Standard export documents include a commercial invoice, packing list, bill of lading, certificate of origin and the product documents (COA, MSDS, TDS) issued for the grade you buy. Additional documents required by the destination are confirmed at inquiry."
+      },
+      {
+        "q": "Are your products certified (ISO, HACCP, Halal, Kosher, REACH)?",
+        "a": "Certification depends on the product and the grade. We do not make general certification claims on this site. Tell us which certification or registration your market requires and we will confirm what is available for that product."
+      },
+      {
+        "q": "Do you sell directly or through distributors?",
+        "a": "Both. We supply end users and distributors. If you are a distributor, tell us the market you cover and the volume you expect, and we will discuss terms. If you are an end user, we can quote directly."
+      }
+    ],
+    "cta": {
+      "h2": "Still have a question?",
+      "text": "Send it through the inquiry form. If it concerns a specific product, include the grade and destination so we can answer precisely.",
+      "button": "Ask a question"
+    }
+  },
+  "contact": {
+    "h1": "Send us your specification",
+    "intro": "Tell us the product, grade, quantity and destination. We reply with a quotation covering price, MOQ, lead time and the document set available for that grade.",
+    "form": {
+      "name": "Your name",
+      "company": "Company",
+      "country": "Country",
+      "email": "Email",
+      "phone_or_whatsapp": "Phone or WhatsApp",
+      "product": "Product",
+      "quantity": "Quantity",
+      "grade_or_spec": "Grade or specification",
+      "message": "Message",
+      "consent": "I agree that {{site.brand.legal_name}} may contact me regarding this inquiry. See our {{link:privacy}}.",
+      "honeypot_label": "Leave this field empty",
+      "product_placeholder": "Select a product",
+      "quantity_placeholder": "e.g. 25 MT",
+      "grade_or_spec_placeholder": "e.g. feed grade, assay on request",
+      "message_placeholder": "Destination port, packaging preference, documents required, and anything else we should know.",
+      "quantity_hint": "An approximate quantity is enough for a first quotation.",
+      "grade_or_spec_hint": "If you have a specification or a COA from a previous supplier, describe the key parameters.",
+      "submit": "Send inquiry",
+      "submitting": "Sending…",
+      "required_mark": "*",
+      "optional_mark": "(optional)",
+      "product_none": "No product selected",
+      "success": "Thank you. Your inquiry has been sent. We will reply by email.",
+      "error_generic": "The form service could not process your inquiry. Please try again, or contact us by email.",
+      "error_network": "Your inquiry could not be sent because the connection failed. Please check your connection and try again.",
+      "error_validation": "Please check the highlighted fields and try again.",
+      "error_rejected": "Your inquiry was not accepted. Please review the form and try again, or contact us by email.",
+      "error_rate_limit": "You have already sent an inquiry recently. Please wait a minute before sending another.",
+      "error_honeypot": "Thank you. Your inquiry has been sent.",
+      "error_too_fast": "Please take a moment to complete the form, then send it again.",
+      "error_name": "Please enter your name (2–80 characters).",
+      "error_company": "Please enter your company name (2–120 characters).",
+      "error_country": "Please enter your country (2–60 characters).",
+      "error_email": "Please enter a valid email address.",
+      "error_phone": "Please enter a valid phone number, or leave the field empty.",
+      "error_message": "Please enter a message of at least 10 characters.",
+      "error_consent": "Please confirm that we may contact you regarding this inquiry.",
+      "send_another": "Send another inquiry"
+    },
+    "channels": {
+      "h2": "Other ways to reach us",
+      "email_label": "Email",
+      "phone_label": "Phone",
+      "whatsapp_label": "WhatsApp",
+      "address_label": "Address",
+      "hours_label": "Business hours",
+      "hours_value": "[TBD]",
+      "response_note": "Inquiries are answered by email. We confirm the response time for your inquiry."
+    },
+    "next_steps": {
+      "h2": "What happens after you send",
+      "items": [
+        {
+          "title": "We read your specification",
+          "text": "We check which grade fits the parameters you sent."
+        },
+        {
+          "title": "We send a quotation",
+          "text": "Price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "We arrange samples and shipping",
+          "text": "Samples before the first order if you need them; documents and shipping confirmed at order confirmation."
+        }
+      ]
+    },
+    "context": {
+      "product_template": "Inquiring about: {{product}}",
+      "industry_template": "Industry: {{industry}}"
+    }
+  },
+  "privacy": {
+    "h1": "Privacy Policy",
+    "intro": "This policy explains what personal data we collect through the inquiry form, why we collect it, how long we keep it and what rights you have.",
+    "sections": [
+      {
+        "h2": "Data we collect",
+        "paragraphs": [
+          "When you submit the inquiry form, we collect the name, company, country and email address you enter, and, if you provide them, your phone or WhatsApp number, the product, quantity, grade or specification, and the message you write.",
+          "We do not collect data through advertising trackers or analytics scripts on this site."
+        ]
+      },
+      {
+        "h2": "Why we collect it",
+        "paragraphs": [
+          "We use this data only to answer your inquiry, prepare a quotation and, if an order follows, to arrange production, documents and shipment.",
+          "We do not sell your data and we do not use it for unsolicited marketing."
+        ]
+      },
+      {
+        "h2": "How long we keep it",
+        "paragraphs": [
+          "Inquiry data that does not lead to an order is kept only for as long as it is needed to answer follow-up questions, and is then deleted.",
+          "Data relating to an order is kept for the period required by accounting and export record-keeping obligations."
+        ]
+      },
+      {
+        "h2": "Third-party processors",
+        "paragraphs": [
+          "The inquiry form is processed by a third-party form service that forwards your submission to us by email. That service processes the data only to deliver your inquiry.",
+          "We do not use advertising networks or analytics services on this site."
+        ]
+      },
+      {
+        "h2": "Your rights",
+        "paragraphs": [
+          "You may ask us to give you access to the personal data we hold about you, to correct it or to delete it, and you may object to our processing of it. Contact us using the email address on our contact page and we will respond.",
+          "If you are in the European Economic Area, you also have the right to lodge a complaint with your local data protection authority."
+        ]
+      }
+    ],
+    "controller_label": "Data controller",
+    "controller_note": "{{site.brand.legal_name}} is the data controller for the information submitted through this site. Contact details are listed on our contact page."
+  },
+  "notfound": {
+    "h1": "Page not found",
+    "text": "The page you requested does not exist or has moved. Use the links below to get back to the site.",
+    "back_home": "Back to home",
+    "lang_links_label": "Choose a language"
+  },
+  "footer": {
+    "tagline": "Basic chemicals for feed, food, leather, industry, agriculture, water treatment and aluminium.",
+    "copyright": "© {{site.legal.copyright_year}} {{site.brand.legal_name}}. All rights reserved.",
+    "nav_title": "Navigation",
+    "contact_title": "Contact",
+    "lang_title": "Language",
+    "legal_note": "Specifications, availability and commercial terms are confirmed at quotation."
+  },
+  "seo": {
+    "home": {
+      "title": "Basic Chemical Exporter | Feed, Food, Water Treatment",
+      "description": "We supply powder and crystalline basic chemicals for feed, food, leather, agriculture, water treatment and aluminium. COA, MSDS and TDS on request."
+    },
+    "products": {
+      "title": "Product List | Basic Chemicals by Application",
+      "description": "Browse our basic chemical product list by industry. Each product page shows CAS number, appearance, packaging and specification points."
+    },
+    "industries": {
+      "title": "Industries We Supply | Seven Application Areas",
+      "description": "Seven industries, one supply route: feed, food, leather, industrial, agriculture, water treatment and aluminium. See which products fit your process."
+    },
+    "about": {
+      "title": "About Us | Basic Chemical Export Company",
+      "description": "How we work: specification-first quoting, export documentation, and supply to buyers in East Asia, the Middle East, South America, Europe and Oceania."
+    },
+    "quality": {
+      "title": "Quality & Documents | COA, MSDS, TDS on Request",
+      "description": "See which documents we can provide with each shipment: certificate of analysis, safety data sheet, technical data sheet, packing list and origin certificate."
+    },
+    "faq": {
+      "title": "FAQ | Samples, MOQ, Packaging, Export Terms",
+      "description": "Answers on samples, COA and MSDS, minimum order quantity, packaging, payment, lead time and export markets for our basic chemical products."
+    },
+    "contact": {
+      "title": "Contact & Inquiry | Request a Quotation",
+      "description": "Send us the product, grade and quantity you need. We reply with a quotation covering price, MOQ, lead time and the documents available for that grade."
+    },
+    "industry.feed-additives": {
+      "title": "Feed Additives | Acidifiers, Trace Elements",
+      "description": "Calcium formate, manganese sulphate and sodium bicarbonate for compound feed and premixes. Feed-grade lines quoted against your assay and heavy-metal limits."
+    },
+    "industry.food-additives": {
+      "title": "Food Additives | Citric Acid, Citrate, Bicarbonate",
+      "description": "Citric acid monohydrate, trisodium citrate, sodium hexametaphosphate, potash alum and sodium bicarbonate for food processing. Food grade quoted separately."
+    },
+    "industry.leather-processing": {
+      "title": "Leather Chemicals | Bating, Tanning, Dyeing",
+      "description": "Potassium formate, sodium formate, potash alum and ammonium chloride for leather bating, tanning and dyeing. Quoted against your assay and moisture."
+    },
+    "industry.industrial-manufacturing": {
+      "title": "Industrial Chemicals | Alkalis, Salts, Process Aids",
+      "description": "Caustic soda, soda ash, formates, calcium chloride, EDTA and calcium carbide for chemical manufacture, glass, detergents, textiles and metallurgy."
+    },
+    "industry.agriculture": {
+      "title": "Agriculture Chemicals | Chelated Iron, Boron, Salts",
+      "description": "EDDHA-Fe 6%, citric acid chelated iron, disodium octaborate, manganese sulphate and ammonium chloride for fertiliser manufacture, fertigation and foliar use."
+    },
+    "industry.water-treatment": {
+      "title": "Water Treatment Chemicals | Coagulants, Flocculants",
+      "description": "Polyaluminium chloride, polyacrylamide, aluminium sulphate, EDTA and activated carbon for drinking water, wastewater and cooling water."
+    },
+    "industry.aluminum-industry": {
+      "title": "Aluminium Industry Chemicals | Cryolite, Fluxes",
+      "description": "Synthetic cryolite, potassium fluoroborate, potassium fluoroaluminate and caustic soda for aluminium smelting, casting, brazing and abrasive manufacture."
+    },
+    "privacy": {
+      "title": "Privacy Policy | How We Handle Inquiry Data",
+      "description": "What personal data we collect through the inquiry form, why we collect it, how long we keep it, which processors are involved and what rights you have."
+    },
+    "404": {
+      "title": "Page Not Found",
+      "description": "The page you requested does not exist or has moved. Use the links on this page to return to the site."
+    },
+    "product.calcium-formate": {
+      "title": "Calcium Formate | CAS 544-17-2",
+      "description": "Calcium formate for feed acidifying and as a cement set accelerator. Quoted against your assay, moisture and particle size."
+    },
+    "product.potassium-formate": {
+      "title": "Potassium Formate | CAS 590-29-4",
+      "description": "Potassium formate for drilling fluids, de-icing, cement acceleration and leather bating. Quoted against your assay and moisture."
+    },
+    "product.sodium-formate": {
+      "title": "Sodium Formate | CAS 141-53-7",
+      "description": "Sodium formate for formic acid production, leather bating and dyeing. Quoted against your assay and impurity limits."
+    },
+    "product.potassium-tetraoxalate-dihydrate": {
+      "title": "Potassium Tetraoxalate | CAS 6100-20-5",
+      "description": "Potassium tetraoxalate dihydrate for rust removal, metal polishing and pH reference use. Quoted against your assay."
+    },
+    "product.polyacrylamide-anionic": {
+      "title": "Anionic Polyacrylamide | CAS 9003-05-8",
+      "description": "Anionic polyacrylamide, 12 million molecular weight, for wastewater flocculation and sludge dewatering. Quoted against viscosity."
+    },
+    "product.polyacrylamide-cationic": {
+      "title": "Cationic Polyacrylamide | CAS 9003-05-8",
+      "description": "Cationic polyacrylamide, 40% ionicity, for wastewater flocculation and sludge dewatering. Quoted against ionicity and viscosity."
+    },
+    "product.polyaluminium-chloride": {
+      "title": "Polyaluminium Chloride | CAS 1327-41-9",
+      "description": "Polyaluminium chloride for water and wastewater coagulation and paper sizing. Quoted against your Al2O3 content and basicity."
+    },
+    "product.potassium-fluoroborate": {
+      "title": "Potassium Fluoroborate | CAS 14075-53-7",
+      "description": "Potassium fluoroborate for aluminium casting and brazing flux. Quoted against your assay, moisture and particle size."
+    },
+    "product.synthetic-cryolite": {
+      "title": "Synthetic Cryolite | CAS 15096-52-3",
+      "description": "Synthetic cryolite for aluminium electrolysis, abrasives and enamel opacifiers. Quoted against fluorine content and cryolite ratio."
+    },
+    "product.potassium-fluoroaluminate": {
+      "title": "Potassium Fluoroaluminate | CAS 13775-52-5",
+      "description": "Potassium fluoroaluminate for aluminium brazing flux and grinding wheel fillers. Quoted against your assay and particle size."
+    },
+    "product.manganese-sulphate-monohydrate": {
+      "title": "Manganese Sulphate Monohydrate | CAS 10034-96-5",
+      "description": "Manganese sulphate monohydrate for feed premixes and micronutrient fertilisers. Quoted against manganese content and heavy metals."
+    },
+    "product.cobalt-sulphate-heptahydrate": {
+      "title": "Cobalt Sulphate Heptahydrate | CAS 10026-24-1",
+      "description": "Cobalt sulphate heptahydrate for battery cathode precursors, ceramic glazes and electroplating. Quoted against cobalt content."
+    },
+    "product.potassium-carbonate": {
+      "title": "Potassium Carbonate | CAS 584-08-7",
+      "description": "Potassium carbonate for optical glass, potassium salts and fertilisers. Quoted against your assay, chloride and sulphate limits."
+    },
+    "product.calcium-chloride-dihydrate": {
+      "title": "Calcium Chloride Dihydrate | CAS 10035-04-8",
+      "description": "Calcium chloride dihydrate, 74% CaCl2, for de-icing, dust control and desiccant use. Quoted against your assay and impurity limits."
+    },
+    "product.calcium-chloride-anhydrous": {
+      "title": "Calcium Chloride Anhydrous | CAS 10043-52-4",
+      "description": "Anhydrous calcium chloride, 94% CaCl2, for de-icing, dust control and desiccant use. Quoted against your assay and impurity limits."
+    },
+    "product.citric-acid-chelated-iron": {
+      "title": "Citric Acid Chelated Iron | CAS 3522-50-7",
+      "description": "Citric acid chelated iron for water-soluble and foliar fertilisers. Quoted against iron content, solubility and particle size."
+    },
+    "product.edta": {
+      "title": "EDTA | CAS 60-00-4",
+      "description": "EDTA for water treatment, textile, paper, electroplating and detergent use. Quoted against your assay, pH and chelation value."
+    },
+    "product.eddha-fe-6": {
+      "title": "EDDHA-Fe 6% | CAS 16455-61-1",
+      "description": "EDDHA-Fe 6% iron chelate for alkaline and calcareous soils. Quoted against chelated iron content and ortho-ortho isomer."
+    },
+    "product.disodium-octaborate-tetrahydrate": {
+      "title": "Disodium Octaborate | CAS 12280-03-4",
+      "description": "Disodium octaborate tetrahydrate for foliar boron fertilisers, wood preservation and flame retardants. Quoted against your assay."
+    },
+    "product.sodium-hexametaphosphate": {
+      "title": "Sodium Hexametaphosphate | CAS 10124-56-8",
+      "description": "Sodium hexametaphosphate for scale inhibition, dispersing and textile sequestering. Food use supplied from a separate grade line."
+    },
+    "product.caustic-soda-flakes": {
+      "title": "Caustic Soda Flakes | CAS 1310-73-2",
+      "description": "Caustic soda flakes for pH control, saponification, alumina and water treatment. Quoted against NaOH content and carbonate."
+    },
+    "product.aluminium-sulphate": {
+      "title": "Aluminium Sulphate | CAS 10043-01-3",
+      "description": "Aluminium sulphate for water coagulation, paper sizing and textile dyeing. Quoted against Al2O3 content and basicity."
+    },
+    "product.potash-alum": {
+      "title": "Potash Alum | CAS 7784-24-9",
+      "description": "Potash alum for water clarification, paper sizing, textile mordant and leather tanning. Food use from a separate grade line."
+    },
+    "product.citric-acid-monohydrate": {
+      "title": "Citric Acid Monohydrate | CAS 5949-29-1",
+      "description": "Citric acid monohydrate for beverages, detergents and metal descaling. Food use requires a separate food-grade line."
+    },
+    "product.trisodium-citrate-dihydrate": {
+      "title": "Trisodium Citrate Dihydrate | CAS 6132-04-3",
+      "description": "Trisodium citrate dihydrate for beverage buffering, processed cheese and detergents. Quoted against your assay and pH."
+    },
+    "product.soda-ash": {
+      "title": "Soda Ash | CAS 497-19-8",
+      "description": "Soda ash for glass, detergents, metallurgy and water softening. Quoted against total alkali, chloride and sulphate limits."
+    },
+    "product.sodium-bicarbonate": {
+      "title": "Sodium Bicarbonate | CAS 144-55-8",
+      "description": "Sodium bicarbonate for food, feed, flue-gas and detergent use. Food and feed supplied from separate grade lines."
+    },
+    "product.ammonium-chloride": {
+      "title": "Ammonium Chloride | CAS 12125-02-9",
+      "description": "Ammonium chloride for dry cells, galvanising, soldering flux, fertiliser and leather processing. Quoted against your assay."
+    },
+    "product.activated-carbon-coconut-shell": {
+      "title": "Coconut Shell Activated Carbon | CAS 7440-44-0",
+      "description": "Coconut shell activated carbon for water purification, decolourisation and gold recovery. Quoted against iodine adsorption value."
+    },
+    "product.calcium-carbide": {
+      "title": "Calcium Carbide | CAS 75-20-7",
+      "description": "Calcium carbide for acetylene production and steel desulphurisation. Quoted against gas yield and fines content."
+    },
+    "product.sodium-molybdate": {
+      "title": "Sodium Molybdate | CAS 10102-40-6",
+      "description": "Sodium molybdate dihydrate (Na₂MoO₄·2H₂O), assay ≥ 99 %, molybdenum ≥ 39.3 %. White crystalline powder for agriculture and industry."
+    }
+  },
+  "product.calcium-formate": {
+    "name": "Calcium Formate",
+    "summary": "White crystalline powder used as a feed acidifier and as an early-strength accelerator in cement and mortar.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White or off-white crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Feed acidifier and preservative",
+        "Early-strength accelerator for cement and mortar",
+        "Tile adhesive formulation",
+        "Concrete admixture"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Calcium Formate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Calcium Formate"
+    }
+  },
+  "product.potassium-formate": {
+    "name": "Potassium Formate",
+    "summary": "White crystalline powder or flakes for drilling fluids, de-icing, cement acceleration, leather bating and fertiliser.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder or flakes, free from visible impurities"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Oilfield drilling and completion fluids",
+        "Environmentally friendly de-icing agent",
+        "Cement slurry accelerator",
+        "Leather bating",
+        "Foliar fertiliser"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potassium Formate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potassium Formate"
+    }
+  },
+  "product.sodium-formate": {
+    "name": "Sodium Formate",
+    "summary": "White powder, crystals or granules for formic and oxalic acid production, leather bating and dyeing.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 500-1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag / 500 kg, 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White powder, crystals or granules"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Raw material for formic acid, oxalic acid and sodium hydrosulphite",
+        "Leather bating acid",
+        "Reducing agent in dyeing and printing",
+        "Heavy-metal precipitation"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Sodium Formate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Sodium Formate"
+    }
+  },
+  "product.potassium-tetraoxalate-dihydrate": {
+    "name": "Potassium Tetraoxalate Dihydrate",
+    "summary": "White crystals used for rust and ink-stain removal, metal polishing, marble finishing and as a pH reference.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg kraft paper bag, PE lined",
+    "packaging_detail": "25 kg kraft paper bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystals or crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Rust and ink-stain removal",
+        "Metal polishing",
+        "Marble finishing",
+        "pH reference substance",
+        "Mordant in textile finishing"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potassium Tetraoxalate Dihydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potassium Tetraoxalate Dihydrate"
+    }
+  },
+  "product.polyacrylamide-anionic": {
+    "name": "Polyacrylamide (PAM), Anionic",
+    "summary": "Anionic white granules or powder, 12 million molecular weight, for wastewater flocculation and sludge dewatering.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag, PE lined",
+    "packaging_detail": "25 kg PP woven bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White granules or powder",
+      "viscosity_average_molecular_weight": "Nominal ±10% (12 million)",
+      "degree_of_hydrolysis_pct": "Nominal ±2 (20 – 25)"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Municipal and industrial wastewater flocculation",
+        "Sludge dewatering",
+        "Paper retention and strength aid",
+        "Oilfield drilling and enhanced oil recovery",
+        "Mineral processing"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Polyacrylamide (PAM), Anionic?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Polyacrylamide (PAM), Anionic"
+    }
+  },
+  "product.polyacrylamide-cationic": {
+    "name": "Polyacrylamide (PAM), Cationic",
+    "summary": "Cationic white granules or powder, 40% ionicity, for wastewater flocculation, sludge dewatering and paper retention.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag, PE lined",
+    "packaging_detail": "25 kg PP woven bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White granules or powder",
+      "ionicity_pct": "Nominal ±10 (40)",
+      "viscosity_average_molecular_weight": "≥ 8 million (nominal ±10%)"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Municipal and industrial wastewater flocculation",
+        "Sludge dewatering",
+        "Paper retention and strength aid",
+        "Oilfield drilling and enhanced oil recovery",
+        "Mineral processing"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Polyacrylamide (PAM), Cationic?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Polyacrylamide (PAM), Cationic"
+    }
+  },
+  "product.polyaluminium-chloride": {
+    "name": "Polyaluminium Chloride (PAC)",
+    "summary": "Yellow to brownish-yellow powder used as a coagulant in water and wastewater treatment and paper sizing.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg / 50 kg double-layer bag",
+    "packaging_detail": "25 kg / 50 kg double-layer bags",
+    "shelf_life": "12 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Yellow to brownish-yellow powder or granules"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Industrial water and wastewater treatment",
+        "Sludge conditioning",
+        "Paper sizing and retention",
+        "Textile effluent decolourisation"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Polyaluminium Chloride (PAC)?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Polyaluminium Chloride (PAC)"
+    }
+  },
+  "product.potassium-fluoroborate": {
+    "name": "Potassium Fluoroborate",
+    "summary": "White powder or crystals used as a flux in aluminium casting, brazing and as an abrasive filler.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag, double PE lined",
+    "packaging_detail": "25 kg PP woven bag with double PE liner",
+    "shelf_life": "12 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White powder or crystals, free from visible inclusions"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Flux in aluminium and magnesium casting",
+        "Brazing and soldering flux",
+        "Active filler for resin-bonded abrasives",
+        "Raw material for boron trifluoride"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potassium Fluoroborate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potassium Fluoroborate"
+    }
+  },
+  "product.synthetic-cryolite": {
+    "name": "Synthetic Cryolite",
+    "summary": "White powder used as a flux in aluminium electrolysis, an abrasive filler and an opacifier for enamels and glass.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 / 1000 kg laminated PP",
+    "packaging_detail": "25 kg / 50 kg / 1000 kg laminated PP woven bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White powder or crystalline granules, no caking"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Flux in aluminium electrolysis",
+        "Active filler for resin-bonded abrasives",
+        "Opacifier for enamels and glass",
+        "Mould powder for casting",
+        "Welding flux"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Synthetic Cryolite?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Synthetic Cryolite"
+    }
+  },
+  "product.potassium-fluoroaluminate": {
+    "name": "Potassium Fluoroaluminate",
+    "summary": "White or light grey powder used as a brazing flux for aluminium alloys and as a filler in grinding wheels.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 kg laminated PP bag",
+    "packaging_detail": "25 kg / 50 kg laminated PP woven bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White or light grey powder, no caking"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Brazing flux for aluminium and aluminium alloys",
+        "Active filler for resin-bonded grinding wheels",
+        "Friction materials",
+        "Glass and ceramics"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potassium Fluoroaluminate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potassium Fluoroaluminate"
+    }
+  },
+  "product.manganese-sulphate-monohydrate": {
+    "name": "Manganese Sulphate Monohydrate",
+    "summary": "Slightly pink crystalline powder used as a manganese source in animal feed and as a micronutrient fertiliser.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg / 1000 kg PP bag, PE lined",
+    "packaging_detail": "25 kg / 1000 kg PP woven bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Slightly pink crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Feed additive — manganese source",
+        "Micronutrient fertiliser",
+        "Raw material for electrolytic manganese and other manganese salts",
+        "Catalyst and drier"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Manganese Sulphate Monohydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Manganese Sulphate Monohydrate"
+    }
+  },
+  "product.cobalt-sulphate-heptahydrate": {
+    "name": "Cobalt Sulphate Heptahydrate",
+    "summary": "Rose-red crystals used as a cathode precursor, in ceramic glazes and pigments, and in electroplating.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PE bag in jumbo bag",
+    "packaging_detail": "25 kg PE-sealed bag in jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Rose-red crystals"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Ternary cathode precursor material",
+        "Ceramic glaze and pigment",
+        "Electroplating electrolyte",
+        "Catalyst",
+        "Feed additive (separate grade)"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Cobalt Sulphate Heptahydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Cobalt Sulphate Heptahydrate"
+    }
+  },
+  "product.potassium-carbonate": {
+    "name": "Potassium Carbonate",
+    "summary": "White granules or powder used in optical and electronic glass, potassium salts, pharmaceuticals and fertilisers.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 / 1000 kg PP bag",
+    "packaging_detail": "25 kg / 50 kg / 1000 kg PP woven bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White granules or powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Optical glass and electronic glass",
+        "Raw material for potassium salts, pharmaceuticals and pesticides",
+        "Carbon dioxide absorption",
+        "Rubber additives",
+        "Food additive (separate grade)"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potassium Carbonate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potassium Carbonate"
+    }
+  },
+  "product.calcium-chloride-dihydrate": {
+    "name": "Calcium Chloride Dihydrate (Type IV, 74%)",
+    "summary": "White to off-white flakes, 74% CaCl₂, used for de-icing, dust suppression, desiccation and refrigeration brine.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 40 kg PE-lined PP, 1000 kg",
+    "packaging_detail": "25 kg / 40 kg PE-lined PP woven bag, 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White, off-white flakes"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Road and runway de-icing",
+        "Dust suppression",
+        "Desiccant and dehydrating agent",
+        "Refrigeration, ice-making and oilfield brines",
+        "Concrete accelerator and antifreeze"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Calcium Chloride Dihydrate (Type IV, 74%)?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Calcium Chloride Dihydrate (Type IV, 74%)"
+    }
+  },
+  "product.calcium-chloride-anhydrous": {
+    "name": "Calcium Chloride Anhydrous (Type I, 94%)",
+    "summary": "White granules, powder or lumps, 94% CaCl₂, used for de-icing, dust suppression and as a desiccant.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 40 kg PE-lined PP, 1000 kg",
+    "packaging_detail": "25 kg / 40 kg PE-lined PP woven bag, 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White granules, powder or lumps"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Road and runway de-icing",
+        "Dust suppression",
+        "Desiccant and dehydrating agent",
+        "Refrigeration, ice-making and oilfield brines",
+        "Concrete accelerator and antifreeze"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Calcium Chloride Anhydrous (Type I, 94%)?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Calcium Chloride Anhydrous (Type I, 94%)"
+    }
+  },
+  "product.citric-acid-chelated-iron": {
+    "name": "Citric Acid Chelated Iron",
+    "summary": "Green to reddish-brown powder used as an iron source in water-soluble and foliar fertilisers.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg kraft bag / 1-5 kg foil",
+    "packaging_detail": "25 kg kraft paper bag with PE liner / 1 kg, 5 kg foil bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Green to reddish-brown powder",
+      "solubility_in_water": "Completely soluble, clear solution"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Water-soluble fertiliser and foliar feed iron source",
+        "Correction of iron chlorosis in citrus, grape and vegetables",
+        "Hydroponic nutrient solution",
+        "Soil application"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Citric Acid Chelated Iron?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Citric Acid Chelated Iron"
+    }
+  },
+  "product.edta": {
+    "name": "EDTA (Ethylenediaminetetraacetic Acid)",
+    "summary": "White crystalline powder used as a chelating agent in water treatment, textiles, paper, electroplating and detergents.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 500 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 500 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Chelating agent in water treatment and boiler cleaning",
+        "Textile and paper processing",
+        "Electroplating and metal finishing",
+        "Detergent builder",
+        "Raw material for EDTA salts and chelated micronutrients"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for EDTA (Ethylenediaminetetraacetic Acid)?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for EDTA (Ethylenediaminetetraacetic Acid)"
+    }
+  },
+  "product.eddha-fe-6": {
+    "name": "EDDHA-Fe 6%",
+    "summary": "Dark red-brown to black micro-granules used as a high-stability iron chelate for alkaline and calcareous soils.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "1 / 5 / 20 / 25 kg foil-lined bag",
+    "packaging_detail": "1 kg / 5 kg / 20 kg / 25 kg foil-lined bag",
+    "shelf_life": "36 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Dark red-brown to black powder, micro-granule or granule",
+      "solubility_in_water": "100% soluble, clear dark red solution"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Correction of iron chlorosis in citrus, grape, stone fruit, avocado and ornamentals",
+        "Fertigation and soil application in calcareous soils",
+        "Turf and nursery production"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for EDDHA-Fe 6%?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for EDDHA-Fe 6%"
+    }
+  },
+  "product.disodium-octaborate-tetrahydrate": {
+    "name": "Disodium Octaborate Tetrahydrate",
+    "summary": "White crystalline powder used as a soluble boron source for foliar and fertigation, and in wood preservation.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "36 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder, free-flowing"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Boron fertiliser for foliar spray and fertigation",
+        "Correction of boron deficiency in oilseed rape, cotton and fruit trees",
+        "Wood preservation and insect control",
+        "Flame retardant and glass formulation"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Disodium Octaborate Tetrahydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Disodium Octaborate Tetrahydrate"
+    }
+  },
+  "product.sodium-hexametaphosphate": {
+    "name": "Sodium Hexametaphosphate",
+    "summary": "White powder or granules for scale inhibition and dispersing. Food use is supplied from a separate food-grade line.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White powder or granules",
+      "solubility_test": "Passes"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Scale and corrosion inhibition in cooling water and boilers",
+        "Dispersant in ceramics, drilling mud and paper coating",
+        "Sequestrant in textile processing",
+        "Food additive (separate food-grade line)"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Sodium Hexametaphosphate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Sodium Hexametaphosphate"
+    }
+  },
+  "product.caustic-soda-flakes": {
+    "name": "Caustic Soda Flakes",
+    "summary": "White flakes used for pH control, saponification, alumina production, water treatment and pulp and paper.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / jumbo / steel drum",
+    "packaging_detail": "25 kg PP woven bag with PE liner, 1000 kg jumbo bag, steel drum",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White flakes"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Neutralisation and pH control",
+        "Soap and detergent saponification",
+        "Alumina and metallurgical processing",
+        "Pulp, paper and textile mercerising",
+        "Water treatment and ion-exchange regeneration"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Caustic Soda Flakes?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Caustic Soda Flakes"
+    }
+  },
+  "product.aluminium-sulphate": {
+    "name": "Aluminium Sulphate",
+    "summary": "White to light yellow flakes, granules or powder used for water coagulation, paper sizing and textile dyeing.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 kg PP bag, 1000 kg jumbo",
+    "packaging_detail": "25 kg / 50 kg PP woven bag with PE liner, 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White to light yellow flakes, granules or powder",
+      "basicity": "Conforms to grade"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Drinking-water and wastewater coagulation",
+        "Paper rosin sizing and retention",
+        "Fire-fighting foam concentrates",
+        "Titanium dioxide and catalyst manufacture",
+        "Textile dyeing and printing"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Aluminium Sulphate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Aluminium Sulphate"
+    }
+  },
+  "product.potash-alum": {
+    "name": "Potash Alum",
+    "summary": "Colourless or white crystals for water clarification, paper sizing, textile mordant, leather tanning and food use.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 kg PP bag, PE lined",
+    "packaging_detail": "25 kg / 50 kg PP woven bag with PE liner",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Colourless or white crystals, free from visible impurities"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Water clarification and decolourisation",
+        "Paper rosin sizing",
+        "Mordant in textile dyeing and printing",
+        "Leather tanning",
+        "Food additive (food-grade line)"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potash Alum?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potash Alum"
+    }
+  },
+  "product.citric-acid-monohydrate": {
+    "name": "Citric Acid Monohydrate",
+    "summary": "Colourless or white crystals for beverages, detergents and metal descaling. Food use needs a separate food-grade line.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg kraft bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg kraft paper bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Colourless or white crystals",
+      "water_insoluble_matter": "Filter membrane essentially unchanged, no more than 3 visible particles"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Acidulant in beverages, confectionery and preserves",
+        "Chelating and buffering agent in detergents and cleaners",
+        "Descaling and passivation of metal surfaces",
+        "Pharmaceutical and cosmetic formulation",
+        "Concrete retarder"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Citric Acid Monohydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Citric Acid Monohydrate"
+    }
+  },
+  "product.trisodium-citrate-dihydrate": {
+    "name": "Trisodium Citrate Dihydrate",
+    "summary": "White crystalline powder or granules used as a buffering agent in beverages, dairy and processed cheese.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder or granules",
+      "acidity_or_alkalinity": "Passes test"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Buffering agent in beverages and dairy",
+        "Emulsifying salt in processed cheese",
+        "Chelating and builder agent in detergents",
+        "Rust and scale removal",
+        "Photography, electroplating and pharmaceutical formulation"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Trisodium Citrate Dihydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Trisodium Citrate Dihydrate"
+    }
+  },
+  "product.soda-ash": {
+    "name": "Soda Ash (Sodium Carbonate)",
+    "summary": "White powder or granules used in glass, detergents, metallurgy, water softening and chemical synthesis.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 kg PP bag, 1000 kg, bulk",
+    "packaging_detail": "25 kg / 50 kg PP woven bag, 1000 kg jumbo bag, bulk",
+    "shelf_life": "36 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White powder or granules"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Flat and container glass",
+        "Detergent and soap manufacture",
+        "Alumina and non-ferrous metallurgy",
+        "Water softening and pH adjustment",
+        "Sodium silicate and phosphate production"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Soda Ash (Sodium Carbonate)?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Soda Ash (Sodium Carbonate)"
+    }
+  },
+  "product.sodium-bicarbonate": {
+    "name": "Sodium Bicarbonate",
+    "summary": "White crystalline powder for food, feed and industrial use. Food and feed uses come from separate grade lines.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 kg PP bag, 1000 kg jumbo",
+    "packaging_detail": "25 kg / 50 kg PP woven bag with PE liner, 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Food leavening and buffering (food-grade line)",
+        "Animal feed supplement (feed-grade line)",
+        "Flue-gas desulphurisation",
+        "Detergent and personal-care products",
+        "Pharmaceutical antacid"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Sodium Bicarbonate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Sodium Bicarbonate"
+    }
+  },
+  "product.ammonium-chloride": {
+    "name": "Ammonium Chloride",
+    "summary": "White crystals used in dry-cell batteries, metal treatment, soldering flux, fertiliser, dyeing and leather processing.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 / 50 kg PP bag, 1000 kg jumbo",
+    "packaging_detail": "25 kg / 50 kg PP woven bag with PE liner, 1000 kg jumbo bag",
+    "shelf_life": "36 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystals or crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Zinc-carbon battery electrolyte",
+        "Galvanising and metal surface treatment",
+        "Flux for soldering and tinning",
+        "Ammonium chloride fertiliser (agricultural grade)",
+        "Dyeing and leather processing"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Ammonium Chloride?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Ammonium Chloride"
+    }
+  },
+  "product.activated-carbon-coconut-shell": {
+    "name": "Activated Carbon (Coconut Shell)",
+    "summary": "Black granules or powder used for water purification, decolourisation, air purification and gold recovery.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 500 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 500 kg jumbo bag",
+    "shelf_life": "36 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Black granules, free from visible impurities"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Drinking-water and wastewater purification",
+        "Decolourisation of sugar, citric acid and pharmaceuticals",
+        "Air and gas purification",
+        "Gold recovery from cyanide leach liquor",
+        "Solvent recovery and catalyst support"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Activated Carbon (Coconut Shell)?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Activated Carbon (Coconut Shell)"
+    }
+  },
+  "product.calcium-carbide": {
+    "name": "Calcium Carbide",
+    "summary": "Grey to brownish lumps used for acetylene production in welding and chemical synthesis, and in steelmaking.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "50-200 kg steel drum / 1 t bulk",
+    "packaging_detail": "50 kg / 100 kg / 200 kg steel drum with dry nitrogen blanket; 1 t bulk container",
+    "shelf_life": "12 months, dry and sealed",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Grey to brownish lumps, free from fines"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Acetylene production for welding, cutting and chemical synthesis",
+        "Desulphurisation and deoxidation in steelmaking",
+        "Production of calcium cyanamide"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Calcium Carbide?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Calcium Carbide"
+    }
+  },
+  "product.sodium-molybdate": {
+    "name": "Sodium Molybdate",
+    "summary": "White crystalline sodium molybdate dihydrate with assay ≥ 99 % and molybdenum ≥ 39.3 %, for agricultural and industrial use.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "Confirm with quotation",
+    "packaging_detail": "Packaging is confirmed with the quotation.",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {},
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Molybdenum micronutrient fertiliser",
+        "Trace-element supplement in compound fertilisers",
+        "Industrial catalysts",
+        "Pigments and ceramic colourants",
+        "Metal surface treatment"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Sodium Molybdate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Sodium Molybdate"
+    }
+  }
+}

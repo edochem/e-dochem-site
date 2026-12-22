@@ -1,0 +1,14 @@
+{
+  "_comment": "可选片段：HSTS。默认不启用。把本文件的 headers 数组合并进 deploy/edgeone.json 的 headers 数组后重新部署。",
+  "headers": [
+    {
+      "source": "/*",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        }
+      ]
+    }
+  ]
+}

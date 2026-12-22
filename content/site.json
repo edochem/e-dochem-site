@@ -1,0 +1,303 @@
+{
+  "brand": {
+    "name": "EDO",
+    "legal_name": "Shanghai E-DO International LLC",
+    "short_name": "EDO",
+    "logo": "/images/brand/logo.svg",
+    "logo_dark": "/images/brand/logo-dark.svg",
+    "favicon": "/favicon.svg"
+  },
+  "contact": {
+    "email": "info@e-dochem.com",
+    "phone": "+86 153 0165 8758",
+    "whatsapp": "+86 153 0165 8758",
+    "address": "Building 78, No. 4399 Wusi Road, Haiwan Town, Fengxian District, Shanghai, China",
+    "website": "https://www.e-dochem.com",
+    "business_hours_key": "contact.channels.hours_value"
+  },
+  "social": [
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "href": "{{LINKEDIN_URL}}",
+      "icon": "linkedin"
+    },
+    {
+      "key": "whatsapp",
+      "label": "WhatsApp",
+      "href": "{{WHATSAPP_URL}}",
+      "icon": "whatsapp"
+    }
+  ],
+  "locales": [
+    {
+      "code": "en",
+      "prefix": "",
+      "dir": "ltr",
+      "default": true
+    },
+    {
+      "code": "es",
+      "prefix": "/es",
+      "dir": "ltr",
+      "default": false
+    },
+    {
+      "code": "ar",
+      "prefix": "/ar",
+      "dir": "rtl",
+      "default": false
+    },
+    {
+      "code": "ja",
+      "prefix": "/ja",
+      "dir": "ltr",
+      "default": false
+    },
+    {
+      "code": "ko",
+      "prefix": "/ko",
+      "dir": "ltr",
+      "default": false
+    }
+  ],
+  "nav": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "products",
+      "href": "/products/"
+    },
+    {
+      "key": "industries",
+      "href": "/industries/"
+    },
+    {
+      "key": "about",
+      "href": "/about/"
+    },
+    {
+      "key": "quality",
+      "href": "/quality/"
+    },
+    {
+      "key": "faq",
+      "href": "/faq/"
+    },
+    {
+      "key": "contact",
+      "href": "/contact/"
+    },
+    {
+      "key": "privacy",
+      "href": "/privacy/"
+    }
+  ],
+  "routes": {
+    "home": "/",
+    "products": "/products/",
+    "product_detail": "/products/{slug}/",
+    "industries": "/industries/",
+    "industry_detail": "/industries/{slug}/",
+    "about": "/about/",
+    "quality": "/quality/",
+    "faq": "/faq/",
+    "contact": "/contact/",
+    "privacy": "/privacy/"
+  },
+  "form": {
+    "provider": "edgeone-functions",
+    "endpoint": "/api/inquiry",
+    "method": "POST",
+    "notify_email": "info@e-dochem.com",
+    "honeypot": "website",
+    "success_redirect": "/contact/?sent=1",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "required": true,
+        "autocomplete": "name",
+        "label_key": "contact.form.name",
+        "error_key": "contact.form.error_name"
+      },
+      {
+        "name": "company",
+        "type": "text",
+        "required": true,
+        "autocomplete": "organization",
+        "label_key": "contact.form.company",
+        "error_key": "contact.form.error_company"
+      },
+      {
+        "name": "country",
+        "type": "text",
+        "required": true,
+        "autocomplete": "country-name",
+        "label_key": "contact.form.country",
+        "error_key": "contact.form.error_country"
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "required": true,
+        "autocomplete": "email",
+        "label_key": "contact.form.email",
+        "error_key": "contact.form.error_email"
+      },
+      {
+        "name": "phone_or_whatsapp",
+        "type": "tel",
+        "required": false,
+        "autocomplete": "tel",
+        "label_key": "contact.form.phone_or_whatsapp",
+        "error_key": "contact.form.error_phone"
+      },
+      {
+        "name": "product",
+        "type": "select",
+        "required": false,
+        "options_from": "products.json",
+        "option_label_key": "product.{slug}.name",
+        "label_key": "contact.form.product",
+        "placeholder_key": "contact.form.product_placeholder"
+      },
+      {
+        "name": "quantity",
+        "type": "text",
+        "required": false,
+        "label_key": "contact.form.quantity",
+        "placeholder_key": "contact.form.quantity_placeholder",
+        "hint_key": "contact.form.quantity_hint"
+      },
+      {
+        "name": "grade_or_spec",
+        "type": "text",
+        "required": false,
+        "label_key": "contact.form.grade_or_spec",
+        "placeholder_key": "contact.form.grade_or_spec_placeholder",
+        "hint_key": "contact.form.grade_or_spec_hint"
+      },
+      {
+        "name": "message",
+        "type": "textarea",
+        "required": true,
+        "label_key": "contact.form.message",
+        "placeholder_key": "contact.form.message_placeholder",
+        "error_key": "contact.form.error_message"
+      },
+      {
+        "name": "consent",
+        "type": "checkbox",
+        "required": true,
+        "label_key": "contact.form.consent",
+        "error_key": "contact.form.error_consent"
+      },
+      {
+        "name": "website",
+        "type": "text",
+        "required": false,
+        "hidden": true,
+        "tabindex": -1,
+        "autocomplete": "off",
+        "label_key": "contact.form.honeypot_label"
+      }
+    ],
+    "subject_template": "Inquiry — {{company}} ({{country}}) — {{product_or_industry}}"
+  },
+  "seo": {
+    "og_image": "/images/og/default-og.png",
+    "og_image_size": "1200x630",
+    "twitter_card": "summary_large_image",
+    "robots": "index, follow",
+    "sitemap": "/sitemap.xml",
+    "canonical_base": "https://www.e-dochem.com"
+  },
+  "schema": {
+    "organization": [
+      "name",
+      "url",
+      "logo",
+      "email",
+      "telephone",
+      "address"
+    ],
+    "pages": {
+      "home": [
+        "Organization",
+        "WebSite"
+      ],
+      "products": [
+        "CollectionPage",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "product_detail": [
+        "Product",
+        "BreadcrumbList"
+      ],
+      "industries": [
+        "CollectionPage",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "industry_detail": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "about": [
+        "AboutPage",
+        "BreadcrumbList"
+      ],
+      "quality": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faq": [
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "contact": [
+        "ContactPage",
+        "BreadcrumbList"
+      ],
+      "privacy": [
+        "WebPage"
+      ]
+    }
+  },
+  "flags": {
+    "sample_product_list": false,
+    "show_tbd_placeholder": false
+  },
+  "assets": {
+    "icon_dir": "/images/icons/",
+    "illustration_dir": "/images/abstract/",
+    "placeholder_dir": "/images/placeholder/"
+  },
+  "facts": {
+    "founded_year": "2023",
+    "export_countries": "Europe, North America, South America, Oceania, Asia, Middle East, Central Asia",
+    "annual_capacity": "20000",
+    "employees": "5-15",
+    "lead_time": "7",
+    "sample_policy": "Free samples are available for testing.",
+    "payment_terms": "T/T, L/C at sight",
+    "incoterms": "EXW, FOB, CFR, CIF",
+    "main_ports": "Shanghai, Qingdao, Ningbo, Tianjin",
+    "moq_default": "20GP"
+  },
+  "certifications": [],
+  "legal": {
+    "privacy_page": true,
+    "icp": "",
+    "copyright_year": 2026
+  },
+  "nav_cta": "contact",
+  "analytics": {
+    "provider": "",
+    "site_id": ""
+  }
+}

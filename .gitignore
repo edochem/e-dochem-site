@@ -1,0 +1,15 @@
+# 构建产物与本地报告（不进仓库，由平台 CI 重新构建）
+dist/
+dist-preview/
+reports/
+node_modules/
+
+# 系统文件与 WorkBuddy 项目数据
+.DS_Store
+*.log
+.workbuddy/
+
+# 本地环境变量（密钥严禁进仓库）
+.env
+.env.*
+!.env.example

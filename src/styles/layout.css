@@ -1,0 +1,421 @@
+/* ==========================================================================
+   layout.css — 容器、页头、导航、页脚、面包屑、区块与栅格
+   全部使用 CSS 逻辑属性（site-spec §7.5 / design-spec §9.1）
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+}
+.container--prose { max-width: var(--container-prose); }
+.container--narrow { max-width: var(--container-narrow); }
+
+/* ---------- 区块 ---------- */
+.section { padding-block: calc(var(--section-gap) / 2); }
+.section + .section { padding-block-start: 0; }
+.section--surface { background-color: var(--color-surface); }
+.section__head { margin-block-end: var(--space-7); }
+.section__head p { color: var(--color-text-2); max-width: var(--container-prose); margin-block-start: var(--space-4); }
+.section__head--center { text-align: start; }
+
+.page-head { padding-block-start: var(--space-6); }
+.page-head h1 { max-width: var(--container-prose); }
+.page-head .lead {
+  font-size: var(--text-lead-size);
+  line-height: var(--text-lead-lh);
+  color: var(--color-text-2);
+  max-width: var(--container-prose);
+  margin-block-start: var(--space-4);
+}
+.page-head + .section { padding-block-start: var(--space-9); }
+
+.lead { font-size: var(--text-lead-size); line-height: var(--text-lead-lh); color: var(--color-text-2); }
+.prose { max-width: var(--container-prose); }
+.prose p + p { margin-block-start: var(--space-4); }
+
+/* ---------- 栅格 ---------- */
+.grid { display: grid; gap: var(--grid-gutter); }
+.grid--4 { grid-template-columns: 1fr; }
+.grid--3 { grid-template-columns: 1fr; }
+.grid--2 { grid-template-columns: 1fr; }
+.grid--stats { grid-template-columns: repeat(2, 1fr); }
+
+@media (min-width: 640px) {
+  .grid--4 { grid-template-columns: repeat(2, 1fr); }
+  .grid--3 { grid-template-columns: repeat(2, 1fr); }
+  .grid--2 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .grid--4 { grid-template-columns: repeat(4, 1fr); }
+  .grid--3 { grid-template-columns: repeat(3, 1fr); }
+  .grid--2 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- skip link（§7.9） ---------- */
+.skip-link {
+  position: absolute;
+  inset-block-start: 8px;
+  inset-inline-start: 8px;
+  z-index: var(--z-skip-link);
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  padding-inline: var(--space-4);
+  background-color: var(--color-brand);
+  color: #FFFFFF;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+}
+.skip-link:visited { color: #FFFFFF; }
+.skip-link:not(:focus):not(:focus-visible) {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus, .skip-link:focus-visible { color: #FFFFFF; }
+
+/* ---------- 页头（§7.9） ---------- */
+.header-nav { display: block; }
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: var(--z-header);
+  background-color: var(--color-bg);
+  border-block-end: 1px solid var(--color-border);
+}
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: var(--header-h);
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-brand);
+  text-decoration: none;
+  min-height: var(--tap-min);
+  min-width: 0;          /* 允许品牌名先收缩（省略号），把空间让给导航 */
+  flex-shrink: 1;
+}
+.brand:visited { color: var(--color-brand); }
+.brand:hover { color: var(--color-brand-strong); text-decoration: none; }
+.brand__name {
+  font-size: var(--text-h4-size);
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+  min-width: 0;
+  flex: 0 1 auto;      /* 只有品牌名可以收缩；logo 标记不参与收缩 */
+}
+/* 品牌几何标记固定 32px，不允许被 flex 压缩（base.css 的 svg{max-width:100%} 会让它缩成一个点） */
+.brand .brand-mark { flex: 0 0 32px; width: 32px; height: 32px; min-width: 32px; }
+/* 品牌整体最小宽度 = logo 32 + gap 8；空间不足时只让品牌名省略 */
+.brand { min-width: 40px; }
+@media (max-width: 639px) { .brand__name { max-width: 140px; } }
+
+.site-nav { display: none; margin-inline-start: var(--space-4); flex-shrink: 0; }
+.site-nav__list { display: flex; align-items: center; gap: var(--space-1); }
+.site-nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--header-h);
+  padding-inline: 14px;
+  font-size: var(--text-body-size);
+  font-weight: 500;
+  color: var(--color-text-2);
+  text-decoration: none;
+  position: relative;
+  white-space: nowrap;   /* 导航词不得在词中折行（ja/ko 会出现「ホー/ム」这类断词） */
+}
+.site-nav__link:visited { color: var(--color-text-2); }
+.site-nav__link:hover { color: var(--color-text); background-color: var(--color-surface); text-decoration: none; }
+.site-nav__link[aria-current="page"] { color: var(--color-brand); font-weight: 600; }
+.site-nav__link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  block-size: 2px;
+  background-color: var(--color-accent);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-inline-start: auto;
+  flex-shrink: 0;
+}
+
+/* 桌面断点块见下方「桌面导航断点」——必须位于 .nav-toggle / .mobile-nav 基础规则之后 */
+
+/* 窄屏：主 CTA 常驻页头（site-spec §6.2「转化入口不能被折叠」） */
+@media (max-width: 639px) {
+  .header-cta { padding-inline: var(--space-3); font-size: var(--text-small-size); }
+  .nav-toggle__code { display: none; }
+  .lang-switcher { display: none; }
+}
+@media (max-width: 479px) {
+  .brand__name { display: none; }
+}
+
+/* ---------- 汉堡按钮 ---------- */
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--tap-min);
+  min-height: var(--tap-min);
+  padding: 0 var(--space-2);
+  background: none;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-brand);
+  cursor: pointer;
+}
+.nav-toggle__code { font-size: var(--text-label-size); font-weight: 600; letter-spacing: 0.04em; }
+.nav-toggle__icon { display: inline-flex; }
+
+/* ---------- 移动端导航面板（§6.4，全屏下拉面板） ---------- */
+.mobile-nav {
+  border-block-start: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  max-block-size: calc(100dvh - var(--header-h));
+  overflow-y: auto;
+}
+/* 无 JS 兜底：面板始终展开在页面顶部（§6.4「无 JS 兜底」） */
+html:not(.js) .mobile-nav { display: block; position: static; }
+html:not(.js) .nav-toggle { display: none; }
+html.js .mobile-nav { display: none; }
+html.js .mobile-nav.is-open { display: block; }
+html.js .mobile-nav.is-open { animation: nav-open var(--duration-base) ease-out; }
+@keyframes nav-open { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- 桌面导航断点（§7.9）----------
+   ⚠ 必须写在 .nav-toggle / .mobile-nav 基础规则**之后**：同特异性下后写者胜，
+   写在前面会被基础规则覆盖（曾导致桌面端露出汉堡按钮与移动面板）。 */
+@media (min-width: 1024px) {
+  .site-nav { display: block; }
+  .nav-toggle { display: none; }
+  .mobile-nav { display: none; }
+  html:not(.js) .mobile-nav { display: none; }
+  html:not(.js) .nav-toggle { display: none; }
+}
+/* 西语桌面导航断点：此处的 1199px **就是** §7.9 的 `--bp-es-nav`（= 1200px 起显示桌面导航）。
+   ⚠ `tokens.css` 里的同名 `--bp-es-nav` 只是注释说明、并非真 token（全站无引用），**实际生效值在本行**；
+   改断点时只改这里，不要漏掉。（本轮不重构成真 token，避免交付前引入回归。） */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  html[lang="es"] .site-nav { display: none; }
+  html[lang="es"] .nav-toggle { display: inline-flex; }
+  html[lang="es"]:not(.js) .nav-toggle { display: none; }
+  html[lang="es"]:not(.js) .mobile-nav { display: block; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .site-nav__link { padding-inline: 10px; font-size: 15px; }
+}
+/* 西语导航词最长：全宽度下也用紧凑内边距/字号，避免把品牌名挤到省略（§7.9 的 1200px 断点之外补充） */
+html[lang="es"] .site-nav__link { padding-inline: 10px; font-size: 15px; }
+
+.mobile-nav__inner { padding-block: var(--space-4) var(--space-6); }
+.mobile-nav__cta { margin-block-end: var(--space-4); }
+.mobile-nav__cta .btn { width: 100%; }
+.mobile-nav__list { border-block-start: 1px solid var(--color-border); }
+.mobile-nav__item { border-block-end: 1px solid var(--color-border); }
+.mobile-nav__link {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  font-size: var(--text-h4-size);
+  font-weight: 600;
+  color: var(--color-text);
+  text-decoration: none;
+}
+.mobile-nav__link:visited { color: var(--color-text); }
+.mobile-nav__link[aria-current="page"] { color: var(--color-brand); }
+.mobile-nav__langs { margin-block-start: var(--space-5); }
+.mobile-nav__langs-title {
+  font-size: var(--text-label-size);
+  font-weight: 600;
+  color: var(--color-text-3);
+  margin-block-end: var(--space-2);
+}
+.mobile-nav__lang-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--tap-min);
+  color: var(--color-text-2);
+  text-decoration: none;
+  border-inline-start: 3px solid transparent;
+  padding-inline-start: var(--space-3);
+}
+.mobile-nav__lang-link:visited { color: var(--color-text-2); }
+.mobile-nav__lang-link[aria-current="true"] {
+  color: var(--color-brand);
+  font-weight: 600;
+  border-inline-start-color: var(--color-accent);
+  background-color: var(--color-brand-tint);
+}
+.mobile-nav__lang-code { font-size: var(--text-label-size); color: var(--color-text-3); margin-inline-start: auto; }
+.mobile-nav__email { margin-block-start: var(--space-5); font-size: var(--text-small-size); }
+
+/* ---------- 语言切换器（§7.10，桌面下拉） ---------- */
+.lang-switcher { position: relative; display: none; }
+@media (min-width: 1024px) { html.js .lang-switcher { display: block; } }
+html:not(.js) .lang-switcher { display: none; }
+.lang-switcher__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: var(--tap-min);
+  min-height: var(--tap-min);
+  padding-inline: var(--space-3);
+  background: none;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-brand);
+  cursor: pointer;
+}
+.lang-switcher__code { font-size: var(--text-label-size); font-weight: 600; letter-spacing: 0.04em; }
+.lang-switcher__panel {
+  position: absolute;
+  inset-block-start: calc(100% + 8px);
+  inset-inline-end: 0;
+  z-index: var(--z-dropdown);
+  inline-size: 200px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding-block: var(--space-1);
+}
+.lang-switcher__panel[hidden] { display: none; }
+.lang-switcher__item {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  padding-inline: var(--space-4);
+  color: var(--color-text);
+  text-decoration: none;
+  border-inline-start: 3px solid transparent;
+}
+.lang-switcher__item:visited { color: var(--color-text); }
+.lang-switcher__item:hover { background-color: var(--color-surface); text-decoration: none; }
+.lang-switcher__item[aria-current="true"] {
+  background-color: var(--color-brand-tint);
+  color: var(--color-brand);
+  font-weight: 600;
+  border-inline-start-color: var(--color-accent);
+}
+.lang-switcher__item-code { margin-inline-start: auto; font-size: var(--text-label-size); color: var(--color-text-3); }
+
+/* ---------- 面包屑（§7.11） ---------- */
+.breadcrumb { padding-block-start: var(--space-6); }
+.breadcrumb__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  min-height: var(--tap-min);
+  font-size: var(--text-label-size);
+  font-weight: 500;
+  color: var(--color-text-3);
+}
+.breadcrumb__item { display: inline-flex; align-items: center; }
+.breadcrumb__sep { margin-inline: 6px; color: var(--color-border-strong); }
+.breadcrumb__link { color: var(--color-text-2); text-decoration: none; }
+.breadcrumb__link:hover { text-decoration: underline; }
+.breadcrumb__current { color: var(--color-text); font-weight: 600; }
+.breadcrumb__collapse { display: none; }
+@media (max-width: 639px) {
+  .breadcrumb__item--collapsible { display: none; }
+  .breadcrumb__collapse { display: inline-flex; }
+}
+
+/* ---------- CTA 条（§7.16，深底） ---------- */
+.cta-bar {
+  background-color: var(--color-brand);
+  color: var(--color-on-brand);
+  padding-block: var(--cta-pad-block);
+}
+.cta-bar__inner {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .cta-bar__inner { grid-template-columns: 8fr 4fr; }
+  .cta-bar__action { text-align: end; }
+}
+.cta-bar h2 { color: var(--color-on-brand); }
+.cta-bar p {
+  color: var(--color-on-brand-2);
+  font-size: var(--text-lead-size);
+  line-height: var(--text-lead-lh);
+  max-width: 640px;
+  margin-block-start: var(--space-4);
+}
+.cta-bar :focus-visible { outline-color: var(--color-focus-on-brand); }
+
+/* ---------- 页脚（§7.12，深底） ---------- */
+.site-footer {
+  background-color: var(--color-brand-strong);
+  color: var(--color-on-brand-2);
+  padding-block: var(--footer-pad-block) var(--space-8);
+}
+.site-footer a { color: var(--color-on-brand-2); }
+.site-footer a:visited { color: var(--color-on-brand-2); }
+.site-footer a:hover { color: var(--color-on-brand); }
+.site-footer :focus-visible { outline-color: var(--color-focus-on-brand); }
+.site-footer__grid { display: grid; gap: var(--space-8); }
+@media (min-width: 640px) { .site-footer__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .site-footer__grid { grid-template-columns: repeat(4, 1fr); } }
+.site-footer__brand { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--color-on-brand); }
+.site-footer__brand-name { font-size: var(--text-h4-size); font-weight: 700; color: var(--color-on-brand); }
+.site-footer__tagline {
+  margin-block-start: var(--space-3);
+  font-size: var(--text-small-size);
+  color: var(--color-on-brand-3);
+  max-width: 280px;
+}
+.site-footer__title {
+  font-size: var(--text-label-size);
+  font-weight: 600;
+  color: var(--color-on-brand);
+  margin-block-end: var(--space-2);
+}
+html[lang="en"] .site-footer__title,
+html[lang="es"] .site-footer__title { text-transform: uppercase; letter-spacing: 0.04em; }
+.site-footer__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  font-size: var(--text-small-size);
+  text-decoration: none;
+}
+.site-footer__link:hover { text-decoration: underline; }
+.site-footer__link[aria-current="true"] { color: var(--color-on-brand); font-weight: 600; }
+.site-footer__contact-item { font-size: var(--text-small-size); }
+.site-footer__contact-item .site-footer__link { min-height: var(--tap-min); }
+.site-footer__bottom {
+  margin-block-start: var(--space-8);
+  padding-block-start: var(--space-5);
+  border-block-start: 1px solid var(--color-on-brand-divider);
+}
+.site-footer__legal {
+  font-size: var(--text-caption-size);
+  line-height: var(--text-caption-lh);
+  color: var(--color-on-brand-3);
+  max-width: var(--container-prose);
+}
+.site-footer__legal + .site-footer__legal { margin-block-start: var(--space-2); }

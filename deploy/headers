@@ -1,0 +1,48 @@
+# ============================================================================
+# 备用方案：Cloudflare Pages / Netlify 格式（仅当主理人把托管平台从 EdgeOne Pages
+# 换掉时使用）。EdgeOne Pages 不读这两个文件——它只读项目根目录的 edgeone.json。
+# 规则内容与 deploy/edgeone.json 完全一致，改平台时只需换文件名与格式。
+#
+# 使用方式：把本文件复制为 dist/_headers（Cloudflare Pages）或 dist/_headers（Netlify）。
+# 注意：src/build.mjs 当前不会把 deploy/ 下的文件拷进 dist/，需要手工复制，
+#       或由前端工程师在构建脚本里加一步拷贝（本次未改 src/）。
+# ============================================================================
+
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+/
+  Cache-Control: no-cache
+
+/*/
+  Cache-Control: no-cache
+
+/*.html
+  Cache-Control: no-cache
+
+/sitemap.xml
+  Cache-Control: no-cache
+
+/robots.txt
+  Cache-Control: no-cache
+
+# /assets/* 下只有 app.<hash8>.css 与 app.<hash8>.js，文件名带内容哈希 → 可 immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# /images/* 下文件名不带哈希（logo.svg / hero-lattice.svg / default-og.png 等），
+# 内容变更后文件名不变 → 不能 immutable，否则改图后访客一年拿不到新图。
+# 这里刻意与 docs/site-spec.md §7.7 的「/images/* 也 immutable」不一致，见 deploy/README.md「与规格的偏离」。
+/images/*
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/favicon.svg
+  Cache-Control: public, max-age=604800
+
+# HSTS 未默认启用。仅在正式 HTTPS 域名已绑定并验证通过后，
+# 把下面两行取消注释并重新部署（见 deploy/optional/edgeone.hsts.json）。
+# /*
+#   Strict-Transport-Security: max-age=31536000; includeSubDomains

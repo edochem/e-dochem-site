@@ -1,0 +1,20 @@
+/* ==========================================================================
+   rtl.css — [dir="rtl"] 方向覆盖（design-spec §9.2 白名单）
+   只允许三类规则：① 方向性图标镜像 ② 位移/动画方向取反 ③ 必须物理化的例外
+   不允许：字体、字号、颜色、间距数值、display / position 的结构性改动
+   ========================================================================== */
+
+/* 1. 方向性图标镜像（清单见 §9.4：arrow-right / external 镜像，其余不镜像） */
+[dir="rtl"] .icon--directional { transform: scaleX(-1); }
+
+/* 2. 位移 / 动画方向取反 */
+[dir="rtl"] .card:hover .icon--directional { transform: scaleX(-1) translateX(-4px); }
+[dir="rtl"] .faq__item[open] .faq__icon { transform: rotate(180deg); }
+
+/* 3. 必须物理化的例外 */
+[dir="rtl"] .product-table thead th { text-align: start; }
+/* sticky 表头：部分浏览器对 inset-inline 在 position: sticky 上支持不一致 */
+[dir="rtl"] .product-table thead th { left: 0; right: 0; }
+/* honeypot 已改为 clip 隐藏（components.css），不再需要物理定位兜底 */
+/* 下拉面板的 inset-inline-end 兜底 */
+[dir="rtl"] .lang-switcher__panel { left: 0; right: auto; }

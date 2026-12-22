@@ -1,0 +1,9 @@
+[
+  { "slug": "feed-additives", "order": 1, "icon": "feed" },
+  { "slug": "food-additives", "order": 2, "icon": "food" },
+  { "slug": "leather-processing", "order": 3, "icon": "leather" },
+  { "slug": "industrial-manufacturing", "order": 4, "icon": "industrial" },
+  { "slug": "agriculture", "order": 5, "icon": "agriculture" },
+  { "slug": "water-treatment", "order": 6, "icon": "water" },
+  { "slug": "aluminum-industry", "order": 7, "icon": "aluminum" }
+]
