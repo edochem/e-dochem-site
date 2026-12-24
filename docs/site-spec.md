@@ -2710,3 +2710,40 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 **未新增、未重编任何规则编号**；V28 / W-CSP 的编号与失败行为均未变，仅因端点回填而当前不触发。页面总量 **231**（31 产品 × 5 语 + 根 404 一份）。本批改动限于 `docs/site-spec.md`、`deploy/functions-inquiry.md`、`cloud-functions/api/inquiry.js`（仅头部注释），**未触碰 `src/`、`content/`，未跑构建**。
 
 > **2026-12-21 追加修正（同属第十二批，非新批次）**：查 EdgeOne 官方文档后发现**函数目录名 `node-functions/` 是错的**——官方 Cloud Functions（Node.js v20.x）目录是 `./cloud-functions/`，文件即路由，`onRequest(context)` 导出与本项目代码完全一致。已把目录改名并同步全部文档引用。**这是部署阻断级修正**：目录名错则平台不加载函数，表单提交必然 404。§5.6.8、§7.8、部署文档 §二/§三、变更记录第 41/47 条均已同步；**「目录名待实测」的表述已改为「官方已确认，待部署实测验证加载」**。
+
+---
+
+## v3 契约变更记录 · 第十三批（营销优化：首页精简 + WhatsApp 直达 + SEO/GEO + 五语选型指南）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求「首页网站的文字内容太多了，精简下，其次从客户的喜好度和网站的转化率角度以及谷歌的偏好，以及 Ai 工具搜索的热度去优化网站的内容，缺什么内容可以问我，一定要帮我做一个专业的化工品营销网站」。用户拍板：定位为**出口贸易商/供应商（不宣称自有工厂）**；首屏**加 WhatsApp 直达**；**新增选型/应用指南**；并勾选真实出口案例 / 真实图片素材 / 社交账号（**素材尚未提供，不得编造**）。
+> **变更范围**：`src/build/pages/home.mjs`、`src/build/pages/guides.mjs`（新增）、`src/build.mjs`、`src/build/contract.mjs`、`src/build/validate.mjs`、`src/build/schema.mjs`、`src/build/seo.mjs`、`src/components/footer.mjs`、`src/styles/components.css`、`content/site.json`、`content/locales/{en,es,ar,ja,ko}.json`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；仅 `expectedSeoKeys` 与 `NAV_KEYS` / `LOCALE_TOP_KEYS` 白名单加入 `guides`，`guides` 成为五语必备键。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 48 | **首页区块从 10 压缩为 6** | `src/build/pages/home.mjs` | 顺序固定为 `hero → stats → industries → products → value-props → cta`。移除首页 `trustStrip` / `quality` / `process` / `markets` / `faq`，由各自内页承接，避免信息重复与文字过载。首页正文由约 7,000 字符降至 4,686（约 33% 精简） |
+| 49 | **首屏 WhatsApp 直达** | `src/build/pages/home.mjs`、`src/styles/components.css`、`content/locales/*.json` | 由 `contact.whatsapp` 去非数字字符生成 `https://wa.me/8615301658758`，新增 `.btn--whatsapp` 与 `home.hero.cta_whatsapp`（五语）。**链接来源为真实配置，非硬编码**；无 whatsapp 配置时回退联系页 |
+| 50 | **定位为出口贸易商/供应商** | `content/locales/*.json` → `home.h1`、`seo.home` | 英文 H1 `Basic chemicals supplied to your specification, exported from China`；title `Basic Chemicals Supplier & Exporter in China \| EDO`（50/60）；description 144/160。**不宣称自有工厂**；年产能 20,000 MT 如实表述为供货能力 |
+| 51 | **Organization JSON-LD 增强（GEO）** | `src/build/schema.mjs` | 加入 `alternateName`、`description`、`foundingDate: 2023`、`knowsAbout`（13 项真实品类/行业词）、`sameAs`（仅真实社交链接，占位跳过——当前为空）。**不得填入未提供的社交账号或认证** |
+| 52 | **新增 `dist/llms.txt`** | `src/build/seo.mjs` → `buildLlmsTxt(site, en)`、`src/build.mjs` | 遵循 llmstxt.org 约定，供 ChatGPT / Claude / Perplexity / Google AI 引用真实公司事实；明确写「we are a trading supplier, not a manufacturer」。**不参与 CSP 校验，为纯文本事实清单** |
+| 53 | **新增五语 `/guides/` 选型与出口指南中心** | `src/build/pages/guides.mjs`（新增）、`content/site.json`、`content/locales/*.json`、`src/build/contract.mjs`、`src/build/validate.mjs`、`src/components/footer.mjs`、`src/styles/components.css` | 每语 3 篇指南文章 + 3 条组合型商业 FAQ + CTA；输出 `WebPage` + `FAQPage` + `BreadcrumbList` JSON-LD。`routes.guides` / `nav.guides` / `schema.pages.guides` / `seo.guides` 同步；页脚导航与 `NAV_KEYS` / `LOCALE_TOP_KEYS` / `expectedSeoKeys` 全部纳入 |
+| 54 | **样式新增且保持零硬编码色值** | `src/styles/components.css` | 追加 `.btn--whatsapp`（`--color-accent` / `--color-accent-strong`）与 `.guide-toc*` / `.guide-article*`，全部引用现有 tokens，未引入新色值，CSP `style-src 'self'` 校验通过 |
+
+### 磁盘现状核对（第十三批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build`（正式模式） | 阻断 **0** / HTML **236** / sitemap **235** / 警告 **143** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 首页结构 | 6 区块，`https://wa.me/8615301658758`，新 H1/title | ✅ 已核验 |
+| `/guides/` | 3 篇 article + `FAQPage` JSON-LD | ✅ 已核验 |
+| `dist/llms.txt` | 43 行 / 2,045 B | ✅ 已生成 |
+| 38 处占位 | 31 `hs_code`（整列隐藏）+ 5 `hours_value`（整行不输出）+ 2 `social`（守卫跳过） | ✅ 全部对访客不可见 |
+| 用户勾选的真实素材 | 出口案例 / 图片素材 / 社交账号 | ⏳ **待用户提供，严禁编造**；提供后补 `site.social` 使 `sameAs` 生效 |
+| 营业时间五语文案 | 未补齐 | ⏳ 待用户提供 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；V28 / W-CSP 行为未变。页面总量由 **231 → 236**（+5 个 `/guides/` 页面：en 根 + 4 语），`sitemap.xml` 230 → **235**。警告 142 → **143**（新增 `/guides/` 与结构化数据扩展带来，未阻断），占位仍 **38**。提交 `913aeb5` 已推送 `origin/main`，待 EdgeOne 自动部署并完成公网验收。

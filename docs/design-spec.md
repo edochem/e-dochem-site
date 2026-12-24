@@ -3540,3 +3540,14 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 2. ~~**产品表 CAS 列 13% 只有 4px 余量**~~ **（v6 已派给前端工程师）**——主理人裁定「CAS 不可断片段 ≤ 11 字符」的构建期校验属构建侧，写进前端工程师的任务书，**不属于设计决策**。设计侧不再跟进。
 
 **v6 新增一条待复核项（不阻塞上线）**：HS 回填真实编码后，需复核「HS 显示态（产品名 18%）在 1024–1136px 区间 38 字符产品名折 3 行」——见 §18.5。**当前 30 条 `hs_code` 全为 `[TBD]`，该状态不会触发。**
+
+---
+
+## v7 补充：营销型首页与选型指南（2026-12-24）
+
+> 本轮是**内容与转化结构调整**，不新增色值、不新增组件体系、不改 §3.5 强调色边界，因此不重编既有条款号，仅追加本节记录。
+
+1. **首页区块顺序改为 6 段**：`hero → stats → industries → products → value-props → cta`。`statsBar`（`.section--brand`）与 `valueProps` 沿用上一轮已落地的组件；`markets` 组件代码保留但首页不再调用，目标市场信息由内页与 `llms.txt` 承接。移除首页 `trustStrip` / `quality` / `process` / `markets` / `faq`，正文约 7,000 → 4,686 字符（约 33% 精简）。
+2. **首屏双 CTA**：主按钮（询盘联系页）+ WhatsApp 直达 `.btn--whatsapp`（`background-color: var(--color-accent)`、`color: #FFFFFF`、hover 用 `--color-accent-strong`，`:visited` 显式锁白色）。这是**青绿强调色首次用于主行动按钮**——需确认与 §3.5 的边界：仅用于首屏 WhatsApp 这一个转化入口，语义色（success / warning / danger / info）仍一律不得作按钮底色，深蓝 CTA 条与页脚仍不得用青绿。
+3. **`/guides/` 指南页样式**：`.guide-toc`（`--color-surface` + `--color-border` + `--radius-md`）、`.guide-article__title`（`var(--text-h3-size)`）、`.guide-article__intro` 与复用 `.point-list`；FAQ 沿用既有手风琴。全部引用现有 tokens，无硬编码色值、无 `style=` 属性，CSP `style-src 'self'` 校验通过。
+4. **阿语 RTL 注意**：首页数字实力条已用 `<span class="bidi-ltr" dir="ltr">` 隔离数字；WhatsApp 按钮与指南页目录在 RTL 下走逻辑属性，不写 `margin-left/right`。
