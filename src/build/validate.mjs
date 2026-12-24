@@ -113,7 +113,7 @@ function validateSite(ctx, site, formal) {
   const extraFacts = Object.keys(facts).filter((k) => !FACTS_KEYS.includes(k));
   if (missingFacts.length || extraFacts.length) {
     err(ctx, 'V21', F, 'facts',
-      `facts 键集合必须恰好为 §5.2.1 的 10 个键。缺失：${JSON.stringify(missingFacts)}；多余：${JSON.stringify(extraFacts)}`);
+      `facts 键集合必须恰好为 §5.2.1 的 ${FACTS_KEYS.length} 个键。缺失：${JSON.stringify(missingFacts)}；多余：${JSON.stringify(extraFacts)}`);
   }
 
   // V22 certifications[].code 重复

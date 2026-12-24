@@ -60,6 +60,8 @@
 > **2026-12-24 第十四批（真实 logo）增量**：页面数 / 警告 / 占位均不变（236 / 143 / 38），CSS 换名为 `app.ab6ec486.css`（57,158 B）；新增 `dist/images/brand/logo.png`（128,723 B，彩色透明页头）、`dist/images/brand/logo-white.png`（28,794 B，反白页脚）、`dist/favicon.png`（3,063 B）；`dist/images/og/default-og.png`（123,338 B）改为白底 + 真实 logo + 定位文案。页头/页脚已移除文字品牌名避免与 logo 内「E-DO」重复，`<link rel="icon" type="image/png">`，Organization `logo` 指向真实 PNG。
 >
 > **2026-12-24 第十五批（新增第 8 行业 `oilfield-drilling`）**：HTML **241**（+5 个五语行业详情页）、sitemap **240**、警告 **150**（+5 W08 + 1 W13）、占位 **38**、阻断 **0**；CSS 不变。新增 `oilfield` 行业图标，五语「7→8」文案全同步，`dist/llms.txt` 自动纳入新行业链接。新行业当前 0 产品、渲染空态，**待用户确认产品归属**（严禁代填）。
+>
+> **2026-12-24 第十六批（About 重写 + 全站移除成立年份）**：页面数 / 警告 / 占位均不变（241 / 150 / 38）。五语 About 以「客户五个采购关切」重写，把「近 20 年经验」归属团队从业经历；`facts.founded_year`、`Organization.foundingDate`、`llms.txt` 的 `Founded`、`about.facts` 的 `Founded` 项全部移除，`dist/` 全量无 `2023 / Founded` 残留。V21 `FACTS_KEYS` 10→9。
 
 ---
 

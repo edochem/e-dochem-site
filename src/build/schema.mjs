@@ -22,7 +22,6 @@ export function organization(site, ctx) {
     logo: site.seo.canonical_base + site.brand.logo,
     description: 'Exporter and supplier of powder and crystalline basic chemicals for animal feed, food, leather, industrial manufacturing, agriculture, water treatment and aluminium, supplying to buyer specification with COA, MSDS and TDS.',
   };
-  if (notTbd(site.facts?.founded_year)) node.foundingDate = clean(site.facts.founded_year);
   if (notTbd(site.contact?.email)) node.email = clean(site.contact.email);
   if (site.contact?.phone && !site.contact.phone.includes('{{')) node.telephone = clean(site.contact.phone);
   if (site.contact?.address && !site.contact.address.includes('{{')) {

@@ -396,11 +396,10 @@ URL：`/404.html`（静态托管的自定义错误页）
 
 #### 5.2.1 `facts` 键白名单
 
-`facts` 的键名**固定为下列 10 个**，不多不少。语言包中凡要引用数字或条款，一律用 `{{site.facts.<key>}}` 令牌，**禁止在语言包里硬编码数字**。
+`facts` 的键名**固定为下列 9 个**，不多不少（2026-12-24 第十六批移除 `founded_year`，全站不展示公司成立年份）。语言包中凡要引用数字或条款，一律用 `{{site.facts.<key>}}` 令牌，**禁止在语言包里硬编码数字**。
 
 | 键 | 含义 | 占位 |
 |---|---|---|
-| `founded_year` | 成立年份 | `[TBD]` |
 | `export_countries` | 出口国家/地区数 | `[TBD]` |
 | `annual_capacity` | 年产能（吨） | `[TBD]` |
 | `employees` | 员工人数 | `[TBD]` |
@@ -454,7 +453,6 @@ URL：`/404.html`（静态托管的自定义错误页）
     "business_hours_key": "contact.channels.hours_value"
   },
   "facts": {
-    "founded_year": "[TBD]",
     "export_countries": "[TBD]",
     "annual_capacity": "[TBD]",
     "employees": "[TBD]",
@@ -2818,3 +2816,36 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | `dist/llms.txt` | 第 31 行含 `Oilfield Drilling` 链接 | ✅ 自动纳入 |
 | 五语空态 | 5 语均正确渲染 `empty-state` | ✅ 已核验 |
 | 待用户确认 | `products.json` 中哪些产品确实供油田钻井（如适用）→ 补 `industries[]` 后空态消失、W13 消除 | ⏳ 待用户提供，**严禁代填** |
+
+---
+
+## v3 契约变更记录 · 第十六批（About 页重写 + 全站移除成立年份）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求「About 内容重新整理优化，不要提到公司成立时间；团队在化工行业有近 20 年销售经验，如何在新公司介绍里写出更让客户信服的内容，重点从客户关注点出发重写」。
+> **核心判断**：公司 2023 年成立，若把「20 年经验」写成公司历史即为虚假陈述；**经验必须归属团队/个人从业经历**，而非法人实体。据此把 About 叙事从「我们做什么」改为「你的五个采购关切 → 团队经验如何降低你的风险」。
+> **变更范围**：`src/build/contract.mjs`、`src/build/validate.mjs`、`src/build/schema.mjs`、`src/build/seo.mjs`、`content/site.json`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/site-spec.md`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；V21 的 `facts` 键数量改为读 `FACTS_KEYS.length`（10→9），文案同步动态化。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 64 | **全站移除公司成立年份** | `content/site.json` 删 `facts.founded_year`；`src/build/contract.mjs` `FACTS_KEYS` 10→9；`src/build/validate.mjs` V21 文案动态化；`src/build/schema.mjs` 删 `foundingDate`；`src/build/seo.mjs` `llms.txt` 删 `Founded:` 行改为 `- Team experience: close to 20 years in basic chemical sales and export`；五语 `about.facts.items` 删 `Founded` 项 | `dist/` 全量 grep `2023` / `Founded` / `foundingDate` = **0 命中**，避免 About 不提但结构化数据与 AI 摘要仍暴露 2023 的口径冲突 |
+| 65 | **About 页五语重写（客户关切导向）** | `content/locales/*.json` → `about.h1` / `intro` / `story` / `facts.h2`+labels / `capabilities` / `cta` / `seo.about` | H1 改为「Experience behind every shipment」（五语对应）；intro 与 story 明确「近 20 年团队销售与出口经验」并归属团队而非公司；capabilities 由 4 条「我方怎么做」改为 4 个客户真实提问（规格是否匹配 / 单据能否通关 / 能否按期交付 / 出问题找谁），每条用经验与真实履约事实回答；保留「trading supplier, not a manufacturer」与「不虚报认证」的诚实边界 |
+| 66 | **SEO 长度收敛** | `seo.about.description`（es / ar） | 初稿 es 171 / ar 165 超 160 上限触发 W04 各 1 条；缩短至 es 159 / ar 149，警告回到 150 条（与第十五批持平，无新增） |
+
+### 磁盘现状核对（第十六批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 成立年份残留 | `dist/` 全量 grep `2023\|Founded\|foundingDate\|成立` = 0 | ✅ 已核验 |
+| About facts 项 | 每语 5 项（`export_countries` / `annual_capacity` / `employees` / `main_ports` / `incoterms`），无 Founded | ✅ 已核验（en `dt`=5 / `dd`=5） |
+| 五语 About H1 | en `Experience behind every shipment` / es `Experiencia detrás de cada envío` / ar `خبرة خلف كل شحنة` / ja `すべての出荷に、蓄積された経験を` / ko `모든 출하에 쌓아온 경험을` | ✅ 已核验 |
+| `dist/llms.txt` | 含 `Team experience: close to 20 years...`，无 `Founded` | ✅ 已核验 |
+| 真实性边界 | 未编造客户案例、认证、工厂实拍或具体客户名称；「近 20 年」严格归属团队经验 | ✅ 合规 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；V21 键集合 10→9。页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 不变。

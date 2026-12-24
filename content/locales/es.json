@@ -775,22 +775,19 @@
     }
   },
   "about": {
-    "h1": "Cómo trabajamos con los compradores",
-    "intro": "Suministramos productos químicos básicos para uso industrial y agrícola, y organizamos el trabajo en torno a la especificación, los documentos y el destino. Esta página explica qué hacemos, cómo cotizamos y qué puede esperar de un pedido.",
+    "h1": "Experiencia detrás de cada envío",
+    "intro": "Nuestro equipo aporta cerca de 20 años de experiencia práctica en venta y exportación de productos químicos básicos. Usamos esa experiencia para responder primero a lo que el comprador realmente pregunta: ¿coincidirá el grado con mi especificación, pasarán los documentos la aduana y llegará el envío según lo acordado?",
     "story": {
-      "h2": "Qué hacemos",
+      "h2": "Casi 20 años en el sector, aplicados a su pedido",
       "paragraphs": [
-        "Suministramos productos químicos básicos en polvo y en forma cristalina para ocho áreas de aplicación: alimentación animal, procesamiento de alimentos, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera. Nuestro papel es ajustar el grado a la especificación del comprador, gestionar el embalaje y la documentación de exportación y entregar en el destino acordado.",
-        "La lista de productos de este sitio es una gama de muestra que muestra cómo organizamos el suministro por aplicación. Envíenos su especificación y confirmaremos qué podemos suministrar para ella."
+        "EDO es un proveedor comercial de productos químicos básicos en polvo y cristales, no un fabricante. Lo que ofrecemos al comprador no es una planta de producción, sino casi 20 años de experiencia práctica en la venta y exportación de estos productos: saber qué grado conviene a cada proceso, qué puntos de especificación determinan la aceptación y qué documentos exige el país de importación.",
+        "Esa experiencia aporta valor donde más reduce su riesgo. Antes de cotizar confirmamos el ensayo, los límites de impurezas, el tamaño de partícula y el embalaje que realmente necesita, para que la oferta se base en su especificación y no en un grado de catálogo. Le indicamos qué documentos —COA, MSDS y TDS— están disponibles para ese grado y por escrito el precio, el MOQ, el plazo y las condiciones de pago, para que pueda comparar ofertas en igualdad de condiciones.",
+        "Suministramos para ocho áreas de aplicación —alimentación animal, procesamiento de alimentos, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera— y expedimos principalmente desde Shanghái, Qingdao, Ningbo y Tianjin. Si un dato o documento aún no está confirmado, lo decimos y lo confirmamos en la cotización. Preferimos resolver una pregunta difícil al inicio antes que sorprenderle después de confirmar el pedido."
       ]
     },
     "facts": {
-      "h2": "Datos de la empresa",
+      "h2": "Datos del suministro",
       "items": [
-        {
-          "value": "{{site.facts.founded_year}}",
-          "label": "Fundación"
-        },
         {
           "value": "{{site.facts.export_countries}}",
           "label": "Países y regiones atendidos"
@@ -814,23 +811,23 @@
       ]
     },
     "capabilities": {
-      "h2": "Cómo trabajamos",
+      "h2": "Lo que el comprador nos pregunta antes de pedir",
       "items": [
         {
-          "title": "Primero la especificación",
-          "text": "Cotizamos según su especificación, no según un grado fijo de catálogo. El ensayo, los límites de impurezas, el tamaño de partícula y el embalaje se confirman antes de cerrar el pedido."
+          "title": "¿Coincidirá el grado con mi proceso?",
+          "text": "Casi 20 años de experiencia con el producto nos permiten acotar el grado adecuado y confirmar ensayo, impurezas y granulometría según su especificación antes de cotizar, no después de rechazar una muestra."
         },
         {
-          "title": "Los documentos son parte de la entrega",
-          "text": "El COA, la MSDS y la TDS se tratan como parte del producto. En la cotización le indicamos qué documentos están disponibles para el grado que compra."
+          "title": "¿Pasarán los documentos la aduana?",
+          "text": "Le indicamos de antemano qué COA, MSDS y TDS están disponibles para el grado y preparamos el juego de documentos de exportación según los requisitos del destino."
         },
         {
-          "title": "Sin afirmaciones que no podamos documentar",
-          "text": "No publicamos certificaciones, cifras de capacidad ni referencias de clientes que no podamos respaldar. Cuando un dato no está confirmado, lo decimos y lo confirmamos en la cotización."
+          "title": "¿Podrá entregar en la fecha acordada?",
+          "text": "La mayoría de los artículos están en stock, con envío aproximadamente una semana después del pago. Expedimos desde Shanghái, Qingdao, Ningbo y Tianjin bajo EXW, FOB, CFR o CIF, e indicamos el plazo en la cotización."
         },
         {
-          "title": "Condiciones comerciales por delante",
-          "text": "El precio, la cantidad mínima, el plazo y las condiciones de pago figuran en la cotización, para que pueda comparar ofertas sobre la misma base."
+          "title": "¿Con quién hablo si surge algo?",
+          "text": "Trata directamente con las personas que conocen el producto y la documentación de exportación, sin derivaciones a un centro de llamadas. Somos un proveedor comercial y decimos con claridad qué podemos y qué no podemos documentar."
         }
       ]
     },
@@ -860,9 +857,9 @@
       ]
     },
     "cta": {
-      "h2": "Empiece por una especificación",
-      "text": "Envíenos el producto, el grado, la cantidad y el destino. Le responderemos con una cotización y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar una cotización"
+      "h2": "Empiece con su especificación",
+      "text": "Envíenos el producto, el grado, la cantidad y el destino. Recibirá una cotización basada en su especificación y el juego de documentos disponible para ese grado.",
+      "button": "Solicitar cotización"
     }
   },
   "quality": {
@@ -1129,8 +1126,8 @@
       "description": "Ocho industrias y una sola vía de suministro: alimentación animal, alimentos, cuero, industrial, agricultura, agua, aluminio y perforación petrolera."
     },
     "about": {
-      "title": "Quiénes somos | Empresa de exportación de químicos",
-      "description": "Cómo trabajamos: cotización según la especificación, documentación de exportación y suministro a compradores de Asia Oriental, Oriente Medio y Sudamérica."
+      "title": "Sobre nosotros | Proveedor exportador de químicos básicos",
+      "description": "Proveedor de químicos básicos con casi 20 años de experiencia del equipo en ventas y exportación. Cotización por especificación, COA/MSDS/TDS y cuatro puertos."
     },
     "quality": {
       "title": "Calidad y documentos | COA, MSDS, TDS a petición",

@@ -133,7 +133,7 @@ export function buildLlmsTxt(site, en) {
     `> ${en?.seo?.home?.description || 'Exporter of powder and crystalline basic chemicals supplied to buyer specification.'}`,
     '',
     '## Company facts',
-    `- Founded: ${f.founded_year || 'n/a'}`,
+    '- Team experience: close to 20 years in basic chemical sales and export',
     `- Annual capacity: ${f.annual_capacity || 'n/a'} metric tons`,
     `- Employees: ${f.employees || 'n/a'}`,
     `- Main loading ports: ${f.main_ports || 'n/a'}`,

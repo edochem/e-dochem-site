@@ -775,22 +775,19 @@
     }
   },
   "about": {
-    "h1": "How we work with buyers",
-    "intro": "We supply basic chemicals for industrial and agricultural use, and we organise the work around the specification, the documents and the destination. This page explains what we do, how we quote and what you can expect from an order.",
+    "h1": "Experience behind every shipment",
+    "intro": "Our team brings close to 20 years of hands-on experience in basic chemical sales and export. We use that experience to answer the questions buyers actually ask first: will the grade match my specification, will the documents clear customs, and will the shipment arrive as agreed.",
     "story": {
-      "h2": "What we do",
+      "h2": "Nearly 20 years in the market, applied to your order",
       "paragraphs": [
-        "We source and supply basic chemicals in powder and crystalline form for eight application areas: animal feed, food processing, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling. Our role is to match the grade to the buyer's specification, arrange packaging and export documentation, and deliver to the agreed destination.",
-        "The product list on this site is a sample range used to show how we organise supply by application. Send us your specification and we will confirm what we can supply for it."
+        "EDO is a trading supplier of powder and crystalline basic chemicals, not a manufacturer. What we bring to a buyer is not a factory floor but nearly 20 years of hands-on experience in selling and exporting these products — knowing which grade fits which process, which specification points decide acceptance, and which documents an importing country will ask for.",
+        "That experience matters most where it reduces your risk. Before we quote, we confirm the assay, impurity limits, particle size and packaging you actually need, so the offer is built on your specification rather than a catalogue grade. We tell you which of COA, MSDS and TDS are available for that grade, and we set out price, MOQ, lead time and payment terms in writing so you can compare offers on the same basis.",
+        "We supply for eight application areas — animal feed, food processing, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling — and ship mainly from Shanghai, Qingdao, Ningbo and Tianjin. If a figure or document is not yet confirmed, we say so and confirm it at quotation. We would rather answer a hard question early than surprise you after an order is placed."
       ]
     },
     "facts": {
-      "h2": "Company facts",
+      "h2": "Supply at a glance",
       "items": [
-        {
-          "value": "{{site.facts.founded_year}}",
-          "label": "Founded"
-        },
         {
           "value": "{{site.facts.export_countries}}",
           "label": "Countries and regions served"
@@ -814,23 +811,23 @@
       ]
     },
     "capabilities": {
-      "h2": "How we work",
+      "h2": "What buyers ask us before ordering",
       "items": [
         {
-          "title": "Specification first",
-          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+          "title": "Will the grade match my process?",
+          "text": "Nearly 20 years of product experience lets us narrow down the right grade and confirm assay, impurities and particle size against your specification before we quote — not after a rejected sample."
         },
         {
-          "title": "Documents are part of the delivery",
-          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+          "title": "Will the documents pass customs?",
+          "text": "We tell you up front which COA, MSDS and TDS are available for the grade, and prepare the export document set to the destination's requirements."
         },
         {
-          "title": "No claims we cannot document",
-          "text": "We do not publish certifications, capacity figures or customer references we cannot support. Where a figure is not confirmed, we say so and confirm it at quotation."
+          "title": "Can you deliver on the agreed date?",
+          "text": "Most items are ex-stock, with shipment around one week after payment. We ship from Shanghai, Qingdao, Ningbo and Tianjin under EXW, FOB, CFR or CIF, and state the lead time in the quotation."
         },
         {
-          "title": "Commercial terms stated up front",
-          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+          "title": "Who do I deal with if something needs sorting?",
+          "text": "You work directly with the people who know the products and the export paperwork — no call-centre hand-offs. We are a trading supplier, and we say plainly what we can and cannot document."
         }
       ]
     },
@@ -860,8 +857,8 @@
       ]
     },
     "cta": {
-      "h2": "Start with a specification",
-      "text": "Send us the product, grade, quantity and destination. We will come back with a quotation and the document set available for that grade.",
+      "h2": "Start with your specification",
+      "text": "Send us the product, grade, quantity and destination. You will get a quotation built on your specification, with the document set available for that grade.",
       "button": "Request a quotation"
     }
   },
@@ -1129,8 +1126,8 @@
       "description": "Eight industries, one supply route: feed, food, leather, industrial, agriculture, water treatment, aluminium and oilfield drilling. See which products fit your process."
     },
     "about": {
-      "title": "About Us | Basic Chemical Export Company",
-      "description": "How we work: specification-first quoting, export documentation, and supply to buyers in East Asia, the Middle East, South America, Europe and Oceania."
+      "title": "About Us | Experienced Basic Chemical Supplier & Exporter",
+      "description": "Trading supplier of basic chemicals with close to 20 years of team sales and export experience. Spec-first quoting, COA/MSDS/TDS, four loading ports."
     },
     "quality": {
       "title": "Quality & Documents | COA, MSDS, TDS on Request",

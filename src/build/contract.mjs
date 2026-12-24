@@ -74,9 +74,9 @@ export const CONTACT_FORM_KEYS = [
   'send_another',
 ];
 
-/** §5.2.1 facts 键白名单（10 个，不多不少） */
+/** §5.2.1 facts 键白名单（9 个，不多不少；2026-12-24 移除 founded_year，全站不展示公司成立年份） */
 export const FACTS_KEYS = [
-  'founded_year', 'export_countries', 'annual_capacity', 'employees', 'lead_time',
+  'export_countries', 'annual_capacity', 'employees', 'lead_time',
   'sample_policy', 'payment_terms', 'incoterms', 'main_ports', 'moq_default',
 ];
 
