@@ -2779,3 +2779,5 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **236**、sitemap **235**、警告 **143**、占位 **38** 均不变；CSS 因布局规则变更换名为 `app.ab6ec486.css`（57,158 B）。`dist/images/*` 短缓存（`86400, must-revalidate`）保证 logo 更新可被访客及时获取。
+
+> **2026-12-24 追加（同属第十四批，品牌资产收尾）**：用户要求把首页 H1 从长描述句换成「让客户记得住、简洁专业有创意」的公司 slogan。五语 `home.h1` 统一改为「精准到每一克」品牌记忆点：en `Precision in Every Gram.` / es `Precisión en cada gramo.` / ar `دقة في كل غرام` / ja `1グラムまで、規格どおり。` / ko `1그램까지, 사양 그대로.`。**SEO 关键词不丢**：`seo.home.title`（`Basic Chemicals Supplier & Exporter in China | EDO`）、`seo.home.description` 与 `home.hero.sub` 均保持不变，继续承载 `supplier / exporter / China / specification / COA` 等高价值词；H1 专注品牌记忆点，符合国际 B2B 站「slogan 作 H1 + 关键词作 title」的通行分工。构建仍为 236 页 / 警告 143 / 占位 38 / 阻断 0。
