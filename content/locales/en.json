@@ -258,7 +258,17 @@
     "industries": {
       "h2": "Applications by industry",
       "intro": "Choose your application to find the right grade fast.",
-      "cta": "See all eight industries"
+      "cta": "See all eight industries",
+      "captions": {
+        "feed-additives": "Mineral nutrition for animal feed",
+        "food-additives": "Food-grade ingredients and processing aids",
+        "leather-processing": "Tanning and finishing process chemicals",
+        "industrial-manufacturing": "Raw materials for industrial processes",
+        "agriculture": "Nutrients for crop and soil management",
+        "water-treatment": "Coagulants and flocculants for clean water",
+        "aluminum-industry": "Process chemicals for aluminium production",
+        "oilfield-drilling": "Chemicals for drilling fluid systems"
+      }
     },
     "products": {
       "h2": "Representative products",
@@ -325,7 +335,7 @@
     "stats": {
       "items": [
         {
-          "value": "18",
+          "value": "30+",
           "label": "Countries served"
         },
         {

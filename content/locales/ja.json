@@ -258,7 +258,17 @@
     "industries": {
       "h2": "業界別の用途",
       "intro": "用途から最適なグレードを素早くお探しください。",
-      "cta": "8つの業界を見る"
+      "cta": "8つの業界を見る",
+      "captions": {
+        "feed-additives": "動物飼料向けミネラル栄養",
+        "food-additives": "食品グレードの原料・加工助剤",
+        "leather-processing": "鞣製・仕上げ用プロセス薬品",
+        "industrial-manufacturing": "工業プロセス向け基礎原料",
+        "agriculture": "作物・土壌管理向け栄養剤",
+        "water-treatment": "浄水向け凝集剤・高分子凝集剤",
+        "aluminum-industry": "アルミニウム製造向けプロセス薬品",
+        "oilfield-drilling": "掘削流体システム向け薬品"
+      }
     },
     "products": {
       "h2": "主な製品",
@@ -325,7 +335,7 @@
     "stats": {
       "items": [
         {
-          "value": "18",
+          "value": "30+",
           "label": "対応国数"
         },
         {

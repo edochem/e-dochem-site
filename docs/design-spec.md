@@ -3595,3 +3595,13 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - 按用户要求移除 `.stats-bar__title`（「EDO at a glance」），数字条直接紧贴首屏，减少一层次级标题与文字量。
 - 以 `.stats-bar { padding-block: var(--space-9); }` 覆盖 `.section + .section` 的 `padding-block-start: 0`（两者特异性同为 0,2,0，前者在 `components.css` 中位于 `layout.css` 之后），保证去掉标题后深蓝底数字条上下留白对称。
 - `.stats__list` 维持桌面 4 列、移动 2 列，4 项数字恰好铺满一行 / 两行，无孤项；数值均短（18 / ~20 / ~100 / 20000），不触碰 `--text-stat-size` 换行风险。
+
+---
+
+## v13 补充：首页全幅背景大图与行业场景卡（2026-12-24）
+
+- **首屏 `.hero--visual`**：`position: relative; isolation: isolate; overflow: hidden; min-height: 560px`（移动 `min-height: 0`），`.hero__bg` 绝对定位铺满承载 `hero-bg.jpg`（`background-size: cover; background-position: center`）。原 `.hero__figure` 抽象晶格图在首页停用（资源仍保留供其它用途）。
+- **照片功能遮罩**：`.hero--visual::before` 用 `linear-gradient(90deg, rgba(9,30,52,.90), rgba(9,30,52,.76) 50%, rgba(9,30,52,.86))`，左右两端均保持深色以兼顾 LTR 与阿语 RTL 的白字对比度；移动端整幅 `rgba(9,30,52,.90)`。此遮罩为功能性暗色底、非品牌配色，不加入 `rtl.css` 白名单、不引入新主题令牌。
+- **深底按钮复用与扩展**：主 CTA 复用既有 `.btn--on-brand`（白底深蓝字），WhatsApp 沿用 `.btn--whatsapp`（青绿底白字），次 CTA 新增 `.btn--hero-ghost`（透明底 + `--color-on-brand-2` 边框 + 白字，hover 半透明白）。全零硬编码主题色值。
+- **`.scene-card`**：16:9 场景图（`aspect-ratio: 16 / 9; object-fit: cover`）+ `--space-4` 内边距文字区，行业名 `--color-brand` 半粗、一句说明 `--text-small-size` / `--color-text-2`；悬停仅变边框色，与 `.card` 交互语言一致。8 张在 `.grid--4` 下两行铺满，无孤行。
+- **图片资产规格**：原创统一风格「深蓝 + 青绿 + 白色粉末/晶体」工业极简摄影，右下角水印裁净；首屏 1536×880（372 KB），行业卡 1024×587（127–206 KB），9 张共 1.6 MB。 imagery 为行业场景示意，不冒充自有工厂/客户现场。

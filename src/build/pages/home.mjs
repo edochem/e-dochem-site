@@ -1,6 +1,6 @@
 // home.mjs — 首页（site-spec §3.1）
 import { esc, fmt } from '../render.mjs';
-import { ctaBar, industryCard, productCard, statsBar, valueProps } from '../../components/blocks.mjs';
+import { ctaBar, industrySceneCard, productCard, statsBar, valueProps } from '../../components/blocks.mjs';
 import * as S from '../schema.mjs';
 
 export function homePage(P) {
@@ -12,20 +12,19 @@ export function homePage(P) {
   const waDigits = waRaw.replace(/[^\d]/g, '');
   const waHref = waDigits ? `https://wa.me/${waDigits}` : contactHref;
 
-  const hero = `<section class="hero">
+  // 首屏全幅背景大图（原创化工港口/白色粉末场景），左侧文字区由深色渐变保证对比度
+  const hero = `<section class="hero hero--visual">
+  <div class="hero__bg" aria-hidden="true"></div>
   <div class="container hero__inner">
-    <div>
+    <div class="hero__content">
       <h1 class="hero__title">${fmt(i18n.t('home.h1'))}</h1>
       <p class="lead hero__sub">${fmt(i18n.t('home.hero.sub'))}</p>
       <div class="btn-group btn-group--split hero__actions">
-        <a class="btn btn--primary" href="${esc(contactHref)}">${fmt(i18n.t('home.hero.cta_primary'))}</a>
+        <a class="btn btn--on-brand" href="${esc(contactHref)}">${fmt(i18n.t('home.hero.cta_primary'))}</a>
         <a class="btn btn--whatsapp" href="${esc(waHref)}" target="_blank" rel="noopener noreferrer">${fmt(i18n.t('home.hero.cta_whatsapp'))}</a>
-        <a class="btn btn--secondary" href="${esc(productsHref)}">${fmt(i18n.t('home.hero.cta_secondary'))}</a>
+        <a class="btn btn--hero-ghost" href="${esc(productsHref)}">${fmt(i18n.t('home.hero.cta_secondary'))}</a>
       </div>
     </div>
-    <figure class="hero__figure">
-      <img src="/images/abstract/hero-lattice.svg" width="460" height="400" alt="" aria-hidden="true" fetchpriority="high">
-    </figure>
   </div>
 </section>`;
 
@@ -36,7 +35,7 @@ export function homePage(P) {
       <p>${fmt(i18n.t('home.industries.intro'))}</p>
     </div>
     <div class="grid grid--4">
-      ${data.industriesByOrder.map((ind) => industryCard(P, ind, data.industryCounts[ind.slug] || 0)).join('')}
+      ${data.industriesByOrder.map((ind) => industrySceneCard(P, ind)).join('')}
     </div>
     <p class="faq__more"><a href="${esc(routes.navPath('industries', lang))}">${fmt(i18n.t('home.industries.cta'))}</a></p>
   </div>

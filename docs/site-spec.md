@@ -2938,3 +2938,35 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.95fed983.css`。
+
+---
+
+## v3 契约变更记录 · 第二十批（首页行业场景图 + 首屏背景大图 + Countries served 30+）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求「8 个用途分类搜索对应场景的图片显示在首页进行展示，用简短的文字进行描述即可，不需要太多文字描述，首页也选择一张适合网站的大图做背景」；随后追加「Countries served 改成 30+」。图片来源经用户拍板为 **AI 生成统一风格图**（已告知积分消耗）。
+> **变更范围**：`src/assets/scenes/*.jpg`（9 张）、`src/build/assets.mjs`、`src/components/blocks.mjs`、`src/build/pages/home.mjs`、`src/styles/components.css`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；`home.industries.captions` 为可选子对象，缺省时场景卡仅显示行业名。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 76 | **9 张原创行业场景图资产** | `src/assets/scenes/*.jpg` → `dist/images/scenes/*.jpg` | 8 张按行业 slug 命名（`feed-additives` / `food-additives` / `leather-processing` / `industrial-manufacturing` / `agriculture` / `water-treatment` / `aluminum-industry` / `oilfield-drilling`）+ 1 张首屏大图 `hero-bg.jpg`。统一「深蓝 + 青绿 + 白色粉末/晶体」工业极简摄影风格；右下角 AI 生成水印已统一裁净（1536×1024 → 1536×880），卡片图进一步缩至 1024 宽、JPEG q78，9 张共 1.6 MB。**诚信边界**：这些是行业场景**示意图**，非自有工厂/产品实拍、非客户现场，不冒充资质；`<img alt="">` 由行业标题承载语义，与「禁止虚假工厂实拍照」不冲突 |
+| 77 | **首页行业卡片升级为场景卡** | `src/components/blocks.mjs` → 新增 `industrySceneCard`、`src/build/pages/home.mjs`、`src/styles/components.css` | 首页行业区由 `industryCard`（图标 + 较长 intro + 产品数 + CTA）改为 `industrySceneCard`（16:9 场景图 + 行业名 + 一句极简说明）；`.grid--4` 布局不变，8 张恰好两行铺满。行业详情页与总览页继续用 `industryCard`，不受影响 |
+| 78 | **五语 8 行业极简说明** | `content/locales/*.json` → `home.industries.captions.<slug>` | 每语 8 句 3–6 词场景描述（如 en `Mineral nutrition for animal feed`），仅描述行业应用场景，不虚构客户/产品归属/自有产能 |
+| 79 | **首屏全幅背景大图** | `src/build/pages/home.mjs` → `hero`、`src/styles/components.css` | 移除原 `.hero__figure` 抽象晶格图，改为 `.hero--visual` + `.hero__bg`（`background-image: url('/images/scenes/hero-bg.jpg')`，`background-size: cover`）；文字色改用 `var(--color-on-brand)` / `var(--color-on-brand-2)`，主按钮改 `.btn--on-brand`、次按钮新增 `.btn--hero-ghost`。照片功能遮罩左右两侧均 ≥0.86 深色，兼顾 LTR 与阿语 RTL 白字对比度，不触碰 `rtl.css` 白名单 |
+| 80 | **Countries served 改 30+** | 五语 `home.stats.items[0].value` | 由 `18` 改为 `30+`（五语同步）。About 页 8 组 18 国为「重点市场代表清单」，与首页 `30+` 总口径不矛盾 |
+
+### 磁盘现状核对（第二十批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 五语首页 | 每语 1 处 `hero__bg`、8 张场景图、1 处 `30+` | ✅ 已核验 |
+| 图片总量 | `dist/images/scenes/` 9 张共 1.6 MB | ✅ 零水印、CSP `img-src 'self'` 合规 |
+| CSS | 换名为 `app.217abef4.css`（59,142 B） | ✅ 陈旧 CSS 已自动移出产物目录 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.217abef4.css`。

@@ -68,6 +68,16 @@ export function buildAssets(outDir) {
     ['brand/favicon-real.png', 'favicon.png'],
     ['abstract/hero-lattice.svg', 'images/abstract/hero-lattice.svg'],
     ['abstract/empty-void.svg', 'images/abstract/empty-void.svg'],
+    // 首页全幅背景大图 + 8 个应用行业场景图（原创统一风格，已裁去水印并压缩）
+    ['scenes/hero-bg.jpg', 'images/scenes/hero-bg.jpg'],
+    ['scenes/feed-additives.jpg', 'images/scenes/feed-additives.jpg'],
+    ['scenes/food-additives.jpg', 'images/scenes/food-additives.jpg'],
+    ['scenes/leather-processing.jpg', 'images/scenes/leather-processing.jpg'],
+    ['scenes/industrial-manufacturing.jpg', 'images/scenes/industrial-manufacturing.jpg'],
+    ['scenes/agriculture.jpg', 'images/scenes/agriculture.jpg'],
+    ['scenes/water-treatment.jpg', 'images/scenes/water-treatment.jpg'],
+    ['scenes/aluminum-industry.jpg', 'images/scenes/aluminum-industry.jpg'],
+    ['scenes/oilfield-drilling.jpg', 'images/scenes/oilfield-drilling.jpg'],
   ];
   const written = [];
   for (const [srcRel, outRel] of files) {

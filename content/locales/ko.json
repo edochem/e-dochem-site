@@ -258,7 +258,17 @@
     "industries": {
       "h2": "산업별 적용",
       "intro": "용도별로 적합한 등급을 빠르게 찾아보세요.",
-      "cta": "8개 산업 보기"
+      "cta": "8개 산업 보기",
+      "captions": {
+        "feed-additives": "동물 사료용 미네랄 영양",
+        "food-additives": "식품 등급 원료 및 가공 보조제",
+        "leather-processing": "태닝·마감 공정용 화학품",
+        "industrial-manufacturing": "산업 공정용 기초 원료",
+        "agriculture": "작물·토양 관리용 영양제",
+        "water-treatment": "정수용 응집제·고분자 응집제",
+        "aluminum-industry": "알루미늄 생산 공정용 화학품",
+        "oilfield-drilling": "시추 유체 시스템용 화학품"
+      }
     },
     "products": {
       "h2": "주요 제품",
@@ -325,7 +335,7 @@
     "stats": {
       "items": [
         {
-          "value": "18",
+          "value": "30+",
           "label": "대응 국가 수"
         },
         {

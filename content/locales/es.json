@@ -258,7 +258,17 @@
     "industries": {
       "h2": "Aplicaciones por industria",
       "intro": "Elija su aplicación y encuentre el grado adecuado.",
-      "cta": "Ver las ocho industrias"
+      "cta": "Ver las ocho industrias",
+      "captions": {
+        "feed-additives": "Nutrición mineral para alimentación animal",
+        "food-additives": "Ingredientes y auxiliares de grado alimenticio",
+        "leather-processing": "Químicos para curtido y acabado",
+        "industrial-manufacturing": "Materias primas para procesos industriales",
+        "agriculture": "Nutrientes para cultivos y suelos",
+        "water-treatment": "Coagulantes y floculantes para agua limpia",
+        "aluminum-industry": "Químicos para la producción de aluminio",
+        "oilfield-drilling": "Químicos para fluidos de perforación"
+      }
     },
     "products": {
       "h2": "Productos representativos",
@@ -325,7 +335,7 @@
     "stats": {
       "items": [
         {
-          "value": "18",
+          "value": "30+",
           "label": "Países atendidos"
         },
         {

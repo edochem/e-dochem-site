@@ -124,6 +124,26 @@ export function industryCard(P, ind, count, level = 3) {
 </article>`;
 }
 
+/**
+ * 首页行业场景卡（第 20 批）：场景图 + 行业名 + 一句极简描述。
+ * 图片为原创统一风格的行业场景示意图，非自有工厂/产品实拍，alt 留空由标题承载语义。
+ */
+export function industrySceneCard(P, ind) {
+  const { i18n, routes, lang } = P;
+  const name = i18n.t(`industry.${ind.slug}.name`);
+  const caption = i18n.opt(`home.industries.captions.${ind.slug}`) || '';
+  const href = routes.path('industry_detail', { slug: ind.slug }, lang);
+  return `<article class="scene-card">
+  <a class="scene-card__link" href="${esc(href)}">
+    <img class="scene-card__img" src="/images/scenes/${esc(ind.slug)}.jpg" alt="" loading="lazy" decoding="async" width="1024" height="587">
+    <div class="scene-card__body">
+      <h3 class="scene-card__title">${fmt(name)}</h3>
+      ${caption ? `<p class="scene-card__caption">${fmt(caption)}</p>` : ''}
+    </div>
+  </a>
+</article>`;
+}
+
 /** 产品卡片（首页主推 / 相关产品） */
 export function productCard(P, p) {
   const { i18n, routes, lang, dict } = P;
