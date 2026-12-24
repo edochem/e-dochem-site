@@ -18,7 +18,7 @@ export const INDUSTRY_ICONS = ['feed', 'food', 'leather', 'industrial', 'agricul
 
 /** §5.5.2 nav 键白名单（含 v2 正式扩展的 breadcrumb_collapse_label、v3 主导航无障碍名称 main_nav_label） */
 export const NAV_KEYS = [
-  'home', 'products', 'industries', 'about', 'quality', 'faq', 'contact', 'privacy',
+  'home', 'products', 'industries', 'about', 'quality', 'faq', 'guides', 'contact', 'privacy',
   'cta', 'lang_switch_label', 'menu_open', 'menu_close',
   'skip_to_content', 'breadcrumb_home', 'breadcrumb_collapse_label',
   'main_nav_label',
@@ -30,7 +30,7 @@ export const HEADER_NAV_KEYS = ['home', 'products', 'industries', 'about', 'qual
 /** §5.5.1 语言包顶层键白名单（含扁平 industry.* / product.* 前缀） */
 export const LOCALE_TOP_KEYS = [
   'meta', 'nav', 'dict', 'home', 'products', 'industries',
-  'about', 'quality', 'faq', 'contact', 'privacy', 'notfound', 'footer', 'seo',
+  'about', 'quality', 'faq', 'guides', 'contact', 'privacy', 'notfound', 'footer', 'seo',
 ];
 
 /** §5.5.3 dict 子对象白名单 */

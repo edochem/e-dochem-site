@@ -7,7 +7,7 @@ const isPlaceholder = (v) => typeof v === 'string' && /\{\{[A-Z][A-Z0-9_]*\}\}/.
 export function footer(P) {
   const { i18n, site, lang, routes } = P;
   const navByKey = Object.fromEntries(site.nav.map((n) => [n.key, n]));
-  const navKeys = ['home', 'products', 'industries', 'about', 'quality', 'faq', 'contact', 'privacy'];
+  const navKeys = ['home', 'products', 'industries', 'about', 'quality', 'guides', 'faq', 'contact', 'privacy'];
 
   const navLinks = navKeys.filter((k) => navByKey[k]).map((k) => {
     const href = routes.navPath(k, lang);

@@ -21,7 +21,8 @@
     "menu_close": "Cerrar menú",
     "skip_to_content": "Ir al contenido",
     "breadcrumb_home": "Inicio",
-    "breadcrumb_collapse_label": "Mostrar la ruta de navegación completa"
+    "breadcrumb_collapse_label": "Mostrar la ruta de navegación completa",
+    "guides": "Guías de compra"
   },
   "dict": {
     "appearance": {
@@ -229,11 +230,11 @@
     "spec_col_method": "Método de ensayo"
   },
   "home": {
-    "h1": "Productos químicos básicos suministrados según especificación, con documentación de exportación.",
+    "h1": "Productos químicos básicos a su especificación, exportados desde China",
     "hero": {
-      "sub": "Suministramos productos químicos básicos en polvo y cristalinos para alimentación animal, procesamiento de alimentos, cuero, manufactura industrial, agricultura, tratamiento de agua y aluminio. Cada cotización se elabora según su grado y embalaje, y el COA, la MSDS y la TDS se entregan a petición.",
-      "cta_primary": "Enviar una consulta de producto",
-      "cta_secondary": "Ver la lista de productos",
+      "sub": "Químicos básicos en polvo y cristales para piensos, alimentos, cuero, industria, agricultura, agua y aluminio. COA, MSDS y TDS con cada cotización.",
+      "cta_primary": "Solicitar cotización",
+      "cta_secondary": "Ver productos",
       "trust_strip": [
         {
           "value": "{{site.facts.export_countries}}",
@@ -251,16 +252,17 @@
           "value": "{{site.facts.payment_terms}}",
           "label": "Condiciones de pago"
         }
-      ]
+      ],
+      "cta_whatsapp": "Escribir por WhatsApp"
     },
     "industries": {
       "h2": "Aplicaciones por industria",
-      "intro": "Los productos se agrupan por la industria en la que se utilizan, para que encuentre el grado que necesita sin revisar un catálogo completo.",
+      "intro": "Elija su aplicación y encuentre el grado adecuado.",
       "cta": "Ver las siete industrias"
     },
     "products": {
       "h2": "Productos representativos",
-      "intro": "Una selección de la lista de productos. Cada ficha muestra número CAS, aspecto, embalaje y los parámetros de especificación que confirmamos antes de cotizar.",
+      "intro": "Grados más solicitados con CAS, envase y especificaciones.",
       "cta": "Ver la lista completa de productos"
     },
     "quality": {
@@ -316,9 +318,9 @@
       "cta": "Ver todas las preguntas"
     },
     "cta": {
-      "h2": "Hablemos de sus necesidades de productos químicos",
-      "text": "Envíe el nombre del producto, el grado, la cantidad y el puerto de destino. Le responderemos con una cotización, el plazo de entrega y la lista de documentos de ese grado.",
-      "button": "Solicitar una cotización"
+      "h2": "Díganos qué necesita",
+      "text": "Envíe producto, grado, cantidad y puerto de destino. Reciba cotización y lista de documentos en una respuesta.",
+      "button": "Solicitar cotización"
     },
     "stats": {
       "h2": "EDO de un vistazo",
@@ -1115,8 +1117,8 @@
       "description": "La página solicitada no existe o se ha movido. Use los enlaces de esta página para volver al sitio."
     },
     "home": {
-      "title": "Exportador de químicos básicos | Piensos, alimentos, agua",
-      "description": "Suministramos químicos básicos en polvo y cristalinos para alimentación animal, alimentos, cuero, agricultura, agua y aluminio. COA, MSDS y TDS a petición."
+      "title": "Proveedor y Exportador de Químicos Básicos en China | EDO",
+      "description": "EDO exporta químicos básicos en polvo y cristales desde China a su especificación, con COA, MSDS y TDS. Capacidad 20.000 t/año, MOQ desde 1 TM."
     },
     "products": {
       "title": "Lista de productos | Químicos básicos por aplicación",
@@ -1297,6 +1299,10 @@
     "product.sodium-molybdate": {
       "title": "Molibdato de sodio | CAS 10102-40-6",
       "description": "Molibdato de sodio dihidrato (Na₂MoO₄·2H₂O), riqueza ≥ 99 %, molibdeno ≥ 39.3 %. Polvo cristalino blanco para agricultura e industria."
+    },
+    "guides": {
+      "title": "Guías de compra y exportación de químicos básicos | EDO",
+      "description": "Guías prácticas para especificar grados, preparar documentos de exportación y elegir envases de químicos básicos desde China. MOQ desde 1 TM, con COA / MSDS / TDS."
     }
   },
   "product.calcium-formate": {
@@ -3555,6 +3561,102 @@
       "h2": "¿Necesita una cotización de Molibdato de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Molibdato de sodio"
+    }
+  },
+  "guides": {
+    "h1": "Guías de compra y exportación de químicos básicos",
+    "intro": "Guías breves para especificar el grado correcto, preparar los documentos de importación y planificar el envase. Los valores que dependen del producto se confirman en la cotización.",
+    "toc_label": "En esta página",
+    "faq_h2": "Preguntas comerciales habituales",
+    "articles": [
+      {
+        "slug": "specify-grade",
+        "title": "1. Cómo especificar el grado que necesita",
+        "intro": "Una especificación clara permite cotizar el material correcto desde el inicio. Envíe estos puntos:",
+        "points": [
+          {
+            "title": "Producto y número CAS",
+            "text": "Indique el producto y, si lo tiene, el número CAS para evitar ambigüedades sobre la sustancia."
+          },
+          {
+            "title": "Contenido y límites de impurezas",
+            "text": "Indique el porcentaje del componente principal y los límites relevantes para su proceso, como cloruro, sulfato, hierro o metales pesados."
+          },
+          {
+            "title": "Forma física y granulometría",
+            "text": "Confirme polvo, cristales o escamas, y el rango de tamiz que requiere su equipo de dosificación o mezcla."
+          },
+          {
+            "title": "Envase y destino",
+            "text": "Indique el tipo de saco o tambor, si requiere paletizado y el puerto de destino."
+          }
+        ]
+      },
+      {
+        "slug": "export-documents",
+        "title": "2. Documentos de exportación para químicos básicos",
+        "intro": "Compradores y aduanas suelen solicitar el mismo conjunto de documentos. Lo preparamos para el grado acordado:",
+        "points": [
+          {
+            "title": "COA — Certificado de análisis",
+            "text": "Resultados de ensayo por lote para el contenido y los parámetros de impureza acordados, emitidos para el material enviado."
+          },
+          {
+            "title": "MSDS / SDS — Hoja de datos de seguridad",
+            "text": "Emitida en el idioma y formato que exija su destino, por ejemplo SDS formato UE."
+          },
+          {
+            "title": "TDS — Ficha técnica",
+            "text": "Propiedades físicas, límites de especificación y orientación de manipulación y almacenamiento."
+          },
+          {
+            "title": "Documentos de embarque",
+            "text": "Factura comercial, lista de empaque, conocimiento de embarque y certificado de origen; cualquier documento adicional se confirma al consultar."
+          }
+        ]
+      },
+      {
+        "slug": "packaging-moq",
+        "title": "3. Envase y cantidad mínima de pedido",
+        "intro": "El envase se elige según la química del producto y su manipulación en destino.",
+        "points": [
+          {
+            "title": "Envase estándar",
+            "text": "Sacos de 25 kg y 50 kg, sacos con forro para productos sensibles a la humedad y tambores de 25 kg. Posibilidad de paletizado y carga de contenedor completo."
+          },
+          {
+            "title": "Cantidad mínima de pedido",
+            "text": "El MOQ estándar es un contenedor 20GP. El molibdato de sodio se ofrece desde 1 TM; consulte el MOQ de cada producto."
+          },
+          {
+            "title": "Plazo de entrega",
+            "text": "La mayoría de los productos están en stock y se envían aproximadamente una semana tras el pago."
+          },
+          {
+            "title": "Muestras antes del pedido",
+            "text": "Hay muestras gratuitas para ensayo, de modo que su laboratorio verifique el grado antes del primer pedido."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Cuál es el MOQ del molibdato de sodio frente a otros productos?",
+        "a": "El molibdato de sodio se puede pedir desde 1 TM. El MOQ estándar de los demás productos es un contenedor 20GP. El MOQ final se confirma en la cotización de su grado."
+      },
+      {
+        "q": "¿Puedo recibir el COA y el SDS antes del primer pedido?",
+        "a": "Sí. El COA, MSDS / SDS y TDS se preparan para el grado acordado y se entregan con la cotización o a petición. Indique el idioma y formato que requiere su destino."
+      },
+      {
+        "q": "¿Cuánto tarda el envío a Europa u Oriente Medio?",
+        "a": "La mayoría de los productos están en stock y salen del puerto aproximadamente una semana después del pago..."
+      }
+    ],
+    "cta": {
+      "h2": "¿Listo para enviar su especificación?",
+      "text": "Envíe producto, grado, cantidad y puerto de destino. Responderemos con una cotización y la lista de documentos de ese grado.",
+      "button": "Solicitar cotización"
     }
   }
 }

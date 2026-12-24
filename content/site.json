@@ -87,6 +87,10 @@
       "href": "/faq/"
     },
     {
+      "key": "guides",
+      "href": "/guides/"
+    },
+    {
       "key": "contact",
       "href": "/contact/"
     },
@@ -105,7 +109,8 @@
     "quality": "/quality/",
     "faq": "/faq/",
     "contact": "/contact/",
-    "privacy": "/privacy/"
+    "privacy": "/privacy/",
+    "guides": "/guides/"
   },
   "form": {
     "provider": "edgeone-functions",
@@ -265,6 +270,11 @@
       ],
       "privacy": [
         "WebPage"
+      ],
+      "guides": [
+        "WebPage",
+        "FAQPage",
+        "BreadcrumbList"
       ]
     }
   },

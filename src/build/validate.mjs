@@ -597,7 +597,7 @@ function validateLocales(ctx, locales, site, products, industries) {
 
   // 期望的 page-key 集合（§5.5.7）
   const expectedSeoKeys = new Set([
-    'home', 'products', 'industries', 'about', 'quality', 'faq', 'contact', 'privacy', '404',
+    'home', 'products', 'industries', 'about', 'quality', 'faq', 'guides', 'contact', 'privacy', '404',
     ...[...industrySlugs].map((s) => `industry.${s}`),
     ...[...productSlugs].map((s) => `product.${s}`),
   ]);

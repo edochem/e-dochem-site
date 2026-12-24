@@ -17,14 +17,29 @@ export function organization(site, ctx) {
   const node = {
     '@type': 'Organization',
     name: clean(site.brand.legal_name),
+    alternateName: clean(site.brand.name),
     url: site.seo.canonical_base + '/',
     logo: site.seo.canonical_base + site.brand.logo,
+    description: 'Exporter and supplier of powder and crystalline basic chemicals for animal feed, food, leather, industrial manufacturing, agriculture, water treatment and aluminium, supplying to buyer specification with COA, MSDS and TDS.',
   };
+  if (notTbd(site.facts?.founded_year)) node.foundingDate = clean(site.facts.founded_year);
   if (notTbd(site.contact?.email)) node.email = clean(site.contact.email);
   if (site.contact?.phone && !site.contact.phone.includes('{{')) node.telephone = clean(site.contact.phone);
   if (site.contact?.address && !site.contact.address.includes('{{')) {
     node.address = { '@type': 'PostalAddress', streetAddress: clean(site.contact.address) };
   }
+  // knowsAbout：向搜索引擎与 AI 声明实体专业领域（仅真实应用行业，不虚构认证）
+  node.knowsAbout = [
+    'Basic chemicals export', 'Feed additives', 'Food additives', 'Leather processing chemicals',
+    'Industrial chemicals', 'Agricultural chemicals', 'Water treatment chemicals',
+    'Aluminium industry chemicals', 'Calcium formate', 'Sodium formate', 'Sodium molybdate',
+    'Polyacrylamide', 'Polyaluminium chloride',
+  ].filter((v, i, a) => a.indexOf(v) === i);
+  // sameAs：仅收录真实社交链接（占位 {{...}} 跳过）
+  const sameAs = (site.social || [])
+    .map((s) => s?.href || '')
+    .filter((h) => h && !h.includes('{{'));
+  if (sameAs.length) node.sameAs = sameAs;
   void ctx;
   return node;
 }

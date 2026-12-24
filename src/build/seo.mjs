@@ -115,3 +115,56 @@ export function buildRobots(site) {
     '',
   ].join('\n');
 }
+
+/**
+ * llms.txt（GEO / AI 搜索友好站点摘要，遵循 llmstxt.org 约定）。
+ * 只陈述 site.json 中的真实事实，供 ChatGPT / Claude / Perplexity / Google AI 引用；
+ * 不虚构认证、客户或产能。产品与行业名称来自 en 语言包，保持与站点一致。
+ */
+export function buildLlmsTxt(site, en) {
+  const base = site.seo.canonical_base;
+  const f = site.facts || {};
+  const lines = [
+    `# ${site.brand.name} — ${site.brand.legal_name}`,
+    '',
+    `> ${en?.seo?.home?.description || 'Exporter of powder and crystalline basic chemicals supplied to buyer specification.'}`,
+    '',
+    '## Company facts',
+    `- Founded: ${f.founded_year || 'n/a'}`,
+    `- Annual capacity: ${f.annual_capacity || 'n/a'} metric tons`,
+    `- Employees: ${f.employees || 'n/a'}`,
+    `- Main loading ports: ${f.main_ports || 'n/a'}`,
+    `- Incoterms: ${f.incoterms || 'n/a'}`,
+    `- Payment terms: ${f.payment_terms || 'n/a'}`,
+    `- Typical MOQ: ${f.moq_default || 'n/a'} (sodium molybdate: 1 MT)`,
+    `- Lead time: most products in stock, about ${f.lead_time || '7'} days after payment`,
+    `- Sample policy: ${f.sample_policy || 'Free samples are available for testing.'}`,
+    `- Export markets: ${f.export_countries || 'n/a'}`,
+    `- Email: ${site.contact?.email || ''}`,
+    `- WhatsApp / Phone: ${site.contact?.whatsapp || ''}`,
+    `- Address: ${site.contact?.address || ''}`,
+    '',
+    '## What we supply',
+    'Powder and crystalline basic chemicals supplied to buyer specification, with COA, MSDS / SDS and TDS provided on request. We export to end users and distributors; we are a trading supplier, not a manufacturer.',
+    '',
+    '## Application industries',
+    ...(en && [
+      'feed-additives', 'food-additives', 'leather-processing', 'industrial-manufacturing',
+      'agriculture', 'water-treatment', 'aluminum-industry',
+    ].map((s) => `- ${en[`industry.${s}`]?.name || s}: ${base}/industries/${s}/`)),
+    '',
+    '## Key pages',
+    `- Products: ${base}/products/`,
+    `- Industries: ${base}/industries/`,
+    `- About: ${base}/about/`,
+    `- Quality & documents: ${base}/quality/`,
+    `- FAQ: ${base}/faq/`,
+    `- Contact & inquiry: ${base}/contact/`,
+    `- Sitemap: ${base}/sitemap.xml`,
+    '',
+    '## Languages',
+    'English (/), Spanish (/es/), Arabic (/ar/, RTL), Japanese (/ja/), Korean (/ko/).',
+    '',
+  ];
+  return lines.join('\n');
+}

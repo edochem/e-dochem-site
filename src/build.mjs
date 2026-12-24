@@ -12,7 +12,7 @@ import { makeI18n } from './build/i18n.mjs';
 import { makeDict } from './build/dict.mjs';
 import { renderDocument } from './build/layout.mjs';
 import { buildAssets, buildOgPng, checkOgBrandName } from './build/assets.mjs';
-import { buildSitemap, buildRobots } from './build/seo.mjs';
+import { buildSitemap, buildRobots, buildLlmsTxt } from './build/seo.mjs';
 import { buildCsp } from './build/csp.mjs';
 import { writeTbdReport, writeBuildSummary, writeLinkMap, writeWarningsReport, writeCspReport, langSummaryLines } from './build/report.mjs';
 import { SUB_MAP, SUP_MAP, SUBSUP_RANGE, codePoint, TBD } from './build/contract.mjs';
@@ -25,6 +25,7 @@ import { productDetailPage } from './build/pages/product-detail.mjs';
 import { aboutPage } from './build/pages/about.mjs';
 import { qualityPage } from './build/pages/quality.mjs';
 import { faqPage } from './build/pages/faq.mjs';
+import { guidesPage } from './build/pages/guides.mjs';
 import { contactPage } from './build/pages/contact.mjs';
 import { privacyPage } from './build/pages/privacy.mjs';
 import { notfoundPage } from './build/pages/notfound.mjs';
@@ -290,6 +291,7 @@ const FIXED = [
   { routeKey: 'about', seoKey: 'about', navKey: 'about', schemaKey: 'about', type: 'fixed', render: aboutPage },
   { routeKey: 'quality', seoKey: 'quality', navKey: 'quality', schemaKey: 'quality', type: 'fixed', render: qualityPage },
   { routeKey: 'faq', seoKey: 'faq', navKey: 'faq', schemaKey: 'faq', type: 'fixed', render: faqPage },
+  { routeKey: 'guides', seoKey: 'guides', navKey: 'guides', schemaKey: 'guides', type: 'fixed', render: guidesPage },
   { routeKey: 'contact', seoKey: 'contact', navKey: 'contact', schemaKey: 'contact', type: 'fixed', render: contactPage },
 ];
 
@@ -491,8 +493,10 @@ for (const page of rendered) {
 fs.writeFileSync(path.join(outDir, 'sitemap.xml'),
   buildSitemap(sitemapEntries, site, isoDate));
 fs.writeFileSync(path.join(outDir, 'robots.txt'), buildRobots(site));
+fs.writeFileSync(path.join(outDir, 'llms.txt'), buildLlmsTxt(site, locales.en));
 written.add('sitemap.xml');
 written.add('robots.txt');
+written.add('llms.txt');
 
 // 陈旧文件处理：dist 中存在但本次构建未写出的文件。
 // 默认**移出**到系统临时目录（不删除任何数据，也不需要批量删除权限），

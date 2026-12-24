@@ -21,7 +21,8 @@
     "menu_close": "Close menu",
     "skip_to_content": "Skip to content",
     "breadcrumb_home": "Home",
-    "breadcrumb_collapse_label": "Show full breadcrumb"
+    "breadcrumb_collapse_label": "Show full breadcrumb",
+    "guides": "Buying Guides"
   },
   "dict": {
     "appearance": {
@@ -229,11 +230,11 @@
     "spec_col_method": "Test method"
   },
   "home": {
-    "h1": "Basic chemicals supplied to specification, with export documentation.",
+    "h1": "Basic chemicals supplied to your specification, exported from China",
     "hero": {
-      "sub": "We supply powder and crystalline basic chemicals for animal feed, food processing, leather, industrial manufacture, agriculture, water treatment and aluminium. Every quotation is built against your grade and packaging, and COA, MSDS and TDS are provided on request.",
-      "cta_primary": "Send a product inquiry",
-      "cta_secondary": "Browse the product list",
+      "sub": "Powder and crystalline basic chemicals for feed, food, leather, industry, agriculture, water treatment and aluminium. COA, MSDS and TDS with every quotation.",
+      "cta_primary": "Request a quotation",
+      "cta_secondary": "View products",
       "trust_strip": [
         {
           "value": "{{site.facts.export_countries}}",
@@ -251,16 +252,17 @@
           "value": "{{site.facts.payment_terms}}",
           "label": "Payment terms"
         }
-      ]
+      ],
+      "cta_whatsapp": "Chat on WhatsApp"
     },
     "industries": {
       "h2": "Applications by industry",
-      "intro": "Products are grouped by the industry they are used in, so you can find the grade you need without reading a full catalogue.",
+      "intro": "Choose your application to find the right grade fast.",
       "cta": "See all seven industries"
     },
     "products": {
       "h2": "Representative products",
-      "intro": "A selection from the product list. Each product page shows CAS number, appearance, packaging and the specification points we confirm before quoting.",
+      "intro": "Best-selling grades with CAS, packaging and specification points.",
       "cta": "See the full product list"
     },
     "quality": {
@@ -316,8 +318,8 @@
       "cta": "See all questions"
     },
     "cta": {
-      "h2": "Let's discuss your chemical requirements",
-      "text": "Send the product name, grade, quantity and destination port. We will reply with a quotation, lead time and the document list for that grade.",
+      "h2": "Tell us what you need",
+      "text": "Send product, grade, quantity and destination port. Get a quotation and document list in one reply.",
       "button": "Request a quotation"
     },
     "stats": {
@@ -1115,8 +1117,8 @@
       "description": "The page you requested does not exist or has moved. Use the links on this page to return to the site."
     },
     "home": {
-      "title": "Basic Chemical Exporter | Feed, Food, Water Treatment",
-      "description": "We supply powder and crystalline basic chemicals for feed, food, leather, agriculture, water treatment and aluminium. COA, MSDS and TDS on request."
+      "title": "Basic Chemicals Supplier & Exporter in China | EDO",
+      "description": "EDO exports powder & crystalline basic chemicals from China to your specification, with COA, MSDS and TDS. 20,000 MT/yr capacity, MOQ from 1 MT."
     },
     "products": {
       "title": "Product List | Basic Chemicals by Application",
@@ -1297,6 +1299,10 @@
     "product.sodium-molybdate": {
       "title": "Sodium Molybdate | CAS 10102-40-6",
       "description": "Sodium molybdate dihydrate (Na₂MoO₄·2H₂O), assay ≥ 99 %, molybdenum ≥ 39.3 %. White crystalline powder for agriculture and industry."
+    },
+    "guides": {
+      "title": "Basic Chemicals Buying & Export Guides | EDO",
+      "description": "Practical guides to specifying grades, export documents and packaging for basic chemical imports from China. MOQ from 1 MT, COA / MSDS / TDS provided."
     }
   },
   "product.calcium-formate": {
@@ -3555,6 +3561,102 @@
       "h2": "Need a quotation for Sodium Molybdate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Molybdate"
+    }
+  },
+  "guides": {
+    "h1": "Basic chemicals buying and export guides",
+    "intro": "Short, practical guides to help buyers specify the right grade, prepare import documents and plan packaging. Where a value depends on the product or order, we confirm it in the quotation.",
+    "toc_label": "On this page",
+    "faq_h2": "Common commercial questions",
+    "articles": [
+      {
+        "slug": "specify-grade",
+        "title": "1. How to specify the grade you need",
+        "intro": "A clear specification lets us quote the right material the first time. Send these points with your inquiry:",
+        "points": [
+          {
+            "title": "Product and CAS number",
+            "text": "Name the product and, if you have one, the CAS number so there is no ambiguity about the chemical."
+          },
+          {
+            "title": "Assay and impurity limits",
+            "text": "State the main content percentage and any limits that matter to your process, such as chloride, sulfate, iron or heavy metals."
+          },
+          {
+            "title": "Physical form and particle size",
+            "text": "Confirm powder, crystals or flakes, and the sieve or particle-size range your dosing or blending equipment needs."
+          },
+          {
+            "title": "Packaging and destination",
+            "text": "Give the bag or drum type, whether palletised, and the destination port so we can confirm packing and shipping."
+          }
+        ]
+      },
+      {
+        "slug": "export-documents",
+        "title": "2. Export documents for basic chemicals",
+        "intro": "Buyers and customs teams usually ask for the same core document set. We prepare it for the agreed grade:",
+        "points": [
+          {
+            "title": "COA — Certificate of Analysis",
+            "text": "Batch-specific test results for assay and the agreed impurity parameters, issued for the material actually shipped."
+          },
+          {
+            "title": "MSDS / SDS — Safety Data Sheet",
+            "text": "Issued in the language and format your destination requires, for example an EU-format SDS."
+          },
+          {
+            "title": "TDS — Technical Data Sheet",
+            "text": "Physical properties, specification limits and handling and storage guidance."
+          },
+          {
+            "title": "Shipment documents",
+            "text": "Commercial invoice, packing list, bill of lading and certificate of origin; any extra destination documents are confirmed at inquiry."
+          }
+        ]
+      },
+      {
+        "slug": "packaging-moq",
+        "title": "3. Packaging and minimum order quantity",
+        "intro": "Packaging is chosen for the chemistry of the product and the way it is handled at destination.",
+        "points": [
+          {
+            "title": "Standard packaging",
+            "text": "25 kg and 50 kg bags, lined bags for moisture-sensitive products, and 25 kg drums. Palletised and full-container loading can be arranged."
+          },
+          {
+            "title": "Minimum order quantity",
+            "text": "Our standard MOQ is one 20GP container. Sodium molybdate is available from 1 MT; check each product page for its stated MOQ."
+          },
+          {
+            "title": "Lead time",
+            "text": "Most products are in stock and ship about one week after payment. Custom grades or packaging are confirmed in the quotation."
+          },
+          {
+            "title": "Samples before ordering",
+            "text": "Free samples are available for testing so your laboratory can verify the grade before the first order."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the MOQ for sodium molybdate compared with other products?",
+        "a": "Sodium molybdate can be ordered from 1 MT. Our standard MOQ for other products is one 20GP container. The final MOQ is confirmed in the quotation for your grade."
+      },
+      {
+        "q": "Can I get a COA and SDS before placing a first order?",
+        "a": "Yes. COA, MSDS / SDS and TDS are prepared for the agreed grade and provided with your quotation or on request. Tell us the language and format your destination requires."
+      },
+      {
+        "q": "How long does delivery take to Europe or the Middle East?",
+        "a": "Most products are in stock and leave our loading port about one week after payment. Sea transit time then depends on the destination port; we confirm the shipping route and lead time in the quotation."
+      }
+    ],
+    "cta": {
+      "h2": "Ready to send your specification?",
+      "text": "Send the product, grade, quantity and destination port. We will reply with a quotation and the document list for that grade.",
+      "button": "Request a quotation"
     }
   }
 }
