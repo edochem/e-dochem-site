@@ -34,6 +34,13 @@ export function contactPage(P) {
       value: `<a class="bidi-ltr" dir="ltr" href="https://wa.me/${esc(wa.replace(/[^\d]/g, ''))}">${esc(wa)}</a>`,
     });
   }
+  const wechat = site.contact?.wechat || '';
+  if (wechat && !isPlaceholder(wechat)) {
+    channels.push({
+      label: i18n.t('contact.channels.wechat_label'),
+      value: `<span class="bidi-ltr" dir="ltr">${esc(wechat)}</span>`,
+    });
+  }
   const address = site.contact?.address || '';
   if (address) {
     channels.push({

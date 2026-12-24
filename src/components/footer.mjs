@@ -26,6 +26,7 @@ export function footer(P) {
   const emailLabel = t('footer.contact_email_label') || '';
   const phoneLabel = t('footer.contact_phone_label') || '';
   const whatsappLabel = t('footer.contact_whatsapp_label') || '';
+  const wechatLabel = t('footer.contact_wechat_label') || '';
   const addressLabel = t('footer.contact_address_label') || '';
   const hoursLabel = t('footer.contact_hours_label') || '';
 
@@ -56,6 +57,13 @@ export function footer(P) {
       `<li class="site-footer__contact-item">${socialIcon('whatsapp', 16)}<span class="site-footer__contact-text">` +
       `${whatsappLabel ? `<span class="site-footer__contact-label">${fmt(whatsappLabel)}</span>` : ''}` +
       `<a class="site-footer__link bidi-ltr" dir="ltr" href="https://wa.me/${esc(num)}">${esc(wa)}</a></span></li>`);
+  }
+  const wechat = site.contact?.wechat || '';
+  if (wechat && !isPlaceholder(wechat)) {
+    contactItems.push(
+      `<li class="site-footer__contact-item">${socialIcon('wechat', 16)}<span class="site-footer__contact-text">` +
+      `${wechatLabel ? `<span class="site-footer__contact-label">${fmt(wechatLabel)}</span>` : ''}` +
+      `<span class="site-footer__contact-value bidi-ltr" dir="ltr">${esc(wechat)}</span></span></li>`);
   }
   const address = site.contact?.address || '';
   if (address) {

@@ -1090,7 +1090,8 @@
       "address_label": "주소",
       "hours_label": "영업시간",
       "hours_value": "[TBD]",
-      "response_note": "문의에는 이메일로 답변드립니다. 답변 소요 시간은 문의별로 확인해 드립니다."
+      "response_note": "문의에는 이메일로 답변드립니다. 답변 소요 시간은 문의별로 확인해 드립니다.",
+      "wechat_label": "WeChat(위챗)"
     },
     "next_steps": {
       "h2": "전송 후 진행 과정",
@@ -1174,7 +1175,8 @@
     "contact_phone_label": "전화·WhatsApp",
     "contact_whatsapp_label": "WhatsApp",
     "contact_address_label": "본사",
-    "contact_hours_label": "영업시간"
+    "contact_hours_label": "영업시간",
+    "contact_wechat_label": "WeChat(위챗)"
   },
   "seo": {
     "404": {

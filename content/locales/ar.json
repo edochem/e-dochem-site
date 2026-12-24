@@ -1090,7 +1090,8 @@
       "address_label": "العنوان",
       "hours_label": "ساعات العمل",
       "hours_value": "[TBD]",
-      "response_note": "يُردّ على الاستفسارات عبر البريد الإلكتروني. ونؤكد مدة الرد الخاصة باستفسارك."
+      "response_note": "يُردّ على الاستفسارات عبر البريد الإلكتروني. ونؤكد مدة الرد الخاصة باستفسارك.",
+      "wechat_label": "وي تشات"
     },
     "next_steps": {
       "h2": "ماذا يحدث بعد الإرسال",
@@ -1174,7 +1175,8 @@
     "contact_phone_label": "الهاتف وواتساب",
     "contact_whatsapp_label": "واتساب",
     "contact_address_label": "المكتب الرئيسي",
-    "contact_hours_label": "ساعات العمل"
+    "contact_hours_label": "ساعات العمل",
+    "contact_wechat_label": "وي تشات"
   },
   "seo": {
     "404": {

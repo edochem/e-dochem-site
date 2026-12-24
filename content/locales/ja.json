@@ -1090,7 +1090,8 @@
       "address_label": "所在地",
       "hours_label": "営業時間",
       "hours_value": "[TBD]",
-      "response_note": "問い合わせにはメールで回答します。回答までの時間はお問い合わせごとに確認します。"
+      "response_note": "問い合わせにはメールで回答します。回答までの時間はお問い合わせごとに確認します。",
+      "wechat_label": "WeChat（微信）"
     },
     "next_steps": {
       "h2": "送信後の流れ",
@@ -1174,7 +1175,8 @@
     "contact_phone_label": "電話・WhatsApp",
     "contact_whatsapp_label": "WhatsApp",
     "contact_address_label": "本社",
-    "contact_hours_label": "営業時間"
+    "contact_hours_label": "営業時間",
+    "contact_wechat_label": "WeChat（微信）"
   },
   "seo": {
     "404": {

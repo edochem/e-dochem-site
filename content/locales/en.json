@@ -1090,7 +1090,8 @@
       "address_label": "Address",
       "hours_label": "Business hours",
       "hours_value": "[TBD]",
-      "response_note": "Inquiries are answered by email. We confirm the response time for your inquiry."
+      "response_note": "Inquiries are answered by email. We confirm the response time for your inquiry.",
+      "wechat_label": "WeChat"
     },
     "next_steps": {
       "h2": "What happens after you send",
@@ -1174,7 +1175,8 @@
     "contact_phone_label": "Phone & WhatsApp",
     "contact_whatsapp_label": "WhatsApp",
     "contact_address_label": "Head office",
-    "contact_hours_label": "Business hours"
+    "contact_hours_label": "Business hours",
+    "contact_wechat_label": "WeChat"
   },
   "seo": {
     "404": {

@@ -13,7 +13,8 @@
     "whatsapp": "+86 153 0165 8758",
     "address": "Building 78, No. 4399 Wusi Road, Haiwan Town, Fengxian District, Shanghai, China",
     "website": "https://www.e-dochem.com",
-    "business_hours_key": "contact.channels.hours_value"
+    "business_hours_key": "contact.channels.hours_value",
+    "wechat": "edochem"
   },
   "social": [
     {
@@ -23,10 +24,10 @@
       "icon": "linkedin"
     },
     {
-      "key": "whatsapp",
-      "label": "WhatsApp",
-      "href": "{{WHATSAPP_URL}}",
-      "icon": "whatsapp"
+      "key": "wechat",
+      "label": "WeChat",
+      "href": "{{WECHAT_URL}}",
+      "icon": "wechat"
     }
   ],
   "locales": [

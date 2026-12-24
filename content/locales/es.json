@@ -1090,7 +1090,8 @@
       "address_label": "Dirección",
       "hours_label": "Horario de atención",
       "hours_value": "[TBD]",
-      "response_note": "Las consultas se responden por correo electrónico. Confirmamos el tiempo de respuesta para su consulta."
+      "response_note": "Las consultas se responden por correo electrónico. Confirmamos el tiempo de respuesta para su consulta.",
+      "wechat_label": "WeChat"
     },
     "next_steps": {
       "h2": "Qué ocurre después de enviar",
@@ -1174,7 +1175,8 @@
     "contact_phone_label": "Teléfono y WhatsApp",
     "contact_whatsapp_label": "WhatsApp",
     "contact_address_label": "Oficina central",
-    "contact_hours_label": "Horario de atención"
+    "contact_hours_label": "Horario de atención",
+    "contact_wechat_label": "WeChat"
   },
   "seo": {
     "404": {

@@ -3001,3 +3001,38 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.6739cfd2.css`。
+
+---
+
+## v3 契约变更记录 · 第二十二批（新增 WeChat 微信号 edochem）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求「把 WhatsApp 改成 WeChat edochem」，经确认采用**保留 WhatsApp + 新增 WeChat**方案（微信号无法生成一键加好友链接，故保留 WhatsApp 直达能力，同时新增微信渠道展示）。
+> **变更范围**：`content/site.json`、`src/build/icons.mjs`、`src/build/pages/contact.mjs`、`src/components/footer.mjs`、`src/build/seo.mjs`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；`contact.wechat` 为可选字段（`contact` 无字段白名单校验，V23/V28 仅针对 email/website），`footer.contact_wechat_label` 为可选文案键。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 85 | **`contact.wechat` 字段 + social 更新** | `content/site.json` | 新增 `contact.wechat = "edochem"`；`social` 中占位 WhatsApp 项替换为 WeChat（`icon: "wechat"`，`href` 仍为 `{{WECHAT_URL}}` 占位）。微信号为纯文本展示，不生成 `wa.me`/`tel` 深链 |
+| 86 | **新增 `wechat` 图标** | `src/build/icons.mjs` → `SOCIAL` | 两个叠加对话气泡的通用聊天图标（24×24、描边 1.5、`currentColor`），不画品牌 logo 精确形状 |
+| 87 | **联系页新增 WeChat 渠道** | `src/build/pages/contact.mjs` | `contact.channels.wechat_label` + 微信号 `edochem` 纯文本（`bidi-ltr`），置于 WhatsApp 之后；联系页 WhatsApp 项原样保留 |
+| 88 | **页脚新增 WeChat 联系项** | `src/components/footer.mjs` | 复用既有「图标 + 用途标签」结构，新增 WeChat 项（`wechat` 图标 + `footer.contact_wechat_label` 标签 + 微信号 `edochem` 值），置于 WhatsApp 之后；页脚 WhatsApp 项原样保留 |
+| 89 | **`llms.txt` 补 WeChat** | `src/build/seo.mjs` | 新增 `- WeChat: edochem`，保留 `- WhatsApp / Phone: ...` |
+| 90 | **五语 `wechat_label`** | `content/locales/*.json` | `contact.channels.wechat_label` 与 `footer.contact_wechat_label`：en/es `WeChat`、ar `وي تشات`、ja `WeChat（微信）`、ko `WeChat(위챗)` |
+
+### 磁盘现状核对（第二十二批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 联系页渠道 | Email / Phone / WhatsApp / WeChat / Address 五项 | ✅ 已核验 |
+| 五语页脚联系项 | 每语 5 项，含 `WeChat edochem` | ✅ 已核验 |
+| 首页首屏按钮 | 仍为 `Chat on WhatsApp`（保留直达能力） | ✅ 符合方案 |
+| `dist/llms.txt` | `- WeChat: edochem` 就位 | ✅ 已核验 |
+| CSS | `app.6739cfd2.css`（本轮未改样式，哈希不变） | ✅ 无新 CSS |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。

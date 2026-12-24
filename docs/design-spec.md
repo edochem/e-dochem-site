@@ -3614,3 +3614,11 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - 图标集新增 `phone` / `mail` / `pin` / `clock` 四枚，与既有 UI 图标同 24×24、描边 1.5、`currentColor` 几何语言；WhatsApp 项复用社交 `whatsapp` 图标。
 - 布局全逻辑属性（`gap` / `align-items: flex-start` / `flex-direction: column`），阿语 RTL 下自然翻转，无需新增 `rtl.css` 规则。
 - 办公时间项在营业时间仍为 `[TBD]` 时整体不渲染，避免向客户暴露占位符；待用户提供真实营业时间后自动出现。
+
+---
+
+## v15 补充：WeChat 渠道（2026-12-24）
+
+- 新增 `wechat` 社交图标（两个叠加对话气泡，24×24、描边 1.5、`currentColor`），与 `whatsapp` 同几何语言，不绘制品牌 logo 精确形状。
+- 页脚与联系页均以「图标 + 用途标签 + 纯文本值」展示微信号 `edochem`；因微信无统一网页一键加好友协议，微信号不做超链接，仅作为纯文本让客户在微信内搜索添加，`dir="ltr"` 隔离。
+- 保留 WhatsApp 一键直达（`wa.me` 深链），二者并列，客户可选择熟悉渠道；首页首屏「Chat on WhatsApp」按钮不变。

@@ -149,6 +149,7 @@ export function buildLlmsTxt(site, en) {
     `- Countries served: ${servedCountries.join(', ') || 'n/a'}`,
     `- Email: ${site.contact?.email || ''}`,
     `- WhatsApp / Phone: ${site.contact?.whatsapp || ''}`,
+    `- WeChat: ${site.contact?.wechat || ''}`,
     `- Address: ${site.contact?.address || ''}`,
     '',
     '## What we supply',
