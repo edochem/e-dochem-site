@@ -2849,3 +2849,32 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；V21 键集合 10→9。页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 不变。
+
+---
+
+## v3 契约变更记录 · 第十七批（About 新增创始人背书区块）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户提供真实事实——创始人 Mr Wang 从事化工品进出口近 20 年，曾服务澳大利亚、泰国、印度尼西亚、德国、中东、墨西哥、新加坡等市场客户，据此创办 EDO；要求从客户更希望看到的角度写一段人物介绍，重点赢得信任。
+> **变更范围**：`src/build/pages/about.mjs`、`src/styles/layout.css`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；`about.founder` 为可选区块（`A.founder ? ... : ''`），不破坏既有语言包契约。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 67 | **About 新增 `about.founder` 独立区块** | `src/build/pages/about.mjs`、`src/styles/layout.css`、`content/locales/*.json` | 位置在 `story` 与 `facts` 之间，class `.about-founder`（仅一条 `border-block-start: 1px solid var(--color-border)` 分隔，复用现有令牌、零硬编码色值）；每语 `about.founder = { h2, paragraphs[2] }`，渲染走 `fmt` + `P.resolveTokens`，与 `story` 一致 |
+| 68 | **人物介绍文案（客户信任导向）** | `content/locales/*.json` → `about.founder` | 第 1 段陈述真实履历（近 20 年 + 7 个市场）并点出这些市场在等级、单据、商惯上的差异 = 经验含金量；第 2 段把经验翻译为客户价值（报价背后是处理过同类产品/同类市场的人、知道验收点/首关单据/易卡环节、对订单从询价到交付负责）。**绝不虚构客户名称、任职公司、具体年份、认证或成立年份**；与第十六批「全站无成立年份」保持一致 |
+
+### 磁盘现状核对（第十七批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 五语 founder 区块 | 每语 `h2` + 2 段，均含 Mr Wang / 王（Wang）/ 왕(Wang) 与 7 个市场 | ✅ 已核验 |
+| 成立年份残留 | 五语 About 页 `2023 / Founded / foundingDate` = 0 | ✅ 已核验 |
+| CSS | 因新增 `.about-founder` 换名为 `app.4e2dbc89.css` | ✅ 陈旧 CSS 已自动移出产物目录 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.4e2dbc89.css`。

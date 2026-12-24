@@ -34,6 +34,8 @@
 .lead { font-size: var(--text-lead-size); line-height: var(--text-lead-lh); color: var(--color-text-2); }
 .prose { max-width: var(--container-prose); }
 .prose p + p { margin-block-start: var(--space-4); }
+/* 创始人背书区块：与上方 story 同白底，用一条细分隔线区隔（不引入新色值） */
+.about-founder { border-block-start: 1px solid var(--color-border); }
 
 /* ---------- 栅格 ---------- */
 .grid { display: grid; gap: var(--grid-gutter); }

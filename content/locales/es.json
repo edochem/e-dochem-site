@@ -860,6 +860,13 @@
       "h2": "Empiece con su especificación",
       "text": "Envíenos el producto, el grado, la cantidad y el destino. Recibirá una cotización basada en su especificación y el juego de documentos disponible para ese grado.",
       "button": "Solicitar cotización"
+    },
+    "founder": {
+      "h2": "Conozca al fundador",
+      "paragraphs": [
+        "EDO fue fundada por el Sr. Wang, quien ha dedicado casi 20 años a la importación y exportación de productos químicos básicos. Durante ese tiempo ha trabajado con compradores de Australia, Tailandia, Indonesia, Alemania, Oriente Medio, México y Singapur — mercados que difieren mucho en los requisitos de grado, la documentación y la forma de hacer negocios.",
+        "Fundó EDO para poner esa experiencia directamente al servicio de los compradores. Así, cuando nos escribe, la persona detrás de la cotización ya ha gestionado productos como el suyo y mercados como el suyo: sabe qué puntos de especificación determinan la aceptación, qué documentos deben estar correctos desde el primer momento y dónde suele trabarse un envío. Usted trata con conocimiento comercial práctico, no con un catálogo, y con alguien que responde por el pedido desde la consulta hasta la entrega."
+      ]
     }
   },
   "quality": {

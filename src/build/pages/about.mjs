@@ -16,6 +16,14 @@ export function aboutPage(P) {
   </div>
 </section>`;
 
+  const founder = A.founder ? `<section class="section about-founder">
+  <div class="container">
+    <div class="section__head"><h2>${fmt(i18n.t('about.founder.h2'))}</h2></div>
+    <div class="prose">${A.founder.paragraphs.map((p, i) =>
+      `<p>${fmt(P.resolveTokens(p, `about.founder.paragraphs[${i}]`))}</p>`).join('')}</div>
+  </div>
+</section>` : '';
+
   const facts = `<section class="section section--surface">
   <div class="container">
     <div class="section__head"><h2>${fmt(i18n.t('about.facts.h2'))}</h2></div>
@@ -49,6 +57,7 @@ export function aboutPage(P) {
   <p class="lead">${fmt(i18n.t('about.intro'))}</p>
 </div></div>
 ${story}
+${founder}
 ${facts}
 ${capabilities}
 ${markets}

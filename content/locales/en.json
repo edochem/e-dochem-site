@@ -860,6 +860,13 @@
       "h2": "Start with your specification",
       "text": "Send us the product, grade, quantity and destination. You will get a quotation built on your specification, with the document set available for that grade.",
       "button": "Request a quotation"
+    },
+    "founder": {
+      "h2": "Meet the founder",
+      "paragraphs": [
+        "EDO was founded by Mr Wang, who has spent close to 20 years in the import and export of basic chemicals. Over that time he has worked with buyers in Australia, Thailand, Indonesia, Germany, the Middle East, Mexico and Singapore — markets that differ sharply in grade expectations, documentation and the way business is done.",
+        "He started EDO to put that experience to work directly for buyers. It means that when you write to us, the person behind the quotation has already handled your kind of product and your kind of market: he knows which specification points decide acceptance, which documents have to be right the first time, and where a shipment is most likely to stall. You are dealing with practical trade knowledge, not a catalogue — and with someone who answers for the order from enquiry to delivery."
+      ]
     }
   },
   "quality": {
