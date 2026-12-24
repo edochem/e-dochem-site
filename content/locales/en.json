@@ -374,7 +374,8 @@
         "Oceania",
         "Asia",
         "Middle East",
-        "Central Asia"
+        "Central Asia",
+        "Africa"
       ],
       "ports_h3": "Main loading ports",
       "ports": [
@@ -836,23 +837,69 @@
       "items": [
         {
           "region": "East Asia",
-          "text": "Japan and Korea — buyers who compare specification detail and document formats closely."
+          "countries": [
+            "Japan",
+            "South Korea"
+          ],
+          "text": "Buyers who compare specification detail and document formats closely."
         },
         {
-          "region": "Middle East",
-          "text": "Importers and distributors supplying water treatment, agriculture and industrial users."
+          "region": "South Asia",
+          "countries": [
+            "Bangladesh",
+            "Pakistan"
+          ],
+          "text": "Feed, agriculture and industrial buyers working on container-load volumes."
         },
         {
-          "region": "South America",
-          "text": "Feed, agriculture and leather buyers working on container-load volumes."
-        },
-        {
-          "region": "Europe",
-          "text": "Buyers with documentation, labelling and registration requirements to satisfy."
+          "region": "Southeast Asia",
+          "countries": [
+            "Philippines",
+            "Vietnam",
+            "Indonesia",
+            "Thailand",
+            "Singapore"
+          ],
+          "text": "Importers and distributors supplying feed, water treatment and industrial users."
         },
         {
           "region": "Oceania",
+          "countries": [
+            "Australia",
+            "New Zealand"
+          ],
           "text": "Agriculture, water treatment and industrial buyers on mixed-container orders."
+        },
+        {
+          "region": "Europe & Turkey",
+          "countries": [
+            "United Kingdom",
+            "Germany",
+            "Turkey"
+          ],
+          "text": "Buyers with documentation, labelling and registration requirements to satisfy."
+        },
+        {
+          "region": "Middle East",
+          "countries": [
+            "Saudi Arabia"
+          ],
+          "text": "Importers and distributors supplying water treatment, agriculture and industrial users across the region."
+        },
+        {
+          "region": "Africa",
+          "countries": [
+            "Tanzania"
+          ],
+          "text": "Buyers sourcing for agriculture, water treatment and industrial applications."
+        },
+        {
+          "region": "Americas",
+          "countries": [
+            "Brazil",
+            "Mexico"
+          ],
+          "text": "Feed, agriculture, leather and industrial buyers working on container-load volumes."
         }
       ]
     },

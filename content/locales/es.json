@@ -374,7 +374,8 @@
         "Oceanía",
         "Asia",
         "Oriente Medio",
-        "Asia Central"
+        "Asia Central",
+        "África"
       ],
       "ports_h3": "Puertos principales de carga",
       "ports": [
@@ -836,23 +837,69 @@
       "items": [
         {
           "region": "Asia Oriental",
-          "text": "Japón y Corea: compradores que comparan con detalle la especificación y el formato de los documentos."
+          "countries": [
+            "Japón",
+            "Corea del Sur"
+          ],
+          "text": "Compradores que comparan con detalle la especificación y el formato de los documentos."
         },
         {
-          "region": "Oriente Medio",
-          "text": "Importadores y distribuidores que abastecen a usuarios de tratamiento de agua, agricultura e industria."
+          "region": "Asia Meridional",
+          "countries": [
+            "Bangladés",
+            "Pakistán"
+          ],
+          "text": "Compradores de alimentación animal, agricultura e industria que trabajan con volúmenes de contenedor."
         },
         {
-          "region": "Sudamérica",
-          "text": "Compradores de alimentación animal, agricultura y cuero que trabajan con volúmenes de contenedor."
-        },
-        {
-          "region": "Europa",
-          "text": "Compradores con requisitos de documentación, etiquetado y registro que cumplir."
+          "region": "Sudeste Asiático",
+          "countries": [
+            "Filipinas",
+            "Vietnam",
+            "Indonesia",
+            "Tailandia",
+            "Singapur"
+          ],
+          "text": "Importadores y distribuidores que abastecen a usuarios de alimentación animal, tratamiento de agua e industria."
         },
         {
           "region": "Oceanía",
+          "countries": [
+            "Australia",
+            "Nueva Zelanda"
+          ],
           "text": "Compradores de agricultura, tratamiento de agua e industria con pedidos de contenedor mixto."
+        },
+        {
+          "region": "Europa y Turquía",
+          "countries": [
+            "Reino Unido",
+            "Alemania",
+            "Turquía"
+          ],
+          "text": "Compradores con requisitos de documentación, etiquetado y registro que cumplir."
+        },
+        {
+          "region": "Oriente Medio",
+          "countries": [
+            "Arabia Saudita"
+          ],
+          "text": "Importadores y distribuidores que abastecen a usuarios de tratamiento de agua, agricultura e industria en toda la región."
+        },
+        {
+          "region": "África",
+          "countries": [
+            "Tanzania"
+          ],
+          "text": "Compradores que abastecen aplicaciones agrícolas, de tratamiento de agua e industriales."
+        },
+        {
+          "region": "Américas",
+          "countries": [
+            "Brasil",
+            "México"
+          ],
+          "text": "Compradores de alimentación animal, agricultura, cuero e industria que trabajan con volúmenes de contenedor."
         }
       ]
     },

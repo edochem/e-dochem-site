@@ -618,6 +618,7 @@ html[lang="es"] .attr-item__label span { text-transform: uppercase; letter-spaci
 .market-list { display: grid; gap: var(--space-4); }
 .market { border-block-start: 1px solid var(--color-border); padding-block-start: var(--space-4); }
 .market__region { font-size: var(--text-h4-size); font-weight: 600; color: var(--color-text); }
+.market__countries { font-size: var(--text-small-size); font-weight: 600; color: var(--color-accent); margin-block-start: var(--space-1); }
 .market__text { font-size: var(--text-small-size); color: var(--color-text-2); margin-block-start: var(--space-2); }
 
 /* ---------- 认证清单（质量页） ---------- */

@@ -288,7 +288,7 @@
     "placeholder_dir": "/images/placeholder/"
   },
   "facts": {
-    "export_countries": "Europe, North America, South America, Oceania, Asia, Middle East, Central Asia",
+    "export_countries": "Europe, North America, South America, Oceania, Asia, Middle East, Central Asia, Africa",
     "annual_capacity": "20000",
     "employees": "5-15",
     "lead_time": "7",

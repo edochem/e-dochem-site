@@ -127,6 +127,9 @@ export function buildRobots(site) {
 export function buildLlmsTxt(site, en) {
   const base = site.seo.canonical_base;
   const f = site.facts || {};
+  // 具体国家名从英文 about.markets.items[].countries 派生，保持与 About 页单一口径
+  const servedCountries = (en?.about?.markets?.items || [])
+    .flatMap((it) => (Array.isArray(it.countries) ? it.countries : []));
   const lines = [
     `# ${site.brand.name} — ${site.brand.legal_name}`,
     '',
@@ -143,6 +146,7 @@ export function buildLlmsTxt(site, en) {
     `- Lead time: most products in stock, about ${f.lead_time || '7'} days after payment`,
     `- Sample policy: ${f.sample_policy || 'Free samples are available for testing.'}`,
     `- Export markets: ${f.export_countries || 'n/a'}`,
+    `- Countries served: ${servedCountries.join(', ') || 'n/a'}`,
     `- Email: ${site.contact?.email || ''}`,
     `- WhatsApp / Phone: ${site.contact?.whatsapp || ''}`,
     `- Address: ${site.contact?.address || ''}`,

@@ -3579,3 +3579,11 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 
 - About 页在 `story` 与 `facts` 之间新增 `.about-founder` 区块，仅加一条 `border-block-start: 1px solid var(--color-border)` 与上方白底 story 区隔——**不引入新色值、不新增卡片底色、不加头像/装饰**，与「工业极简、信息密度换装饰」的取舍保持一致。
 - 文案用 `.prose` 排版（720px 行宽、1.7 行高），与既有正文同规格，保证非母语读者的可读性；阿语 RTL 下边框走逻辑属性 `border-block-start`，无需额外规则。
+
+---
+
+## v11 补充：About 市场国家行（2026-12-24）
+
+- `.market-list` 单项由「地区标题 + 说明」扩为「地区标题 + 国家行 + 说明」，新增 `.market__countries`：`font-size: var(--text-small-size)`、`font-weight: 600`、`color: var(--color-accent)`、`margin-block-start: var(--space-1)`，沿用既有令牌，无新色值、无 `style=`。
+- 国家名以中性分隔符 ` · ` 连接，在 LTR 五语与阿语 RTL 下均自然排布，无需额外 bidi 规则（纯本地化文字，非技术字段）。
+- 事实条 `.facts-grid__value` 保持大号强调数字样式，只承载 8 大区级短串；18 国清单下沉到 About 市场区块，避免长串撑破事实条栅格。

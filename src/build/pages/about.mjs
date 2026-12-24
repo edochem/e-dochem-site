@@ -46,6 +46,8 @@ export function aboutPage(P) {
     <div class="section__head"><h2>${fmt(i18n.t('about.markets.h2'))}</h2></div>
     <div class="market-list">${A.markets.items.map((it) =>
       `<div class="market"><h3 class="market__region">${fmt(it.region)}</h3>` +
+      (Array.isArray(it.countries) && it.countries.length
+        ? `<p class="market__countries">${it.countries.map((c) => fmt(c)).join(' · ')}</p>` : '') +
       `<p class="market__text">${fmt(P.resolveTokens(it.text, 'about.markets.items'))}</p></div>`
     ).join('')}</div>
   </div>

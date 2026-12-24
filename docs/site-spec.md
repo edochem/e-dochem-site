@@ -2878,3 +2878,35 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.4e2dbc89.css`。
+
+---
+
+## v3 契约变更记录 · 第十八批（市场国家扩充）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求市场增加日本、韩国、孟加拉、巴基斯坦、新西兰、英国、坦桑尼亚、菲律宾、越南、沙特、土耳其、巴西等国家。
+> **变更范围**：`content/site.json`、`content/locales/{en,es,ar,ja,ko}.json`、`src/build/pages/about.mjs`、`src/build/seo.mjs`、`src/styles/components.css`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；`about.markets.items[].countries` 为可选数组字段，旧结构兼容。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 69 | **事实条保持大区级简洁串** | `content/site.json` → `facts.export_countries` | 仅由 7 大区扩为 8 大区（新增 `Africa`）。`.facts-grid__value` 为大号强调数字样式，塞入 18 国长串会撑破版式，故具体国家不进事实条；V21 `FACTS_KEYS` 仍为 9 键不变 |
+| 70 | **五语 About 市场分区扩为 8 组 / 18 国** | `content/locales/*.json` → `about.markets.items[]` | 每项结构 `{ region, countries[], text }`；8 组为东亚、南亚、东南亚、大洋洲、欧洲与土耳其、中东、非洲、美洲。18 国 = 用户本次新增 12 国（日本、韩国、孟加拉、巴基斯坦、新西兰、英国、坦桑尼亚、菲律宾、越南、沙特、土耳其、巴西）+ 创始人已服务 6 国（澳大利亚、泰国、印度尼西亚、德国、墨西哥、新加坡），与第十七批 founder 口径一致；「中东」及「中亚」保持大区级表述，不虚构未提供的具体国家名或客户案例 |
+| 71 | **About 市场区块渲染国家行** | `src/build/pages/about.mjs`、`src/styles/components.css` | `.market__countries` 以 ` · ` 分隔、accent 色半粗，位于 `h3.market__region` 与 `.market__text` 之间；纯逻辑属性、无硬编码色值、无 `style=` |
+| 72 | **`llms.txt` 派生具体国家清单** | `src/build/seo.mjs` → `buildLlmsTxt` | 新增 `- Countries served: ...`，从英文 `about.markets.items[].countries` 展平派生，与 About 页单一口径，供 AI 搜索引用；不新增 site.json 字段、不动 `FACTS_KEYS` |
+| 73 | **同步 `home.markets.regions` 内容源** | `content/locales/*.json` | 五语大区清单补 `Africa`，与 `facts.export_countries` 一致（首页 6 区块当前不调用该组件，仅避免内容源分歧） |
+
+### 磁盘现状核对（第十八批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 五语 About `.market__countries` | 每语 8 处、18 国 | ✅ 已核验 |
+| `dist/llms.txt` | `- Export markets` 8 大区 + `- Countries served` 18 国 | ✅ 已核验 |
+| CSS | 因新增 `.market__countries` 换名为 `app.4cc46595.css`（57,355 B） | ✅ 陈旧 CSS 已自动移出产物目录 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.4cc46595.css`。

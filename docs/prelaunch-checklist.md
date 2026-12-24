@@ -64,6 +64,8 @@
 > **2026-12-24 第十六批（About 重写 + 全站移除成立年份）**：页面数 / 警告 / 占位均不变（241 / 150 / 38）。五语 About 以「客户五个采购关切」重写，把「近 20 年经验」归属团队从业经历；`facts.founded_year`、`Organization.foundingDate`、`llms.txt` 的 `Founded`、`about.facts` 的 `Founded` 项全部移除，`dist/` 全量无 `2023 / Founded` 残留。V21 `FACTS_KEYS` 10→9。
 >
 > **2026-12-24 第十七批（创始人背书区块）**：页面数 / 警告 / 占位均不变（241 / 150 / 38）；CSS 换名为 `app.4e2dbc89.css`。About 页新增 `.about-founder` 区块，五语同步呈现 Mr Wang 近 20 年化工品进出口经验与服务澳大利亚、泰国、印度尼西亚、德国、中东、墨西哥、新加坡客户的真实履历，以客户信任视角撰写；无成立年份残留。
+>
+> **2026-12-24 第十八批（市场国家扩充）**：页面数 / 警告 / 占位均不变（241 / 150 / 38），阻断 **0**；CSS 换名为 `app.4cc46595.css`（57,355 B）。`facts.export_countries` 扩为 8 大区（+`Africa`）；五语 About 市场分区由 5 组扩为 8 组 / 18 国，新增 `.market__countries` 国家行，含用户本次要求的日本、韩国、孟加拉、巴基斯坦、新西兰、英国、坦桑尼亚、菲律宾、越南、沙特、土耳其、巴西，并与创始人已服务市场口径一致；`dist/llms.txt` 新增 `- Countries served` 18 国清单（由英文 `about.markets` 派生）。
 
 ---
 
