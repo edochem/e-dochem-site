@@ -2910,3 +2910,31 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.4cc46595.css`。
+
+---
+
+## v3 契约变更记录 · 第十九批（首页去掉「EDO at a glance」标题栏 + 数字条改为客户信任硬指标）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求「首页去掉 EDO at a glance 一栏，可以增加公司的市场个数，拥有 20 年的经验，服务客户数量近 100 个」。
+> **变更范围**：`src/components/blocks.mjs`、`src/styles/components.css`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；`home.stats.h2` 由必填改为可选（缺省则不渲染标题）。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 74 | **去掉「EDO at a glance」标题栏** | `src/components/blocks.mjs` → `statsBar`、`src/styles/components.css`、五语 `home.stats` | `statsBar` 改为 `stats?.h2 ? ... : ''`，五语 `home.stats.h2` 删除；`.stats-bar__title` 规则移除，新增 `.stats-bar { padding-block: var(--space-9); }`（特异性 0,2,0，覆盖 `.section + .section` 的 `padding-block-start: 0`，保证去标题后上下留白对称）。全站 `EDO at a glance` 及四语对应标题 0 残留 |
+| 75 | **数字条改为 4 项客户信任硬指标** | 五语 `home.stats.items[]` | 由「年产能 / 31 产品 / 7 行业 / 4 港口」改为「18 国市场 / ~20 年团队经验 / ~100 客户 / 20000 MT 年产能」，桌面 4 列一行、移动 2×2，版式不变。真实性与口径边界：① `18` 与 `about.markets.items[].countries` 一致；② `~20` 明确归属**团队/创始人从业经验**，绝不写成公司成立年限（公司 2023 成立，延续第十六批口径）；③ `~100` 对应用户提供的「近 100 个客户」，用 `~` 不夸大；④ `20000` 继续走 `{{site.facts.annual_capacity}}` 令牌；⑤ 阿语数字继续由 `<span class="bidi-ltr" dir="ltr">` 隔离 |
+
+### 磁盘现状核对（第十九批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 五语首页数字条 | 每语 4 项、0 处 `stats-bar__title` | ✅ 已核验 |
+| CSS | 换名为 `app.95fed983.css`（57,316 B） | ✅ 陈旧 CSS 已自动移出产物目录 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.95fed983.css`。

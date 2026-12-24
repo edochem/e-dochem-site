@@ -3587,3 +3587,11 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - `.market-list` 单项由「地区标题 + 说明」扩为「地区标题 + 国家行 + 说明」，新增 `.market__countries`：`font-size: var(--text-small-size)`、`font-weight: 600`、`color: var(--color-accent)`、`margin-block-start: var(--space-1)`，沿用既有令牌，无新色值、无 `style=`。
 - 国家名以中性分隔符 ` · ` 连接，在 LTR 五语与阿语 RTL 下均自然排布，无需额外 bidi 规则（纯本地化文字，非技术字段）。
 - 事实条 `.facts-grid__value` 保持大号强调数字样式，只承载 8 大区级短串；18 国清单下沉到 About 市场区块，避免长串撑破事实条栅格。
+
+---
+
+## v12 补充：首页数字条去标题与留白（2026-12-24）
+
+- 按用户要求移除 `.stats-bar__title`（「EDO at a glance」），数字条直接紧贴首屏，减少一层次级标题与文字量。
+- 以 `.stats-bar { padding-block: var(--space-9); }` 覆盖 `.section + .section` 的 `padding-block-start: 0`（两者特异性同为 0,2,0，前者在 `components.css` 中位于 `layout.css` 之后），保证去掉标题后深蓝底数字条上下留白对称。
+- `.stats__list` 维持桌面 4 列、移动 2 列，4 项数字恰好铺满一行 / 两行，无孤项；数值均短（18 / ~20 / ~100 / 20000），不触碰 `--text-stat-size` 换行风险。

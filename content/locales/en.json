@@ -323,23 +323,22 @@
       "button": "Request a quotation"
     },
     "stats": {
-      "h2": "EDO at a glance",
       "items": [
+        {
+          "value": "18",
+          "label": "Countries served"
+        },
+        {
+          "value": "~20",
+          "label": "Years of team experience"
+        },
+        {
+          "value": "~100",
+          "label": "Customers served"
+        },
         {
           "value": "{{site.facts.annual_capacity}}",
           "label": "Metric tons annual capacity"
-        },
-        {
-          "value": "31",
-          "label": "Products in the catalogue"
-        },
-        {
-          "value": "7",
-          "label": "Application industries"
-        },
-        {
-          "value": "4",
-          "label": "Main loading ports"
         }
       ]
     },

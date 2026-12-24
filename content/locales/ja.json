@@ -323,23 +323,22 @@
       "button": "見積を依頼"
     },
     "stats": {
-      "h2": "EDO の概要",
       "items": [
+        {
+          "value": "18",
+          "label": "対応国数"
+        },
+        {
+          "value": "~20",
+          "label": "チームの業界経験年数"
+        },
+        {
+          "value": "~100",
+          "label": "対応顧客数"
+        },
         {
           "value": "{{site.facts.annual_capacity}}",
           "label": "年間生産能力（MT）"
-        },
-        {
-          "value": "31",
-          "label": "カタログ掲載製品数"
-        },
-        {
-          "value": "7",
-          "label": "用途業界数"
-        },
-        {
-          "value": "4",
-          "label": "主な積出港"
         }
       ]
     },

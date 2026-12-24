@@ -163,9 +163,11 @@ export function statsBar(P, stats) {
     `<dd class="stats__value"><span class="bidi-ltr" dir="ltr">${fmt(P.resolveTokens(it.value, `home.stats.items[${i}].value`))}</span></dd>` +
     `</div>`
   ).join('');
+  // 已按用户要求去掉 "EDO at a glance" 标题栏，数字条直接紧贴首屏呈现硬指标
+  const title = stats?.h2 ? `<h2 class="stats-bar__title">${fmt(stats.h2)}</h2>` : '';
   return `<section class="section section--brand stats-bar">` +
     `<div class="container">` +
-    `<h2 class="stats-bar__title">${fmt(P.i18n.t('home.stats.h2'))}</h2>` +
+    `${title}` +
     `<dl class="stats"><div class="stats__list">${items}</div></dl>` +
     `</div></section>`;
 }

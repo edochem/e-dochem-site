@@ -323,23 +323,22 @@
       "button": "Solicitar cotización"
     },
     "stats": {
-      "h2": "EDO de un vistazo",
       "items": [
+        {
+          "value": "18",
+          "label": "Países atendidos"
+        },
+        {
+          "value": "~20",
+          "label": "Años de experiencia del equipo"
+        },
+        {
+          "value": "~100",
+          "label": "Clientes atendidos"
+        },
         {
           "value": "{{site.facts.annual_capacity}}",
           "label": "Toneladas métricas de capacidad anual"
-        },
-        {
-          "value": "31",
-          "label": "Productos en el catálogo"
-        },
-        {
-          "value": "7",
-          "label": "Industrias de aplicación"
-        },
-        {
-          "value": "4",
-          "label": "Puertos principales de carga"
         }
       ]
     },

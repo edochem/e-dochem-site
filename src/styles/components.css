@@ -833,7 +833,8 @@ select.field__control { appearance: none; padding-inline-end: 40px; }
   color: var(--color-on-brand);
   padding-block: var(--space-9);
 }
-.stats-bar__title { color: var(--color-on-brand); margin-block-end: var(--space-7); }
+/* 去掉标题栏后，数字条上下留白对称（覆盖 .section + .section 的 padding-block-start: 0） */
+.stats-bar { padding-block: var(--space-9); }
 .stats { margin: 0; }
 .stats__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-6); }
 @media (min-width: 1024px) { .stats__list { grid-template-columns: repeat(4, 1fr); gap: 0; } }

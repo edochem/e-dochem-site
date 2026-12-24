@@ -323,23 +323,22 @@
       "button": "견적 요청"
     },
     "stats": {
-      "h2": "EDO 한눈에 보기",
       "items": [
+        {
+          "value": "18",
+          "label": "대응 국가 수"
+        },
+        {
+          "value": "~20",
+          "label": "팀의 업계 경력 연수"
+        },
+        {
+          "value": "~100",
+          "label": "서비스 고객 수"
+        },
         {
           "value": "{{site.facts.annual_capacity}}",
           "label": "연간 생산 능력(MT)"
-        },
-        {
-          "value": "31",
-          "label": "카탈로그 제품 수"
-        },
-        {
-          "value": "7",
-          "label": "적용 산업 수"
-        },
-        {
-          "value": "4",
-          "label": "주요 선적항"
         }
       ]
     },
