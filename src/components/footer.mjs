@@ -1,6 +1,6 @@
 // footer.mjs — 页脚（design-spec §7.12，深底）
 import { esc, fmt } from '../build/render.mjs';
-import { socialIcon } from '../build/icons.mjs';
+import { socialIcon, uiIcon } from '../build/icons.mjs';
 
 const isPlaceholder = (v) => typeof v === 'string' && /\{\{[A-Z][A-Z0-9_]*\}\}/.test(v);
 
@@ -20,28 +20,56 @@ export function footer(P) {
     return `<li><a class="site-footer__link" href="${esc(href)}" lang="${esc(l.code)}" hreflang="${esc(l.code)}"${current}>${esc(P.localeLabels[l.code])}</a></li>`;
   }).join('');
 
+  // 联系栏升级（参考 CCC 页脚「图标 + 用途标签」层次）：
+  // 邮箱带用途标签、电话/WhatsApp/地址/办公时间各带图标；占位符项不渲染
+  const t = (k) => i18n.opt(k);
+  const emailLabel = t('footer.contact_email_label') || '';
+  const phoneLabel = t('footer.contact_phone_label') || '';
+  const whatsappLabel = t('footer.contact_whatsapp_label') || '';
+  const addressLabel = t('footer.contact_address_label') || '';
+  const hoursLabel = t('footer.contact_hours_label') || '';
+
   const contactItems = [];
   const email = site.contact?.email || '';
   if (email) {
     const href = isPlaceholder(email) ? null : `mailto:${email}`;
     contactItems.push(
-      `<li class="site-footer__contact-item">${href
+      `<li class="site-footer__contact-item">${uiIcon('mail', 16)}<span class="site-footer__contact-text">` +
+      `${emailLabel ? `<span class="site-footer__contact-label">${fmt(emailLabel)}</span>` : ''}` +
+      (href
         ? `<a class="site-footer__link bidi-ltr" dir="ltr" href="${esc(href)}">${esc(email)}</a>`
-        : `<span class="site-footer__link bidi-ltr" dir="ltr">${esc(email)}</span>`}</li>`);
+        : `<span class="site-footer__link bidi-ltr" dir="ltr">${esc(email)}</span>`) +
+      `</span></li>`);
   }
   const phone = site.contact?.phone || '';
   if (phone && !isPlaceholder(phone)) {
     const tel = phone.replace(/[^\d+]/g, '');
-    contactItems.push(`<li class="site-footer__contact-item"><a class="site-footer__link bidi-ltr" dir="ltr" href="tel:${esc(tel)}">${esc(phone)}</a></li>`);
+    contactItems.push(
+      `<li class="site-footer__contact-item">${uiIcon('phone', 16)}<span class="site-footer__contact-text">` +
+      `${phoneLabel ? `<span class="site-footer__contact-label">${fmt(phoneLabel)}</span>` : ''}` +
+      `<a class="site-footer__link bidi-ltr" dir="ltr" href="tel:${esc(tel)}">${esc(phone)}</a></span></li>`);
   }
   const wa = site.contact?.whatsapp || '';
   if (wa && !isPlaceholder(wa)) {
     const num = wa.replace(/[^\d]/g, '');
-    contactItems.push(`<li class="site-footer__contact-item"><a class="site-footer__link bidi-ltr" dir="ltr" href="https://wa.me/${esc(num)}">${esc(wa)}</a></li>`);
+    contactItems.push(
+      `<li class="site-footer__contact-item">${socialIcon('whatsapp', 16)}<span class="site-footer__contact-text">` +
+      `${whatsappLabel ? `<span class="site-footer__contact-label">${fmt(whatsappLabel)}</span>` : ''}` +
+      `<a class="site-footer__link bidi-ltr" dir="ltr" href="https://wa.me/${esc(num)}">${esc(wa)}</a></span></li>`);
   }
   const address = site.contact?.address || '';
   if (address) {
-    contactItems.push(`<li class="site-footer__contact-item"><span class="bidi-ltr" dir="ltr">${esc(address)}</span></li>`);
+    contactItems.push(
+      `<li class="site-footer__contact-item">${uiIcon('pin', 16)}<span class="site-footer__contact-text">` +
+      `${addressLabel ? `<span class="site-footer__contact-label">${fmt(addressLabel)}</span>` : ''}` +
+      `<span class="site-footer__contact-value bidi-ltr" dir="ltr">${esc(address)}</span></span></li>`);
+  }
+  const hours = site.contact?.business_hours_key ? t(site.contact.business_hours_key) : '';
+  if (hours && !isPlaceholder(hours) && hours !== '[TBD]') {
+    contactItems.push(
+      `<li class="site-footer__contact-item">${uiIcon('clock', 16)}<span class="site-footer__contact-text">` +
+      `${hoursLabel ? `<span class="site-footer__contact-label">${fmt(hoursLabel)}</span>` : ''}` +
+      `<span class="site-footer__contact-value">${fmt(hours)}</span></span></li>`);
   }
   for (const s of site.social || []) {
     if (!s.href || isPlaceholder(s.href)) continue; // 占位 / 空串 → 该条不渲染

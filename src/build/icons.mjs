@@ -121,6 +121,13 @@ const UI = {
     `<circle cx="12" cy="17.2" r="0.9" fill="currentColor" stroke="none"/>`,
   'info-circle': `<circle cx="12" cy="12" r="9" ${S15}/><path d="M12 11V16.5" ${S15}/>` +
     `<circle cx="12" cy="7.8" r="1" fill="currentColor" stroke="none"/>`,
+  // 页脚联系清单图标（24×24，描边 1.5，currentColor）
+  phone: `<path d="M6.5 3.5H9l1.4 3.8-2 1.5a13 13 0 0 0 5.8 5.8l1.5-2 3.8 1.4V17a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z" ${S15}/>`,
+  mail: `<rect x="3.5" y="5.5" width="17" height="13" rx="2" ${S15}/>` +
+    `<path d="M4.5 7.5L12 13l7.5-5.5" ${S15}/>`,
+  pin: `<path d="M12 21s6-5.2 6-10.5A6 6 0 0 0 6 10.5C6 15.8 12 21 12 21Z" ${S15}/>` +
+    `<circle cx="12" cy="10.5" r="2.2" ${S15}/>`,
+  clock: `<circle cx="12" cy="12" r="8.5" ${S15}/><path d="M12 7.5V12l3 2" ${S15}/>`,
 };
 
 // ---------------------------------------------------------------------------

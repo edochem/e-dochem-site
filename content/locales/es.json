@@ -1169,7 +1169,12 @@
     "nav_title": "Navegación",
     "contact_title": "Contacto",
     "lang_title": "Idioma",
-    "legal_note": "Las especificaciones, la disponibilidad y las condiciones comerciales se confirman en la cotización."
+    "legal_note": "Las especificaciones, la disponibilidad y las condiciones comerciales se confirman en la cotización.",
+    "contact_email_label": "Consultas generales y ventas",
+    "contact_phone_label": "Teléfono y WhatsApp",
+    "contact_whatsapp_label": "WhatsApp",
+    "contact_address_label": "Oficina central",
+    "contact_hours_label": "Horario de atención"
   },
   "seo": {
     "404": {

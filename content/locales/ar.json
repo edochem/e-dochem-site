@@ -1169,7 +1169,12 @@
     "nav_title": "التنقل",
     "contact_title": "التواصل",
     "lang_title": "اللغة",
-    "legal_note": "تُؤكَّد المواصفات والتوفر والشروط التجارية عند عرض السعر."
+    "legal_note": "تُؤكَّد المواصفات والتوفر والشروط التجارية عند عرض السعر.",
+    "contact_email_label": "الاستفسارات العامة والمبيعات",
+    "contact_phone_label": "الهاتف وواتساب",
+    "contact_whatsapp_label": "واتساب",
+    "contact_address_label": "المكتب الرئيسي",
+    "contact_hours_label": "ساعات العمل"
   },
   "seo": {
     "404": {

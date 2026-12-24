@@ -1169,7 +1169,12 @@
     "nav_title": "Navigation",
     "contact_title": "Contact",
     "lang_title": "Language",
-    "legal_note": "Specifications, availability and commercial terms are confirmed at quotation."
+    "legal_note": "Specifications, availability and commercial terms are confirmed at quotation.",
+    "contact_email_label": "General & sales enquiries",
+    "contact_phone_label": "Phone & WhatsApp",
+    "contact_whatsapp_label": "WhatsApp",
+    "contact_address_label": "Head office",
+    "contact_hours_label": "Business hours"
   },
   "seo": {
     "404": {

@@ -1169,7 +1169,12 @@
     "nav_title": "탐색",
     "contact_title": "연락처",
     "lang_title": "언어",
-    "legal_note": "사양, 공급 가능 여부, 거래 조건은 견적 시 확정합니다."
+    "legal_note": "사양, 공급 가능 여부, 거래 조건은 견적 시 확정합니다.",
+    "contact_email_label": "문의 및 영업",
+    "contact_phone_label": "전화·WhatsApp",
+    "contact_whatsapp_label": "WhatsApp",
+    "contact_address_label": "본사",
+    "contact_hours_label": "영업시간"
   },
   "seo": {
     "404": {

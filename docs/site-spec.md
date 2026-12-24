@@ -2970,3 +2970,34 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.217abef4.css`。
+
+---
+
+## v3 契约变更记录 · 第二十一批（页脚联系栏升级为「图标 + 用途标签」）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求「最底部的公司联系信息参考 https://www.cccingredients.com.au/products/animal-nutrition-veterinary/」。
+> **变更范围**：`src/build/icons.mjs`、`src/components/footer.mjs`、`src/styles/layout.css`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；页脚 `footer.contact_*_label` 为可选文案键，缺省时联系项仍渲染但不显示用途标签。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 81 | **新增 4 个联系清单图标** | `src/build/icons.mjs` → `UI` | `phone` / `mail` / `pin` / `clock`，24×24、描边 1.5、`currentColor`，复用 `uiIcon`/`socialIcon` 通道，无新色值、无 `style=` |
+| 82 | **页脚联系栏升级** | `src/components/footer.mjs` | 参考 CCC「图标 + 用途标签」层次：邮箱带「General & sales enquiries」标签、电话带「Phone & WhatsApp」、WhatsApp 带标签、地址带「Head office」、办公时间带「Business hours」。每项 `<li class="site-footer__contact-item">` = 图标 + `<span class="site-footer__contact-text">`（用途标签 + 值）；办公时间从 `site.contact.business_hours_key` 取值，`[TBD]`/占位符/空时不渲染（当前营业时间仍待用户提供，故该项隐藏） |
+| 83 | **页脚联系项样式** | `src/styles/layout.css` | 联系项改 `display:flex; gap; align-items:flex-start`，图标 `flex:0 0 auto` + `--color-on-brand-3`，用途标签 `--text-caption-size` 大写 + `letter-spacing:0.04em`，值色 `--color-on-brand`；全逻辑属性、零硬编码色值 |
+| 84 | **五语用途标签文案** | `content/locales/*.json` → `footer.contact_*_label` | 每语 5 个键（email/phone/whatsapp/address/hours），如 ja `お問い合わせ・営業`、ar `الاستفسارات العامة والمبيعات` |
+
+### 磁盘现状核对（第二十一批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 五语页脚联系栏 | 每语 4 项（邮箱/电话/WhatsApp/地址），各带图标 + 用途标签 | ✅ 已核验 |
+| 办公时间 | `[TBD]` → 该项不渲染 | ✅ 符合预期，待用户提供真实营业时间 |
+| CSS | 换名为 `app.6739cfd2.css`（59,730 B） | ✅ 陈旧 CSS 已自动移出产物目录 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变；CSS 换名 `app.6739cfd2.css`。

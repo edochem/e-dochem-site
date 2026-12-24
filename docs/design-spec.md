@@ -3605,3 +3605,12 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - **深底按钮复用与扩展**：主 CTA 复用既有 `.btn--on-brand`（白底深蓝字），WhatsApp 沿用 `.btn--whatsapp`（青绿底白字），次 CTA 新增 `.btn--hero-ghost`（透明底 + `--color-on-brand-2` 边框 + 白字，hover 半透明白）。全零硬编码主题色值。
 - **`.scene-card`**：16:9 场景图（`aspect-ratio: 16 / 9; object-fit: cover`）+ `--space-4` 内边距文字区，行业名 `--color-brand` 半粗、一句说明 `--text-small-size` / `--color-text-2`；悬停仅变边框色，与 `.card` 交互语言一致。8 张在 `.grid--4` 下两行铺满，无孤行。
 - **图片资产规格**：原创统一风格「深蓝 + 青绿 + 白色粉末/晶体」工业极简摄影，右下角水印裁净；首屏 1536×880（372 KB），行业卡 1024×587（127–206 KB），9 张共 1.6 MB。 imagery 为行业场景示意，不冒充自有工厂/客户现场。
+
+---
+
+## v14 补充：页脚联系栏「图标 + 用途标签」（2026-12-24）
+
+- 参考 CCC Ingredients 页脚「Contact Us」区块的层次，页脚联系栏由「平铺文本」升级为「图标 + 用途标签 + 值」三段式：每项左侧 16px 线性图标（`--color-on-brand-3`），右侧纵向堆叠「用途标签」（`--text-caption-size`、大写、`letter-spacing:0.04em`、`--color-on-brand-3`）与「值」（`--color-on-brand`，链接为 `--color-on-brand-2` hover `--color-on-brand`）。
+- 图标集新增 `phone` / `mail` / `pin` / `clock` 四枚，与既有 UI 图标同 24×24、描边 1.5、`currentColor` 几何语言；WhatsApp 项复用社交 `whatsapp` 图标。
+- 布局全逻辑属性（`gap` / `align-items: flex-start` / `flex-direction: column`），阿语 RTL 下自然翻转，无需新增 `rtl.css` 规则。
+- 办公时间项在营业时间仍为 `[TBD]` 时整体不渲染，避免向客户暴露占位符；待用户提供真实营业时间后自动出现。
