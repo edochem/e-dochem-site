@@ -3622,3 +3622,10 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - 新增 `wechat` 社交图标（两个叠加对话气泡，24×24、描边 1.5、`currentColor`），与 `whatsapp` 同几何语言，不绘制品牌 logo 精确形状。
 - 页脚与联系页均以「图标 + 用途标签 + 纯文本值」展示微信号 `edochem`；因微信无统一网页一键加好友协议，微信号不做超链接，仅作为纯文本让客户在微信内搜索添加，`dir="ltr"` 隔离。
 - 保留 WhatsApp 一键直达（`wa.me` 深链），二者并列，客户可选择熟悉渠道；首页首屏「Chat on WhatsApp」按钮不变。
+
+---
+
+## v16 补充：页脚移除 WhatsApp 栏（2026-12-25）
+
+- 按用户要求，页脚联系栏不再展示 WhatsApp 独立项，电话标签由「Phone & WhatsApp」简化为「Phone」；页脚联系项收敛为邮箱 / 电话 / 微信 / 地址（办公时间待真实文案）。
+- 首页首屏「Chat on WhatsApp」直达按钮与联系页 WhatsApp 渠道不受影响，仅底部联系方式范围调整。

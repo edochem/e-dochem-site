@@ -3036,3 +3036,32 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。
+
+---
+
+## v3 契约变更记录 · 第二十三批（页脚删除 WhatsApp 一栏）
+
+> **变更日期**：2026-12-25
+> **触发原因**：用户要求「把底部联系方式删除 WhatsApp 一栏」。
+> **变更范围**：`src/components/footer.mjs`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；首页首屏「Chat on WhatsApp」按钮、联系页 WhatsApp 渠道、`site.json.contact.whatsapp` 均保留不变。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 91 | **页脚移除 WhatsApp 联系项** | `src/components/footer.mjs` | 删除 `wa` 分支与 `whatsappLabel`；页脚联系栏现为「邮箱 / Phone / WeChat / 地址 / 办公时间（TBD 隐藏）」 |
+| 92 | **电话标签改回 Phone + 清理未用键** | 五语 `footer.contact_phone_label` | 由「Phone & WhatsApp」改为纯「Phone」（es/ar/ja/ko 同步），避免页脚残留 WhatsApp 字样；五语统一删除不再使用的 `footer.contact_whatsapp_label` 键 |
+
+### 磁盘现状核对（第二十三批，2026-12-25）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 五语页脚联系项 | 每语 4 项（邮箱 / Phone / WeChat / 地址），0 处 WhatsApp | ✅ 已核验 |
+| 首页首屏 / 联系页 | `Chat on WhatsApp` 按钮与联系页 `wa.me` 项仍在 | ✅ 符合范围 |
+| CSS | `app.6739cfd2.css`（本轮未改样式，哈希不变） | ✅ 无新 CSS |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。

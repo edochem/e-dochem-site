@@ -74,6 +74,8 @@
 > **2026-12-24 第二十一批（页脚联系栏「图标 + 用途标签」）**：页面数 / 警告 / 占位均不变（241 / 150 / 38），阻断 **0**；CSS 换名为 `app.6739cfd2.css`（59,730 B）。参考 CCC 页脚，页脚联系栏升级为「图标 + 用途标签 + 值」三段式：邮箱（General & sales enquiries）、电话（Phone & WhatsApp）、WhatsApp、地址（Head office）各带图标与标签；新增 `phone`/`mail`/`pin`/`clock` 图标。办公时间因仍为 `[TBD]` 不渲染，待用户提供真实营业时间。
 >
 > **2026-12-24 第二十二批（新增 WeChat 微信号 edochem）**：页面数 / 警告 / 占位均不变（241 / 150 / 38），阻断 **0**；CSS 不变。采用「保留 WhatsApp + 新增 WeChat」方案：`contact.wechat = "edochem"`，联系页与页脚各新增 WeChat 项（`wechat` 图标 + 五语标签 + 纯文本微信号，不做超链接因微信无统一加好友协议），`dist/llms.txt` 补 `- WeChat: edochem`；WhatsApp 直达与首页「Chat on WhatsApp」按钮保留。
+>
+> **2026-12-25 第二十三批（页脚删除 WhatsApp 一栏）**：页面数 / 警告 / 占位均不变（241 / 150 / 38），阻断 **0**；CSS 不变。页脚联系栏移除 WhatsApp 独立项，电话标签改回纯「Phone」，五语页脚现为「邮箱 / Phone / WeChat / 地址」4 项、0 处 WhatsApp；首页首屏按钮与联系页 WhatsApp 渠道保留不变。
 
 ---
 

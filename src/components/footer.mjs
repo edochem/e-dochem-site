@@ -21,11 +21,10 @@ export function footer(P) {
   }).join('');
 
   // 联系栏升级（参考 CCC 页脚「图标 + 用途标签」层次）：
-  // 邮箱带用途标签、电话/WhatsApp/地址/办公时间各带图标；占位符项不渲染
+  // 邮箱带用途标签、电话/微信/地址/办公时间各带图标；占位符项不渲染
   const t = (k) => i18n.opt(k);
   const emailLabel = t('footer.contact_email_label') || '';
   const phoneLabel = t('footer.contact_phone_label') || '';
-  const whatsappLabel = t('footer.contact_whatsapp_label') || '';
   const wechatLabel = t('footer.contact_wechat_label') || '';
   const addressLabel = t('footer.contact_address_label') || '';
   const hoursLabel = t('footer.contact_hours_label') || '';
@@ -49,14 +48,6 @@ export function footer(P) {
       `<li class="site-footer__contact-item">${uiIcon('phone', 16)}<span class="site-footer__contact-text">` +
       `${phoneLabel ? `<span class="site-footer__contact-label">${fmt(phoneLabel)}</span>` : ''}` +
       `<a class="site-footer__link bidi-ltr" dir="ltr" href="tel:${esc(tel)}">${esc(phone)}</a></span></li>`);
-  }
-  const wa = site.contact?.whatsapp || '';
-  if (wa && !isPlaceholder(wa)) {
-    const num = wa.replace(/[^\d]/g, '');
-    contactItems.push(
-      `<li class="site-footer__contact-item">${socialIcon('whatsapp', 16)}<span class="site-footer__contact-text">` +
-      `${whatsappLabel ? `<span class="site-footer__contact-label">${fmt(whatsappLabel)}</span>` : ''}` +
-      `<a class="site-footer__link bidi-ltr" dir="ltr" href="https://wa.me/${esc(num)}">${esc(wa)}</a></span></li>`);
   }
   const wechat = site.contact?.wechat || '';
   if (wechat && !isPlaceholder(wechat)) {
