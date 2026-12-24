@@ -1,6 +1,6 @@
 // blocks.mjs — 可复用区块：面包屑、CTA 条、要点列表、步骤条、FAQ、trust strip、行业卡片、产品卡片
 import { esc, fmt } from '../build/render.mjs';
-import { industryIcon, uiIcon, attrIcon } from '../build/icons.mjs';
+import { industryIcon, uiIcon, attrIcon, valuePropIcon } from '../build/icons.mjs';
 
 /**
  * 面包屑（design-spec §7.11）
@@ -149,6 +149,60 @@ export function productCard(P, p) {
 /** 空态（§7.22） */
 export function emptyState(P) {
   return `<p class="empty-state">${fmt(P.i18n.t('products.empty_state'))}</p>`;
+}
+
+/**
+ * 数字实力条（首页 stats）：深底反白，4 项等宽栅格。
+ * value 走 P.resolveTokens（与 trustStrip 同法，支持 {{site.facts.*}}），
+ * 数字包进 .bidi-ltr dir="ltr" 以适配阿语 RTL 的重排。
+ */
+export function statsBar(P, stats) {
+  const items = (stats?.items || []).map((it, i) =>
+    `<div class="stats__item">` +
+    `<dt class="stats__label">${fmt(it.label)}</dt>` +
+    `<dd class="stats__value"><span class="bidi-ltr" dir="ltr">${fmt(P.resolveTokens(it.value, `home.stats.items[${i}].value`))}</span></dd>` +
+    `</div>`
+  ).join('');
+  return `<section class="section section--brand stats-bar">` +
+    `<div class="container">` +
+    `<h2 class="stats-bar__title">${fmt(P.i18n.t('home.stats.h2'))}</h2>` +
+    `<dl class="stats"><div class="stats__list">${items}</div></dl>` +
+    `</div></section>`;
+}
+
+/** 三大卖点栏（首页 value_props）：3 列卡片，每卡 32×32 图标 + h3 + 说明 */
+export function valueProps(P, vp) {
+  const items = (vp?.items || []).map((it) =>
+    `<article class="value-prop">` +
+    `<span class="value-prop__icon">${valuePropIcon(it.icon, 32)}</span>` +
+    `<h3 class="value-prop__title">${fmt(it.title)}</h3>` +
+    `<p class="value-prop__text">${fmt(it.text)}</p>` +
+    `</article>`
+  ).join('');
+  return `<section class="section section--surface">` +
+    `<div class="container">` +
+    `<div class="section__head"><h2>${fmt(P.i18n.t('home.value_props.h2'))}</h2></div>` +
+    `<div class="value-props__list">${items}</div>` +
+    `</div></section>`;
+}
+
+/** 目标市场与装运港（首页 markets）：2 列标签墙，全真实区域/港口名 */
+export function markets(P, m, contactHref) {
+  const tag = (s) => `<li class="markets__tag">${fmt(s)}</li>`;
+  return `<section class="section">` +
+    `<div class="container">` +
+    `<div class="section__head">` +
+    `<h2>${fmt(P.i18n.t('home.markets.h2'))}</h2>` +
+    `<p>${fmt(P.i18n.t('home.markets.intro'))}</p>` +
+    `</div>` +
+    `<div class="markets__grid">` +
+    `<div class="markets__col"><h3>${fmt(P.i18n.t('home.markets.regions_h3'))}</h3>` +
+    `<ul class="markets__tags">${(m?.regions || []).map(tag).join('')}</ul></div>` +
+    `<div class="markets__col"><h3>${fmt(P.i18n.t('home.markets.ports_h3'))}</h3>` +
+    `<ul class="markets__tags">${(m?.ports || []).map(tag).join('')}</ul></div>` +
+    `</div>` +
+    `<p class="faq__more"><a href="${esc(contactHref)}">${fmt(P.i18n.t('home.markets.cta'))}</a></p>` +
+    `</div></section>`;
 }
 
 export { attrIcon };

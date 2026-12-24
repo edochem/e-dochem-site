@@ -1,6 +1,6 @@
 // home.mjs — 首页（site-spec §3.1）
 import { esc, fmt } from '../render.mjs';
-import { ctaBar, pointList, steps, faqList, trustStrip, industryCard, productCard } from '../../components/blocks.mjs';
+import { ctaBar, pointList, steps, faqList, trustStrip, industryCard, productCard, statsBar, valueProps, markets } from '../../components/blocks.mjs';
 import * as S from '../schema.mjs';
 
 export function homePage(P) {
@@ -88,7 +88,8 @@ export function homePage(P) {
 
   const cta = ctaBar(P, H.cta, contactHref);
 
-  const body = hero + industries + products + quality + process + faq + cta;
+  const body = hero + statsBar(P, H.stats) + industries + products +
+    valueProps(P, H.value_props) + quality + process + markets(P, H.markets, contactHref) + faq + cta;
 
   const jsonLd = S.serialize(S.buildGraph(P.schemaTypes, {
     Organization: () => S.organization(P.site, P),

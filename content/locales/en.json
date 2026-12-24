@@ -316,9 +316,72 @@
       "cta": "See all questions"
     },
     "cta": {
-      "h2": "Tell us what you are buying",
-      "text": "Send the product name, grade, quantity and destination. We will come back with a quotation and the document list for that grade.",
+      "h2": "Let's discuss your chemical requirements",
+      "text": "Send the product name, grade, quantity and destination port. We will reply with a quotation, lead time and the document list for that grade.",
       "button": "Request a quotation"
+    },
+    "stats": {
+      "h2": "EDO at a glance",
+      "items": [
+        {
+          "value": "{{site.facts.annual_capacity}}",
+          "label": "Metric tons annual capacity"
+        },
+        {
+          "value": "31",
+          "label": "Products in the catalogue"
+        },
+        {
+          "value": "7",
+          "label": "Application industries"
+        },
+        {
+          "value": "4",
+          "label": "Main loading ports"
+        }
+      ]
+    },
+    "value_props": {
+      "h2": "Why buyers work with us",
+      "items": [
+        {
+          "title": "Documents ready with every order",
+          "text": "COA, MSDS / SDS and TDS are prepared for the agreed grade, together with invoice, packing list and bill of lading for customs clearance.",
+          "icon": "documents"
+        },
+        {
+          "title": "Free samples for lab verification",
+          "text": "We provide free samples so your quality team can test the material against your specification before the first order.",
+          "icon": "samples"
+        },
+        {
+          "title": "Flexible MOQ and fast dispatch",
+          "text": "MOQ is 1 MT for sodium molybdate and one 20GP for other products. Most grades are in stock and ship about one week after payment.",
+          "icon": "supply"
+        }
+      ]
+    },
+    "markets": {
+      "h2": "Where we ship",
+      "intro": "We export to buyers and distributors across these regions, with regular sailings from four Chinese ports.",
+      "regions_h3": "Export markets",
+      "regions": [
+        "Europe",
+        "North America",
+        "South America",
+        "Oceania",
+        "Asia",
+        "Middle East",
+        "Central Asia"
+      ],
+      "ports_h3": "Main loading ports",
+      "ports": [
+        "Shanghai",
+        "Qingdao",
+        "Ningbo",
+        "Tianjin"
+      ],
+      "cta": "Discuss your destination and incoterm"
     }
   },
   "products": {
@@ -1047,6 +1110,10 @@
     "legal_note": "Specifications, availability and commercial terms are confirmed at quotation."
   },
   "seo": {
+    "404": {
+      "title": "Page Not Found",
+      "description": "The page you requested does not exist or has moved. Use the links on this page to return to the site."
+    },
     "home": {
       "title": "Basic Chemical Exporter | Feed, Food, Water Treatment",
       "description": "We supply powder and crystalline basic chemicals for feed, food, leather, agriculture, water treatment and aluminium. COA, MSDS and TDS on request."
@@ -1106,10 +1173,6 @@
     "privacy": {
       "title": "Privacy Policy | How We Handle Inquiry Data",
       "description": "What personal data we collect through the inquiry form, why we collect it, how long we keep it, which processors are involved and what rights you have."
-    },
-    "404": {
-      "title": "Page Not Found",
-      "description": "The page you requested does not exist or has moved. Use the links on this page to return to the site."
     },
     "product.calcium-formate": {
       "title": "Calcium Formate | CAS 544-17-2",

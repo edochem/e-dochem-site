@@ -316,9 +316,72 @@
       "cta": "Ver todas las preguntas"
     },
     "cta": {
-      "h2": "Cuéntenos qué está comprando",
-      "text": "Envíe el nombre del producto, el grado, la cantidad y el destino. Le responderemos con una cotización y la lista de documentos de ese grado.",
+      "h2": "Hablemos de sus necesidades de productos químicos",
+      "text": "Envíe el nombre del producto, el grado, la cantidad y el puerto de destino. Le responderemos con una cotización, el plazo de entrega y la lista de documentos de ese grado.",
       "button": "Solicitar una cotización"
+    },
+    "stats": {
+      "h2": "EDO de un vistazo",
+      "items": [
+        {
+          "value": "{{site.facts.annual_capacity}}",
+          "label": "Toneladas métricas de capacidad anual"
+        },
+        {
+          "value": "31",
+          "label": "Productos en el catálogo"
+        },
+        {
+          "value": "7",
+          "label": "Industrias de aplicación"
+        },
+        {
+          "value": "4",
+          "label": "Puertos principales de carga"
+        }
+      ]
+    },
+    "value_props": {
+      "h2": "Por qué los compradores trabajan con nosotros",
+      "items": [
+        {
+          "title": "Documentación lista con cada pedido",
+          "text": "Preparamos COA, MSDS / SDS y TDS para el grado acordado, junto con factura, lista de empaque y conocimiento de embarque para el despacho de aduanas.",
+          "icon": "documents"
+        },
+        {
+          "title": "Muestras gratuitas para verificación en laboratorio",
+          "text": "Ofrecemos muestras gratuitas para que su equipo de calidad compruebe el material según su especificación antes del primer pedido.",
+          "icon": "samples"
+        },
+        {
+          "title": "MOQ flexible y envío rápido",
+          "text": "El MOQ es de 1 TM para el molibdato de sodio y de un contenedor 20GP para los demás productos. La mayoría de los grados están en stock y se envían aproximadamente una semana después del pago.",
+          "icon": "supply"
+        }
+      ]
+    },
+    "markets": {
+      "h2": "A dónde enviamos",
+      "intro": "Exportamos a compradores y distribuidores de estas regiones, con salidas regulares desde cuatro puertos chinos.",
+      "regions_h3": "Mercados de exportación",
+      "regions": [
+        "Europa",
+        "Norteamérica",
+        "Sudamérica",
+        "Oceanía",
+        "Asia",
+        "Oriente Medio",
+        "Asia Central"
+      ],
+      "ports_h3": "Puertos principales de carga",
+      "ports": [
+        "Shanghái",
+        "Qingdao",
+        "Ningbo",
+        "Tianjin"
+      ],
+      "cta": "Comente su destino y término de entrega"
     }
   },
   "products": {
@@ -1047,6 +1110,10 @@
     "legal_note": "Las especificaciones, la disponibilidad y las condiciones comerciales se confirman en la cotización."
   },
   "seo": {
+    "404": {
+      "title": "Página no encontrada",
+      "description": "La página solicitada no existe o se ha movido. Use los enlaces de esta página para volver al sitio."
+    },
     "home": {
       "title": "Exportador de químicos básicos | Piensos, alimentos, agua",
       "description": "Suministramos químicos básicos en polvo y cristalinos para alimentación animal, alimentos, cuero, agricultura, agua y aluminio. COA, MSDS y TDS a petición."
@@ -1106,10 +1173,6 @@
     "privacy": {
       "title": "Política de privacidad | Cómo tratamos los datos de consulta",
       "description": "Qué datos personales recogemos en el formulario de consulta, por qué los recogemos, cuánto tiempo los conservamos y qué derechos tiene."
-    },
-    "404": {
-      "title": "Página no encontrada",
-      "description": "La página solicitada no existe o se ha movido. Use los enlaces de esta página para volver al sitio."
     },
     "product.calcium-formate": {
       "title": "Formiato de calcio | CAS 544-17-2",

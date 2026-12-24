@@ -821,3 +821,61 @@ select.field__control { appearance: none; padding-inline-end: 40px; }
   color: var(--color-text-2);
   font-size: var(--text-small-size);
 }
+
+/* ---------- 首页新增：数字实力条 / 三大卖点栏 / 目标市场 ---------- */
+.section--brand {
+  background-color: var(--color-brand);
+  color: var(--color-on-brand);
+  padding-block: var(--space-9);
+}
+.stats-bar__title { color: var(--color-on-brand); margin-block-end: var(--space-7); }
+.stats { margin: 0; }
+.stats__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-6); }
+@media (min-width: 1024px) { .stats__list { grid-template-columns: repeat(4, 1fr); gap: 0; } }
+.stats__item {
+  display: flex; flex-direction: column-reverse;
+  padding-block-start: var(--space-4);
+  border-block-start: 1px solid var(--color-on-brand-divider);
+}
+@media (min-width: 1024px) {
+  .stats__item + .stats__item { border-block-start: 0; border-inline-start: 1px solid var(--color-on-brand-divider); padding-inline-start: var(--space-6); }
+}
+.stats__value {
+  font-size: var(--text-stat-size);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-on-brand);
+  margin: 0;
+}
+.stats__label {
+  font-size: var(--text-small-size);
+  color: var(--color-on-brand-2);
+  margin-block-start: var(--space-2);
+}
+
+.value-props__list { display: grid; gap: var(--space-5); }
+@media (min-width: 640px) { .value-props__list { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .value-props__list { grid-template-columns: repeat(3, 1fr); } }
+.value-prop {
+  display: flex; flex-direction: column;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--card-pad);
+}
+.value-prop__icon { color: var(--color-brand); margin-block-end: var(--space-4); }
+.value-prop__title { font-size: var(--text-h4-size); font-weight: 600; color: var(--color-text); }
+.value-prop__text { font-size: var(--text-small-size); line-height: var(--text-small-lh); color: var(--color-text-2); margin-block-start: var(--space-2); }
+
+.markets__grid { display: grid; gap: var(--space-7); }
+@media (min-width: 768px) { .markets__grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-9); } }
+.markets__col h3 { font-size: var(--text-h4-size); font-weight: 600; color: var(--color-text); margin-block-end: var(--space-4); }
+.markets__tags { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
+.markets__tag {
+  display: inline-flex; align-items: center; min-height: var(--tap-min);
+  padding-inline: var(--space-4);
+  background-color: var(--color-brand-tint);
+  border-radius: var(--radius-md);
+  font-size: var(--text-small-size);
+  color: var(--color-brand-strong);
+}

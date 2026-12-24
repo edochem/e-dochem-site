@@ -129,6 +129,25 @@ const SOCIAL = {
     `<path d="M8 9.4h8v5.2h-4.4L9 16.8v-2.2H8Z" ${S15}/>`,
 };
 
+// ---------------------------------------------------------------------------
+// E2. 首页卖点图标 ×3（32×32，描边 1.5，currentColor）
+// ---------------------------------------------------------------------------
+const VALUE_ICONS = {
+  // 文档轮廓（右上折角）+ 内部横线 + 对勾（单据与质检保障）
+  documents: `<path d="${DOC}" ${S15}/>` +
+    `<path d="M11 14H19M11 18H15" ${S15}/>` +
+    `<path d="M14 23l2.5 2.5 5-6" ${S15}/>`,
+  // 样品瓶：瓶盖 + 瓶身 + 内部 3 个颗粒点（免费样品检测）
+  samples: `<path d="M12 5H20M13 5V9H19V5" ${S15}/>` +
+    `<path d="M13 9L10 14V25a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V14L19 9" ${S15}/>` +
+    `<circle cx="14" cy="19" r="1" fill="currentColor" stroke="none"/>` +
+    `<circle cx="18" cy="21" r="1.2" fill="currentColor" stroke="none"/>` +
+    `<circle cx="16.5" cy="16.5" r="0.9" fill="currentColor" stroke="none"/>`,
+  // 货箱 + 向外箭头（灵活 MOQ 与发运）
+  supply: `<path d="M3 13H20V24H3Z M3 13L11.5 8L20 13" ${S15}/>` +
+    `<path d="M23 18H29M26 15l3 3-3 3" ${S15}/>`,
+};
+
 /** 方向性图标清单（design-spec §9.4，RTL 下 scaleX(-1)） */
 const DIRECTIONAL = new Set(['arrow-right', 'external']);
 
@@ -139,6 +158,9 @@ function icon(name, size) {
   }
   if (DOC_ICONS[name]) {
     return svg('0 0 32 32', size ?? 32, DOC_ICONS[name]).replace('class="icon"', cls);
+  }
+  if (VALUE_ICONS[name]) {
+    return svg('0 0 32 32', size ?? 32, VALUE_ICONS[name]).replace('class="icon"', cls);
   }
   if (ATTR[name]) {
     return svg('0 0 16 16', size ?? 16, ATTR[name]).replace('class="icon"', cls);
@@ -154,6 +176,7 @@ function icon(name, size) {
 
 export const industryIcon = (name, size) => icon(name, size);
 export const docIcon = (name, size) => icon(name, size);
+export const valuePropIcon = (name, size) => icon(name, size ?? 32);
 export const attrIcon = (name, size) => icon(name, size ?? 16);
 export const uiIcon = (name, size) => icon(name, size ?? 20);
 export const socialIcon = (name, size) => icon(name, size ?? 20);
