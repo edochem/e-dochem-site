@@ -2747,3 +2747,35 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；V28 / W-CSP 行为未变。页面总量由 **231 → 236**（+5 个 `/guides/` 页面：en 根 + 4 语），`sitemap.xml` 230 → **235**。警告 142 → **143**（新增 `/guides/` 与结构化数据扩展带来，未阻断），占位仍 **38**。提交 `913aeb5` 已推送 `origin/main`，待 EdgeOne 自动部署并完成公网验收。
+
+---
+
+## v3 契约变更记录 · 第十四批（真实 E-DO 品牌 logo 替换占位单晶标）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户提供公司正式 logo（E-DO，品牌蓝 + 青绿，1200×900 JPG 白底），要求集成到网站。此前页头/页脚/og:image/favicon 均为占位六边形单晶标（M3 抽象图形），与真实品牌不符。
+> **变更范围**：`src/assets/brand/`（新增 3 个透明底 PNG）、`src/build/assets.mjs`、`content/site.json`、`src/build/seo.mjs`、`src/components/header.mjs`、`src/components/footer.mjs`、`src/styles/layout.css`、`edgeone.json` 与 `deploy/edgeone.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；CSP `img-src 'self' data:` 原已允许同源 PNG，无需改 CSP。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 55 | **真实 logo 三件套落地** | `src/assets/brand/logo-real.png`（480×443 彩色透明，128,723 B）、`logo-real-white.png`（480×443 纯白反白透明，28,794 B）、`favicon-real.png`（64×64 彩色透明，3,063 B） | 由用户 1200×900 JPG 裁掉白边（bbox 199,76–1007,821）+ 软抠白底（反解前景色消除白晕）+ 双线性缩放生成，零第三方依赖（sips 转 PNG + 自写 Node PNG 解码/编码）。**原始彩色版页头用，纯白反白版页脚深底用**（品牌蓝在 `#123C63` 深蓝底对比不足） |
+| 56 | **资产映射与品牌路径更新** | `src/build/assets.mjs` → `dist/images/brand/logo.png`、`logo-white.png`、`dist/favicon.png`；`content/site.json` → `brand.logo` / `logo_dark` / `favicon` | Organization JSON-LD `logo` 同步指向 `https://www.e-dochem.com/images/brand/logo.png`；`<link rel="icon">` 的 `type` 按扩展名推导（`.png` → `image/png`，非硬编码 svg）。原占位 SVG 文件保留不删，避免破坏既有资产清单，但页面已不再引用 |
+| 57 | **页头 / 页脚改为 `<img>` 真实 logo** | `src/components/header.mjs`、`src/components/footer.mjs`、`src/styles/layout.css` | 页头 `<img class="brand__logo" src="/images/brand/logo.png" alt="EDO" width="52" height="48" decoding="async">`，页脚用 `logo-white.png`；**移除 `.brand__name` / `.site-footer__brand-name` 文字品牌名**，因为真实 logo 已含「E-DO」字样，避免图文重复。桌面 52×48、移动端 44×40；`flex-shrink: 0` 防压缩。`alt` 与 `<a aria-label>` 均为品牌名 |
+| 58 | **og:image 改用真实 logo** | `src/build/assets.mjs` → `buildOgPng` + 新增 `decodePngRgba` / `resizeRgba` | 由「深蓝底 + M3 单晶 + 位图字体品牌名」改为「白底 + 极淡 M1 晶格 + 居中 420px 真实彩色 logo + 底部 `BASIC CHEMICALS EXPORTER` 定位文案」。W17 守卫保留但当前不触发（品牌名已不靠位图字体绘制），注释已更正 |
+| 59 | **favicon 缓存规则同步** | `edgeone.json`、`deploy/edgeone.json` | `/favicon.svg` → `/favicon.png`（`public, max-age=604800`），与 `brand.favicon` 一致；headers 仍 9 条、redirects 3 条 |
+
+### 磁盘现状核对（第十四批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **236** / sitemap **235** / 警告 **143** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 首页 HTML | `.brand__logo` → `/images/brand/logo.png`；`.site-footer__logo` → `/images/brand/logo-white.png`；`<link rel="icon" ... type="image/png">` | ✅ 已核验 |
+| `og:image` | `dist/images/og/default-og.png` 123,338 B，白底 + 真实 logo + 定位文案 | ✅ 已目视核验 |
+| 零依赖约束 | `package.json` 无 dependencies；PNG 处理全用 Node 内置 `zlib` + `sips` | ✅ 未破坏 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **236**、sitemap **235**、警告 **143**、占位 **38** 均不变；CSS 因布局规则变更换名为 `app.ab6ec486.css`（57,158 B）。`dist/images/*` 短缓存（`86400, must-revalidate`）保证 logo 更新可被访客及时获取。

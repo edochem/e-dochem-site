@@ -1,6 +1,6 @@
 // header.mjs — 页头（skip link / 品牌 / 主导航 / 语言切换器 / 主 CTA / 移动端面板）
 import { esc, fmt } from '../build/render.mjs';
-import { brandMark, uiIcon } from '../build/icons.mjs';
+import { uiIcon } from '../build/icons.mjs';
 import { HEADER_NAV_KEYS } from '../build/contract.mjs';
 
 /**
@@ -48,8 +48,7 @@ export function header(P) {
   <nav class="header-nav" aria-label="${esc(i18n.t('nav.main_nav_label'))}">
     <div class="container site-header__inner">
       <a class="brand" href="${esc(homeHref)}" aria-label="${esc(site.brand.name)}">
-        ${brandMark(32)}
-        <span class="brand__name">${esc(site.brand.name)}</span>
+        <img class="brand__logo" src="${esc(site.brand.logo)}" alt="${esc(site.brand.name)}" width="52" height="48" decoding="async">
       </a>
       <div class="site-nav">
         <ul class="site-nav__list">${desktopItems}</ul>

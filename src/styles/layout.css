@@ -97,31 +97,16 @@
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
   color: var(--color-brand);
   text-decoration: none;
   min-height: var(--tap-min);
-  min-width: 0;          /* 允许品牌名先收缩（省略号），把空间让给导航 */
-  flex-shrink: 1;
+  flex-shrink: 0;
 }
 .brand:visited { color: var(--color-brand); }
 .brand:hover { color: var(--color-brand-strong); text-decoration: none; }
-.brand__name {
-  font-size: var(--text-h4-size);
-  font-weight: 700;
-  line-height: 1.2;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 180px;
-  min-width: 0;
-  flex: 0 1 auto;      /* 只有品牌名可以收缩；logo 标记不参与收缩 */
-}
-/* 品牌几何标记固定 32px，不允许被 flex 压缩（base.css 的 svg{max-width:100%} 会让它缩成一个点） */
-.brand .brand-mark { flex: 0 0 32px; width: 32px; height: 32px; min-width: 32px; }
-/* 品牌整体最小宽度 = logo 32 + gap 8；空间不足时只让品牌名省略 */
-.brand { min-width: 40px; }
-@media (max-width: 639px) { .brand__name { max-width: 140px; } }
+/* 真实 E-DO logo（透明底 PNG，自带 E-DO 字样，不再叠加文字品牌名）；固定尺寸不被 flex 压缩 */
+.brand .brand__logo { display: block; flex: 0 0 auto; width: 52px; height: 48px; }
+@media (max-width: 639px) { .brand .brand__logo { width: 44px; height: 40px; } }
 
 .site-nav { display: none; margin-inline-start: var(--space-4); flex-shrink: 0; }
 .site-nav__list { display: flex; align-items: center; gap: var(--space-1); }
@@ -380,8 +365,9 @@ html:not(.js) .lang-switcher { display: none; }
 .site-footer__grid { display: grid; gap: var(--space-8); }
 @media (min-width: 640px) { .site-footer__grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1024px) { .site-footer__grid { grid-template-columns: repeat(4, 1fr); } }
-.site-footer__brand { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--color-on-brand); }
-.site-footer__brand-name { font-size: var(--text-h4-size); font-weight: 700; color: var(--color-on-brand); }
+.site-footer__brand { display: inline-flex; align-items: center; color: var(--color-on-brand); }
+/* 页脚深底用纯白反白版 logo（真实品牌色的蓝色在深蓝底上对比不足） */
+.site-footer__logo { display: block; width: 52px; height: 48px; }
 .site-footer__tagline {
   margin-block-start: var(--space-3);
   font-size: var(--text-small-size);

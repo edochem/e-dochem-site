@@ -62,6 +62,10 @@ export function buildAssets(outDir) {
     ['brand/favicon.svg', 'favicon.svg'],
     ['brand/logo.svg', 'images/brand/logo.svg'],
     ['brand/logo-dark.svg', 'images/brand/logo-dark.svg'],
+    // 真实 E-DO 品牌 logo（用户提供，透明底 PNG；彩色版页头 / 白色反白版页脚 / favicon）
+    ['brand/logo-real.png', 'images/brand/logo.png'],
+    ['brand/logo-real-white.png', 'images/brand/logo-white.png'],
+    ['brand/favicon-real.png', 'favicon.png'],
     ['abstract/hero-lattice.svg', 'images/abstract/hero-lattice.svg'],
     ['abstract/empty-void.svg', 'images/abstract/empty-void.svg'],
   ];
@@ -122,6 +126,77 @@ export function encodePng(w, h, rgb) {
   ]);
 }
 
+/**
+ * 解码 8-bit RGB/RGBA 非隔行 PNG（零依赖，仅用于把真实品牌 logo 叠加到 og:image）。
+ * 支持 PNG 全部 5 种行 filter（None / Sub / Up / Average / Paeth）。
+ * @returns {{w:number,h:number,data:Buffer}} RGBA 像素，长度 w*h*4
+ */
+export function decodePngRgba(filePath) {
+  const b = fs.readFileSync(filePath);
+  let p = 8, w = 0, h = 0, ct = 0, idat = [];
+  while (p < b.length) {
+    const len = b.readUInt32BE(p), t = b.toString('ascii', p + 4, p + 8);
+    if (t === 'IHDR') {
+      w = b.readUInt32BE(p + 8); h = b.readUInt32BE(p + 12);
+      if (b[p + 16] !== 8 || b[p + 20] !== 0) throw new Error('[assets] og:image logo 仅支持 8-bit 非隔行 PNG');
+      ct = b[p + 17];
+    }
+    if (t === 'IDAT') idat.push(b.subarray(p + 8, p + 8 + len));
+    p += 12 + len;
+  }
+  if (ct !== 2 && ct !== 6) throw new Error(`[assets] og:image logo 仅支持 RGB/RGBA PNG（colorType=${ct}）`);
+  const bpp = ct === 6 ? 4 : 3;
+  const raw = zlib.inflateSync(Buffer.concat(idat));
+  const stride = w * bpp;
+  const dec = Buffer.alloc(w * h * bpp);
+  for (let y = 0; y < h; y++) {
+    const f = raw[y * (stride + 1)];
+    const row = raw.subarray(y * (stride + 1) + 1, y * (stride + 1) + 1 + stride);
+    for (let x = 0; x < stride; x++) {
+      const a = x >= bpp ? dec[y * stride + x - bpp] : 0;
+      const up = y > 0 ? dec[(y - 1) * stride + x] : 0;
+      const c = (x >= bpp && y > 0) ? dec[(y - 1) * stride + x - bpp] : 0;
+      let v = row[x];
+      if (f === 1) v += a;
+      else if (f === 2) v += up;
+      else if (f === 3) v += (a + up) >> 1;
+      else if (f === 4) {
+        const pp = a + up - c;
+        const pa = Math.abs(pp - a), pb = Math.abs(pp - up), pc = Math.abs(pp - c);
+        v += (pa <= pb && pa <= pc) ? a : (pb <= pc ? up : c);
+      }
+      dec[y * stride + x] = v & 0xff;
+    }
+  }
+  const rgba = Buffer.alloc(w * h * 4);
+  for (let i = 0; i < w * h; i++) {
+    rgba[i * 4] = dec[i * bpp];
+    rgba[i * 4 + 1] = dec[i * bpp + 1];
+    rgba[i * 4 + 2] = dec[i * bpp + 2];
+    rgba[i * 4 + 3] = bpp === 4 ? dec[i * bpp + 3] : 255;
+  }
+  return { w, h, data: rgba };
+}
+
+/** 双线性缩放 RGBA 像素（零依赖，用于 og:image 上的品牌 logo） */
+function resizeRgba(src, sw, sh, dw, dh) {
+  const out = Buffer.alloc(dw * dh * 4);
+  for (let y = 0; y < dh; y++) {
+    const sy = (y + 0.5) * sh / dh - 0.5;
+    const y0 = Math.max(0, Math.floor(sy)), y1 = Math.min(sh - 1, y0 + 1), fy = sy - y0;
+    for (let x = 0; x < dw; x++) {
+      const sx = (x + 0.5) * sw / dw - 0.5;
+      const x0 = Math.max(0, Math.floor(sx)), x1 = Math.min(sw - 1, x0 + 1), fx = sx - x0;
+      for (let k = 0; k < 4; k++) {
+        const v00 = src[(y0 * sw + x0) * 4 + k], v10 = src[(y0 * sw + x1) * 4 + k];
+        const v01 = src[(y1 * sw + x0) * 4 + k], v11 = src[(y1 * sw + x1) * 4 + k];
+        out[(y * dw + x) * 4 + k] = Math.round((v00 * (1 - fx) + v10 * fx) * (1 - fy) + (v01 * (1 - fx) + v11 * fx) * fy);
+      }
+    }
+  }
+  return out;
+}
+
 // 5×7 位图字体（仅大写字母 / 数字 / 少量符号），用于在 og:image 上绘制品牌名
 const FONT = {
   A: ['01110', '10001', '10001', '11111', '10001', '10001', '10001'],
@@ -168,6 +243,9 @@ const FONT = {
 
 /**
  * W17 —— og:image 品牌名绘制隐患（构建期警告，不改变绘制行为）。
+ *
+ * 2026-12-24：og:image 已改为叠加用户提供的真实 E-DO logo PNG + 固定英文定位文案，
+ * 品牌名不再由位图字体绘制；本守卫保留，仅在未来改回位图字体绘制品牌名时相关。
  *
  * buildOgPng 的品牌名用内置 5×7 位图字体绘制，只有两个上线后才会暴露的问题：
  *   (a) `FONT[ch] || FONT[' ']` 会把 FONT 未收录的字符（如中文 / 日文 / 韩文品牌名）
@@ -218,14 +296,15 @@ export function checkOgBrandName(site) {
 
 /**
  * 生成 1200×630 的 og:image PNG。
- * 构图：M1 六边形晶格纹理（低不透明度）+ M3 单晶图形标 + 品牌名（若非占位）。
- * 硬规则：图形不表达产品颜色——只用品牌深蓝底与白色描边，不填充白色晶体。
+ * 构图（2026-12-24 更新）：M1 六边形晶格纹理（低不透明度）+ 真实 E-DO 品牌 logo（透明底 PNG，
+ * 居中放大）+ 底部固定定位文案。硬规则：图形不表达产品颜色；真实 logo 使用用户提供的品牌蓝/青绿。
  */
 export function buildOgPng(site) {
   const W = 1200, H = 630;
   const buf = Buffer.alloc(W * H * 3);
-  const BG = [0x12, 0x3C, 0x63];
-  const FG = [0xFF, 0xFF, 0xFF];
+  // 白底承载真实彩色 logo（最还原品牌色）；晶格纹理与底部定位文案用品牌深蓝
+  const BG = [0xFF, 0xFF, 0xFF];
+  const FG = [0x12, 0x3C, 0x63];
 
   const setPx = (x, y, c, a) => {
     if (x < 0 || y < 0 || x >= W || y >= H) return;
@@ -271,51 +350,51 @@ export function buildOgPng(site) {
     return pts;
   };
 
-  // M1 晶格（边长 24，描边 1，不透明度 0.08）
+  // M1 晶格（边长 24，描边 1；drawLine 会重复覆盖同一像素，故单次 alpha 取 0.008，累积后约为极淡底纹）
   const S = 24;
   const HW = Math.sqrt(3) * S;
   for (let row = -1; row * 1.5 * S < H + 2 * S; row++) {
     for (let col = -1; col * HW < W + 2 * HW; col++) {
       const cx = col * HW + (row % 2 ? HW / 2 : 0);
       const cy = row * 1.5 * S;
-      hex(cx, cy, S, FG, 0.08, 1);
+      hex(cx, cy, S, FG, 0.008, 1);
     }
   }
 
-  // M3 单晶图形标（居中偏左）
-  const cx = 420, cy = 315, R = 130;
-  hex(cx, cy, R, FG, 1, 12);
-  drawLine(cx - 72, cy + 72, cx + 30, cy - 30, FG, 1, 12);
-  for (let dy = -14; dy <= 14; dy++) {
-    for (let dx = -14; dx <= 14; dx++) {
-      if (dx * dx + dy * dy <= 196) setPx(Math.round(cx + 68 + dx), Math.round(cy - 68 + dy), FG, 1);
+  // 真实 E-DO 品牌 logo（透明底 PNG，居中放大）
+  const logo = decodePngRgba(path.join(SRC_DIR, 'assets', 'brand', 'logo-real.png'));
+  const lw = 420, lh = Math.round(logo.h * lw / logo.w);
+  const scaled = resizeRgba(logo.data, logo.w, logo.h, lw, lh);
+  const ox = Math.round((W - lw) / 2), oy = 62;
+  for (let y = 0; y < lh; y++) {
+    for (let x = 0; x < lw; x++) {
+      const si = (y * lw + x) * 4;
+      const a = scaled[si + 3] / 255;
+      if (a <= 0) continue;
+      setPx(ox + x, oy + y, [scaled[si], scaled[si + 1], scaled[si + 2]], a);
     }
   }
 
-  // 品牌名（占位时跳过）
-  const name = site.brand.short_name || site.brand.name || '';
-  const isPlaceholder = /\{\{[A-Z][A-Z0-9_]*\}\}/.test(name);
-  if (!isPlaceholder) {
-    const text = name.toUpperCase();
-    const scale = 8;
-    const charW = 5 * scale + scale;
-    const totalW = text.length * charW;
-    let x = Math.max(40, Math.round((W - totalW) / 2));
-    const y0 = 500;
-    for (const ch of text) {
-      const g = FONT[ch] || FONT[' '];
-      for (let r = 0; r < 7; r++) {
-        for (let c = 0; c < 5; c++) {
-          if (g[r][c] !== '1') continue;
-          for (let dy = 0; dy < scale; dy++) {
-            for (let dx = 0; dx < scale; dx++) {
-              setPx(x + c * scale + dx, y0 + r * scale + dy, FG, 1);
-            }
+  // 底部固定定位文案（品牌深蓝 5×7 位图字体；不重复绘制 logo 内已有的 E-DO 字样）
+  const text = 'BASIC CHEMICALS EXPORTER';
+  const scale = 5;
+  const charW = 5 * scale + scale;
+  const totalW = text.length * charW;
+  let x = Math.max(40, Math.round((W - totalW) / 2));
+  const y0 = 530;
+  for (const ch of text) {
+    const g = FONT[ch] || FONT[' '];
+    for (let r = 0; r < 7; r++) {
+      for (let c = 0; c < 5; c++) {
+        if (g[r][c] !== '1') continue;
+        for (let dy = 0; dy < scale; dy++) {
+          for (let dx = 0; dx < scale; dx++) {
+            setPx(x + c * scale + dx, y0 + r * scale + dy, FG, 1);
           }
         }
       }
-      x += charW;
     }
+    x += charW;
   }
 
   return encodePng(W, H, buf);

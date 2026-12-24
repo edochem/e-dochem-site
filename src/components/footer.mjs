@@ -1,6 +1,6 @@
 // footer.mjs — 页脚（design-spec §7.12，深底）
 import { esc, fmt } from '../build/render.mjs';
-import { brandMark, socialIcon } from '../build/icons.mjs';
+import { socialIcon } from '../build/icons.mjs';
 
 const isPlaceholder = (v) => typeof v === 'string' && /\{\{[A-Z][A-Z0-9_]*\}\}/.test(v);
 
@@ -57,8 +57,7 @@ export function footer(P) {
     <div class="site-footer__grid">
       <div>
         <span class="site-footer__brand">
-          ${brandMark(32)}
-          <span class="site-footer__brand-name">${esc(site.brand.name)}</span>
+          <img class="site-footer__logo" src="${esc(site.brand.logo_dark || site.brand.logo)}" alt="${esc(site.brand.name)}" width="52" height="48" decoding="async">
         </span>
         <p class="site-footer__tagline">${fmt(i18n.t('footer.tagline'))}</p>
       </div>

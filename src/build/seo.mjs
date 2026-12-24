@@ -72,7 +72,9 @@ export function buildHead(o) {
   out.push(`<meta property="og:image:height" content="630">`);
   out.push(`<meta name="twitter:card" content="${esc(site.seo.twitter_card)}">`);
   // 资源
-  out.push(`<link rel="icon" href="${esc(site.brand.favicon)}" type="image/svg+xml">`);
+  const faviconHref = site.brand.favicon || '/favicon.svg';
+  const faviconType = faviconHref.endsWith('.png') ? 'image/png' : 'image/svg+xml';
+  out.push(`<link rel="icon" href="${esc(faviconHref)}" type="${faviconType}">`);
   out.push(`<link rel="stylesheet" href="${esc(o.cssHref)}">`);
   if (o.jsHref) out.push(`<script src="${esc(o.jsHref)}" defer></script>`);
   if (o.jsonLd) out.push(`<script type="application/ld+json">${o.jsonLd}</script>`);

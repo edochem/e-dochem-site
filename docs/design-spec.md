@@ -3551,3 +3551,17 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 2. **首屏双 CTA**：主按钮（询盘联系页）+ WhatsApp 直达 `.btn--whatsapp`（`background-color: var(--color-accent)`、`color: #FFFFFF`、hover 用 `--color-accent-strong`，`:visited` 显式锁白色）。这是**青绿强调色首次用于主行动按钮**——需确认与 §3.5 的边界：仅用于首屏 WhatsApp 这一个转化入口，语义色（success / warning / danger / info）仍一律不得作按钮底色，深蓝 CTA 条与页脚仍不得用青绿。
 3. **`/guides/` 指南页样式**：`.guide-toc`（`--color-surface` + `--color-border` + `--radius-md`）、`.guide-article__title`（`var(--text-h3-size)`）、`.guide-article__intro` 与复用 `.point-list`；FAQ 沿用既有手风琴。全部引用现有 tokens，无硬编码色值、无 `style=` 属性，CSP `style-src 'self'` 校验通过。
 4. **阿语 RTL 注意**：首页数字实力条已用 `<span class="bidi-ltr" dir="ltr">` 隔离数字；WhatsApp 按钮与指南页目录在 RTL 下走逻辑属性，不写 `margin-left/right`。
+
+---
+
+## v8 补充：真实 E-DO 品牌 logo（2026-12-24）
+
+> **背景**：用户提供正式 logo（品牌蓝 `#0B9FE0` 系 + 青绿 `#4DB894` 系，含「E-DO」字样），替换此前占位的 M3 六边形单晶抽象标。本轮是**品牌资产替换**，不改 §3.5 强调色边界（青绿仍只做强调色；真实 logo 作为品牌 imagery 是独立例外，不属于按钮/关键数字用色）。
+
+1. **三件套与色彩取舍**：
+   - 页头：`/images/brand/logo.png` —— 480×443 彩色透明底 PNG，桌面 52×48px、移动端 44×40px，显示 2x/3x 屏清晰。
+   - 页脚：`/images/brand/logo-white.png` —— 同尺寸纯白反白版。**为什么不用彩色版**：品牌蓝在页脚深蓝底 `#123C63` 上对比度不足，反白版保证辨识度。
+   - 浏览器标签：`/favicon.png` —— 64×64 彩色透明底。
+2. **图文不重复**：真实 logo 自带「E-DO」字样，故移除页头 `.brand__name` 与页脚 `.site-footer__brand-name` 文字品牌名；`.brand` 由 `flex-shrink: 1` 改为 `0`，logo 固定尺寸不被 flex 压缩（原「品牌名省略让位给导航」的机制随文字移除而失效，因为 logo 已是固定 52px）。无障碍依赖 `<a aria-label="EDO">` 与 `<img alt="EDO">`。
+3. **og:image 构图**：由「深蓝底 + M3 单晶 + 位图字体品牌名」改为「白底 + 极淡 M1 晶格 + 居中 420px 真实彩色 logo + 底部 `BASIC CHEMICALS EXPORTER` 定位文案」。晶格单次 alpha 取 0.008（`drawLine` 对同一像素重复覆盖，累积后呈极淡底纹），避免与 logo 争视觉。所有 PNG 处理用 Node 内置 `zlib` 零依赖完成，不引入图像库。
+4. **缓存一致性**：`/images/*` 沿用 `public, max-age=86400, must-revalidate`（不带哈希，短缓存保证换图 24 小时内可见）；`/favicon.png` 沿用 7 天缓存。CSP `img-src 'self' data:` 无需改动。

@@ -3,9 +3,9 @@
     "name": "EDO",
     "legal_name": "Shanghai E-DO International LLC",
     "short_name": "EDO",
-    "logo": "/images/brand/logo.svg",
-    "logo_dark": "/images/brand/logo-dark.svg",
-    "favicon": "/favicon.svg"
+    "logo": "/images/brand/logo.png",
+    "logo_dark": "/images/brand/logo-white.png",
+    "favicon": "/favicon.png"
   },
   "contact": {
     "email": "info@e-dochem.com",
