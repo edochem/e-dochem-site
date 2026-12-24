@@ -258,7 +258,7 @@
     "industries": {
       "h2": "Aplicaciones por industria",
       "intro": "Elija su aplicación y encuentre el grado adecuado.",
-      "cta": "Ver las siete industrias"
+      "cta": "Ver las ocho industrias"
     },
     "products": {
       "h2": "Productos representativos",
@@ -429,7 +429,7 @@
   },
   "industries": {
     "h1": "Industrias a las que suministramos",
-    "intro": "Siete áreas de aplicación. Cada página explica para qué se utilizan los productos químicos, qué productos suministramos para ese uso y qué parámetros suelen confirmar primero los compradores.",
+    "intro": "Ocho áreas de aplicación. Cada página explica para qué se utilizan los productos químicos, qué productos suministramos para ese uso y qué parámetros suelen confirmar primero los compradores.",
     "card_cta": "Ver los productos de esta industria",
     "product_count_template": "{{count}} productos",
     "cta": {
@@ -780,7 +780,7 @@
     "story": {
       "h2": "Qué hacemos",
       "paragraphs": [
-        "Suministramos productos químicos básicos en polvo y en forma cristalina para siete áreas de aplicación: alimentación animal, procesamiento de alimentos, cuero, manufactura industrial, agricultura, tratamiento de agua y aluminio. Nuestro papel es ajustar el grado a la especificación del comprador, gestionar el embalaje y la documentación de exportación y entregar en el destino acordado.",
+        "Suministramos productos químicos básicos en polvo y en forma cristalina para ocho áreas de aplicación: alimentación animal, procesamiento de alimentos, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera. Nuestro papel es ajustar el grado a la especificación del comprador, gestionar el embalaje y la documentación de exportación y entregar en el destino acordado.",
         "La lista de productos de este sitio es una gama de muestra que muestra cómo organizamos el suministro por aplicación. Envíenos su especificación y confirmaremos qué podemos suministrar para ella."
       ]
     },
@@ -1125,8 +1125,8 @@
       "description": "Consulte nuestra lista de productos químicos básicos por industria. Cada ficha muestra número CAS, aspecto, embalaje y parámetros de especificación."
     },
     "industries": {
-      "title": "Industrias a las que suministramos | Siete áreas",
-      "description": "Siete industrias y una sola vía de suministro: alimentación animal, alimentos, cuero, industrial, agricultura, agua y aluminio."
+      "title": "Industrias a las que suministramos | Ocho áreas",
+      "description": "Ocho industrias y una sola vía de suministro: alimentación animal, alimentos, cuero, industrial, agricultura, agua, aluminio y perforación petrolera."
     },
     "about": {
       "title": "Quiénes somos | Empresa de exportación de químicos",
@@ -1303,6 +1303,10 @@
     "guides": {
       "title": "Guías de compra y exportación de químicos básicos | EDO",
       "description": "Guías prácticas para especificar grados, preparar documentos de exportación y elegir envases de químicos básicos desde China. MOQ desde 1 TM, con COA / MSDS / TDS."
+    },
+    "industry.oilfield-drilling": {
+      "title": "Productos Químicos para Perforación Petrolera | EDO",
+      "description": "Productos químicos básicos en polvo y cristales para perforación petrolera y fluidos, según especificación del comprador, con COA, MSDS y TDS."
     }
   },
   "product.calcium-formate": {
@@ -3657,6 +3661,54 @@
       "h2": "¿Listo para enviar su especificación?",
       "text": "Envíe producto, grado, cantidad y puerto de destino. Responderemos con una cotización y la lista de documentos de ese grado.",
       "button": "Solicitar cotización"
+    }
+  },
+  "industry.oilfield-drilling": {
+    "name": "Perforación Petrolera",
+    "h1": "Productos químicos para perforación petrolera y fluidos",
+    "intro": "Productos químicos básicos en polvo y cristales, suministrados según la especificación del comprador para operaciones de perforación petrolera y fluidos relacionados. Indíquenos los parámetros que necesita y confirmaremos el grado, el embalaje y la documentación antes de cotizar.",
+    "applications": {
+      "h2": "Lo que el comprador confirma antes de pedir",
+      "items": [
+        {
+          "title": "Parámetros del sistema de fluido",
+          "text": "La viscosidad, el control de filtración, el pH y la tolerancia a sólidos dependen del sistema de fluido y de la formación. Cotizamos según el ensayo y los límites que usted especifique."
+        },
+        {
+          "title": "Embalaje y manejo en obra",
+          "text": "El embalaje en saco o a granel, la protección contra la humedad y el etiquetado se acuerdan antes del pedido para que el material llegue listo para su uso en campo."
+        },
+        {
+          "title": "Documentación de compra",
+          "text": "El COA, el MSDS y el TDS se entregan con la cotización del grado suministrado, junto con los Incoterms y el plazo acordados."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Productos para esta industria",
+      "intro": "Estamos incorporando los productos para Perforación Petrolera. Envíenos su especificación y destino y confirmaremos directamente el producto y el grado disponibles."
+    },
+    "cta": {
+      "h2": "Envíenos su especificación de perforación",
+      "text": "Indíquenos los parámetros, la cantidad y el destino. Confirmaremos el grado y los documentos antes de cotizar.",
+      "button": "Solicitar cotización para perforación petrolera"
+    },
+    "why_us": {
+      "h2": "Por qué los compradores trabajan con nosotros",
+      "points": [
+        {
+          "title": "Primero la especificación",
+          "text": "Cotizamos según su especificación, no según un grado fijo de catálogo. El ensayo, los límites de impurezas, el tamaño de partícula y el embalaje se confirman antes de cerrar el pedido."
+        },
+        {
+          "title": "Los documentos son parte de la entrega",
+          "text": "El COA, la MSDS y la TDS se tratan como parte del producto. En la cotización le indicamos qué documentos están disponibles para el grado que compra."
+        },
+        {
+          "title": "Condiciones comerciales por delante",
+          "text": "El precio, la cantidad mínima, el plazo y las condiciones de pago figuran en la cotización, para que pueda comparar ofertas sobre la misma base."
+        }
+      ]
     }
   }
 }

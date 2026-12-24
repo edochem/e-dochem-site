@@ -174,6 +174,7 @@ URL：`/industries/<industry-slug>/`
 | 农业 | `agriculture` | 同上 |
 | 水处理 | `water-treatment` | 同上 |
 | 铝工业 | `aluminum-industry` | 同上 |
+| 油田钻井 | `oilfield-drilling` | 同上（第十五批新增；当前 0 产品，渲染空态，待用户确认产品归属） |
 
 关键区块（按渲染顺序）：
 1. 面包屑：首页 / 应用行业 / `<行业名>`
@@ -492,8 +493,8 @@ URL：`/404.html`（静态托管的自定义错误页）
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `slug` | string | 是 | 固定 7 个值之一，见下表 |
-| `order` | number | 是 | 1–7 的正整数，全局唯一 |
+| `slug` | string | 是 | 固定 8 个值之一，见下表 |
+| `order` | number | 是 | 1–8 的正整数，全局唯一 |
 | `icon` | string | 是 | 图标枚举，见下表 |
 
 **`slug` 与 `icon` 的固定对应关系**（与磁盘现状一致，不得改动）：
@@ -507,8 +508,9 @@ URL：`/404.html`（静态托管的自定义错误页）
 | 5 | `agriculture` | `agriculture` | 农业 |
 | 6 | `water-treatment` | `water` | 水处理 |
 | 7 | `aluminum-industry` | `aluminum` | 铝工业 |
+| 8 | `oilfield-drilling` | `oilfield` | 油田钻井（第十五批新增） |
 
-**校验**：`slug` 必须是这 7 个值且不重复；`order` 唯一；`icon` 必须在白名单 `{feed, food, leather, industrial, agriculture, water, aluminum}` 内（未知图标 → 构建失败）；数组长度必须为 7。
+**校验**：`slug` 必须是这 8 个值且不重复；`order` 唯一；`icon` 必须在白名单 `{feed, food, leather, industrial, agriculture, water, aluminum, oilfield}` 内（未知图标 → 构建失败）；数组长度必须等于 `INDUSTRY_SLUGS.length`（当前 8）。
 
 **示例**（即当前文件内容）：
 
@@ -2781,3 +2783,38 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 **未新增、未重编规则编号**；页面总量 **236**、sitemap **235**、警告 **143**、占位 **38** 均不变；CSS 因布局规则变更换名为 `app.ab6ec486.css`（57,158 B）。`dist/images/*` 短缓存（`86400, must-revalidate`）保证 logo 更新可被访客及时获取。
 
 > **2026-12-24 追加（同属第十四批，品牌资产收尾）**：用户要求把首页 H1 从长描述句换成「让客户记得住、简洁专业有创意」的公司 slogan。先试 `Precision in Every Gram.`，用户最终拍板采用 **`Chemistry You Can Count On.`**（`count on` 双关「可信赖」与「可计量」，简洁、专业、有记忆点）。五语 `home.h1` 最终值：en `Chemistry You Can Count On.` / es `Química en la que puede confiar.` / ar `كيمياء يمكنك الاعتماد عليها` / ja `頼れる化学を、確かな供給で。` / ko `믿을 수 있는 화학, 정확한 공급.`。**SEO 关键词不丢**：`seo.home.title`（`Basic Chemicals Supplier & Exporter in China | EDO`）、`seo.home.description` 与 `home.hero.sub` 均保持不变，继续承载 `supplier / exporter / China / specification / COA` 等高价值词；H1 专注品牌记忆点，符合国际 B2B 站「slogan 作 H1 + 关键词作 title」的通行分工。构建仍为 236 页 / 警告 143 / 占位 38 / 阻断 0。
+
+---
+
+## v3 契约变更记录 · 第十五批（新增第 8 个应用行业：油田钻井）
+
+> **变更日期**：2026-12-24
+> **触发原因**：用户要求「产品的用途分类增加一个油田钻井行业」。
+> **变更范围**：`content/industries.json`、`src/build/contract.mjs`、`src/build/validate.mjs`、`src/build/seo.mjs`、`src/build/icons.mjs`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/site-spec.md`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；V02 长度上限由硬编码 `7` 改为 `INDUSTRY_SLUGS.length`（当前 8），`expectedSeoKeys` 由 `industries` 动态派生故自动纳入 `industry.oilfield-drilling`。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 60 | **新增行业 `oilfield-drilling`（order 8 / icon `oilfield`）** | `content/industries.json`、`src/build/contract.mjs`（`INDUSTRY_SLUGS` + `INDUSTRY_ICONS`）、`src/build/validate.mjs` | V02 长度与 order 上限改读 `INDUSTRY_SLUGS.length`，避免下次扩类再漏改；W12 文案「7 个行业详情页」改为 `${industries.length}` 动态值 |
+| 61 | **新增手写行业图标 `oilfield`** | `src/build/icons.mjs` → `INDUSTRY.oilfield` | 48×48 六边形底座 + 井架三角 + 横梁 + 入地钻杆 + 地层线，描边 2、`currentColor`，与前 7 个图标同风格；注释 `×7` → `×8` |
+| 62 | **`llms.txt` 行业清单改为单一事实来源** | `src/build/seo.mjs` → `buildLlmsTxt` | 原先硬编码 7 个 slug 数组改为直接遍历 `INDUSTRY_SLUGS`，新行业自动进入 AI 搜索事实清单 |
+| 63 | **五语内容同步** | `content/locales/*.json` | 每语 5 处「7→8」文案（`home.industries.cta`、`industries.intro`、`about.story.paragraphs[0]`、`seo.industries.title/description`）全部补充油田钻井；新增 `industry.oilfield-drilling` 完整块（name/h1/intro/applications/products/why_us/cta，其中 `why_us` 复用同语言铝工业的通用承诺）与 `seo["industry.oilfield-drilling"]` |
+
+### 关键取舍（禁止编造）
+
+- **产品归属暂不改动**：`content/products.json` 的 31 个产品 `industries[]` 均未挂 `oilfield-drilling`，因此该行业页渲染 `products.empty_state`、产品中心整组跳过、行业总览与首页卡片隐藏计数行（§3.2 / §5.5.6 空态能力），触发 W13 1 条（已登记、不阻断）。
+- **文案不编造具体产品用途**：新行业的 `applications` 改为「采购方在下单前确认的参数」（流体系统参数、包装与现场搬运、采购单据），不声称具体产品已供油田钻井；`products.intro` 明确写「产品目录陆续补充中，请发规格与目的地确认」。
+- **W08 保持现状**：与其余 7 个行业一致，`industry.oilfield-drilling.faq.items` 缺省（W08 由 35 → 40 条），FAQ 区块整块不渲染。
+
+### 磁盘现状核对（第十五批，2026-12-24）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 页面增量 | 236 → **241**（+5 个五语 `/industries/oilfield-drilling/` 详情页） | ✅ 已核验 |
+| 行业总览与首页卡片 | 8 张卡片，新 `oilfield` 图标已在 `dist/industries/index.html` 与 `dist/index.html` 渲染 | ✅ 已核验 |
+| `dist/llms.txt` | 第 31 行含 `Oilfield Drilling` 链接 | ✅ 自动纳入 |
+| 五语空态 | 5 语均正确渲染 `empty-state` | ✅ 已核验 |
+| 待用户确认 | `products.json` 中哪些产品确实供油田钻井（如适用）→ 补 `industries[]` 后空态消失、W13 消除 | ⏳ 待用户提供，**严禁代填** |

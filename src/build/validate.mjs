@@ -214,9 +214,9 @@ function validateSite(ctx, site, formal) {
 // ---------------------------------------------------------------------------
 function validateIndustries(ctx, industries) {
   const F = 'content/industries.json';
-  if (!Array.isArray(industries) || industries.length !== 7) {
+  if (!Array.isArray(industries) || industries.length !== INDUSTRY_SLUGS.length) {
     err(ctx, 'V02', F, '<root>',
-      `顶层数组长度必须为 7，实际 ${Array.isArray(industries) ? industries.length : typeof industries}`);
+      `顶层数组长度必须为 ${INDUSTRY_SLUGS.length}，实际 ${Array.isArray(industries) ? industries.length : typeof industries}`);
     return;
   }
   const seenSlug = new Set();
@@ -230,8 +230,8 @@ function validateIndustries(ctx, industries) {
       err(ctx, 'V02', F, `[${i}].slug`, `slug="${ind.slug}" 重复`);
     }
     seenSlug.add(ind.slug);
-    if (!Number.isInteger(ind.order) || ind.order < 1 || ind.order > 7) {
-      err(ctx, 'V02', F, `[${i}].order`, `order="${ind.order}" 必须是 1–7 的正整数`);
+    if (!Number.isInteger(ind.order) || ind.order < 1 || ind.order > INDUSTRY_SLUGS.length) {
+      err(ctx, 'V02', F, `[${i}].order`, `order="${ind.order}" 必须是 1–${INDUSTRY_SLUGS.length} 的正整数`);
     }
     if (seenOrder.has(ind.order)) {
       err(ctx, 'V02', F, `[${i}].order`, `order=${ind.order} 重复`);
@@ -515,7 +515,7 @@ function validateProducts(ctx, products, industries) {
   if (!hsVisible && published.length) {
     warn(ctx, 'W12', F, 'hs_code',
       `全部 ${published.length} 个 published 产品的 hs_code 均为 [TBD] —— ` +
-      `HS 列按 §5.4.4 整列隐藏（<col>/<th>/<td> 均不输出），受影响页面：产品中心、7 个行业详情页、${published.length} 个产品详情页`);
+      `HS 列按 §5.4.4 整列隐藏（<col>/<th>/<td> 均不输出），受影响页面：产品中心、${industries.length} 个行业详情页、${published.length} 个产品详情页`);
   }
 
   // W13 行业产品数为 0（§5.8.2 v2 新增）

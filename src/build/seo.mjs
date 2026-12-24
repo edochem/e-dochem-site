@@ -1,5 +1,6 @@
 // seo.mjs — <head> 内容、sitemap.xml、robots.txt（site-spec §5.7 / §8.3）
 import { esc, plainText } from './render.mjs';
+import { INDUSTRY_SLUGS } from './contract.mjs';
 
 /**
  * <head> 里的 title / description 是**纯属性值与纯文本场景**，不能带 <sub>/<sup> 标记
@@ -150,10 +151,7 @@ export function buildLlmsTxt(site, en) {
     'Powder and crystalline basic chemicals supplied to buyer specification, with COA, MSDS / SDS and TDS provided on request. We export to end users and distributors; we are a trading supplier, not a manufacturer.',
     '',
     '## Application industries',
-    ...(en && [
-      'feed-additives', 'food-additives', 'leather-processing', 'industrial-manufacturing',
-      'agriculture', 'water-treatment', 'aluminum-industry',
-    ].map((s) => `- ${en[`industry.${s}`]?.name || s}: ${base}/industries/${s}/`)),
+    ...(en && INDUSTRY_SLUGS.map((s) => `- ${en[`industry.${s}`]?.name || s}: ${base}/industries/${s}/`)),
     '',
     '## Key pages',
     `- Products: ${base}/products/`,

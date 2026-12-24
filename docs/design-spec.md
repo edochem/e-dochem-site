@@ -3565,3 +3565,10 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 2. **图文不重复**：真实 logo 自带「E-DO」字样，故移除页头 `.brand__name` 与页脚 `.site-footer__brand-name` 文字品牌名；`.brand` 由 `flex-shrink: 1` 改为 `0`，logo 固定尺寸不被 flex 压缩（原「品牌名省略让位给导航」的机制随文字移除而失效，因为 logo 已是固定 52px）。无障碍依赖 `<a aria-label="EDO">` 与 `<img alt="EDO">`。
 3. **og:image 构图**：由「深蓝底 + M3 单晶 + 位图字体品牌名」改为「白底 + 极淡 M1 晶格 + 居中 420px 真实彩色 logo + 底部 `BASIC CHEMICALS EXPORTER` 定位文案」。晶格单次 alpha 取 0.008（`drawLine` 对同一像素重复覆盖，累积后呈极淡底纹），避免与 logo 争视觉。所有 PNG 处理用 Node 内置 `zlib` 零依赖完成，不引入图像库。
 4. **缓存一致性**：`/images/*` 沿用 `public, max-age=86400, must-revalidate`（不带哈希，短缓存保证换图 24 小时内可见）；`/favicon.png` 沿用 7 天缓存。CSP `img-src 'self' data:` 无需改动。
+
+---
+
+## v9 补充：第 8 个行业图标（2026-12-24）
+
+- `INDUSTRY` 图标库由 ×7 扩为 **×8**，新增 `oilfield`：48×48 六边形底座（沿用 `HEX48`）+ 井架三角 `M18 32L24 16L30 32` + 横梁 `M20.5 26H27.5` + 入地钻杆 `M24 32V36` + 地层线 `M16 36H32`，描边 2、`currentColor`，与前 7 个图标同一几何语言、无新色值、无 `style=`。
+- 行业卡片网格 `.grid--4`（4 列）由 7 张变 8 张，恰好两行铺满，无孤行；首页行业卡片与总览页均无需改布局。空态行业（当前 0 产品）按 §6 隐藏计数行，卡片高度与其余 7 张一致。

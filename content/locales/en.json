@@ -258,7 +258,7 @@
     "industries": {
       "h2": "Applications by industry",
       "intro": "Choose your application to find the right grade fast.",
-      "cta": "See all seven industries"
+      "cta": "See all eight industries"
     },
     "products": {
       "h2": "Representative products",
@@ -429,7 +429,7 @@
   },
   "industries": {
     "h1": "Industries we supply",
-    "intro": "Seven application areas. Each page explains what the chemicals are used for, which products we supply for that use, and which specification points buyers normally confirm first.",
+    "intro": "Eight application areas. Each page explains what the chemicals are used for, which products we supply for that use, and which specification points buyers normally confirm first.",
     "card_cta": "View products for this industry",
     "product_count_template": "{{count}} products",
     "cta": {
@@ -780,7 +780,7 @@
     "story": {
       "h2": "What we do",
       "paragraphs": [
-        "We source and supply basic chemicals in powder and crystalline form for seven application areas: animal feed, food processing, leather, industrial manufacture, agriculture, water treatment and aluminium. Our role is to match the grade to the buyer's specification, arrange packaging and export documentation, and deliver to the agreed destination.",
+        "We source and supply basic chemicals in powder and crystalline form for eight application areas: animal feed, food processing, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling. Our role is to match the grade to the buyer's specification, arrange packaging and export documentation, and deliver to the agreed destination.",
         "The product list on this site is a sample range used to show how we organise supply by application. Send us your specification and we will confirm what we can supply for it."
       ]
     },
@@ -1125,8 +1125,8 @@
       "description": "Browse our basic chemical product list by industry. Each product page shows CAS number, appearance, packaging and specification points."
     },
     "industries": {
-      "title": "Industries We Supply | Seven Application Areas",
-      "description": "Seven industries, one supply route: feed, food, leather, industrial, agriculture, water treatment and aluminium. See which products fit your process."
+      "title": "Industries We Supply | Eight Application Areas",
+      "description": "Eight industries, one supply route: feed, food, leather, industrial, agriculture, water treatment, aluminium and oilfield drilling. See which products fit your process."
     },
     "about": {
       "title": "About Us | Basic Chemical Export Company",
@@ -1303,6 +1303,10 @@
     "guides": {
       "title": "Basic Chemicals Buying & Export Guides | EDO",
       "description": "Practical guides to specifying grades, export documents and packaging for basic chemical imports from China. MOQ from 1 MT, COA / MSDS / TDS provided."
+    },
+    "industry.oilfield-drilling": {
+      "title": "Oilfield Drilling Chemicals | Buyer Specification | EDO",
+      "description": "Powder and crystalline basic chemicals for oilfield drilling and fluid applications, supplied to buyer specification with COA, MSDS and TDS."
     }
   },
   "product.calcium-formate": {
@@ -3657,6 +3661,54 @@
       "h2": "Ready to send your specification?",
       "text": "Send the product, grade, quantity and destination port. We will reply with a quotation and the document list for that grade.",
       "button": "Request a quotation"
+    }
+  },
+  "industry.oilfield-drilling": {
+    "name": "Oilfield Drilling",
+    "h1": "Chemicals for oilfield drilling and fluid operations",
+    "intro": "Powder and crystalline basic chemicals supplied to buyer specification for oilfield drilling and related fluid applications. Tell us the parameters your operation requires and we will confirm the grade, packaging and documents before quoting.",
+    "applications": {
+      "h2": "What buyers confirm before ordering",
+      "items": [
+        {
+          "title": "Fluid system parameters",
+          "text": "Viscosity, filtration control, pH and solids tolerance depend on the fluid system and the formation. We quote against the assay and limits you specify."
+        },
+        {
+          "title": "Packaging and site handling",
+          "text": "Bag or bulk packing, moisture protection and labelling are agreed before order placement so the material arrives ready for field use."
+        },
+        {
+          "title": "Documents for procurement",
+          "text": "COA, MSDS and TDS are provided with the quotation for the grade being supplied, together with the agreed Incoterms and lead time."
+        }
+      ]
+    },
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "Product listings for Oilfield Drilling are being added. Send us your specification and destination and we will confirm the available product and grade directly."
+    },
+    "cta": {
+      "h2": "Send us your oilfield drilling specification",
+      "text": "Tell us the parameters, quantity and destination. We will confirm the grade and documents before quoting.",
+      "button": "Request an Oilfield Drilling quote"
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
     }
   }
 }

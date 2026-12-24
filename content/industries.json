@@ -5,5 +5,6 @@
   { "slug": "industrial-manufacturing", "order": 4, "icon": "industrial" },
   { "slug": "agriculture", "order": 5, "icon": "agriculture" },
   { "slug": "water-treatment", "order": 6, "icon": "water" },
-  { "slug": "aluminum-industry", "order": 7, "icon": "aluminum" }
+  { "slug": "aluminum-industry", "order": 7, "icon": "aluminum" },
+  { "slug": "oilfield-drilling", "order": 8, "icon": "oilfield" }
 ]

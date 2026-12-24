@@ -12,9 +12,10 @@ export const INDUSTRY_SLUGS = [
   'agriculture',
   'water-treatment',
   'aluminum-industry',
+  'oilfield-drilling',
 ];
 
-export const INDUSTRY_ICONS = ['feed', 'food', 'leather', 'industrial', 'agriculture', 'water', 'aluminum'];
+export const INDUSTRY_ICONS = ['feed', 'food', 'leather', 'industrial', 'agriculture', 'water', 'aluminum', 'oilfield'];
 
 /** §5.5.2 nav 键白名单（含 v2 正式扩展的 breadcrumb_collapse_label、v3 主导航无障碍名称 main_nav_label） */
 export const NAV_KEYS = [
