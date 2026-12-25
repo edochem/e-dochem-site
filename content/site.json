@@ -219,7 +219,9 @@
     "twitter_card": "summary_large_image",
     "robots": "index, follow",
     "sitemap": "/sitemap.xml",
-    "canonical_base": "https://www.e-dochem.com"
+    "canonical_base": "https://www.e-dochem.com",
+    "google_site_verification": "",
+    "bing_webmaster_verification": ""
   },
   "schema": {
     "organization": [

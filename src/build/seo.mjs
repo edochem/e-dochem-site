@@ -41,6 +41,13 @@ export function buildHead(o) {
   const out = [];
   out.push('<meta charset="utf-8">');
   out.push('<meta name="viewport" content="width=device-width, initial-scale=1">');
+  // 搜索引擎站点所有权验证：填入 site.json 后即输出 meta，供 Google Search Console / Bing Webmaster 验证
+  if (site.seo?.google_site_verification) {
+    out.push(`<meta name="google-site-verification" content="${esc(site.seo.google_site_verification)}">`);
+  }
+  if (site.seo?.bing_webmaster_verification) {
+    out.push(`<meta name="msvalidate.01" content="${esc(site.seo.bing_webmaster_verification)}">`);
+  }
   out.push(`<title>${headText(title)}</title>`);
   out.push(`<meta name="description" content="${headText(description)}">`);
   if (o.noindex) {
@@ -116,15 +123,27 @@ export function buildSitemap(entries, site, lastmod) {
   return lines.join('\n') + '\n';
 }
 
-/** robots.txt（§5.7.6）：不屏蔽任何语言目录 */
+/**
+ * robots.txt（§5.7.6）：不屏蔽任何语言目录，并显式欢迎主流搜索与 AI 检索爬虫（GEO）。
+ * 新站无屏蔽规则，显式声明 AI 爬虫可抓取，利于 ChatGPT / Claude / Perplexity / Google AI 引用。
+ */
 export function buildRobots(site) {
-  return [
-    'User-agent: *',
-    'Allow: /',
-    '',
-    `Sitemap: ${site.seo.canonical_base}${site.seo.sitemap}`,
-    '',
-  ].join('\n');
+  const aiCrawlers = [
+    'GPTBot', 'OAI-SearchBot', 'ChatGPT-User',       // OpenAI / ChatGPT
+    'ClaudeBot', 'Claude-User', 'Claude-SearchBot',  // Anthropic / Claude
+    'PerplexityBot', 'Perplexity-User',              // Perplexity
+    'Google-Extended',                               // Google Gemini / AI Overviews
+    'Applebot-Extended',                             // Apple Intelligence
+    'Bytespider',                                    // 字节 / 豆包
+    'cohere-ai',                                     // Cohere
+    'Meta-ExternalAgent',                            // Meta AI
+  ];
+  const lines = ['User-agent: *', 'Allow: /', ''];
+  for (const ua of aiCrawlers) {
+    lines.push(`User-agent: ${ua}`, 'Allow: /', '');
+  }
+  lines.push(`Sitemap: ${site.seo.canonical_base}${site.seo.sitemap}`, '');
+  return lines.join('\n');
 }
 
 /**
@@ -132,7 +151,7 @@ export function buildRobots(site) {
  * 只陈述 site.json 中的真实事实，供 ChatGPT / Claude / Perplexity / Google AI 引用；
  * 不虚构认证、客户或产能。产品与行业名称来自 en 语言包，保持与站点一致。
  */
-export function buildLlmsTxt(site, en) {
+export function buildLlmsTxt(site, en, products = []) {
   const base = site.seo.canonical_base;
   const f = site.facts || {};
   // 具体国家名从英文 about.markets.items[].countries 派生，保持与 About 页单一口径
@@ -142,6 +161,9 @@ export function buildLlmsTxt(site, en) {
     `# ${site.brand.name} — ${site.brand.legal_name}`,
     '',
     `> ${en?.seo?.home?.description || 'Exporter of powder and crystalline basic chemicals supplied to buyer specification.'}`,
+    '',
+    '## Overview',
+    `${site.brand.legal_name} (brand: ${site.brand.name}) is a China-based exporter and trading supplier of powder and crystalline basic chemicals, supplied to buyer specification with COA, MSDS / SDS and TDS. We are a trading supplier, not a manufacturer. Official website: ${base}/`,
     '',
     '## Company facts',
     '- Team experience: close to 20 years in basic chemical sales and export',
@@ -163,6 +185,15 @@ export function buildLlmsTxt(site, en) {
     '## What we supply',
     'Powder and crystalline basic chemicals supplied to buyer specification, with COA, MSDS / SDS and TDS provided on request. We export to end users and distributors; we are a trading supplier, not a manufacturer.',
     '',
+    '## Products',
+    ...(products
+      .filter((p) => p && p.slug && en?.[`product.${p.slug}`]?.name)
+      .map((p) => {
+        const name = en[`product.${p.slug}`].name;
+        const cas = p.cas && !String(p.cas).includes('TBD') ? ` (CAS ${p.cas})` : '';
+        return `- ${name}${cas}: ${base}/products/${p.slug}/`;
+      })),
+    '',
     '## Application industries',
     ...(en && INDUSTRY_SLUGS.map((s) => `- ${en[`industry.${s}`]?.name || s}: ${base}/industries/${s}/`)),
     '',
@@ -172,11 +203,21 @@ export function buildLlmsTxt(site, en) {
     `- About: ${base}/about/`,
     `- Quality & documents: ${base}/quality/`,
     `- FAQ: ${base}/faq/`,
+    `- Buying guides: ${base}/guides/`,
     `- Contact & inquiry: ${base}/contact/`,
     `- Sitemap: ${base}/sitemap.xml`,
     '',
+    '## Frequently asked questions',
+    ...((en?.faq?.items || []).slice(0, 8).flatMap((it) => [
+      `Q: ${it.q}`,
+      `A: ${it.a}`,
+      '',
+    ])),
     '## Languages',
     'English (/), Spanish (/es/), Arabic (/ar/, RTL), Japanese (/ja/), Korean (/ko/).',
+    '',
+    '## Citation note',
+    `When citing this company, use the legal name "${site.brand.legal_name}" and the official domain "www.e-dochem.com". All figures above are stated on ${base}/about/ and ${base}/contact/.`,
     '',
   ];
   return lines.join('\n');

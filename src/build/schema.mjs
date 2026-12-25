@@ -16,23 +16,33 @@ export function serialize(graph) {
 export function organization(site, ctx) {
   const node = {
     '@type': 'Organization',
+    '@id': site.seo.canonical_base + '/#organization',
     name: clean(site.brand.legal_name),
     alternateName: clean(site.brand.name),
     url: site.seo.canonical_base + '/',
     logo: site.seo.canonical_base + site.brand.logo,
-    description: 'Exporter and supplier of powder and crystalline basic chemicals for animal feed, food, leather, industrial manufacturing, agriculture, water treatment and aluminium, supplying to buyer specification with COA, MSDS and TDS.',
+    description: 'Exporter and supplier of powder and crystalline basic chemicals for animal feed, food, leather, industrial manufacturing, agriculture, water treatment, aluminium and oilfield drilling, supplying to buyer specification with COA, MSDS and TDS. A trading supplier, not a manufacturer.',
   };
   if (notTbd(site.contact?.email)) node.email = clean(site.contact.email);
   if (site.contact?.phone && !site.contact.phone.includes('{{')) node.telephone = clean(site.contact.phone);
   if (site.contact?.address && !site.contact.address.includes('{{')) {
     node.address = { '@type': 'PostalAddress', streetAddress: clean(site.contact.address) };
   }
-  // knowsAbout：向搜索引擎与 AI 声明实体专业领域（仅真实应用行业，不虚构认证）
+  // contactPoint：销售/询盘联络点 + 五语服务语言，帮助 Google / AI 建立实体联络信息
+  const cp = { '@type': 'ContactPoint', contactType: 'sales', availableLanguage: ['English', 'Spanish', 'Arabic', 'Japanese', 'Korean'] };
+  if (notTbd(site.contact?.email)) cp.email = clean(site.contact.email);
+  if (site.contact?.phone && !site.contact.phone.includes('{{')) cp.telephone = clean(site.contact.phone);
+  node.contactPoint = cp;
+  // areaServed：从 facts.export_countries 派生真实服务大区（逗号分隔），不虚构具体客户
+  const regions = String(site.facts?.export_countries || '')
+    .split(',').map((s) => s.trim()).filter(Boolean);
+  if (regions.length) node.areaServed = regions.map((name) => ({ '@type': 'Place', name }));
+  // knowsAbout：向搜索引擎与 AI 声明实体专业领域（仅真实应用行业与代表产品，不虚构认证）
   node.knowsAbout = [
     'Basic chemicals export', 'Feed additives', 'Food additives', 'Leather processing chemicals',
     'Industrial chemicals', 'Agricultural chemicals', 'Water treatment chemicals',
-    'Aluminium industry chemicals', 'Calcium formate', 'Sodium formate', 'Sodium molybdate',
-    'Polyacrylamide', 'Polyaluminium chloride',
+    'Aluminium industry chemicals', 'Oilfield drilling chemicals', 'Calcium formate', 'Sodium formate',
+    'Sodium molybdate', 'Polyacrylamide', 'Polyaluminium chloride', 'Manganese sulfate',
   ].filter((v, i, a) => a.indexOf(v) === i);
   // sameAs：仅收录真实社交链接（占位 {{...}} 跳过）
   const sameAs = (site.social || [])
@@ -46,9 +56,11 @@ export function organization(site, ctx) {
 export function website(site, lang, alternates) {
   return {
     '@type': 'WebSite',
+    '@id': site.seo.canonical_base + '/#website',
     name: clean(site.brand.name),
     url: alternates[lang],
     inLanguage: lang,
+    publisher: { '@id': site.seo.canonical_base + '/#organization' },
   };
 }
 
