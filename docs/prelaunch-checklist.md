@@ -861,3 +861,19 @@ CSP 自洽（0 处内联样式与脚本）、部署配置合法性（12 条 head
 | `docs/prelaunch-checklist.md` | 本文件。A 部分占位符清单 88 → **45 处**（逐条标注在 `dist/` 中的实际表现）；B 部分全部技术数字已更新 |
 
 **本轮未改动**：`dist/`、`src/`、`content/`、`deploy/`（按主理人约束，只做审计与文档更新）。
+
+---
+
+## 增量 · 第二十五批（SEO / GEO / AI 搜索增强，2026-12-25）
+
+对应 `docs/site-spec.md` 第二十五批（条目 96–99），提交 `2bd1c51`。
+
+| 项 | 状态 | 证据 |
+|---|---|---|
+| `robots.txt` 放行 AI 爬虫 | ✅ 本地构建核验 | 13 条主流 AI 检索爬虫 `Allow: /`，0 `Disallow`，保留 Sitemap 声明 |
+| `llms.txt` 生成式引擎文档 | ✅ 本地构建核验 | 110 行，含 `## Overview` / `## Products` 31 产品 + CAS + URL / `## Buying guides` / `## Frequently asked questions` / `## Citation note` |
+| Organization / WebSite JSON-LD | ✅ 本地构建核验 | `@id` / `contactPoint` / `areaServed` / `publisher` 已就位，仍不含 `offers` / `price` / 虚构认证 |
+| 站点所有权验证 meta 钩子 | ✅ 代码就位，待填 token | `google_site_verification` / `bing_webmaster_verification` 当前为空，不输出 meta |
+| 构建校验 | ✅ 阻断 0 / HTML 241 / sitemap 240 / 警告 150 / 占位 38 | 渲染后 V35 / V41 / V27 / CSP 全过 |
+| 公网 CI 部署 | ⏳ 待验收 | 需确认 `/robots.txt`、`/llms.txt`、首页 JSON-LD 更新生效 |
+| Google / Bing 收录与实体信源 | ⏳ 待站外执行 | 实测 `site:e-dochem.com` 与公司法定名均未命中，瓶颈在站外收录与外链引用，需用户完成 GSC/Bing 验证与目录/社交实体建设 |

@@ -3109,3 +3109,43 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。
+
+---
+
+## v3 契约变更记录 · 第二十五批（Google / SEO / GEO / AI 搜索增强）
+
+> **变更日期**：2026-12-25
+> **触发原因**：用户要求「进行谷歌优化，SEO GEO安排，Ai工具上都能搜索到我的公司」。
+> **变更范围**：`src/build/seo.mjs`、`src/build/schema.mjs`、`src/build.mjs`、`content/site.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**。
+> **诊断结论**：公网 `robots.txt` / `sitemap.xml`（240 条）/ `llms.txt` / canonical / hreflang / Organization+WebSite JSON-LD 技术底子完整；但 `WebSearch` 查询 `site:e-dochem.com`、`"Shanghai E-DO International LLC"` 均未命中本站 —— **Google 尚未收录，瓶颈在站外收录与实体信源，不在站内技术结构**。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 96 | **robots.txt 显式放行主流 AI 检索爬虫** | `src/build/seo.mjs` · `buildRobots` | 在 `User-agent: * / Allow: /` 之后，为 GPTBot / OAI-SearchBot / ChatGPT-User / ClaudeBot / Claude-User / Claude-SearchBot / PerplexityBot / Perplexity-User / Google-Extended / Applebot-Extended / Bytespider / cohere-ai / Meta-ExternalAgent 逐条声明 `Allow: /`，明确欢迎 ChatGPT / Claude / Perplexity / Gemini 等 AI 引用；0 条 `Disallow` 保持不变 |
+| 97 | **llms.txt 升级为生成式引擎可引用实体文档** | `src/build/seo.mjs` · `buildLlmsTxt(site, en, products = [])`、`src/build.mjs` | `build.mjs` 把 `products` 传入 `buildLlmsTxt`；新增 `## Overview`（法定名 + 品牌名 + trading supplier, not a manufacturer + 官网）、`## Products`（31 产品 + CAS + 详情页绝对 URL，从 `products` 与英文语言包派生，单一口径）、`## Buying guides`、`## Frequently asked questions`（取英文 `faq.items` 前 8 条 Q/A）、`## Citation note`（规范引用法定名与官方域名）；保留原公司事实、18 国清单、8 行业、联系信息、语言 |
+| 98 | **Organization / WebSite JSON-LD 实体图谱增强** | `src/build/schema.mjs` | Organization 新增 `@id`（`canonical_base + '/#organization'`）、`contactPoint`（sales + 五语 `availableLanguage` + 真实 email/phone）、`areaServed`（从 `facts.export_countries` 派生 8 大区 `Place`），`knowsAbout` 补 `Oilfield drilling chemicals` 与 `Manganese sulfate`，description 明确「A trading supplier, not a manufacturer」；WebSite 新增 `@id`（`.../#website`）与 `publisher: { '@id': .../#organization }` 建立实体关联；不虚构认证、客户、成立年份 |
+| 99 | **站点所有权验证 meta 钩子** | `content/site.json` · `seo`、`src/build/seo.mjs` · `buildHead` | `seo` 新增 `google_site_verification` / `bing_webmaster_verification` 两空位；填入 token 后 `buildHead` 分别输出 `<meta name="google-site-verification">` 与 `<meta name="msvalidate.01">`，当前为空故不输出；供用户在 Google Search Console / Bing Webmaster 完成域名所有权验证后回填 |
+
+### 磁盘现状核对（第二十五批，2026-12-25）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `node src/build.mjs` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| `dist/robots.txt` | `User-agent: *` + 13 条 AI 爬虫 `Allow: /` + Sitemap | ✅ 已核验，0 Disallow |
+| `dist/llms.txt` | 110 行；含 Overview / 31 产品 / FAQ / Citation note | ✅ 已核验 |
+| CSS | `app.6739cfd2.css`（本轮未改样式，哈希不变） | ✅ 无新 CSS |
+| CSP | `default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'` | ✅ 不变 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。
+
+### 站外待办（非站内代码，需用户配合）
+
+1. 用户取得 Google Search Console `google-site-verification` 与 Bing Webmaster `msvalidate.01` token → 写入 `content/site.json.seo` → 重建上线完成验证。
+2. GSC / Bing 提交 `https://www.e-dochem.com/sitemap.xml`。
+3. 建立真实实体信源：LinkedIn 公司主页、化工 B2B 目录与行业平台真实信息页（Europages / Kompass / Thomasnet / ChemicalBook 等）、真实外链与品牌引用，统一使用法定名 `Shanghai E-DO International LLC` 与 `www.e-dochem.com`。
+4. 复测 `WebSearch` / Google 对 `"Shanghai E-DO International LLC"`、`site:e-dochem.com`、`info@e-dochem.com` 的收录与引用情况。
