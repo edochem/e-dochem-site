@@ -3065,3 +3065,47 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。
+
+---
+
+## v3 契约变更记录 · 第二十四批（首屏性能优化）
+
+> **变更日期**：2026-12-25
+> **触发原因**：用户反馈「页面加载慢的话，帮我查查还有哪些能优化」。
+> **变更范围**：`src/assets/scenes/*.jpg`、`src/assets/brand/logo-real*.png`、`src/components/blocks.mjs`、`src/build/seo.mjs`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**。
+
+### 实测诊断（公网）
+
+| 项 | 实测 | 结论 |
+|---|---|---|
+| Brotli 压缩 | 已启用（CSS 58 KB → br 10.5 KB；HTML 26 KB → br） | ✅ EdgeOne 已开，无需改 |
+| CSS / JS 缓存 | `public, max-age=31536000, immutable` + 内容哈希文件名 | ✅ 已最优 |
+| HTML 缓存 | `no-cache`，`EO-Cache-Status: Cache Hit` | ✅ 保证更新即时生效，保留 |
+| JS 加载 | `defer` | ✅ 不阻塞渲染 |
+| 字体 | 系统字体栈，无网络字体请求 | ✅ 无第三方阻塞 |
+| 场景图 | `loading="lazy" decoding="async"` + 显式宽高 | ✅ 已防 CLS、非首屏懒加载 |
+| **首屏背景图** | CSS `background-image`，376 KB，需等 CSS 解析后才被发现 | ⚠️ 主要瓶颈（LCP 晚发现 + 体积大） |
+| **首屏 logo** | 480×443 PNG 128 KB，实际显示仅 52×48 | ⚠️ 体积过大 |
+| 场景图总体积 | 8 张共 1.2 MB | ⚠️ 可压一档 |
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 93 | **首屏背景图压缩 + preload** | `src/assets/scenes/hero-bg.jpg`、`src/build/seo.mjs` | 1536×880 q82（376 KB）→ 1280×733 q72（214 KB），减 43%；`buildHead` 新增 `<link rel="preload" as="image" href="/images/scenes/hero-bg.jpg">`，仅命中五语首页 canonical（`LANGS` 派生），让浏览器在 CSS 解析前即开始下载，缩短 LCP；其它页不预加载避免浪费带宽 |
+| 94 | **8 张场景图压缩** | `src/assets/scenes/*.jpg`、`src/components/blocks.mjs` | 1024×587 q78（共 1.2 MB）→ 880×504 q70（共 855 KB），减 29%；同步把 `industrySceneCard` 的 `width/height` 改为 `880/504` 保持显式尺寸防 CLS |
+| 95 | **品牌 logo 缩放** | `src/assets/brand/logo-real.png`、`logo-real-white.png` | 480×443（128 KB / 29 KB）→ 208×192（35 KB / 14 KB），显示尺寸仍为 52×48，208px 约为 4x 屏余量，肉眼无损；页头首屏图减 73% |
+
+### 磁盘现状核对（第二十四批，2026-12-25）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `npm run build` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 五语首页 preload | 5 个首页各 1 处 `rel="preload" as="image"` | ✅ 已核验 |
+| 首屏关键资源 | 约 560 KB → **376 KB**（未压缩计），Brotli 后更低 | ✅ 减约 33% |
+| CSS | `app.6739cfd2.css`（本轮未改样式，哈希不变） | ✅ 无新 CSS |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。

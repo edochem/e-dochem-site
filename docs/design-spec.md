@@ -3629,3 +3629,11 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 
 - 按用户要求，页脚联系栏不再展示 WhatsApp 独立项，电话标签由「Phone & WhatsApp」简化为「Phone」；页脚联系项收敛为邮箱 / 电话 / 微信 / 地址（办公时间待真实文案）。
 - 首页首屏「Chat on WhatsApp」直达按钮与联系页 WhatsApp 渠道不受影响，仅底部联系方式范围调整。
+
+---
+
+## v17 补充：首屏性能优化（2026-12-25）
+
+- 场景图资产规格由 1024×587 / q78 调整为 880×504 / q70（8 张共 855 KB），首屏背景大图由 1536×880 / q82 调整为 1280×733 / q72（214 KB）；`.scene-card__img` 仍为 `aspect-ratio: 16/9; object-fit: cover`，视觉不变，HTML 显式宽高同步为 880×504。
+- 页头/页脚真实 logo 源图由 480×443 缩至 208×192（显示尺寸不变 52×48，约 4x 屏余量），透明底保持，零视觉差异。
+- 五语首页 `<head>` 新增 `<link rel="preload" as="image" href="/images/scenes/hero-bg.jpg">`，解决 CSS 背景图「晚发现」导致的 LCP 延迟；仅首页命中，遵循 CSP `img-src 'self'`。

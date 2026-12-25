@@ -135,7 +135,7 @@ export function industrySceneCard(P, ind) {
   const href = routes.path('industry_detail', { slug: ind.slug }, lang);
   return `<article class="scene-card">
   <a class="scene-card__link" href="${esc(href)}">
-    <img class="scene-card__img" src="/images/scenes/${esc(ind.slug)}.jpg" alt="" loading="lazy" decoding="async" width="1024" height="587">
+    <img class="scene-card__img" src="/images/scenes/${esc(ind.slug)}.jpg" alt="" loading="lazy" decoding="async" width="880" height="504">
     <div class="scene-card__body">
       <h3 class="scene-card__title">${fmt(name)}</h3>
       ${caption ? `<p class="scene-card__caption">${fmt(caption)}</p>` : ''}

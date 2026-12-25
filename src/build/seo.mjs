@@ -1,6 +1,6 @@
 // seo.mjs — <head> 内容、sitemap.xml、robots.txt（site-spec §5.7 / §8.3）
 import { esc, plainText } from './render.mjs';
-import { INDUSTRY_SLUGS } from './contract.mjs';
+import { INDUSTRY_SLUGS, LANGS } from './contract.mjs';
 
 /**
  * <head> 里的 title / description 是**纯属性值与纯文本场景**，不能带 <sub>/<sup> 标记
@@ -73,6 +73,14 @@ export function buildHead(o) {
   out.push(`<meta property="og:image:height" content="630">`);
   out.push(`<meta name="twitter:card" content="${esc(site.seo.twitter_card)}">`);
   // 资源
+  // 首屏 LCP 背景大图：仅首页 preload，让浏览器在 CSS 解析前即开始下载，缩短 LCP；
+  // 其它页面无此背景，不预加载以免浪费带宽。
+  const homeCanonicals = new Set(
+    LANGS.map((l) => `${site.seo.canonical_base}${l === 'en' ? '/' : `/${l}/`}`),
+  );
+  if (homeCanonicals.has(canonical)) {
+    out.push('<link rel="preload" as="image" href="/images/scenes/hero-bg.jpg">');
+  }
   const faviconHref = site.brand.favicon || '/favicon.svg';
   const faviconType = faviconHref.endsWith('.png') ? 'image/png' : 'image/svg+xml';
   out.push(`<link rel="icon" href="${esc(faviconHref)}" type="${faviconType}">`);
