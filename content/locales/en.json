@@ -394,6 +394,16 @@
         "Tianjin"
       ],
       "cta": "Discuss your destination and incoterm"
+    },
+    "inspection": {
+      "h2": "Checked against your specification",
+      "text": "Before we quote, we confirm the grade, assay, packaging and documents your order needs.",
+      "points": [
+        "Free samples for your lab",
+        "COA, MSDS / SDS and TDS",
+        "Most grades ship in about one week"
+      ],
+      "cta": "See how we handle documents"
     }
   },
   "products": {
@@ -918,11 +928,20 @@
       "button": "Request a quotation"
     },
     "founder": {
-      "h2": "Meet the founder",
+      "eyebrow": "FOUNDER'S PROFILE",
+      "h2": "Mr Wang — Twenty Years at the Trading Table",
+      "quote": "A chemical order is not won by the lowest price on a sheet. It is won when the grade arrives, the documents clear, and the buyer never has to chase an answer.",
       "paragraphs": [
-        "EDO was founded by Mr Wang, who has spent close to 20 years in the import and export of basic chemicals. Over that time he has worked with buyers in Australia, Thailand, Indonesia, Germany, the Middle East, Mexico and Singapore — markets that differ sharply in grade expectations, documentation and the way business is done.",
-        "He started EDO to put that experience to work directly for buyers. It means that when you write to us, the person behind the quotation has already handled your kind of product and your kind of market: he knows which specification points decide acceptance, which documents have to be right the first time, and where a shipment is most likely to stall. You are dealing with practical trade knowledge, not a catalogue — and with someone who answers for the order from enquiry to delivery."
-      ]
+        "For close to 20 years, Mr Wang has lived on the buying and selling side of basic chemicals — exporting powder and crystalline grades to Australia, Thailand, Indonesia, Germany, the Middle East, Mexico and Singapore. He has seen what separates a smooth shipment from a stalled one: not a glossy catalogue, but getting the specification, the paperwork and the port details right before the order is confirmed.",
+        "Those markets do not play by one rule. A feed buyer in Southeast Asia checks assay and impurity limits; a European importer verifies documentation and labelling before the container is even booked; a Middle Eastern distributor needs a document set that clears customs on the first submission. Working across all of them taught him to read a buyer's real requirement — not just the product name on an inquiry.",
+        "He founded EDO to put that judgement directly in front of buyers. There are no layers of account managers between you and the person who knows your grade: Mr Wang confirms the specification, states plainly which COA, MSDS and TDS can be supplied, and stays accountable from the first quotation to the final bill of lading. EDO is a trading supplier, not a manufacturer — and that focus lets him give one clear answer: the right grade, the right documents, on the agreed date."
+      ],
+      "principles": [
+        "Specification before price.",
+        "Documents before dispatch.",
+        "One accountable contact from inquiry to delivery."
+      ],
+      "signature": "Mr Wang · Founder, EDO · Close to 20 years in basic chemical import & export"
     }
   },
   "quality": {

@@ -877,3 +877,18 @@ CSP 自洽（0 处内联样式与脚本）、部署配置合法性（12 条 head
 | 构建校验 | ✅ 阻断 0 / HTML 241 / sitemap 240 / 警告 150 / 占位 38 | 渲染后 V35 / V41 / V27 / CSP 全过 |
 | 公网 CI 部署 | ⏳ 待验收 | 需确认 `/robots.txt`、`/llms.txt`、首页 JSON-LD 更新生效 |
 | Google / Bing 收录与实体信源 | ⏳ 待站外执行 | 实测 `site:e-dochem.com` 与公司法定名均未命中，瓶颈在站外收录与外链引用，需用户完成 GSC/Bing 验证与目录/社交实体建设 |
+
+---
+
+## 增量 · 第二十六批（首页品质核验视觉带 + 创始人 Profile，2026-12-27）
+
+对应 `docs/site-spec.md` 第二十六批（条目 100–103）。
+
+| 项 | 状态 | 证据 |
+|---|---|---|
+| 首页新配图 | ✅ 本地核验 | `dist/images/scenes/quality-inspection.jpg` 58 KB，合成 --color-brand-tint 底色无缝融合 |
+| 五语首页视觉带 | ✅ 本地核验 | 各 1 处 `inspection-band__img`，区块顺序 hero → stats → 视觉带 → industries → products → valueProps → cta |
+| 五语 About 创始人 Profile | ✅ 本地核验 | 各含 eyebrow / quote / principles / signature 四元素，五语键名一致 |
+| 视觉与 RTL | ✅ Chrome headless 截图 | en 首页 / en About / ar 首页均无重叠、对齐正确、阿语 RTL 镜像正常 |
+| 构建校验 | ✅ 阻断 0 / HTML 241 / sitemap 240 / 警告 150 / 占位 38 | 渲染后 V35 / V41 / V27 / CSP 全过，CSS `app.a83d4823.css` |
+| 公网 CI 部署 | ⏳ 待验收 | 需确认新图片、五语首页视觉带、五语 About 创始人 Profile 生效 |

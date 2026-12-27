@@ -78,6 +78,8 @@ export function buildAssets(outDir) {
     ['scenes/water-treatment.jpg', 'images/scenes/water-treatment.jpg'],
     ['scenes/aluminum-industry.jpg', 'images/scenes/aluminum-industry.jpg'],
     ['scenes/oilfield-drilling.jpg', 'images/scenes/oilfield-drilling.jpg'],
+    // 首页品质核验视觉带配图（合成至 --color-brand-tint 底色，去光晕）
+    ['scenes/quality-inspection.jpg', 'images/scenes/quality-inspection.jpg'],
   ];
   const written = [];
   for (const [srcRel, outRel] of files) {

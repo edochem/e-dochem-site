@@ -36,6 +36,27 @@
 .prose p + p { margin-block-start: var(--space-4); }
 /* 创始人背书区块：与上方 story 同白底，用一条细分隔线区隔（不引入新色值） */
 .about-founder { border-block-start: 1px solid var(--color-border); }
+.founder-profile { max-width: var(--container-prose); }
+.founder-profile__eyebrow {
+  font-size: var(--text-label-size); font-weight: var(--text-label-weight);
+  letter-spacing: var(--text-label-tracking); text-transform: uppercase;
+  color: var(--color-accent); margin-block-end: var(--space-3);
+}
+.founder-profile__quote {
+  margin: var(--space-6) 0 0; padding-inline-start: var(--space-5);
+  border-inline-start: 3px solid var(--color-accent);
+  font-size: var(--text-h3-size); line-height: var(--text-h3-lh);
+  font-weight: 600; color: var(--color-brand);
+}
+.founder-profile__prose { margin-block-start: var(--space-6); }
+.founder-profile__principles { list-style: none; margin: var(--space-7) 0 0; padding: 0; display: grid; gap: var(--space-3); }
+.founder-profile__principles li { position: relative; padding-inline-start: var(--space-6); font-size: var(--text-body-size); font-weight: 600; color: var(--color-text); }
+.founder-profile__principles li::before { content: ""; position: absolute; inset-inline-start: 0; inset-block-start: 0.55em; width: 8px; height: 8px; background-color: var(--color-accent); border-radius: var(--radius-sm); }
+.founder-profile__signature {
+  margin-block-start: var(--space-7); padding-block-start: var(--space-4);
+  border-block-start: 1px solid var(--color-border);
+  font-size: var(--text-small-size); color: var(--color-text-3);
+}
 
 /* ---------- 栅格 ---------- */
 .grid { display: grid; gap: var(--grid-gutter); }

@@ -394,6 +394,16 @@
         "Tianjin"
       ],
       "cta": "Comente su destino y término de entrega"
+    },
+    "inspection": {
+      "h2": "Verificado según su especificación",
+      "text": "Antes de cotizar, confirmamos el grado, el ensayo, el embalaje y los documentos que necesita su pedido.",
+      "points": [
+        "Muestras gratuitas para su laboratorio",
+        "COA, MSDS / SDS y TDS",
+        "La mayoría de los grados se envían en unos siete días"
+      ],
+      "cta": "Vea cómo gestionamos los documentos"
     }
   },
   "products": {
@@ -918,11 +928,20 @@
       "button": "Solicitar cotización"
     },
     "founder": {
-      "h2": "Conozca al fundador",
+      "eyebrow": "PERFIL DEL FUNDADOR",
+      "h2": "Sr. Wang — Veinte años en la mesa de comercio",
+      "quote": "Un pedido químico no se gana por el precio más bajo en una hoja. Se gana cuando llega el grado correcto, pasan los documentos y el comprador nunca tiene que reclamar una respuesta.",
       "paragraphs": [
-        "EDO fue fundada por el Sr. Wang, quien ha dedicado casi 20 años a la importación y exportación de productos químicos básicos. Durante ese tiempo ha trabajado con compradores de Australia, Tailandia, Indonesia, Alemania, Oriente Medio, México y Singapur — mercados que difieren mucho en los requisitos de grado, la documentación y la forma de hacer negocios.",
-        "Fundó EDO para poner esa experiencia directamente al servicio de los compradores. Así, cuando nos escribe, la persona detrás de la cotización ya ha gestionado productos como el suyo y mercados como el suyo: sabe qué puntos de especificación determinan la aceptación, qué documentos deben estar correctos desde el primer momento y dónde suele trabarse un envío. Usted trata con conocimiento comercial práctico, no con un catálogo, y con alguien que responde por el pedido desde la consulta hasta la entrega."
-      ]
+        "Durante casi 20 años, el Sr. Wang ha estado en ambos lados del comercio de productos químicos básicos: exportando grados en polvo y cristalinos a Australia, Tailandia, Indonesia, Alemania, Oriente Medio, México y Singapur. Ha visto qué separa un envío fluido de uno detenido: no un catálogo vistoso, sino acertar la especificación, la documentación y los detalles del puerto antes de confirmar el pedido.",
+        "Esos mercados no juegan con una sola regla. Un comprador de piensos en el Sudeste Asiático revisa el ensayo y los límites de impurezas; un importador europeo verifica documentación y etiquetado antes incluso de reservar el contenedor; un distribuidor de Oriente Medio necesita un juego de documentos que pase la aduana a la primera. Trabajar en todos ellos le enseñó a leer la necesidad real del comprador, no solo el nombre del producto en la consulta.",
+        "Fundó EDO para poner ese criterio directamente ante los compradores. No hay capas de gestores entre usted y quien conoce su grado: el Sr. Wang confirma la especificación, indica con franqueza qué COA, MSDS y TDS pueden suministrarse y responde por el pedido desde la primera cotización hasta el último conocimiento de embarque. EDO es un proveedor comercial, no un fabricante, y ese enfoque le permite dar una respuesta clara: el grado correcto, los documentos correctos, en la fecha acordada."
+      ],
+      "principles": [
+        "La especificación antes que el precio.",
+        "Los documentos antes del envío.",
+        "Un único interlocutor responsable, de la consulta a la entrega."
+      ],
+      "signature": "Sr. Wang · Fundador de EDO · Casi 20 años en importación y exportación de químicos básicos"
     }
   },
   "quality": {

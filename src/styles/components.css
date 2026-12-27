@@ -978,3 +978,16 @@ select.field__control { appearance: none; padding-inline-end: 40px; }
 .guide-article__title { font-size: var(--text-h3-size); font-weight: 600; color: var(--color-text); }
 .guide-article__intro { margin-block-start: var(--space-4); color: var(--color-text-2); }
 .guide-article .point-list { margin-block-start: var(--space-6); }
+
+/* ---------- 首页品质核验视觉带（第 26 批） ---------- */
+.section--tint { background-color: var(--color-brand-tint); }
+/* 特异性 0,2,0 覆盖 layout.css .section + .section 的 padding-block-start:0 */
+.section.inspection-band { padding-block: var(--space-9); }
+.inspection-band__inner { display: grid; gap: var(--space-7); align-items: center; }
+@media (min-width: 1024px) { .inspection-band__inner { grid-template-columns: 1.05fr 1fr; gap: var(--space-10); } }
+.inspection-band__media { display: flex; justify-content: center; }
+.inspection-band__img { display: block; width: 100%; max-width: 664px; height: auto; }
+.inspection-band__body .lead { margin-block-start: var(--space-4); }
+.inspection-band__points { list-style: none; margin: var(--space-6) 0 0; padding: 0; display: grid; gap: var(--space-3); }
+.inspection-band__points li { position: relative; padding-inline-start: var(--space-6); font-size: var(--text-small-size); color: var(--color-text-2); }
+.inspection-band__points li::before { content: ""; position: absolute; inset-inline-start: 0; inset-block-start: 0.55em; width: 8px; height: 8px; background-color: var(--color-accent); border-radius: var(--radius-sm); }

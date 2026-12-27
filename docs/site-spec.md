@@ -3149,3 +3149,42 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 2. GSC / Bing 提交 `https://www.e-dochem.com/sitemap.xml`。
 3. 建立真实实体信源：LinkedIn 公司主页、化工 B2B 目录与行业平台真实信息页（Europages / Kompass / Thomasnet / ChemicalBook 等）、真实外链与品牌引用，统一使用法定名 `Shanghai E-DO International LLC` 与 `www.e-dochem.com`。
 4. 复测 `WebSearch` / Google 对 `"Shanghai E-DO International LLC"`、`site:e-dochem.com`、`info@e-dochem.com` 的收录与引用情况。
+
+---
+
+## v3 契约变更记录 · 第二十六批（首页品质核验视觉带 + 创始人 Profile 升级）
+
+> **变更日期**：2026-12-27
+> **触发原因**：用户上传一张「两名穿深蓝工装/白安全帽/白手套的技术人员手持白色粉末样品检验」的透明底 PNG，要求「这个图片设置在首页」；并要求「company 页面（About）内容更改，写一个有能量、有影响力的创始人 profile」。
+> **变更范围**：`src/assets/scenes/quality-inspection.jpg`、`src/build/assets.mjs`、`src/components/blocks.mjs`、`src/build/pages/home.mjs`、`src/build/pages/about.mjs`、`src/styles/components.css`、`src/styles/layout.css`、`content/locales/{en,es,ar,ja,ko}.json`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**。
+
+### 关键决定
+
+1. **图片处理**：源图 664×480 RGBA 透明底 PNG（388 KB），边缘带浅色抠图光晕；合成至与 `--color-brand-tint`（#E8EFF6）完全一致的底色并转 JPEG q82（58 KB），光晕在该底色上不可见、与视觉带背景无缝融合。配图为示意图，非自有员工/工厂/实验室实拍，`alt=""` 由相邻 h2 承载语义（与 `industrySceneCard` 同口径），文案不声称自有质检团队或实验室。
+2. **首页区块顺序**：hero → stats → **inspectionBand** → industries → products → valueProps → cta（6 区块 → 7 区块），新视觉带置于数字条之后、行业之前，视觉权重高；文案保持极简（1 标题 + 1 句 + 3 要点 + 1 链接），延续「首页减字」决策。
+3. **创始人 Profile 升级**：`about.founder` 由 `{h2, paragraphs[2]}` 扩为 `{eyebrow, h2, quote, paragraphs[3], principles[3], signature}`，渲染器与样式对新增字段做可选降级；以主动语态、金句引言、三条经营原则与署名塑造成有能量、有影响力的创始人形象。真实性边界不变：Mr Wang 近 20 年化工品进出口经验、曾服务澳/泰/印尼/德/中东/墨/新市场、EDO 为出口贸易供应商非制造商、不写成立年份/虚构客户/认证/奖项。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 100 | **首页品质核验视觉带配图** | `src/assets/scenes/quality-inspection.jpg`、`src/build/assets.mjs` | 合成浅蓝底 JPEG 58 KB，映射至 `/images/scenes/quality-inspection.jpg` |
+| 101 | **首页品质核验视觉带组件与样式** | `src/components/blocks.mjs` · `inspectionBand`、`src/build/pages/home.mjs`、`src/styles/components.css` | 桌面两栏（1.05fr 1fr）、移动堆叠；`.section--tint` 用 `--color-brand-tint`，`.section.inspection-band` 特异性 0,2,0 覆盖 `.section + .section` 的 padding；要点前青绿方点用逻辑属性适配 RTL |
+| 102 | **About 创始人 Profile 升级** | `src/build/pages/about.mjs`、`src/styles/layout.css` | 新增 eyebrow / blockquote 引言 / 三原则列表 / 署名；引言左（RTL 右）青绿竖线；全用现有令牌、零硬编码色值 |
+| 103 | **五语新增 `home.inspection` + 重写 `about.founder`** | `content/locales/{en,es,ar,ja,ko}.json` | 五语键名完全一致，地道本地化，零占位/上下标 |
+
+### 磁盘现状核对（第二十六批，2026-12-27）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `node src/build.mjs` | 阻断 **0** / HTML **241** / sitemap **240** / 警告 **150** / 占位 **38** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过，style= 与 <style> 0 次 |
+| 五语首页 | 各 1 处 `inspection-band__img` + 1 处新视觉带 | ✅ 已核验 |
+| 五语 About | 各含 eyebrow / quote / principles / signature 四元素 | ✅ 已核验 |
+| 视觉核验 | Chrome headless 截图 en 首页 / en About / ar 首页 | ✅ 图片与底色融合、两栏对齐、阿语 RTL 镜像正确、无重叠 |
+| CSS | `app.a83d4823.css`（61,983 bytes） | ✅ 换名生效 |
+| CSP | `default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'` | ✅ 不变 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。

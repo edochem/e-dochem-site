@@ -144,6 +144,29 @@ export function industrySceneCard(P, ind) {
 </article>`;
 }
 
+/**
+ * 首页品质核验视觉带（第 26 批）：配图 + 极简文案。
+ * 配图为示意图（非自有员工/工厂实拍），alt 留空由相邻 h2 承载语义。
+ */
+export function inspectionBand(P) {
+  const { i18n, routes, lang } = P;
+  const q = i18n.get('home.inspection');
+  const href = routes.navPath('quality', lang);
+  return `<section class="section section--tint inspection-band">
+  <div class="container inspection-band__inner">
+    <div class="inspection-band__media">
+      <img class="inspection-band__img" src="/images/scenes/quality-inspection.jpg" alt="" loading="lazy" decoding="async" width="664" height="480">
+    </div>
+    <div class="inspection-band__body">
+      <h2>${fmt(q.h2)}</h2>
+      <p class="lead">${fmt(q.text)}</p>
+      <ul class="inspection-band__points">${(q.points || []).map((pt) => `<li>${fmt(pt)}</li>`).join('')}</ul>
+      <p class="faq__more"><a href="${esc(href)}">${fmt(q.cta)}</a></p>
+    </div>
+  </div>
+</section>`;
+}
+
 /** 产品卡片（首页主推 / 相关产品） */
 export function productCard(P, p) {
   const { i18n, routes, lang, dict } = P;
