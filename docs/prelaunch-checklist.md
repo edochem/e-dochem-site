@@ -891,4 +891,4 @@ CSP 自洽（0 处内联样式与脚本）、部署配置合法性（12 条 head
 | 五语 About 创始人 Profile | ✅ 本地核验 | 各含 eyebrow / quote / principles / signature 四元素，五语键名一致 |
 | 视觉与 RTL | ✅ Chrome headless 截图 | en 首页 / en About / ar 首页均无重叠、对齐正确、阿语 RTL 镜像正常 |
 | 构建校验 | ✅ 阻断 0 / HTML 241 / sitemap 240 / 警告 150 / 占位 38 | 渲染后 V35 / V41 / V27 / CSP 全过，CSS `app.a83d4823.css` |
-| 公网 CI 部署 | ⏳ 待验收 | 需确认新图片、五语首页视觉带、五语 About 创始人 Profile 生效 |
+| 公网 CI 部署 | ✅ 已验收 | 提交 226dba7 经 EdgeOne CI 上线：图片 /images/scenes/quality-inspection.jpg 200（59,657 B），五语首页各 1 处 inspection-band__img，五语 About 各含 eyebrow/quote/principles/signature，CSS app.a83d4823.css，CSP/HSTS 正确 |
