@@ -49,7 +49,10 @@
       "white_crystalline_powder_or_granules": "White crystalline powder or granules",
       "white_powder_or_dense_granules": "White powder or dense granules",
       "black_granules_or_powder": "Black granules or powder",
-      "grey_to_brownish_lumps": "Grey to brownish lumps"
+      "grey_to_brownish_lumps": "Grey to brownish lumps",
+      "white_to_off_white_granules": "White to off-white granules",
+      "colourless_clear_liquid": "Colourless clear liquid",
+      "white_to_slightly_yellow_powder_or_granules": "White to slightly yellow powder or granules"
     },
     "grade": {
       "agricultural_grade": "Agricultural grade",
@@ -222,7 +225,31 @@
       "assay_na2moo4_2h2o_pct": "Assay (Na₂MoO₄·2H₂O), %",
       "molybdenum_mo_pct": "Molybdenum (Mo), %",
       "ammonium_nh4_pct": "Ammonium (NH₄), %",
-      "phosphate_po4_pct": "Phosphate (PO₄³⁻), %"
+      "phosphate_po4_pct": "Phosphate (PO₄³⁻), %",
+      "sodium_diformate_pct": "Sodium diformate (%)",
+      "formic_acid_pct": "Formic acid (%)",
+      "particle_size_through_2_5_mm_sieve_pct": "Particle size through 2.5 mm sieve (%)",
+      "mercury_hg_mg_kg": "Mercury (Hg) (mg/kg)",
+      "potassium_diformate_dry_basis_pct": "Potassium diformate, dry basis (%)",
+      "heavy_metals_as_pb_mg_kg": "Heavy metals (as Pb) (mg/kg)",
+      "calcium_propionate_dry_basis_pct": "Calcium propionate, dry basis (%)",
+      "free_acid_or_free_alkali": "Free acid or free alkali",
+      "fluorine_f_mg_kg": "Fluorine (F) (mg/kg)",
+      "iron_fe_mg_kg": "Iron (Fe) (mg/kg)",
+      "colour_pt_co_hazen": "Colour, Pt-Co (Hazen)",
+      "evaporation_residue_pct": "Evaporation residue (%)",
+      "ferrous_sulphate_monohydrate_pct": "Ferrous sulphate monohydrate (%)",
+      "particle_size_through_180_um_sieve_pct": "Particle size through 180 μm sieve (%)",
+      "zinc_sulphate_monohydrate_pct": "Zinc sulphate monohydrate (%)",
+      "total_phosphorus_p_pct": "Total phosphorus (P) (%)",
+      "citrate_soluble_phosphorus_p_pct": "Citrate-soluble phosphorus (P) (%)",
+      "chromium_cr_mg_kg": "Chromium (Cr) (mg/kg)",
+      "calcium_carbonate_caco3_dry_basis_pct": "Calcium carbonate (CaCO3), dry basis (%)",
+      "calcium_ca_dry_basis_pct": "Calcium (Ca), dry basis (%)",
+      "hydrochloric_acid_insoluble_matter_pct": "Hydrochloric-acid-insoluble matter (%)",
+      "potassium_sorbate_dry_basis_pct": "Potassium sorbate, dry basis (%)",
+      "aldehyde_as_hcho_pct": "Aldehyde (as HCHO) (%)",
+      "clarity_and_free_alkali": "Clarity and free alkali"
     },
     "spec_unit_note": "Values are confirmed per grade at quotation; the COA of the shipped batch prevails.",
     "spec_col_item": "Test item",
@@ -1392,6 +1419,42 @@
     "industry.oilfield-drilling": {
       "title": "Oilfield Drilling Chemicals | Buyer Specification | EDO",
       "description": "Powder and crystalline basic chemicals for oilfield drilling and fluid applications, supplied to buyer specification with COA, MSDS and TDS."
+    },
+    "product.sodium-diformate": {
+      "title": "Sodium Diformate | CAS 90867-38-2",
+      "description": "Sodium diformate feed acidifier and preservative for poultry and piglets. Assay, formic acid and heavy metals quoted to NYSL-1016-2026."
+    },
+    "product.potassium-diformate": {
+      "title": "Potassium Diformate | CAS 20642-05-1",
+      "description": "Potassium diformate feed acidifier and antibiotic alternative for swine and poultry. 98% dry basis; assay and heavy metals confirmed at quotation."
+    },
+    "product.calcium-propionate": {
+      "title": "Calcium Propionate | CAS 4075-81-4",
+      "description": "Calcium propionate preservative for feed and food, 98% dry basis to GB 1886.356-2022. Mould inhibition for feed, silage and bakery."
+    },
+    "product.formic-acid": {
+      "title": "Formic Acid 85% | CAS 64-18-6",
+      "description": "Formic acid 85% feed grade to NY/T 930-2006 for feed acidifying and silage. Also for leather and industrial use; assay and impurities at quotation."
+    },
+    "product.ferrous-sulphate-monohydrate": {
+      "title": "Ferrous Sulphate Monohydrate | CAS 17375-41-6",
+      "description": "Ferrous sulphate monohydrate feed grade to GB 34465-2017, 91.3% assay and 30% Fe. Iron supplement for feed and mineral premix."
+    },
+    "product.zinc-sulphate-monohydrate": {
+      "title": "Zinc Sulphate Monohydrate | CAS 7446-19-7",
+      "description": "Zinc sulphate monohydrate feed grade to GB/T 25865-2010, 94.7% assay and 34.5% Zn. Zinc supplement for feed and mineral premix."
+    },
+    "product.dicalcium-phosphate": {
+      "title": "Dicalcium Phosphate | CAS 7789-77-7",
+      "description": "Dicalcium phosphate feed grade Type I to GB 22549-2017. Calcium and phosphorus supplement with controlled fluorine, arsenic, lead and cadmium."
+    },
+    "product.calcium-carbonate": {
+      "title": "Calcium Carbonate | CAS 471-34-1",
+      "description": "Calcium carbonate feed grade, 98% CaCO3 dry basis. Calcium source for feed and premix with arsenic and lead controlled to feed hygiene limits."
+    },
+    "product.potassium-sorbate": {
+      "title": "Potassium Sorbate | CAS 24634-61-5",
+      "description": "Potassium sorbate preservative for feed and food, 98.0–101.0% dry basis to GB 1886.39-2015. Inhibits mould and yeast in feed and bakery."
     }
   },
   "product.calcium-formate": {
@@ -3794,6 +3857,654 @@
           "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
         }
       ]
+    }
+  },
+  "product.sodium-diformate": {
+    "name": "Sodium Diformate",
+    "summary": "Feed-grade acidifier and preservative for poultry and weaned piglets, supplied to NYSL-1016-2026 specification.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "12 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White to off-white granules, hygroscopic, sour odour"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Feed acidifier and preservative",
+        "Gut pH regulation for broilers and layers",
+        "Acidifier for weaned piglet diets",
+        "Mould and bacterial control in feed"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Sodium Diformate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Sodium Diformate"
+    }
+  },
+  "product.potassium-diformate": {
+    "name": "Potassium Diformate",
+    "summary": "Non-antibiotic growth-promoting acidifier for swine and poultry feed, at least 98% on a dry basis.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Non-antibiotic growth promoter alternative",
+        "Feed acidifier for piglets and poultry",
+        "Reduction of E. coli and Salmonella in the gut",
+        "Feed preservation and mould control"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potassium Diformate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potassium Diformate"
+    }
+  },
+  "product.calcium-propionate": {
+    "name": "Calcium Propionate",
+    "summary": "Feed and food preservative that inhibits mould in feed, silage and grain, conforming to GB 1886.356-2022.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder or granules"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Feed preservative and mould inhibitor",
+        "Silage and grain storage protection",
+        "Bakery and processed-food preservative (E282)",
+        "Calcium source in animal nutrition"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Calcium Propionate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Calcium Propionate"
+    }
+  },
+  "product.formic-acid": {
+    "name": "Formic Acid (85%)",
+    "summary": "Feed-grade formic acid 85% to NY/T 930-2006, used as an acidifier and preservative in feed and silage.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25/250 kg HDPE drum / 1200 kg IBC",
+    "packaging_detail": "25 kg or 250 kg HDPE drum / 1200 kg IBC tote, packaging suitable for corrosive liquid",
+    "shelf_life": "24 months in unopened packaging, cool and ventilated storage",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "Colourless clear liquid, free of suspended matter"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Feed acidifier and preservative",
+        "Silage preservation and pH reduction",
+        "Leather tanning and dyeing processes",
+        "Raw material for formate salts and organic synthesis"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Formic Acid (85%)?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Formic Acid (85%)"
+    }
+  },
+  "product.ferrous-sulphate-monohydrate": {
+    "name": "Ferrous Sulphate Monohydrate",
+    "summary": "Feed-grade iron supplement with at least 91.3% FeSO4·H2O and 30.0% Fe, to GB 34465-2017.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White to light grey powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Iron supplement in animal feed",
+        "Prevention of iron-deficiency anaemia in livestock",
+        "Trace-mineral premix formulation",
+        "Iron fertiliser for soil and foliar application"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Ferrous Sulphate Monohydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Ferrous Sulphate Monohydrate"
+    }
+  },
+  "product.zinc-sulphate-monohydrate": {
+    "name": "Zinc Sulphate Monohydrate",
+    "summary": "Feed-grade zinc supplement with at least 94.7% ZnSO4·H2O and 34.5% Zn, to GB/T 25865-2010.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White crystalline powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Zinc supplement in animal feed",
+        "Trace-mineral premix formulation",
+        "Zinc fertiliser for crops and foliar feeding",
+        "Raw material for chelated zinc products"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Zinc Sulphate Monohydrate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Zinc Sulphate Monohydrate"
+    }
+  },
+  "product.dicalcium-phosphate": {
+    "name": "Dicalcium Phosphate",
+    "summary": "Feed-grade calcium and phosphorus supplement, Type I to GB 22549-2017, with controlled fluorine and heavy metals.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White to slightly yellow powder or granules"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Calcium and phosphorus supplement in feed",
+        "Mineral source for poultry and swine diets",
+        "Bone and eggshell formation support",
+        "Premix and compound-feed formulation"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Dicalcium Phosphate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Dicalcium Phosphate"
+    }
+  },
+  "product.calcium-carbonate": {
+    "name": "Calcium Carbonate",
+    "summary": "Feed-grade calcium source with at least 98.0% CaCO3 on a dry basis, with contaminant limits controlled to feed hygiene requirements.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Calcium supplement in animal feed",
+        "Limestone flour for layer and poultry diets",
+        "Mineral filler in feed premixes",
+        "pH and calcium adjustment in feed formulation"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Calcium Carbonate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Calcium Carbonate"
+    }
+  },
+  "product.potassium-sorbate": {
+    "name": "Potassium Sorbate",
+    "summary": "Preservative for feed and food, 98.0–101.0% on a dry basis to GB 1886.39-2015, inhibiting mould and yeast.",
+    "attributes": {
+      "appearance": "Appearance",
+      "grade": "Grade",
+      "cas": "CAS No.",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "packaging": "25 kg PP bag / 1000 kg jumbo",
+    "packaging_detail": "25 kg PP woven bag with PE liner / 1000 kg jumbo bag",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "specs": {
+      "h2": "Specifications",
+      "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
+    },
+    "spec_value": {
+      "appearance": "White to light yellow flakes, granules or powder"
+    },
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Feed preservative against mould and yeast",
+        "Food preservative for bakery and beverages (E202)",
+        "Shelf-life extension in moist feed and pet food",
+        "Preservative in dairy and processed foods"
+      ]
+    },
+    "documents": {
+      "h2": "Documents",
+      "coa": "COA — Certificate of Analysis",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet",
+      "available_on_request": "COA, MSDS and TDS are provided on request with your quotation. Tell us the format and language your destination requires."
+    },
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Related products"
+    },
+    "cta": {
+      "h2": "Need a quotation for Potassium Sorbate?",
+      "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
+      "button": "Request a quote for Potassium Sorbate"
     }
   }
 }

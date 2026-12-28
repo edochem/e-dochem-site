@@ -288,25 +288,20 @@ html[lang="es"] .product-table thead th { text-transform: uppercase; letter-spac
 .product-table col.col-cta    { width: 13%; }
 .product-table[data-hs="hidden"] col.col-name { width: 27%; }
 
-.product-table .cell-name { font-size: var(--text-body-size); font-weight: 600; }
-.product-table .cell-name a { color: var(--color-brand); text-decoration: none; display: block; min-height: 36px; }
-.product-table .cell-name a:hover { text-decoration: underline; }
-.product-table .cell-small { font-size: var(--text-small-size); color: var(--color-text); }
-/* 西语断词（主理人裁决，替代「加宽 col-moq」）：
-   作用域只给 .cell-small（外观 / 等级 / MOQ / 包装），**不**放在 .product-table 根上，
-   否则会波及产品名 / CAS / HS / 标准号；表头 <th> 不带 .cell-small，也不受影响。
-   浏览器优先级：正常断点 → 连字符断点 → overflow-wrap: break-word 兜底，
-   所以 1024 下 `contenedor` 断成 `contene-dor`，而不是被硬拆成 `contened / or`。
-   依赖 html 上的 lang="es" 与浏览器西语断词词典；词典不可用时退回硬拆，与改动前一致（不会更糟）。 */
-html[lang="es"] .product-table .cell-small { -webkit-hyphens: auto; hyphens: auto; }
-.product-table .cell-cas { font-family: var(--font-mono); font-size: var(--text-mono-size); }
-.product-table .cas { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+.product-table td { font-size: var(--text-small-size); color: var(--color-text); }
+.product-table td:first-child { font-size: var(--text-body-size); font-weight: 600; }
+.product-table td:first-child a { color: var(--color-brand); text-decoration: none; display: block; min-height: 36px; }
+.product-table td:first-child a:hover { text-decoration: underline; }
+/* 西语断词只作用于外观 / 等级 / MOQ / 包装：首列产品名、第二列 CAS、末列 CTA 与 HS 均排除。
+   浏览器优先使用正常断点与连字符断点，overflow-wrap 继续作为词典不可用时的兜底。 */
+html[lang="es"] .product-table td:not(:first-child):not(:nth-child(2)):not(:last-child):not(.cell-hs) { -webkit-hyphens: auto; hyphens: auto; }
+.product-table .cas { font-family: var(--font-mono); font-size: var(--text-mono-size); direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
 .product-table .cas--multi { white-space: normal; overflow-wrap: normal; word-break: keep-all; }
 .product-table .hs { font-family: var(--font-mono); font-size: var(--text-mono-size); white-space: nowrap; }
-.product-table .cell-cta { text-align: center; vertical-align: middle; }
+.product-table td:last-child { text-align: center; vertical-align: middle; }
 
-/* 桌面详情列：文本链接（v6） */
-.product-table .row-cta {
+/* 桌面详情列与窄屏按钮共用一条 <a>，只切换 CSS 形态。 */
+.product-table td:last-child > a {
   display: inline-block;
   position: relative;
   font-size: var(--text-small-size);
@@ -318,10 +313,9 @@ html[lang="es"] .product-table .cell-small { -webkit-hyphens: auto; hyphens: aut
   text-decoration-thickness: 1px;
   white-space: nowrap;
 }
-.product-table .row-cta::after { content: ""; position: absolute; inset: -11px 0; }
-.product-table .row-cta:hover { color: var(--color-brand-strong); text-decoration-thickness: 2px; }
-.product-table .row-cta:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-.product-table .row-cta--card { display: none; }
+.product-table td:last-child > a::after { content: ""; position: absolute; inset: -11px 0; }
+.product-table td:last-child > a:hover { color: var(--color-brand-strong); text-decoration-thickness: 2px; }
+.product-table td:last-child > a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 
 /* 窄屏卡片化（同一份 DOM + CSS 变形，§6.3） */
 @media (max-width: 1023px) {
@@ -356,13 +350,12 @@ html[lang="es"] .product-table .cell-small { -webkit-hyphens: auto; hyphens: aut
     flex: 0 0 auto;
     text-align: start;
   }
-  .product-table td.cell-name { display: block; text-align: start; border-block-end: 1px solid var(--color-border); padding-block: 0 var(--space-3); }
-  .product-table td.cell-name::before { content: none; }
-  .product-table .cell-name a { font-size: var(--text-h4-size); min-height: 0; }
-  .product-table td.cell-cta { display: block; padding-block-start: var(--space-4); }
-  .product-table td.cell-cta::before { content: none; }
-  .product-table .row-cta { display: none; }
-  .product-table .row-cta--card {
+  .product-table td:first-child { display: block; text-align: start; border-block-end: 1px solid var(--color-border); padding-block: 0 var(--space-3); }
+  .product-table td:first-child::before { content: none; }
+  .product-table td:first-child a { font-size: var(--text-h4-size); min-height: 0; }
+  .product-table td:last-child { display: block; padding-block-start: var(--space-4); }
+  .product-table td:last-child::before { content: none; }
+  .product-table td:last-child > a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -377,7 +370,7 @@ html[lang="es"] .product-table .cell-small { -webkit-hyphens: auto; hyphens: aut
     border-radius: var(--radius-md);
     text-decoration: none;
   }
-  .product-table .row-cta--card:hover { background-color: var(--color-brand-tint); border-color: var(--color-brand); text-decoration: none; }
+  .product-table td:last-child > a:hover { background-color: var(--color-brand-tint); border-color: var(--color-brand); text-decoration: none; }
   .product-table .cas { white-space: normal; }
   .product-table .hs { white-space: nowrap; }
 }

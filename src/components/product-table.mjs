@@ -2,6 +2,8 @@
 // 关键约束：桌面表格与窄屏卡片是同一份 <table> DOM + CSS 变形（不复制 DOM、不用 JS）；
 // 卡片化后必须显式补 role="table"/"row"/"cell"/"columnheader"；
 // data-label 由构建期从 products.table.* 注入；HS 列全局条件渲染（整列不输出，不用 display:none）。
+// 首列产品名、第二列 CAS、末列 CTA 的位置固定，样式用列位置选择器，避免每行重复语义 class。
+// 每行只输出一条 CTA <a>，桌面文本链接与窄屏按钮由 CSS 切换，不复制 DOM。
 import { esc, fmt } from '../build/render.mjs';
 import { isMultiCas } from '../build/render.mjs';
 import { TBD } from '../build/contract.mjs';
@@ -42,9 +44,9 @@ export function productTable(P, rows, hsVisible) {
 
     const cells = [];
     cells.push(
-      `<td class="cell-name" role="cell"><a href="${esc(href)}">${fmt(name)}</a></td>`);
+      `<td role="cell"><a href="${esc(href)}">${fmt(name)}</a></td>`);
     cells.push(
-      `<td class="cell-cas" role="cell" data-label="${label('cas')}">` +
+      `<td role="cell" data-label="${label('cas')}">` +
       `<span class="${casCls}" dir="ltr">${fmt(p.cas)}</span></td>`);
     if (hsVisible) {
       cells.push(
@@ -52,18 +54,15 @@ export function productTable(P, rows, hsVisible) {
         `<span class="hs" dir="ltr">${fmt(p.hs_code)}</span></td>`);
     }
     cells.push(
-      `<td class="cell-small" role="cell" data-label="${label('appearance')}">${dict.html('appearance', p.appearance)}</td>`);
+      `<td role="cell" data-label="${label('appearance')}">${dict.html('appearance', p.appearance)}</td>`);
     cells.push(
-      `<td class="cell-small" role="cell" data-label="${label('grade')}">${dict.html('grade', p.grade)}</td>`);
+      `<td role="cell" data-label="${label('grade')}">${dict.html('grade', p.grade)}</td>`);
     cells.push(
-      `<td class="cell-small" role="cell" data-label="${label('moq')}">${dict.html('moq', p.moq)}</td>`);
+      `<td role="cell" data-label="${label('moq')}">${dict.html('moq', p.moq)}</td>`);
     cells.push(
-      `<td class="cell-small" role="cell" data-label="${label('packaging')}">${fmt(i18n.t(`product.${p.slug}.packaging`))}</td>`);
+      `<td role="cell" data-label="${label('packaging')}">${fmt(i18n.t(`product.${p.slug}.packaging`))}</td>`);
     cells.push(
-      `<td class="cell-cta" role="cell">` +
-      `<a class="row-cta" href="${esc(href)}">${fmt(rowCta)}</a>` +
-      `<a class="row-cta--card" href="${esc(href)}">${fmt(rowCta)}</a>` +
-      `</td>`);
+      `<td role="cell"><a href="${esc(href)}">${fmt(rowCta)}</a></td>`);
 
     return `<tr role="row">${cells.join('')}</tr>`;
   }).join('');

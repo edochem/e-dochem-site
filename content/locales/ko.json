@@ -49,7 +49,10 @@
       "white_powder_or_granules": "백색 분말 또는 입자",
       "white_powder_crystals_or_granules": "백색 분말, 결정 또는 입자",
       "white_to_light_yellow_flakes_granules_or_powder": "백색에서 담황색의 플레이크, 입자 또는 분말",
-      "yellow_to_brownish_yellow_powder": "황색에서 황갈색의 분말"
+      "yellow_to_brownish_yellow_powder": "황색에서 황갈색의 분말",
+      "white_to_off_white_granules": "백색 내지 미백색 과립",
+      "colourless_clear_liquid": "무색 투명 액체",
+      "white_to_slightly_yellow_powder_or_granules": "백색 내지 엷은 황색 분말 또는 과립"
     },
     "grade": {
       "agricultural_grade": "농업용 등급",
@@ -222,7 +225,31 @@
       "assay_na2moo4_2h2o_pct": "함량 (Na₂MoO₄·2H₂O), %",
       "molybdenum_mo_pct": "몰리브덴 (Mo), %",
       "ammonium_nh4_pct": "암모늄 (NH₄), %",
-      "phosphate_po4_pct": "인산염 (PO₄³⁻), %"
+      "phosphate_po4_pct": "인산염 (PO₄³⁻), %",
+      "sodium_diformate_pct": "디포름산나트륨(%)",
+      "formic_acid_pct": "포름산(%)",
+      "particle_size_through_2_5_mm_sieve_pct": "입도(2.5 mm 체 통과율)(%)",
+      "mercury_hg_mg_kg": "수은(Hg)(mg/kg)",
+      "potassium_diformate_dry_basis_pct": "디포름산칼륨, 건조 기준(%)",
+      "heavy_metals_as_pb_mg_kg": "중금속(Pb 기준)(mg/kg)",
+      "calcium_propionate_dry_basis_pct": "프로피온산칼슘, 건조 기준(%)",
+      "free_acid_or_free_alkali": "유리산 또는 유리알칼리",
+      "fluorine_f_mg_kg": "불소(F)(mg/kg)",
+      "iron_fe_mg_kg": "철(Fe)(mg/kg)",
+      "colour_pt_co_hazen": "색도(Pt-Co, Hazen)",
+      "evaporation_residue_pct": "증발 잔사(%)",
+      "ferrous_sulphate_monohydrate_pct": "황산제일철 일수화물(%)",
+      "particle_size_through_180_um_sieve_pct": "입도(180 μm 체 통과율)(%)",
+      "zinc_sulphate_monohydrate_pct": "황산아연 일수화물(%)",
+      "total_phosphorus_p_pct": "총인(P)(%)",
+      "citrate_soluble_phosphorus_p_pct": "구연산 가용 인(P)(%)",
+      "chromium_cr_mg_kg": "크롬(Cr)(mg/kg)",
+      "calcium_carbonate_caco3_dry_basis_pct": "탄산칼슘(CaCO3), 건조 기준(%)",
+      "calcium_ca_dry_basis_pct": "칼슘(Ca), 건조 기준(%)",
+      "hydrochloric_acid_insoluble_matter_pct": "염산 불용물(%)",
+      "potassium_sorbate_dry_basis_pct": "소륭산칼륨, 건조 기준(%)",
+      "aldehyde_as_hcho_pct": "알데히드(HCHO 기준)(%)",
+      "clarity_and_free_alkali": "청명도 및 유리알칼리"
     },
     "spec_unit_note": "기준값은 등급별로 견적 시 확정하며, 출하 로트의 COA가 우선합니다.",
     "spec_col_item": "검사항목",
@@ -1392,6 +1419,42 @@
     "industry.oilfield-drilling": {
       "title": "유전 시추용 화학품 | 사양별 공급 | EDO",
       "description": "유전 시추 및 관련 유체용 분말·결정 기초화학품을 구매자 사양대로 공급합니다. COA·MSDS·TDS 제공."
+    },
+    "product.sodium-diformate": {
+      "title": "디포름산나트륨 | CAS 90867-38-2",
+      "description": "가금류·자돈용 사료 산미제 디포름산나트륨. 함량·포름산·중금속은 NYSL-1016-2026에 따라 견적 시 확인합니다."
+    },
+    "product.potassium-diformate": {
+      "title": "디포름산칼륨 | CAS 20642-05-1",
+      "description": "돼지·가금류 사료용 산미제 디포름산칼륨. 건조 기준 98% 이상. 함량·중금속은 견적 시 확인합니다."
+    },
+    "product.calcium-propionate": {
+      "title": "프로피온산칼슘 | CAS 4075-81-4",
+      "description": "사료·식품 보존제 프로피온산칼슘. GB 1886.356-2022 적합, 건조 기준 98% 이상. 사료·베이커리의 곰팡이 억제."
+    },
+    "product.formic-acid": {
+      "title": "포름산 85% | CAS 64-18-6",
+      "description": "사료용 포름산 85%. NY/T 930-2006 적합, 사료·사일리지 산미제용. 가죽·공업용에도 공급. 함량·불순물은 견적 시 확인."
+    },
+    "product.ferrous-sulphate-monohydrate": {
+      "title": "황산제일철 일수화물 | CAS 17375-41-6",
+      "description": "사료용 황산제일철 일수화물. GB 34465-2017 적합, 순도 91.3%·철분 30% 이상. 사료·미네랄 프리믹스용 철분 보충."
+    },
+    "product.zinc-sulphate-monohydrate": {
+      "title": "황산아연 일수화물 | CAS 7446-19-7",
+      "description": "사료용 황산아연 일수화물. GB/T 25865-2010 적합, 순도 94.7%·아연 34.5% 이상. 사료·미네랄 프리믹스용 아연 보충."
+    },
+    "product.dicalcium-phosphate": {
+      "title": "인산수소칼슘 | CAS 7789-77-7",
+      "description": "사료용 인산수소칼슘. GB 22549-2017 I형 적합. 불소·비소·납·카드뮴을 관리한 칼슘·인 보충제."
+    },
+    "product.calcium-carbonate": {
+      "title": "탄산칼슘 | CAS 471-34-1",
+      "description": "사료용 탄산칼슘. 건조 기준 CaCO3 98% 이상. 비소·납을 사료 위생 한도 내로 관리한 사료·프리믹스용 칼슘 공급원."
+    },
+    "product.potassium-sorbate": {
+      "title": "소륭산칼륨 | CAS 24634-61-5",
+      "description": "사료·식품 보존제 소륭산칼륨. GB 1886.39-2015 적합, 건조 기준 98.0–101.0%. 사료·베이커리의 곰팡이·효모 억제."
     }
   },
   "product.calcium-formate": {
@@ -3794,6 +3857,654 @@
           "text": "가격, 최소주문수량, 납기, 결제 조건을 견적서에 명시해 동일한 기준으로 비교할 수 있게 합니다."
         }
       ]
+    }
+  },
+  "product.sodium-diformate": {
+    "name": "디포름산나트륨",
+    "summary": "가금류와 이유자돈용 사료 산미제·보존제. NYSL-1016-2026 규격으로 공급합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 12개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 내지 미백색 과립, 흡습성, 신맛"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료용 산미제 및 보존제",
+        "육계·산란계의 소화관 pH 조절",
+        "이유자돈 사료용 산화제",
+        "사료 내 곰팡이·세균 억제"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "디포름산나트륨 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "디포름산나트륨 견적 요청"
+    }
+  },
+  "product.potassium-diformate": {
+    "name": "디포름산칼륨",
+    "summary": "돼지·가금류 사료용 비항생제 성장촉진 산미제. 건조 기준 98% 이상.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 결정성 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "항생제 대체 성장촉진제",
+        "자돈·가금류 사료용 산미제",
+        "장내 대장균·삼도넬라 저감",
+        "사료 보존 및 곰팡이 억제"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "디포름산칼륨 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "디포름산칼륨 견적 요청"
+    }
+  },
+  "product.calcium-propionate": {
+    "name": "프로피온산칼슘",
+    "summary": "사료·식품 보존제. 사료·사일리지·곡물의 곰팡이를 억제하며 GB 1886.356-2022에 적합합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 결정성 분말 또는 과립"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료용 보존제 및 방미제",
+        "사일리지·저장 곡물 보호",
+        "베이커리·가공식품 보존제(E282)",
+        "동물 영양의 칼슘 공급원"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "프로피온산칼슘 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "프로피온산칼슘 견적 요청"
+    }
+  },
+  "product.formic-acid": {
+    "name": "포름산(85%)",
+    "summary": "사료용 포름산 85%. NY/T 930-2006에 적합하며 사료·사일리지의 산미제·보존제로 사용됩니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "플라스틱 드럼 25 kg / 250 kg / IBC 1200 kg",
+    "packaging_detail": "HDPE 드럼 25 kg 또는 250 kg / IBC 컨테이너 1200 kg, 부식성 액체에 적합한 포장",
+    "shelf_life": "미개봉 시 24개월, 서늘하고 통풍이 잘되는 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "무색 투명 액체, 부유물 없음"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료용 산미제 및 보존제",
+        "사일리지 보존 및 pH 저하",
+        "가죽 묵들임·염색 공정",
+        "포름산염·유기합성 원료"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "포름산(85%) 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "포름산(85%) 견적 요청"
+    }
+  },
+  "product.ferrous-sulphate-monohydrate": {
+    "name": "황산제일철 일수화물",
+    "summary": "사료용 철분 보충제. GB 34465-2017에 따라 FeSO4·H2O 91.3% 이상, 철분 30.0% 이상.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 내지 연회색 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료용 철분 보충제",
+        "가축의 철 결핍성 빈혈 예방",
+        "미량 미네랄 프리믹스 배합",
+        "토양·엽면 시용 철분 비료"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "황산제일철 일수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "황산제일철 일수화물 견적 요청"
+    }
+  },
+  "product.zinc-sulphate-monohydrate": {
+    "name": "황산아연 일수화물",
+    "summary": "사료용 아연 보충제. GB/T 25865-2010에 따라 ZnSO4·H2O 94.7% 이상, 아연 34.5% 이상.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 결정성 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료용 아연 보충제",
+        "미량 미네랄 프리믹스 배합",
+        "작물·엽면 시용 아연 비료",
+        "킬레이트 아연 제품 원료"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "황산아연 일수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "황산아연 일수화물 견적 요청"
+    }
+  },
+  "product.dicalcium-phosphate": {
+    "name": "인산수소칼슘",
+    "summary": "사료용 칼슘·인 보충제. GB 22549-2017 I형에 적합하며 불소·중금속을 관리합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 내지 엷은 황색 분말 또는 과립"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료용 칼슘·인 보충제",
+        "가금류·돼지 사료의 미네랄 공급원",
+        "골격·난각 형성 지원",
+        "프리믹스·배합사료 원료"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "인산수소칼슘 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "인산수소칼슘 견적 요청"
+    }
+  },
+  "product.calcium-carbonate": {
+    "name": "탄산칼슘",
+    "summary": "사료용 칼슘 공급원. 건조 기준 CaCO3 98.0% 이상, 사료 위생 요건에 따라 불순물을 관리합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료용 칼슘 보충제",
+        "산란계·가금류용 석회석 분말",
+        "프리믹스용 미네랄 충전제",
+        "사료 설계의 pH·칼슘 조정"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "탄산칼슘 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "탄산칼슘 견적 요청"
+    }
+  },
+  "product.potassium-sorbate": {
+    "name": "소륭산칼륨",
+    "summary": "사료·식품 보존제. GB 1886.39-2015에 따라 건조 기준 98.0–101.0%, 곰팡이·효모를 억제합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 내지 연황색 박편·과립 또는 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "사료의 곰팡이·효모 억제 보존제",
+        "베이커리·음료용 식품 보존제(E202)",
+        "수분이 많은 사료·펫푸드의 보존 기간 연장",
+        "유제품·가공식품 보존제"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "소륭산칼륨 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "소륭산칼륨 견적 요청"
     }
   }
 }

@@ -3188,3 +3188,39 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；页面总量 **241**、sitemap **240**、警告 **150**、占位 **38** 均不变。
+
+---
+
+## v3 契约变更记录 · 第二十七批（饲料添加剂产品扩充 + 产品中心体积优化）
+
+> **变更日期**：2026-12-28
+> **触发原因**：用户要求「饲料添加剂里面去掉碳酸氢钠，增加甲酸钠、二甲酸钠、二甲酸钾、丙酸钙、甲酸、硫酸亚铁、硫酸锌、磷酸氢钙、碳酸钙、山梨酸钾」。
+> **变更范围**：`content/products.json`、`content/locales/{en,es,ar,ja,ko}.json`、`src/components/product-table.mjs`、`src/styles/components.css`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；V34 包装长度、五语键集合、规格字典、SEO 长度及渲染后校验均沿用既有契约。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 104 | **饲料添加剂归属调整** | `content/products.json` | `sodium-bicarbonate` 移除 `feed-additives`，保留既有食品/工业归属；`sodium-formate` 新增 `feed-additives`；饲料分类最终 12 个 published 产品 |
+| 105 | **新增 9 个饲料相关产品** | `content/products.json` | 新增 `sodium-diformate`、`potassium-diformate`、`calcium-propionate`、`formic-acid`、`ferrous-sulphate-monohydrate`、`zinc-sulphate-monohydrate`、`dicalcium-phosphate`、`calcium-carbonate`、`potassium-sorbate`；产品总数 31 → 40，order 32–40，默认 MOQ `20gp`，HS 继续 `[TBD]` 并整列隐藏；未擅自归属油田钻井 |
+| 106 | **9 个新品五语完整内容** | 五语 `product.<slug>` 与 `dict` | 每语补齐名称、摘要、包装及详细包装、保质期、用途、CTA、SEO、外观/规格标签与通用详情区块；新增 3 个 appearance 枚举和 24 个 spec_item 键。规格为当前供货口径，最终以实际报价与批次 COA 为准，不虚构认证或检测典型值 |
+| 107 | **甲酸包装摘要修复 V34** | 五语 `product.formic-acid.packaging` | en/es/ar 初稿分别 41/43/42 字符，超过 40 上限；缩短为 en `25/250 kg HDPE drum / 1200 kg IBC`、es `Bidón HDPE 25/250 kg / IBC 1200 kg`、ar `برميل HDPE 25/250 كغ / IBC 1200 كغ`，完整包装仍由 `packaging_detail` 承载 |
+| 108 | **产品表去重复标记，守住 80 KiB 红线** | `src/components/product-table.mjs`、`src/styles/components.css` | 40 产品按行业展开为 76 行后，五语产品中心超过 80 KiB（最大 ar 97,761 B）；每行 CTA 由桌面/移动两条相同 `<a>` 合并为一条，以 CSS 切换文字链接/整行按钮；首列、第二列、末列改用稳定位置选择器，移除重复 class。`role="table"/"row"/"cell"/"columnheader"`、构建期 `data-label`、全部产品内容与行业分组均保留；优化后最大 ar 79,701 B |
+
+### 磁盘现状核对（第二十七批，2026-12-28）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `node src/build.mjs` / `npm run check` | 阻断 **0** / HTML **286** / sitemap **285** / 警告 **180** / 占位 **47** | ✅ 通过；渲染后 V35 / V41 / V27 / CSP 全过 |
+| 产品与行业数量 | 40 产品、8 行业；饲料添加剂 12 个 | ✅ 碳酸氢钠移出，甲酸钠 + 9 新品就位 |
+| 五语产品页 | 5 语 ×（甲酸钠 + 9 新品）= 50 页专项核验 | ✅ 详情页、行业链接、canonical 存在，阿语 RTL 正确，无 `[TBD]` 泄露 |
+| 产品中心结构 | 每语 76 行；每行 7 个 role=cell、5 个移动标签、1 个产品名链接 + 1 个 CTA | ✅ 五语逐行断言通过，旧 `row-cta` class 0 残留 |
+| 单页体积 | 最大 `dist/ar/products/index.html` **79,701 B**；其余产品中心 67,082–71,715 B | ✅ 全部低于 80 KiB（81,920 B）红线 |
+| 视觉核验 | Chrome headless：英文 1440px 桌面表格、阿语 500px 移动卡片 | ✅ 表格列、移动标签、整行 CTA、RTL 均正常，无横向溢出 |
+| CSS | `app.eff2c244.css`（61,996 bytes） | ✅ 仅产品表标记/选择器优化 |
+| 公网 CI 部署 | 待提交推送后验收 | ⏳ 需核验五语饲料行业页、9 新品页面、sitemap 与 CSS 哈希 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；产品 31 → **40**，页面 241 → **286**，sitemap 240 → **285**。警告 150 → **180**、占位 38 → **47**，主要来自新增产品的 HS 待回填、文档按需提供与规格提示；油田钻井仍按真实空态保留 W13，不代填归属。

@@ -155,7 +155,8 @@
     "slug": "sodium-formate",
     "industries": [
       "industrial-manufacturing",
-      "leather-processing"
+      "leather-processing",
+      "feed-additives"
     ],
     "cas": "141-53-7",
     "hs_code": "[TBD]",
@@ -1843,7 +1844,6 @@
     "slug": "sodium-bicarbonate",
     "industries": [
       "food-additives",
-      "feed-additives",
       "industrial-manufacturing"
     ],
     "cas": "144-55-8",
@@ -2172,6 +2172,601 @@
     "shelf_life": "24 months in unopened packaging, dry conditions",
     "order": 31,
     "featured": true,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "sodium-diformate",
+    "industries": [
+      "feed-additives"
+    ],
+    "cas": "90867-38-2",
+    "hs_code": "[TBD]",
+    "formula": "C₂H₃NaO₄",
+    "molecular_weight": "114.03",
+    "standard": "NYSL-1016-2026",
+    "appearance": "white_to_off_white_granules",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White to off-white granules, hygroscopic, sour odour",
+        "method": "Visual"
+      },
+      {
+        "item": "sodium_diformate_pct",
+        "value": "≥ 95.0",
+        "method": "Potentiometric titration in acetic acid"
+      },
+      {
+        "item": "formic_acid_pct",
+        "value": "≥ 38.0",
+        "method": "NaOH titration"
+      },
+      {
+        "item": "sodium_na_pct",
+        "value": "≥ 19.0",
+        "method": "Flame atomic absorption"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "≤ 1.0",
+        "method": "Loss on drying"
+      },
+      {
+        "item": "ph_50_g_l_solution",
+        "value": "3.3 – 3.8",
+        "method": "Glass electrode"
+      },
+      {
+        "item": "particle_size_through_2_5_mm_sieve_pct",
+        "value": "≥ 90.0",
+        "method": "Test sieve"
+      },
+      {
+        "item": "total_arsenic_as_mg_kg",
+        "value": "≤ 2.0",
+        "method": "GB/T 13079"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 5.0",
+        "method": "GB/T 13080"
+      },
+      {
+        "item": "mercury_hg_mg_kg",
+        "value": "≤ 0.1",
+        "method": "GB/T 13081"
+      },
+      {
+        "item": "cadmium_cd_mg_kg",
+        "value": "≤ 1.0",
+        "method": "GB/T 13082"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "12 months in unopened packaging, dry conditions",
+    "order": 32,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "potassium-diformate",
+    "industries": [
+      "feed-additives"
+    ],
+    "cas": "20642-05-1",
+    "hs_code": "[TBD]",
+    "formula": "C₂H₃KO₄",
+    "molecular_weight": "130.14",
+    "standard": "Enterprise standard (feed grade)",
+    "appearance": "white_crystalline_powder",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "potassium_diformate_dry_basis_pct",
+        "value": "≥ 98.0",
+        "method": "Acid–base titration, dry basis"
+      },
+      {
+        "item": "loss_on_drying_pct",
+        "value": "≤ 3.0",
+        "method": "Loss on drying, 105 °C"
+      },
+      {
+        "item": "total_arsenic_as_mg_kg",
+        "value": "≤ 2.0",
+        "method": "GB/T 13079"
+      },
+      {
+        "item": "heavy_metals_as_pb_mg_kg",
+        "value": "≤ 10.0",
+        "method": "GB/T 13080"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 33,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "calcium-propionate",
+    "industries": [
+      "feed-additives",
+      "food-additives"
+    ],
+    "cas": "4075-81-4",
+    "hs_code": "[TBD]",
+    "formula": "C₆H₁₀CaO₄",
+    "molecular_weight": "186.22",
+    "standard": "GB 1886.356-2022",
+    "appearance": "white_crystalline_powder_or_granules",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade",
+      "food_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystalline powder or granules",
+        "method": "Visual"
+      },
+      {
+        "item": "calcium_propionate_dry_basis_pct",
+        "value": "≥ 98.0",
+        "method": "GB 1886.356-2022, Appendix A"
+      },
+      {
+        "item": "loss_on_drying_pct",
+        "value": "≤ 9.5",
+        "method": "Loss on drying"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.30",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "free_acid_or_free_alkali",
+        "value": "Passes test",
+        "method": "GB 1886.356-2022"
+      },
+      {
+        "item": "arsenic_as_mg_kg",
+        "value": "≤ 3.0",
+        "method": "GB 5009.76"
+      },
+      {
+        "item": "heavy_metals_as_pb_mg_kg",
+        "value": "≤ 10.0",
+        "method": "GB 5009.74"
+      },
+      {
+        "item": "fluorine_f_mg_kg",
+        "value": "≤ 30.0",
+        "method": "Ion-selective electrode"
+      },
+      {
+        "item": "iron_fe_mg_kg",
+        "value": "≤ 50.0",
+        "method": "Atomic absorption"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 34,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "formic-acid",
+    "industries": [
+      "feed-additives",
+      "leather-processing",
+      "industrial-manufacturing"
+    ],
+    "cas": "64-18-6",
+    "hs_code": "[TBD]",
+    "formula": "CH₂O₂",
+    "molecular_weight": "46.03",
+    "standard": "NY/T 930-2006",
+    "appearance": "colourless_clear_liquid",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade",
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Colourless clear liquid, free of suspended matter",
+        "method": "Visual"
+      },
+      {
+        "item": "formic_acid_pct",
+        "value": "≥ 85.0",
+        "method": "NaOH titration, phenolphthalein indicator"
+      },
+      {
+        "item": "colour_pt_co_hazen",
+        "value": "≤ 10",
+        "method": "GB/T 3143 (Pt-Co scale)"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 0.0004",
+        "method": "NY/T 930-2006"
+      },
+      {
+        "item": "sulphate_as_so4_pct",
+        "value": "≤ 0.001",
+        "method": "NY/T 930-2006"
+      },
+      {
+        "item": "evaporation_residue_pct",
+        "value": "≤ 0.002",
+        "method": "GB/T 6324.2"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 2.0",
+        "method": "NY/T 930-2006"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, cool and ventilated storage",
+    "order": 35,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "ferrous-sulphate-monohydrate",
+    "industries": [
+      "feed-additives",
+      "agriculture"
+    ],
+    "cas": "17375-41-6",
+    "hs_code": "[TBD]",
+    "formula": "FeSO₄·H₂O",
+    "molecular_weight": "169.91",
+    "standard": "GB 34465-2017",
+    "appearance": "white_or_light_grey_powder",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White to light grey powder",
+        "method": "Visual"
+      },
+      {
+        "item": "ferrous_sulphate_monohydrate_pct",
+        "value": "≥ 91.3",
+        "method": "GB 34465-2017"
+      },
+      {
+        "item": "iron_fe_pct",
+        "value": "≥ 30.0",
+        "method": "GB 34465-2017"
+      },
+      {
+        "item": "total_arsenic_as_mg_kg",
+        "value": "≤ 2.0",
+        "method": "GB/T 13079"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 15.0",
+        "method": "GB/T 13080"
+      },
+      {
+        "item": "cadmium_cd_mg_kg",
+        "value": "≤ 3.0",
+        "method": "GB/T 13082"
+      },
+      {
+        "item": "particle_size_through_180_um_sieve_pct",
+        "value": "≥ 95.0",
+        "method": "Test sieve"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 36,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "zinc-sulphate-monohydrate",
+    "industries": [
+      "feed-additives",
+      "agriculture"
+    ],
+    "cas": "7446-19-7",
+    "hs_code": "[TBD]",
+    "formula": "ZnSO₄·H₂O",
+    "molecular_weight": "179.47",
+    "standard": "GB/T 25865-2010",
+    "appearance": "white_crystalline_powder",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "zinc_sulphate_monohydrate_pct",
+        "value": "≥ 94.7",
+        "method": "GB/T 25865-2010"
+      },
+      {
+        "item": "zinc_zn_pct",
+        "value": "≥ 34.5",
+        "method": "GB/T 25865-2010"
+      },
+      {
+        "item": "total_arsenic_as_mg_kg",
+        "value": "≤ 5.0",
+        "method": "GB/T 13079"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 10.0",
+        "method": "GB/T 13080"
+      },
+      {
+        "item": "cadmium_cd_mg_kg",
+        "value": "≤ 10.0",
+        "method": "GB/T 13082"
+      },
+      {
+        "item": "fineness_through_250_um_sieve_pct",
+        "value": "≥ 95.0",
+        "method": "Test sieve"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 37,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "dicalcium-phosphate",
+    "industries": [
+      "feed-additives"
+    ],
+    "cas": "7789-77-7",
+    "hs_code": "[TBD]",
+    "formula": "CaHPO₄·2H₂O",
+    "molecular_weight": "172.09",
+    "standard": "GB 22549-2017 (Type I)",
+    "appearance": "white_to_slightly_yellow_powder_or_granules",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White to slightly yellow powder or granules",
+        "method": "Visual"
+      },
+      {
+        "item": "total_phosphorus_p_pct",
+        "value": "≥ 16.5",
+        "method": "GB 22549-2017 (Type I)"
+      },
+      {
+        "item": "citrate_soluble_phosphorus_p_pct",
+        "value": "≥ 14.0",
+        "method": "GB 22549-2017 (Type I)"
+      },
+      {
+        "item": "calcium_ca_pct",
+        "value": "≥ 20.0",
+        "method": "GB/T 6436"
+      },
+      {
+        "item": "fluorine_f_mg_kg",
+        "value": "≤ 1800",
+        "method": "GB/T 13083"
+      },
+      {
+        "item": "total_arsenic_as_mg_kg",
+        "value": "≤ 20.0",
+        "method": "GB/T 13079"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 30.0",
+        "method": "GB/T 13080"
+      },
+      {
+        "item": "cadmium_cd_mg_kg",
+        "value": "≤ 10.0",
+        "method": "GB/T 13082"
+      },
+      {
+        "item": "chromium_cr_mg_kg",
+        "value": "≤ 30.0",
+        "method": "GB/T 13088"
+      },
+      {
+        "item": "moisture_free_water_pct",
+        "value": "≤ 4.0",
+        "method": "GB 22549-2017"
+      },
+      {
+        "item": "particle_size_through_0_5_mm_sieve_pct",
+        "value": "≥ 95.0",
+        "method": "Test sieve (powder)"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 38,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "calcium-carbonate",
+    "industries": [
+      "feed-additives"
+    ],
+    "cas": "471-34-1",
+    "hs_code": "[TBD]",
+    "formula": "CaCO₃",
+    "molecular_weight": "100.09",
+    "standard": "Enterprise standard; GB 13078-2017",
+    "appearance": "white_crystalline_powder",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White powder",
+        "method": "Visual"
+      },
+      {
+        "item": "calcium_carbonate_caco3_dry_basis_pct",
+        "value": "≥ 98.0",
+        "method": "Acid–base titration, dry basis"
+      },
+      {
+        "item": "calcium_ca_dry_basis_pct",
+        "value": "≥ 39.2",
+        "method": "GB/T 6436"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "≤ 1.0",
+        "method": "Loss on drying"
+      },
+      {
+        "item": "hydrochloric_acid_insoluble_matter_pct",
+        "value": "≤ 0.2",
+        "method": "Gravimetric, HCl insoluble"
+      },
+      {
+        "item": "total_arsenic_as_mg_kg",
+        "value": "≤ 2.0",
+        "method": "GB/T 13079"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 10.0",
+        "method": "GB/T 13080"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 39,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "potassium-sorbate",
+    "industries": [
+      "feed-additives",
+      "food-additives"
+    ],
+    "cas": "24634-61-5",
+    "hs_code": "[TBD]",
+    "formula": "C₆H₇KO₂",
+    "molecular_weight": "150.22",
+    "standard": "GB 1886.39-2015",
+    "appearance": "white_to_light_yellow_flakes_granules_or_powder",
+    "grade": "feed_grade",
+    "grades": [
+      "feed_grade",
+      "food_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White to light yellow flakes, granules or powder",
+        "method": "Visual"
+      },
+      {
+        "item": "potassium_sorbate_dry_basis_pct",
+        "value": "98.0 – 101.0",
+        "method": "GB 1886.39-2015, Appendix A.4"
+      },
+      {
+        "item": "loss_on_drying_pct",
+        "value": "≤ 1.0",
+        "method": "GB 1886.39-2015, Appendix A.5"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 0.018",
+        "method": "GB 1886.39-2015"
+      },
+      {
+        "item": "sulphate_as_so4_pct",
+        "value": "≤ 0.038",
+        "method": "GB 1886.39-2015"
+      },
+      {
+        "item": "aldehyde_as_hcho_pct",
+        "value": "≤ 0.1",
+        "method": "GB 1886.39-2015"
+      },
+      {
+        "item": "heavy_metals_as_pb_mg_kg",
+        "value": "≤ 10.0",
+        "method": "GB 5009.74"
+      },
+      {
+        "item": "arsenic_as_mg_kg",
+        "value": "≤ 3.0",
+        "method": "GB 5009.76"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 2.0",
+        "method": "GB 5009.75"
+      },
+      {
+        "item": "clarity_and_free_alkali",
+        "value": "Passes test",
+        "method": "GB 1886.39-2015"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 40,
+    "featured": false,
     "documents": [],
     "status": "published"
   }

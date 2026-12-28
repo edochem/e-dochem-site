@@ -892,3 +892,23 @@ CSP 自洽（0 处内联样式与脚本）、部署配置合法性（12 条 head
 | 视觉与 RTL | ✅ Chrome headless 截图 | en 首页 / en About / ar 首页均无重叠、对齐正确、阿语 RTL 镜像正常 |
 | 构建校验 | ✅ 阻断 0 / HTML 241 / sitemap 240 / 警告 150 / 占位 38 | 渲染后 V35 / V41 / V27 / CSP 全过，CSS `app.a83d4823.css` |
 | 公网 CI 部署 | ✅ 已验收 | 提交 226dba7 经 EdgeOne CI 上线：图片 /images/scenes/quality-inspection.jpg 200（59,657 B），五语首页各 1 处 inspection-band__img，五语 About 各含 eyebrow/quote/principles/signature，CSS app.a83d4823.css，CSP/HSTS 正确 |
+
+---
+
+## 增量 · 第二十七批（饲料添加剂产品扩充 + 产品中心体积优化，2026-12-28）
+
+对应 `docs/site-spec.md` 第二十七批（条目 104–108）。
+
+| 项 | 状态 | 证据 |
+|---|---|---|
+| 饲料分类调整 | ✅ 本地核验 | 产品总数 40；饲料添加剂 12 个；碳酸氢钠不再归属饲料，甲酸钠已加入 |
+| 新增产品 | ✅ 本地核验 | 二甲酸钠、二甲酸钾、丙酸钙、甲酸、硫酸亚铁、硫酸锌、磷酸氢钙、碳酸钙、山梨酸钾共 9 个，order 32–40；未归属油田钻井 |
+| 五语产品内容 | ✅ 本地核验 | 9 新品五语名称、用途、包装、保质期、规格标签、CTA、SEO 完整；甲酸钠 + 9 新品共 50 个页面专项断言通过，canonical / 阿语 RTL 正常 |
+| V34 包装阻断 | ✅ 已修复 | en/es/ar 甲酸 packaging 初稿 41/43/42 字符 → 均 ≤40；完整 packaging_detail 保留 |
+| 构建校验 | ✅ 阻断 0 / HTML 286 / sitemap 285 / 警告 180 / 占位 47 | `node src/build.mjs` 与 `npm run check` 均通过，渲染后 V35 / V41 / V27 / CSP 全过 |
+| 产品中心 80 KiB 红线 | ✅ 已修复 | 初版最大 ar 97,761 B；合并双 CTA DOM、减少重复 class 后最大 ar 79,701 B，五语均低于 81,920 B |
+| 表格内容与无障碍 | ✅ 五语逐行断言 | 每语 76 行；每行 7 个 role=cell、5 个 data-label、产品名链接 + 单一 CTA；role/table/data-label 契约未削弱 |
+| 视觉核验 | ✅ Chrome headless | en 1440px 桌面表格与 ar 500px 移动卡片均正常；阿语 RTL、标签和整行 CTA 无错位/横向溢出 |
+| CSS | ✅ 已更新 | `app.eff2c244.css`（61,996 bytes），CSP 不变 |
+| 公网 CI 部署 | ⏳ 待验收 | 提交推送后核验五语饲料行业页、9 新品 45 个详情页、sitemap 285、llms.txt 40 产品与 CSS 哈希 |
+| 规格与供货复核 | ⏳ 运营待办 | 新产品规格按当前整理口径上线，实际报价与批次 COA 优先；如有真实 COA 再校准，不展示虚构认证或典型值 |

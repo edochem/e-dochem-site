@@ -3637,3 +3637,13 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - 场景图资产规格由 1024×587 / q78 调整为 880×504 / q70（8 张共 855 KB），首屏背景大图由 1536×880 / q82 调整为 1280×733 / q72（214 KB）；`.scene-card__img` 仍为 `aspect-ratio: 16/9; object-fit: cover`，视觉不变，HTML 显式宽高同步为 880×504。
 - 页头/页脚真实 logo 源图由 480×443 缩至 208×192（显示尺寸不变 52×48，约 4x 屏余量），透明底保持，零视觉差异。
 - 五语首页 `<head>` 新增 `<link rel="preload" as="image" href="/images/scenes/hero-bg.jpg">`，解决 CSS 背景图「晚发现」导致的 LCP 延迟；仅首页命中，遵循 CSP `img-src 'self'`。
+
+---
+
+## v18 补充：40 产品下的产品表 DOM 瘦身（2026-12-28）
+
+- **背景**：产品数由 31 增至 40，按行业展开共 76 行；五语产品中心原始 HTML 均超过 80 KiB 红线，最大阿语页 97,761 B。优化目标是不减少产品、行业分组、字段或移动标签。
+- **单一 CTA DOM**：每行原先同时输出 `.row-cta` 桌面链接与 `.row-cta--card` 移动按钮两条同地址、同文案 `<a>`；现只保留末列一条 `<a>`，桌面仍为下划线文字链接，`<1024px` 仍切换为整行描边按钮，44px 高度、focus-visible 和点击区外扩规则不变。
+- **稳定列位置选择器**：首列产品名用 `td:first-child`，第二列 CAS 用 `td:nth-child(2)` 排除西语 hyphens，末列 CTA 用 `td:last-child`；普通数据单元格字号由 `.product-table td` 统一承载，CAS 字体移到既有 `.cas`。HS 列宽仍使用语义 `col` class，不恢复按序号写列宽。
+- **无障碍不变**：`<table role="table">`、`<tr role="row">`、`<td role="cell">`、`<th role="columnheader">` 和构建期 `data-label` 全保留。五语逐行核验均为 7 个 cell、5 个移动标签、1 个产品名链接 + 1 个 CTA。
+- **结果**：最大产品中心页由 97,761 B 降至 **79,701 B**；英文桌面表格与阿语 500px 移动卡片截图核验通过，视觉形态、RTL 与字段内容不变。

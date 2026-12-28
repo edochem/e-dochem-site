@@ -49,7 +49,10 @@
       "white_powder_or_granules": "Polvo blanco o gránulos",
       "white_powder_crystals_or_granules": "Polvo, cristales o gránulos blancos",
       "white_to_light_yellow_flakes_granules_or_powder": "Escamas, gránulos o polvo de blanco a amarillo claro",
-      "yellow_to_brownish_yellow_powder": "Polvo de amarillo a amarillo pardusco"
+      "yellow_to_brownish_yellow_powder": "Polvo de amarillo a amarillo pardusco",
+      "white_to_off_white_granules": "Gránulos blancos a blanco apagado",
+      "colourless_clear_liquid": "Líquido incoloro y transparente",
+      "white_to_slightly_yellow_powder_or_granules": "Polvo o gránulos blancos a ligeramente amarillos"
     },
     "grade": {
       "agricultural_grade": "Grado agrícola",
@@ -222,7 +225,31 @@
       "assay_na2moo4_2h2o_pct": "Riqueza (Na₂MoO₄·2H₂O), %",
       "molybdenum_mo_pct": "Molibdeno (Mo), %",
       "ammonium_nh4_pct": "Amonio (NH₄), %",
-      "phosphate_po4_pct": "Fosfato (PO₄³⁻), %"
+      "phosphate_po4_pct": "Fosfato (PO₄³⁻), %",
+      "sodium_diformate_pct": "Diformiato de sodio (%)",
+      "formic_acid_pct": "Ácido fórmico (%)",
+      "particle_size_through_2_5_mm_sieve_pct": "Granulometría que pasa por tamiz de 2,5 mm (%)",
+      "mercury_hg_mg_kg": "Mercurio (Hg) (mg/kg)",
+      "potassium_diformate_dry_basis_pct": "Diformiato de potasio, base seca (%)",
+      "heavy_metals_as_pb_mg_kg": "Metales pesados (como Pb) (mg/kg)",
+      "calcium_propionate_dry_basis_pct": "Propionato de calcio, base seca (%)",
+      "free_acid_or_free_alkali": "Ácido libre o álcali libre",
+      "fluorine_f_mg_kg": "Flúor (F) (mg/kg)",
+      "iron_fe_mg_kg": "Hierro (Fe) (mg/kg)",
+      "colour_pt_co_hazen": "Color, Pt-Co (Hazen)",
+      "evaporation_residue_pct": "Residuo de evaporación (%)",
+      "ferrous_sulphate_monohydrate_pct": "Sulfato ferroso monohidrato (%)",
+      "particle_size_through_180_um_sieve_pct": "Granulometría que pasa por tamiz de 180 μm (%)",
+      "zinc_sulphate_monohydrate_pct": "Sulfato de zinc monohidrato (%)",
+      "total_phosphorus_p_pct": "Fósforo total (P) (%)",
+      "citrate_soluble_phosphorus_p_pct": "Fósforo soluble en citrato (P) (%)",
+      "chromium_cr_mg_kg": "Cromo (Cr) (mg/kg)",
+      "calcium_carbonate_caco3_dry_basis_pct": "Carbonato de calcio (CaCO3), base seca (%)",
+      "calcium_ca_dry_basis_pct": "Calcio (Ca), base seca (%)",
+      "hydrochloric_acid_insoluble_matter_pct": "Materia insoluble en ácido clorhídrico (%)",
+      "potassium_sorbate_dry_basis_pct": "Sorbato de potasio, base seca (%)",
+      "aldehyde_as_hcho_pct": "Aldehído (como HCHO) (%)",
+      "clarity_and_free_alkali": "Claridad y álcali libre"
     },
     "spec_unit_note": "Los valores se confirman por grado en la cotización; prevalece el COA del lote enviado.",
     "spec_col_item": "Ensayo",
@@ -1392,6 +1419,42 @@
     "industry.oilfield-drilling": {
       "title": "Productos Químicos para Perforación Petrolera | EDO",
       "description": "Productos químicos básicos en polvo y cristales para perforación petrolera y fluidos, según especificación del comprador, con COA, MSDS y TDS."
+    },
+    "product.sodium-diformate": {
+      "title": "Diformiato de sodio | CAS 90867-38-2",
+      "description": "Diformiato de sodio como acidulante y conservante para pienso de aves y lechones. Pureza, ácido fórmico y metales pesados según NYSL-1016-2026."
+    },
+    "product.potassium-diformate": {
+      "title": "Diformiato de potasio | CAS 20642-05-1",
+      "description": "Diformiato de potasio como acidulante y alternativa a antibióticos en pienso de cerdos y aves. 98% en base seca; pureza y metales pesados a confirmar."
+    },
+    "product.calcium-propionate": {
+      "title": "Propionato de calcio | CAS 4075-81-4",
+      "description": "Propionato de calcio como conservante para pienso y alimentos, 98% en base seca según GB 1886.356-2022. Antimoho para pienso y panadería."
+    },
+    "product.formic-acid": {
+      "title": "Ácido fórmico 85% | CAS 64-18-6",
+      "description": "Ácido fórmico al 85% para pienso según NY/T 930-2006, para acidificar pienso y ensilaje. También para cuero e industria; pureza e impurezas a cotizar."
+    },
+    "product.ferrous-sulphate-monohydrate": {
+      "title": "Sulfato ferroso monohidrato | CAS 17375-41-6",
+      "description": "Sulfato ferroso monohidrato para pienso según GB 34465-2017, 91,3% de pureza y 30% de Fe. Suplemento de hierro para pienso y premezclas."
+    },
+    "product.zinc-sulphate-monohydrate": {
+      "title": "Sulfato de zinc monohidrato | CAS 7446-19-7",
+      "description": "Sulfato de zinc monohidrato para pienso según GB/T 25865-2010, 94,7% de pureza y 34,5% de Zn. Suplemento de zinc para pienso y premezclas."
+    },
+    "product.dicalcium-phosphate": {
+      "title": "Fosfato dicálcico | CAS 7789-77-7",
+      "description": "Fosfato dicálcico para pienso, tipo I según GB 22549-2017. Suplemento de calcio y fósforo con flúor, arsénico, plomo y cadmio controlados."
+    },
+    "product.calcium-carbonate": {
+      "title": "Carbonato de calcio | CAS 471-34-1",
+      "description": "Carbonato de calcio para pienso, 98% CaCO3 en base seca. Fuente de calcio para pienso y premezclas con arsénico y plomo dentro de los límites de higiene."
+    },
+    "product.potassium-sorbate": {
+      "title": "Sorbato de potasio | CAS 24634-61-5",
+      "description": "Sorbato de potasio como conservante para pienso y alimentos, 98,0–101,0% en base seca según GB 1886.39-2015. Inhibe mohos y levaduras."
     }
   },
   "product.calcium-formate": {
@@ -3794,6 +3857,654 @@
           "text": "El precio, la cantidad mínima, el plazo y las condiciones de pago figuran en la cotización, para que pueda comparar ofertas sobre la misma base."
         }
       ]
+    }
+  },
+  "product.sodium-diformate": {
+    "name": "Diformiato de sodio",
+    "summary": "Acidulante y conservante para pienso de aves y lechones destetados, suministrado según la norma NYSL-1016-2026.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "12 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Gránulos blancos o blanco apagado, higroscópicos, olor ácido"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Acidulante y conservante para pienso",
+        "Regulación del pH intestinal en broilers y ponedoras",
+        "Acidulante en dietas de lechones destetados",
+        "Control de mohos y bacterias en el pienso"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Diformiato de sodio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Diformiato de sodio"
+    }
+  },
+  "product.potassium-diformate": {
+    "name": "Diformiato de potasio",
+    "summary": "Acidulante promotor del crecimiento no antibiótico para pienso de cerdos y aves, al menos 98% en base seca.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo cristalino blanco"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Alternativa a los promotores de crecimiento antibióticos",
+        "Acidulante para pienso de lechones y aves",
+        "Reducción de E. coli y Salmonella en el intestino",
+        "Conservación del pienso y control de mohos"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Diformiato de potasio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Diformiato de potasio"
+    }
+  },
+  "product.calcium-propionate": {
+    "name": "Propionato de calcio",
+    "summary": "Conservante para pienso y alimentos que inhibe los mohos en pienso, ensilaje y grano, conforme a GB 1886.356-2022.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo o gránulos cristalinos blancos"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Conservante y antimoho para pienso",
+        "Protección de ensilaje y grano almacenado",
+        "Conservante para panadería y alimentos procesados (E282)",
+        "Fuente de calcio en nutrición animal"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Propionato de calcio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Propionato de calcio"
+    }
+  },
+  "product.formic-acid": {
+    "name": "Ácido fórmico (85%)",
+    "summary": "Ácido fórmico al 85% para pienso según NY/T 930-2006, usado como acidulante y conservante en pienso y ensilaje.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Bidón HDPE 25/250 kg / IBC 1200 kg",
+    "packaging_detail": "Bidón de HDPE de 25 kg o 250 kg / contenedor IBC de 1200 kg, embalaje apto para líquido corrosivo",
+    "shelf_life": "24 meses en envase cerrado, en lugar fresco y ventilado",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Líquido incoloro y transparente, sin materia en suspensión"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Acidulante y conservante para pienso",
+        "Conservación de ensilaje y reducción del pH",
+        "Procesos de curtido y teñido del cuero",
+        "Materia prima para formiatos y síntesis orgánica"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Ácido fórmico (85%)?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Ácido fórmico (85%)"
+    }
+  },
+  "product.ferrous-sulphate-monohydrate": {
+    "name": "Sulfato ferroso monohidrato",
+    "summary": "Suplemento de hierro para pienso con al menos 91,3% de FeSO4·H2O y 30,0% de Fe, según GB 34465-2017.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo blanco o gris claro"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Suplemento de hierro en el pienso",
+        "Prevención de la anemia por carencia de hierro",
+        "Formulación de premezclas de oligoelementos",
+        "Fertilizante de hierro para suelo y aplicación foliar"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Sulfato ferroso monohidrato?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Sulfato ferroso monohidrato"
+    }
+  },
+  "product.zinc-sulphate-monohydrate": {
+    "name": "Sulfato de zinc monohidrato",
+    "summary": "Suplemento de zinc para pienso con al menos 94,7% de ZnSO4·H2O y 34,5% de Zn, según GB/T 25865-2010.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo cristalino blanco"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Suplemento de zinc en el pienso",
+        "Formulación de premezclas de oligoelementos",
+        "Fertilizante de zinc para cultivos y aplicación foliar",
+        "Materia prima para productos de zinc quelado"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Sulfato de zinc monohidrato?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Sulfato de zinc monohidrato"
+    }
+  },
+  "product.dicalcium-phosphate": {
+    "name": "Fosfato dicálcico",
+    "summary": "Suplemento de calcio y fósforo para pienso, tipo I según GB 22549-2017, con flúor y metales pesados controlados.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo o gránulos blancos o ligeramente amarillos"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Suplemento de calcio y fósforo en el pienso",
+        "Fuente mineral para dietas de aves y cerdos",
+        "Apoyo a la formación ósea y de la cáscara del huevo",
+        "Formulación de premezclas y piensos compuestos"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Fosfato dicálcico?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Fosfato dicálcico"
+    }
+  },
+  "product.calcium-carbonate": {
+    "name": "Carbonato de calcio",
+    "summary": "Fuente de calcio para pienso con al menos 98,0% de CaCO3 en base seca, con límites de contaminantes conforme a los requisitos de higiene del pienso.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo blanco"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Suplemento de calcio en el pienso",
+        "Harina de piedra caliza para dietas de ponedoras y aves",
+        "Carga mineral en premezclas",
+        "Ajuste de pH y calcio en la formulación del pienso"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Carbonato de calcio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Carbonato de calcio"
+    }
+  },
+  "product.potassium-sorbate": {
+    "name": "Sorbato de potasio",
+    "summary": "Conservante para pienso y alimentos, 98,0–101,0% en base seca según GB 1886.39-2015, que inhibe mohos y levaduras.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Escamas, gránulos o polvo blancos a amarillo claro"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Conservante del pienso frente a mohos y levaduras",
+        "Conservante alimentario para panadería y bebidas (E202)",
+        "Prolongación de la vida útil en pienso húmedo y alimento para mascotas",
+        "Conservante en lácteos y alimentos procesados"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Sorbato de potasio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Sorbato de potasio"
     }
   }
 }
