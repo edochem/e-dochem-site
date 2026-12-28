@@ -3656,3 +3656,211 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - **产品中心按行业展开由 76 行降为 55 行**：行业完整重置后，表格仍沿用 v18 的单一 CTA DOM、7 列桌面表格与移动卡片降级；字段、role、构建期 `data-label`、44px 点击区和 RTL 规则均不削弱。
 - **体积结果**：五语产品中心分别为 en 56,226 / es 58,492 / ar 66,071 / ja 59,678 / ko 58,377 B，全部低于 80 KiB 红线；最大阿语页较 v18 的 79,701 B 进一步减少 13,630 B。本批没有新增 CSS，哈希继续为 `app.eff2c244.css`。
 - **删除内容不做空壳视觉**：食品行业页、11 个下架产品详情页及其入口全部退出，不保留空行业卡、空表格或「敬请期待」占位；保留行业均按真实产品数渲染。
+
+---
+
+## v20 补充：首页四步规格确认流程与 8 行业场景卡（2026-12-28）
+
+> **性质**：用户拍板把首页「Checked against your specification」区块（`inspectionBand`，配图 `quality-inspection.jpg` + 图文左右栏）**整体替换**为横向四步规格确认流程；同时**食品添加剂完整恢复**，首页行业场景卡由 7 张变 8 张。
+> **范围**：只新增本节，**不改配色、不改全局断点、不改组件尺寸 token、不改 §3.5 强调色边界**。全部样式只引用现有令牌，**零硬编码色值**。
+> **编号说明**：本系列「补充」段承接 v19；前文 §14–§21 是 v2–v9 变更记录，两套编号互不冲突。
+
+### 1. 替换关系与首页区块节奏
+
+| 项 | 原（v19） | 现（v20） |
+|---|---|---|
+| 第 3 个区块 | `inspectionBand(P)`：`section.section--tint.inspection-band`，664×480 配图 + 图文左右栏 | `specFlow(P)`：`section.section--surface.spec-flow`，横向四步卡片，**无图片** |
+| 首页区块顺序 | `hero → statsBar → inspectionBand → industries → products → valueProps → cta`（7 段） | `hero → statsBar → specFlow → industries → products → valueProps → cta`（**仍 7 段，1:1 替换**） |
+| 区块底色 | `--color-brand-tint`（浅青底） | **`--color-surface`**（与 `industries` 同底，两相邻区块靠留白与卡片描边分层，不叠第二种浅色） |
+| 区块纵向内边距 | `.section.inspection-band { padding-block: var(--space-9); }`（48px） | **`.section.spec-flow { padding-block: var(--space-9); }`（48px，保持不变）** |
+| 标题节奏 | `.section__head`（`h2` 32px/700 + `p` `--text-body` 16px `--color-text-2`，`margin-block-end: var(--space-7)` 32px） | **完全沿用 `.section__head`，不新增标题样式** |
+
+**为什么必须写 `.section.spec-flow { padding-block: var(--space-9); }`**：`layout.css:17` 的 `.section + .section { padding-block-start: 0 }` 会让紧跟 `statsBar` 的 `spec-flow` 上内边距归零；而 `.section.spec-flow` 特异性 0,2,0 与 `.section + .section` 相同，只要写在 `layout.css` 之后即可覆盖，保证上下各 **48px**、与旧 band 的首页节奏一字不差（v12 对 `.stats-bar` 用了同一手法）。
+
+### 2. 冻结 DOM 与类名（前端按此实现，严格一致）
+
+```html
+<section class="section section--surface spec-flow">
+  <div class="container spec-flow__inner">
+    <div class="section__head spec-flow__head"><h2>...</h2><p>...</p></div>
+    <ol class="spec-flow__list">
+      <li class="spec-flow__step">
+        <span class="spec-flow__num" aria-hidden="true">01</span>
+        <h3 class="spec-flow__title">...</h3>
+        <p class="spec-flow__text">...</p>
+      </li>
+      <!-- ×4，编号 01–04 -->
+    </ol>
+    <p class="faq__more spec-flow__cta"><a ...>...</a></p>
+  </div>
+</section>
+```
+
+- **不得增删层级或改名**：`.spec-flow__inner` 是 `.container` 的附加类（不另起宽度）；`.spec-flow__head` 复用 `.section__head`；`.spec-flow__cta` 复用 `.faq__more`（`margin-block-start: var(--space-6)` 24px）与 `base.css` 的 `a` 默认链接样式。
+- 文案由内容侧提供（四步标题、2 行内说明、区块标题与导语、CTA 文案），**本规范不代写文案**；**CTA 链接目标为联系页 `routes.navPath('contact', lang)`**（主理人裁决，v20 校正：旧 `inspectionBand` 指向质量页 `routes.navPath('quality', lang)`，但四步流程的实际文案为「Send your specification for a quote」等询盘语义，须导向询盘表单而非质量介绍页，否则转化路径断裂）。
+- **文案长度建议（供内容侧，非硬限制）**：桌面卡片内宽 **222px**（1200px 容器 − 24×2 gutter = 1152px；4 列 − 3×24px gap = 270px/卡；再减 `--card-pad` 24×2 = 222px）。14px 下约 **32 拉丁字符/行**或 **15 个全角字符/行** → 说明文案控制在 **≤ 60 拉丁字符 / ≤ 28 个全角字符** 可稳落 2 行；标题建议 **≤ 28 拉丁字符 / ≤ 12 个全角字符**。**不做 `-webkit-line-clamp` 截断**（与 §7.7.5「禁止省略号截断」一致：规格确认步骤是采购判断依据，截断等于给错信息）。
+
+### 3. 视觉规范（令牌全表 + 实测对比度）
+
+**只用现有令牌，零硬编码色值、零 `style=` 属性**（CSP `style-src 'self'`，见 §13 C1）。
+
+| 元素 | 令牌 | 数值 | 理由 |
+|---|---|---|---|
+| 区块底 | `--color-surface` | `#F4F6F8` | 与行业区块同底，克制的浅灰分层 |
+| 卡片底 | `--color-bg` | `#FFFFFF` | 在 `--color-surface` 上形成白卡对比 |
+| 卡片描边 | `--color-border` | `1px solid #D5DCE4` | 装饰性 1.28:1（对 surface），卡片内文字承担信息，符合 §7.5 与 §10 装饰性边框规则 |
+| 卡片圆角 | `--radius-md` | `4px` | 与全站卡片一致 |
+| 卡片内边距 | `--card-pad` | 24px / 20px / 16px（随断点） | 与 `.card` 同节奏，不新增尺寸 token |
+| 卡片间距 | `--grid-gutter` | 24px / 20px / 16px | 与 `.grid` 同节奏 |
+| **编号 01–04** | `--color-accent` + `--text-stat-*` | `#0F766E`；32px/1.1/700/-0.02em（移动 26px/1.15） | 全站唯一强调色，用于「关键序号」符合 §3.5 的强调色用途边界；`font-variant-numeric: tabular-nums` |
+| 编号下边距 | `--space-3` | 12px | 编号与标题之间的呼吸 |
+| 步骤标题 | `--text-h4-*` + `--color-text` | 19px/1.45/600（移动 18px）；`#0F1A24` | 用 `--color-text` 而非 `--color-brand`，把品牌蓝留给链接，避免卡片里出现两种强调色 |
+| 标题下边距 | `--space-2` | 8px | 标题与说明的从属关系 |
+| 步骤说明 | `--text-small-*` + `--color-text-2` | 14px/1.6（阿语 1.75）；`#465463` | 与卡片/表格的辅助文字同规格 |
+| CTA 链接 | `--color-brand` + `base.css a` | 下划线 + offset 3px；hover `--color-brand-strong` + 2px 下划线 | 不新增链接组件，沿用 §7.2 |
+
+**实测对比度（相对亮度公式，全部达标）**
+
+| 前景 / 背景 | 对比度 | 判定 |
+|---|---|---|
+| `--color-accent` / `--color-bg`（编号 / 白卡） | **5.47:1** | ✅ ≥ 4.5:1 |
+| `--color-accent` / `--color-surface`（若编号落在区块底） | **5.05:1** | ✅ ≥ 4.5:1 |
+| `--color-text` / `--color-bg`（步骤标题） | **17.59:1** | ✅ |
+| `--color-text-2` / `--color-bg`（步骤说明） | **7.75:1** | ✅ |
+| `--color-text-2` / `--color-surface`（区块导语） | **7.16:1** | ✅ |
+| `--color-brand` / `--color-surface`（CTA 链接） | **10.47:1** | ✅ |
+| `--color-focus` / `--color-surface`（焦点环） | **10.47:1** | ✅ ≥ 3:1 |
+| `--color-border` / `--color-bg` · `--color-surface`（卡片描边） | 1.38:1 · 1.28:1 | 装饰性，符合 §10 边界规则 |
+
+**不使用箭头连接四步**：① 消除 RTL 下的箭头镜像判断与额外 SVG；② 四步是「并列的规格确认维度」而非严格线性流水线，隐含箭头会误导为必须按序执行；③ 与全站「工业极简、无装饰连接线」的取舍一致。
+
+### 4. CSS 参考实现（前端照抄，零硬编码色值）
+
+```css
+/* ---------- 首页四步规格确认流程（v20） ---------- */
+/* 特异性 0,2,0 覆盖 layout.css .section + .section 的 padding-block-start: 0 */
+.section.spec-flow { padding-block: var(--space-9); }
+
+.spec-flow__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--grid-gutter);
+  grid-template-columns: minmax(0, 1fr);          /* ≤600px 单列 */
+}
+
+.spec-flow__step {
+  min-width: 0;                                    /* 防止长词撑破 grid 轨道 */
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--card-pad);
+}
+
+.spec-flow__num {
+  display: block;
+  margin-block-end: var(--space-3);
+  font-size: var(--text-stat-size);
+  line-height: var(--text-stat-lh);
+  font-weight: var(--text-stat-weight);
+  letter-spacing: var(--text-stat-tracking);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+}
+
+.spec-flow__title {
+  margin-block-end: var(--space-2);
+  font-size: var(--text-h4-size);
+  line-height: var(--text-h4-lh);
+  font-weight: var(--text-h4-weight);
+  color: var(--color-text);
+}
+
+.spec-flow__text {
+  margin: 0;
+  font-size: var(--text-small-size);
+  line-height: var(--text-small-lh);
+  color: var(--color-text-2);
+}
+
+/* CTA 沿用 .faq__more 的 margin-block-start 与 base.css 的 a 默认态，仅补 44px 点击区 */
+.spec-flow__cta a {
+  display: inline-block;
+  position: relative;
+}
+.spec-flow__cta a::after {
+  content: "";
+  position: absolute;
+  inset: -11px 0;                                  /* 14px/1.6 行盒 22.4px + 22px = 44.4px，只上下外扩 */
+}
+.spec-flow__cta a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+@media (min-width: 601px) {
+  .spec-flow__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }  /* 2×2 */
+}
+@media (min-width: 1024px) {
+  .spec-flow__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }  /* 4 等宽横排 */
+}
+```
+
+**卡片内文字顺序**：`编号 → 标题 → 说明` 由上至下，使用 `margin-block-end` / `margin-block-start`，**不写 `margin-top / margin-bottom`**。`<ol>` 网格默认 `align-items: stretch`，同一行四张卡片等高，即使某一行说明文字短于 2 行，卡片底边仍齐平。
+
+> **逻辑属性口径**：全局 `h3` 已 `margin: 0`，故 `.spec-flow__title` 只写 `margin-block-end: var(--space-2)` 即可，不写物理方向 `margin: 0 0 ...`，严格遵守 §9.1「禁止物理方向属性」。
+
+### 5. 响应式断点（组件专用，不新增全局断点）
+
+全局断点仍是 **480 / 640 / 1024 / 1280**（§6.1）；四步流程按任务要求使用**一组组件专用断点**（只作用于 `.spec-flow__list`）：
+
+| 视口 | 列数 | 排布 | 卡片内宽（估算） |
+|---|---|---|---|
+| **≥1024px** | **4** | 四等宽横向卡片（4×1） | 1200px 容器下 **222px**（1152 − 3×24 = 270px/卡，减 `--card-pad` 48px） |
+| **601–1023px**（含指定的 900–1023px） | **2** | **2×2** | 900px 下 380px；601px 下 230px |
+| **≤600px** | **1** | 单列（4 行） | 320px 下 256px（288 − 32） |
+
+- **为什么是 601px 而不是全局 640px**：任务明确指定「≤600px 单列、900–1023px 2×2」；601–899px 继续 2×2 是自然延伸（601px 下卡片内宽 230px 仍容得下 2 行说明），不引入第三个断档。
+- **零横向溢出（site-spec F16）**：`grid-template-columns: repeat(n, minmax(0, 1fr))` + `.spec-flow__step { min-width: 0 }` + 容器 `padding-inline: var(--page-gutter)`；**320px–1920px 无横向滚动**。
+- 区块内边距沿用 `--space-9`（48px），不随断点变化；卡片内边距与间距随 `--card-pad` / `--grid-gutter` 自动降档（24/20/16px）。
+
+### 6. 无障碍与 RTL 要点
+
+**无障碍（§10 硬项）**
+
+| 项 | 要求 |
+|---|---|
+| 语义顺序 | 用 `<ol>` 承载四步顺序（WCAG 1.3.2 有意义序列）；**禁止**改成 `<div>` 或用 `role="list"` 之外的伪列表。Safari VoiceOver 在 `list-style: none` 下会丢弃列表语义，**建议在 `<ol class="spec-flow__list">` 上补 `role="list"`**（只加属性，不改 DOM 结构） |
+| 编号不重复朗读 | `.spec-flow__num` 带 `aria-hidden="true"`；步骤序由 `<ol>` 表达，读屏不会把「01」与列表序号读两遍 |
+| 标题层级 | 区块 `<h2>` 在 `.section__head`，四步 `<h3>` 各自在其下，层级正确（§10.5） |
+| 焦点可见 | CTA 链接 `:focus-visible` 用全局 2px `--color-focus` 环、offset 2px；**禁止** `outline: none` 或用 `box-shadow` 代替 outline（§10.2） |
+| 点击区 | CTA 链接 14px/1.6 行盒只有 22.4px，必须用 `position: relative` + `::after { inset: -11px 0 }` 撑到 44.4px（**只上下外扩**，不横向外扩，与 §7.24 / §6.3 同一原则） |
+| 对比度 | 见第 3 节实测表，全部 ≥4.5:1（装饰性描边除外） |
+| 图片 | 本区块**无图片**；行业场景卡 `alt=""` 由相邻 `<h3>` 承载语义（§10.4） |
+| 动效 | 本区块不加过渡/动画；`prefers-reduced-motion` 下无额外处理需求 |
+
+**RTL（§9，阿拉伯语）**
+
+- **不改 DOM、不加 `dir="rtl"` 覆盖**：`<ol>` 在 `html[lang="ar"]` 下自然从右向左排布，`01` 在最右、`04` 在最左，视觉阅读顺序与 DOM 顺序一致。
+- **全部逻辑属性**：`margin-block-end`、`padding: var(--card-pad)`、`inset: -11px 0`；禁止 `margin-left/right`、`padding-left/right`、`left/right`。
+- **禁止镜像技巧**：不写 `flex-direction: row-reverse`、不写 `direction: ltr` 于 `.spec-flow__list`、不画箭头 —— 本流程本来就没有方向性连接符，无需镜像。
+- **纯两位数字 `01–04` 不需要 `dir="ltr"` 隔离**（与 §9.3 中 CAS、HS、标准号等含分隔符的技术串不同；bidi 算法不会反转纯数字内部顺序），**禁止** `unicode-bidi: bidi-override`。`tabular-nums` 保证五语数字对齐。
+- 卡片内「编号 → 标题 → 说明」在 RTL 下自动表现为**右上编号、向右对齐的文字**，与阿语正文方向一致。
+
+### 7. 8 张行业场景卡同步（v19 的 7 张 → v20 的 8 张）
+
+- **食品添加剂完整恢复**：首页行业场景卡与行业总览回到 **8 张**，`.grid--4` 在桌面为 **4+4 两行铺满，无孤行**（v19 的 4+3 结束）。
+- **布局零改动**：沿用既有 `.grid.grid--4`（`layout.css:63–75`）—— 桌面 ≥1024px **4 列（4+4）**、平板与中等屏 **640–1023px 2 列（2×4）**、移动 **<640px 单列**；卡片与栅格 CSS **一行不改**。
+- **卡片形态不变**：`.scene-card` 16:9 场景图（`aspect-ratio: 16 / 9; object-fit: cover`）+ `--space-4` 内边距文字区，行业名 `--text-h4-size` / `--color-brand` 半粗、一句说明 `--text-small-size` / `--color-text-2`，悬停仅变边框色（v13 已定，v17 优化后不变）。
+- **食品场景图规格**：`/images/scenes/food-additives.jpg`，**实测 880×503 / q70**（从 `e723437` 恢复的原图；v20 校正：此前按 880×504 记，实测高度少 1px），**容器与 HTML 声明仍按 880×504**（显式 `width="880" height="504"` 与其余 7 张一致；`.scene-card__img` 为 `aspect-ratio: 16/9; object-fit: cover`，1px 差异无可见影响，**不改二进制资产**），风格沿用「深蓝 + 青绿 + 白色粉末/晶体」工业极简摄影，右下角水印裁净，`alt=""` 由相邻 `<h3>` 承载语义； imagery 为行业场景示意，**不冒充自有工厂/客户现场**（§11.1 图形颜色约束同样成立：场景图表达行业氛围，不承诺具体产品外观）。
+- **空态能力保留**：v19 的「空行业不做空壳视觉」规则仍作为能力保留；当前 8 个行业均按真实产品数渲染。
+
+### 8. 旧 inspection-band 处置与未改动确认
+
+- **旧样式可保留但首页不再引用**：`.section--tint`、`.section.inspection-band`、`.inspection-band__inner` / `__media` / `__img` / `__body` / `__points` 及 `inspectionBand(P)` 函数、`/images/scenes/quality-inspection.jpg` 资产均可留在代码库中（零回归风险），**但首页 `home.mjs` 不再调用 `inspectionBand`，不再输出 `quality-inspection.jpg`**。本次不做死代码清理。
+- **`.section--tint` 不由 `spec-flow` 使用**：`spec-flow` 用的是 `.section--surface`（`--color-surface`），不复用旧 band 的 `--color-brand-tint` 浅青底。
+- **未改动**：§3.1–§3.6 全部色值与对比度、§4 字体阶梯、§5 间距刻度与栅格、§6 全局断点、§7 其余全部组件尺寸、§8 线框、§9 RTL 基线、§10 无障碍基线、§11 图形母题、§12 全部既有 token 值、§13 开放问题、§14–§21 及 v7–v19 补充段 —— **全部保持不变**。**零新增 token、零硬编码色值、零新增全局断点。**

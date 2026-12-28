@@ -1,8 +1,8 @@
 # 内容策划书 content-plan.md
 
-> **v28 现行版。** 本文档的现行产品、行业、页面文案与五语 TDK 由 `content/products.json`、`content/industries.json`、`content/locales/{en,es,ar,ja,ko}.json` 机械提取；这些 JSON 是唯一权威源。
+> **v29 现行版。** 本文档的现行产品、行业、页面文案与五语 TDK 由 `content/products.json`、`content/industries.json`、`content/locales/{en,es,ar,ja,ko}.json` 机械提取；这些 JSON 是唯一权威源。
 > 站点类型：B2B 基础化工品外贸企业官网；默认语言 en，五语 en / es / ar（RTL）/ ja / ko。改线上文案必须改语言包，再同步本文档。
-> 当前范围：**42 个 published 产品、7 个行业、59 个 SEO page-key、五语 295 条 TDK**。食品行业与已下架产品不属于现行页面、关键词、素材或索引计划；§9 仅是历史记录。
+> 当前范围：**46 个 published 产品、8 个行业、67 条行业归属、HTML 316 页、sitemap 315 条、每语 64 个 SEO page-key、五语合计 320 条 TDK**。v28 的 42 产品 / 7 行业与食品行业删除记录仅属历史；§9 已分层说明。
 
 ## 0. 交付物与当前数据契约
 
@@ -10,30 +10,32 @@
 
 | 文件 / 项 | 当前真实状态 |
 |---|---|
-| `content/products.json` | 42 个 published 产品；327 行规格；`order` 1–42 |
-| `content/industries.json` | 7 个行业：`feed-additives`、`leather-processing`、`industrial-manufacturing`、`agriculture`、`water-treatment`、`aluminum-industry`、`oilfield-drilling` |
-| `content/locales/*.json` | 五语各 64 个顶层键、2553 个叶子节点；五语 key 结构一致 |
-| `seo` | 59 个 page-key：58 个五语页面键 + 英文 404；含 `guides`、7 个行业键与 42 个产品键 |
-| 字典 | `dict.spec_item` 147 项、`dict.appearance` 23 项、`dict.grade` 14 项、`dict.moq` 2 项 |
+| `content/products.json` | 46 个 published 产品；366 行规格；`order` 1–46 |
+| `content/industries.json` | 8 个行业：`feed-additives`、`food-additives`、`leather-processing`、`industrial-manufacturing`、`agriculture`、`water-treatment`、`aluminum-industry`、`oilfield-drilling` |
+| `content/locales/*.json` | 五语各 69 个顶层键、2780 个叶子节点；五语 key 结构一致 |
+| `seo` | 64 个 page-key：63 个五语页面键 + 英文 404；含 `guides`、8 个行业键与 46 个产品键 |
+| 页面与索引 | 五语 63 页 × 5 + 英文 404 = HTML 316 页；sitemap 315 条 |
+| 字典 | `dict.spec_item` 169 项、`dict.appearance` 24 项、`dict.grade` 14 项、`dict.moq` 2 项 |
 | 推荐产品 | 6 条：`calcium-formate`、`sodium-formate`、`polyacrylamide-anionic`、`polyacrylamide-cationic`、`polyaluminium-chloride`、`sodium-molybdate` |
-| MOQ | 41 条 `20gp`；`sodium-molybdate` 为 `one_tonne` |
-| HS / documents | 42 条 HS 全为 `[TBD]`，HS 列与详情项隐藏；42 条 `documents[]` 全为空数组 |
+| MOQ | 45 条 `20gp`；`sodium-molybdate` 为 `one_tonne` |
+| HS / documents | 46 条 HS 全为 `[TBD]`，HS 列与详情项隐藏；46 条 `documents[]` 为空数组 |
 
-### 0.2 行业产品计数（按 `industries[]` 展开，共 55 行）
+### 0.2 行业产品计数（按 `industries[]` 展开，共 67 行）
 
 | order | 行业 slug | icon | 产品数 | 当前产品 |
 |---|---|---|---|---|
 | 1 | `feed-additives` | `feed` | 12 | `calcium-formate`、`sodium-formate`、`manganese-sulphate-monohydrate`、`sodium-diformate`、`potassium-diformate`、`calcium-propionate`、`formic-acid`、`ferrous-sulphate-monohydrate`、`zinc-sulphate-monohydrate`、`dicalcium-phosphate`、`calcium-carbonate`、`potassium-sorbate` |
-| 2 | `leather-processing` | `leather` | 8 | `potassium-formate`、`sodium-formate`、`potash-alum`、`ammonium-chloride`、`formic-acid`、`sodium-acetate-trihydrate`、`oxalic-acid-dihydrate`、`glacial-acetic-acid` |
-| 3 | `industrial-manufacturing` | `industrial` | 5 | `potassium-tetraoxalate-dihydrate`、`calcium-chloride-dihydrate`、`calcium-chloride-anhydrous`、`sodium-chloride`、`magnesium-chloride-hexahydrate` |
-| 4 | `agriculture` | `agriculture` | 11 | `manganese-sulphate-monohydrate`、`potassium-carbonate`、`citric-acid-chelated-iron`、`sodium-molybdate`、`zinc-sulphate-monohydrate`、`monopotassium-phosphate`、`magnesium-sulphate-heptahydrate`、`copper-sulphate-pentahydrate`、`potassium-humate`、`sodium-humate`、`borax-decahydrate` |
-| 5 | `water-treatment` | `water` | 8 | `polyacrylamide-anionic`、`polyacrylamide-cationic`、`polyaluminium-chloride`、`aluminium-sulphate`、`ammonium-chloride`、`activated-carbon-coconut-shell`、`ferrous-sulphate-monohydrate`、`ferric-chloride-anhydrous` |
-| 6 | `aluminum-industry` | `aluminum` | 3 | `potassium-fluoroborate`、`synthetic-cryolite`、`potassium-fluoroaluminate` |
-| 7 | `oilfield-drilling` | `oilfield` | 8 | `potassium-formate`、`sodium-formate`、`polyacrylamide-anionic`、`polyacrylamide-cationic`、`polyaluminium-chloride`、`calcium-chloride-dihydrate`、`calcium-chloride-anhydrous`、`potassium-chloride` |
+| 2 | `food-additives` | `food` | 7 | `potash-alum`、`calcium-propionate`、`potassium-sorbate`、`sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate` |
+| 3 | `leather-processing` | `leather` | 8 | `potassium-formate`、`sodium-formate`、`potash-alum`、`ammonium-chloride`、`formic-acid`、`sodium-acetate-trihydrate`、`oxalic-acid-dihydrate`、`glacial-acetic-acid` |
+| 4 | `industrial-manufacturing` | `industrial` | 9 | `potassium-tetraoxalate-dihydrate`、`calcium-chloride-dihydrate`、`calcium-chloride-anhydrous`、`sodium-chloride`、`magnesium-chloride-hexahydrate`、`sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate` |
+| 5 | `agriculture` | `agriculture` | 11 | `manganese-sulphate-monohydrate`、`potassium-carbonate`、`citric-acid-chelated-iron`、`sodium-molybdate`、`zinc-sulphate-monohydrate`、`monopotassium-phosphate`、`magnesium-sulphate-heptahydrate`、`copper-sulphate-pentahydrate`、`potassium-humate`、`sodium-humate`、`borax-decahydrate` |
+| 6 | `water-treatment` | `water` | 9 | `polyacrylamide-anionic`、`polyacrylamide-cationic`、`polyaluminium-chloride`、`aluminium-sulphate`、`ammonium-chloride`、`activated-carbon-coconut-shell`、`ferrous-sulphate-monohydrate`、`ferric-chloride-anhydrous`、`sodium-hexametaphosphate` |
+| 7 | `aluminum-industry` | `aluminum` | 3 | `potassium-fluoroborate`、`synthetic-cryolite`、`potassium-fluoroaluminate` |
+| 8 | `oilfield-drilling` | `oilfield` | 8 | `potassium-formate`、`sodium-formate`、`polyacrylamide-anionic`、`polyacrylamide-cationic`、`polyaluminium-chloride`、`calcium-chloride-dihydrate`、`calcium-chloride-anhydrous`、`potassium-chloride` |
 
 ### 0.3 语言包与渲染约定
 
-- 14 个基础顶层键为 `meta` `nav` `dict` `home` `products` `industries` `about` `quality` `faq` `contact` `privacy` `notfound` `footer` `seo`；另有 `guides`、7 个扁平 `industry.<slug>` 与 42 个扁平 `product.<slug>`，合计 64 个。
+- 15 个基础顶层键为 `meta` `nav` `dict` `home` `products` `industries` `about` `quality` `faq` `contact` `privacy` `notfound` `footer` `seo` `guides`；另有 8 个扁平 `industry.<slug>` 与 46 个扁平 `product.<slug>`，合计 69 个。
 - `industry.<slug>` / `product.<slug>` 是字面量扁平键，不是嵌套对象。`seo` 同样以 page-key 直接索引。
 - `appearance` / `grade` / `grades[]` / `moq` / `specs[].item` 存枚举 key，页面必须经 `dict` 翻译；不得把 `20gp` 或 `one_tonne` 原样展示。
 - 规格表三列为 Test item / Specification / Test method；表头取 `dict.spec_col_*`。`products.spec_table` 不存在。
@@ -44,11 +46,11 @@
 
 ### 0.4 数据来源与典型值覆盖边界
 
-- 原始 TDS-SDS-2026-01 Rev 1.0 的 28 个条目曾拆成 30 个产品；其中 19 个保留到当前。当前另外 23 个产品由后续真实产品数据加入，其中本批新增 13 个。**不得再把“42 条全部来自原始 28 条目文档”作为现行事实。**
-- 当前策划只承认磁盘 JSON 中的 42 个 published 产品；草稿、历史下架条目与已删除行业不进入页面、关键词、sitemap、ItemList 或分享计划。
+- v28 曾重置为 42 产品 / 7 行业；v29 恢复食品行业与 4 个产品（`sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate`），并给 3 个既有产品追加 `food-additives` 归属。当前 46 产品 / 8 行业只认磁盘 JSON。
 - **Typical result 不公开。** 规格表只承载检验项目、规格限值与检验方法；限值不是批次实测值，也不构成典型值或批次保证。批次结果以实际出货 COA 为准。
+- 食品用途必须对应五语 `product.<slug>.summary` 中声明的食品级等级线；不得把工业级限值暗示为食品级。
 - SDS 不作为公开文件下载；`documents[]` 为空时只显示按报价/请求提供的说明，不渲染空文档卡或死链。
-- 当前 42 条 HS 均待确认，任何正文、关键词或结构化数据都不得暗示页面已展示 HS 编码。
+- 当前 46 条 HS 均待确认，任何正文、关键词或结构化数据都不得暗示页面已展示 HS 编码。
 
 ## 1. SEO 关键词地图
 
@@ -56,15 +58,16 @@
 
 | 页 | 主词 | 长尾词（2–4） | 搜索意图 | 落点 |
 |---|---|---|---|---|
-| 首页 `/` | basic chemicals supplier China | basic chemical exporter China、bulk basic chemicals supplier、chemical export documents | 找服务 | H1 + hero + 文件与价值区块 |
+| 首页 `/` | basic chemicals supplier China | basic chemical exporter China、bulk basic chemicals supplier、chemical export documents | 找服务 | H1 + hero + 四步流程与价值区块 |
 | 产品中心 `/products/` | basic chemical product list | list of basic chemicals、chemical products by application、industrial chemicals catalogue | 找信息 | H1 + 行业分组产品表 |
-| 应用行业 `/industries/` | chemical industries we supply | chemicals by industry、industrial chemical applications、chemical supplier industries | 找信息 | H1 + 7 张行业卡 |
+| 应用行业 `/industries/` | chemical industries we supply | chemicals by industry、industrial chemical applications、eight application industries | 找信息 | H1 + 8 张行业卡 |
 | 选购与出口指南 `/guides/` | basic chemicals buying guide | how to specify chemical grade、basic chemical export documents、chemical packaging and MOQ | 找信息 | 3 篇指南 + 商业 FAQ |
 | 饲料 `/industries/feed-additives/` | feed additives supplier | calcium formate feed grade、sodium diformate supplier、dicalcium phosphate feed grade | 找服务 | H1 + applications + 12 条产品 |
+| 食品 `/industries/food-additives/` | food additives supplier | citric acid monohydrate supplier、trisodium citrate dihydrate、sodium bicarbonate food grade | 找服务 | H1 + applications + 7 条产品 |
 | 皮革 `/industries/leather-processing/` | leather chemicals supplier | sodium acetate trihydrate supplier、oxalic acid dihydrate leather、glacial acetic acid supplier | 找服务 | H1 + applications + 8 条产品 |
-| 工业制造 `/industries/industrial-manufacturing/` | industrial chemicals supplier | potassium tetraoxalate supplier、sodium chloride industrial grade、magnesium chloride hexahydrate supplier | 找服务 | H1 + applications + 5 条产品 |
+| 工业制造 `/industries/industrial-manufacturing/` | industrial chemicals supplier | sodium hexametaphosphate industrial、magnesium chloride hexahydrate supplier、sodium chloride industrial grade | 找服务 | H1 + applications + 9 条产品 |
 | 农业 `/industries/agriculture/` | fertiliser raw materials supplier | monopotassium phosphate supplier、magnesium sulphate fertiliser、potassium humate supplier | 找服务 | H1 + applications + 11 条产品 |
-| 水处理 `/industries/water-treatment/` | water treatment chemicals supplier | anionic polyacrylamide supplier、polyaluminium chloride supplier、ferric chloride anhydrous supplier | 找服务 | H1 + applications + 8 条产品 |
+| 水处理 `/industries/water-treatment/` | water treatment chemicals supplier | anionic polyacrylamide supplier、polyaluminium chloride supplier、ferric chloride anhydrous supplier | 找服务 | H1 + applications + 9 条产品 |
 | 铝工业 `/industries/aluminum-industry/` | aluminium industry chemicals | synthetic cryolite supplier、potassium fluoroaluminate supplier、potassium fluoroborate supplier | 找服务 | H1 + applications + 3 条产品 |
 | 油田钻井 `/industries/oilfield-drilling/` | oilfield drilling chemicals supplier | potassium formate drilling fluid、calcium chloride oilfield brine、potassium chloride drilling fluid | 找服务 | H1 + applications + 8 条产品 |
 | 关于我们 `/about/` | basic chemical supplier company | chemical export company profile、basic chemical sales experience、specification first chemical supplier | 找品牌 | H1 + story + founder + capabilities |
@@ -73,9 +76,9 @@
 | 联系询盘 `/contact/` | request chemical quotation | chemical inquiry form、get quote for chemicals、contact chemical supplier | 找服务 | H1 + 表单 |
 | 隐私政策 `/privacy/` | privacy policy inquiry form | how we handle inquiry data、contact form data retention | 找信息 | H1 + 5 节正文 |
 
-**去重规则**：行业页只承接“行业 + supplier/chemicals”，产品页只承接“产品名 + CAS”，指南页承接选型/文件/包装信息词；同一主词不分配到第二个页面。
+**去重规则**：行业页只承接“行业 + supplier/chemicals”，46 个产品页只承接“产品名 + CAS”，指南页承接选型/文件/包装信息词；同一主词不分配到第二个页面。
 
-### 1.2 产品页主词表（42 条）
+### 1.2 产品页主词表（46 条）
 
 | slug | 行业（JSON 顺序） | 主词（与英文 SEO title 一致） | 长尾词 |
 |---|---|---|---|
@@ -95,19 +98,19 @@
 | `calcium-chloride-anhydrous` | `industrial-manufacturing` / `oilfield-drilling` | Calcium Chloride Anhydrous \| CAS 10043-52-4 | Calcium Chloride Anhydrous (Type I, 94%) specification、Calcium Chloride Anhydrous (Type I, 94%) supplier、CAS 10043-52-4 |
 | `citric-acid-chelated-iron` | `agriculture` | Citric Acid Chelated Iron \| CAS 3522-50-7 | Citric Acid Chelated Iron specification、Citric Acid Chelated Iron supplier、CAS 3522-50-7 |
 | `aluminium-sulphate` | `water-treatment` | Aluminium Sulphate \| CAS 10043-01-3 | Aluminium Sulphate specification、Aluminium Sulphate supplier、CAS 10043-01-3 |
-| `potash-alum` | `leather-processing` | Potash Alum \| CAS 7784-24-9 | Potash Alum specification、Potash Alum supplier、CAS 7784-24-9 / 10043-67-1 (anhydrous) |
+| `potash-alum` | `leather-processing` / `food-additives` | Potash Alum \| CAS 7784-24-9 | Potash Alum specification、Potash Alum supplier、CAS 7784-24-9 / 10043-67-1 (anhydrous) |
 | `ammonium-chloride` | `leather-processing` / `water-treatment` | Ammonium Chloride \| CAS 12125-02-9 | Ammonium Chloride specification、Ammonium Chloride supplier、CAS 12125-02-9 |
 | `activated-carbon-coconut-shell` | `water-treatment` | Coconut Shell Activated Carbon \| CAS 7440-44-0 | Activated Carbon (Coconut Shell) specification、Activated Carbon (Coconut Shell) supplier、CAS 7440-44-0 / 64365-11-3 |
 | `sodium-molybdate` | `agriculture` | Sodium Molybdate \| CAS 10102-40-6 | Sodium Molybdate specification、Sodium Molybdate supplier、CAS 10102-40-6 |
 | `sodium-diformate` | `feed-additives` | Sodium Diformate \| CAS 90867-38-2 | Sodium Diformate specification、Sodium Diformate supplier、CAS 90867-38-2 |
 | `potassium-diformate` | `feed-additives` | Potassium Diformate \| CAS 20642-05-1 | Potassium Diformate specification、Potassium Diformate supplier、CAS 20642-05-1 |
-| `calcium-propionate` | `feed-additives` | Calcium Propionate \| CAS 4075-81-4 | Calcium Propionate specification、Calcium Propionate supplier、CAS 4075-81-4 |
+| `calcium-propionate` | `feed-additives` / `food-additives` | Calcium Propionate \| CAS 4075-81-4 | Calcium Propionate specification、Calcium Propionate supplier、CAS 4075-81-4 |
 | `formic-acid` | `feed-additives` / `leather-processing` | Formic Acid 85% \| CAS 64-18-6 | Formic Acid (85%) specification、Formic Acid (85%) supplier、CAS 64-18-6 |
 | `ferrous-sulphate-monohydrate` | `feed-additives` / `water-treatment` | Ferrous Sulphate Monohydrate \| CAS 17375-41-6 | Ferrous Sulphate Monohydrate specification、Ferrous Sulphate Monohydrate supplier、CAS 17375-41-6 |
 | `zinc-sulphate-monohydrate` | `feed-additives` / `agriculture` | Zinc Sulphate Monohydrate \| CAS 7446-19-7 | Zinc Sulphate Monohydrate specification、Zinc Sulphate Monohydrate supplier、CAS 7446-19-7 |
 | `dicalcium-phosphate` | `feed-additives` | Dicalcium Phosphate \| CAS 7789-77-7 | Dicalcium Phosphate specification、Dicalcium Phosphate supplier、CAS 7789-77-7 |
 | `calcium-carbonate` | `feed-additives` | Calcium Carbonate \| CAS 471-34-1 | Calcium Carbonate specification、Calcium Carbonate supplier、CAS 471-34-1 |
-| `potassium-sorbate` | `feed-additives` | Potassium Sorbate \| CAS 24634-61-5 | Potassium Sorbate specification、Potassium Sorbate supplier、CAS 24634-61-5 |
+| `potassium-sorbate` | `feed-additives` / `food-additives` | Potassium Sorbate \| CAS 24634-61-5 | Potassium Sorbate specification、Potassium Sorbate supplier、CAS 24634-61-5 |
 | `sodium-acetate-trihydrate` | `leather-processing` | Sodium Acetate Trihydrate Supplier \| EDO | Sodium Acetate Trihydrate specification、Sodium Acetate Trihydrate supplier、CAS 6131-90-4 |
 | `oxalic-acid-dihydrate` | `leather-processing` | Oxalic Acid Dihydrate Supplier \| EDO | Oxalic Acid Dihydrate specification、Oxalic Acid Dihydrate supplier、CAS 6153-56-6 |
 | `glacial-acetic-acid` | `leather-processing` | Glacial Acetic Acid Supplier \| EDO | Glacial Acetic Acid specification、Glacial Acetic Acid supplier、CAS 64-19-7 |
@@ -121,6 +124,10 @@
 | `sodium-chloride` | `industrial-manufacturing` | Sodium Chloride Supplier \| EDO | Sodium Chloride specification、Sodium Chloride supplier、CAS 7647-14-5 |
 | `magnesium-chloride-hexahydrate` | `industrial-manufacturing` | Magnesium Chloride Hexahydrate Supplier \| EDO | Magnesium Chloride Hexahydrate specification、Magnesium Chloride Hexahydrate supplier、CAS 7791-18-6 |
 | `potassium-chloride` | `oilfield-drilling` | Potassium Chloride Supplier \| EDO | Potassium Chloride specification、Potassium Chloride supplier、CAS 7447-40-7 |
+| `sodium-hexametaphosphate` | `water-treatment` / `food-additives` / `industrial-manufacturing` | Sodium Hexametaphosphate \| CAS 10124-56-8 | Sodium Hexametaphosphate specification、Sodium Hexametaphosphate supplier、CAS 10124-56-8 |
+| `citric-acid-monohydrate` | `food-additives` / `industrial-manufacturing` | Citric Acid Monohydrate \| CAS 5949-29-1 | Citric Acid Monohydrate specification、Citric Acid Monohydrate supplier、CAS 5949-29-1 / 77-92-9 (anhydrous) |
+| `trisodium-citrate-dihydrate` | `food-additives` / `industrial-manufacturing` | Trisodium Citrate Dihydrate \| CAS 6132-04-3 | Trisodium Citrate Dihydrate specification、Trisodium Citrate Dihydrate supplier、CAS 6132-04-3 / 68-04-2 (anhydrous) |
+| `sodium-bicarbonate` | `food-additives` / `industrial-manufacturing` | Sodium Bicarbonate \| CAS 144-55-8 | Sodium Bicarbonate specification、Sodium Bicarbonate supplier、CAS 144-55-8 |
 
 ### 1.3 其余四语页面核心检索表述
 
@@ -136,30 +143,37 @@
 | contact | Contacto y consulta \| Solicitar una cotización | اتصل بنا واطلب عرض سعر | お問い合わせ・見積依頼 | 문의 및 견적 요청 |
 | privacy | Política de privacidad \| Cómo tratamos los datos de consulta | سياسة الخصوصية \| كيف نتعامل مع بيانات الاستفسار | プライバシーポリシー｜問い合わせデータの取り扱い | 개인정보 처리방침 \| 문의 데이터 처리 방식 |
 | feed-additives | Aditivos para alimentación animal | إضافات الأعلاف | 飼料添加物 | 사료 첨가제 |
+| food-additives | Aditivos alimentarios | الإضافات الغذائية | 食品添加物 | 식품 첨가제 |
 | leather-processing | Curtido de cuero | معالجة الجلود | 皮革処理 | 가죽 가공 |
 | industrial-manufacturing | Manufactura industrial | التصنيع الصناعي | 工業製造 | 산업 제조 |
 | agriculture | Agricultura | الزراعة | 農業 | 농업 |
 | water-treatment | Tratamiento de agua | معالجة المياه | 水処理 | 수처리 |
 | aluminum-industry | Industria del aluminio | صناعة الألمنيوم | アルミニウム工業 | 알루미늄 산업 |
 | oilfield-drilling | Perforación Petrolera | حفر النفط | 油田掘削 | 유전 시추 |
-| 42 个产品页 | nombre del producto + CAS | اسم المنتج + CAS | 製品名 + CAS番号 | 제품명 + CAS 번호 |
+| 46 个产品页 | nombre del producto + CAS | اسم المنتج + CAS | 製品名 + CAS番号 | 제품명 + CAS 번호 |
 
 > 四语产品名的逐条权威译法见 §4A；此处不另造译名。
 
 ## 2. 逐页英文母版文案
 
-> 以下英文全部取自 `content/locales/en.json`。信息层级按 JSON 字段顺序列出；表内文字可直接上线。
+> 以下英文全部取自 `content/locales/en.json`。信息层级按区块列出；表内文字可直接上线。
 
 ### 2.1 首页 `/`
 
 - **title**：`Basic Chemicals Supplier & Exporter in China | EDO`
 - **description**：`EDO exports powder & crystalline basic chemicals from China to your specification, with COA, MSDS and TDS. 20,000 MT/yr capacity, MOQ from 1 MT.`
-- **H1**：Chemistry You Can Count On.
+- **H1**：Your Spec. Our Standard.
 - **主词**：basic chemicals supplier China
 
-**区块 1：首屏**（主张 → 七行业覆盖 → 文件 → 三个行动入口）
+**五语首页 H1（与语言包逐字一致）**
 
-- 副标题：Powder and crystalline basic chemicals for feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. COA, MSDS and TDS with every quotation.
+| en | es | ar | ja | ko |
+|---|---|---|---|---|
+| Your Spec. Our Standard. | Su especificación, nuestro estándar. | مواصفتكم، معيارنا. | ご指定の規格が、当社の基準です。 | 고객의 사양이 우리의 기준입니다. |
+
+**区块 1：首屏**（主张 → 八行业覆盖 → 文件 → 行动入口）
+
+- 副标题：Powder and crystalline basic chemicals for food, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. Grade, samples and documents confirmed before we quote.
 - 主按钮：**Request a quotation** → `/contact/`
 - 次按钮：**View products** → `/products/`
 - WhatsApp：**Chat on WhatsApp** → 打开 WhatsApp 对话
@@ -171,14 +185,15 @@
 | {{site.facts.moq_default}} | Typical minimum order quantity |
 | {{site.facts.payment_terms}} | Payment terms |
 
-**区块 2：应用行业**
+**区块 2：应用行业（8 行业场景卡）**
 
 - 标题：Applications by industry
-- 导语：Choose your application to find the right grade fast.
-- 链接：**See all seven industries** → `/industries/`
+- 导语：Eight application industries, from food and feed to oilfield drilling. Choose your industry and we confirm the grade against your specification.
+- 链接：**See all eight industries** → `/industries/`
 | 行业 | 卡片短句 |
 |---|---|
 | Feed Additives | Mineral nutrition for animal feed |
+| Food Additives | Food-grade ingredients and processing aids |
 | Leather Processing | Tanning and finishing process chemicals |
 | Industrial Manufacturing | Raw materials for industrial processes |
 | Agriculture | Nutrients for crop and soil management |
@@ -189,7 +204,7 @@
 **区块 3：代表性产品**
 
 - 标题：Representative products
-- 导语：Best-selling grades with CAS, packaging and specification points.
+- 导语：46 products with CAS, packaging and specification limits. Tell us the grade you buy and we quote against it.
 - 链接：**See the full product list** → `/products/`
 | 顺序 | slug | order | 显示名 | 行业 |
 |---|---|---|---|---|
@@ -208,8 +223,8 @@
 | value | label |
 |---|---|
 | 30+ | Countries served |
-| ~20 | Years of team experience |
-| ~100 | Customers served |
+| 20+ | Years of team experience |
+| 150+ | Customers served |
 | {{site.facts.annual_capacity}} | Metric tons annual capacity |
 
 **区块：采购价值（`home.value_props`）**
@@ -221,9 +236,9 @@
 
 | title | text | icon |
 |---|---|---|
-| Documents ready with every order | COA, MSDS / SDS and TDS are prepared for the agreed grade, together with invoice, packing list and bill of lading for customs clearance. | documents |
-| Free samples for lab verification | We provide free samples so your quality team can test the material against your specification before the first order. | samples |
-| Flexible MOQ and fast dispatch | MOQ is 1 MT for sodium molybdate and one 20GP for other products. Most grades are in stock and ship about one week after payment. | supply |
+| Documents that clear customs | COA, MSDS / SDS and TDS for the agreed grade, plus invoice, packing list and bill of lading. We state the available document set in the quotation. | documents |
+| Free samples for your lab | Send us your specification and we arrange free samples so your lab can verify the grade before the first order. | samples |
+| Flexible MOQ, fast dispatch | One 20GP for most products, 1 MT for sodium molybdate. Most grades are in stock and ship about one week after payment. | supply |
 
 **区块：文件（`home.quality`）**
 
@@ -290,20 +305,19 @@
 
 - **cta**：Discuss your destination and incoterm
 
-**区块：规格检查（`home.inspection`）**
+**区块：四步规格确认流程（`home.inspection`）**
 
-- **h2**：Checked against your specification
+- 标题：Four steps from your specification to shipment
+- 导语：We confirm the details before we quote, so the grade, paperwork and timing match your order.
 
-- **text**：Before we quote, we confirm the grade, assay, packaging and documents your order needs.
+| 步骤 | title | text |
+|---|---|---|
+| 1 | Confirm your specification | Grade, assay, packaging and destination port — checked before quotation. |
+| 2 | Test a free sample | We arrange free samples so your lab can verify the material against your specification. |
+| 3 | Check the document set | COA, MSDS / SDS and TDS confirmed for the agreed grade, with export documents for clearance. |
+| 4 | Dispatch on schedule | Most grades are in stock and ship about one week after payment. |
 
-
-**points**
-
-- Free samples for your lab
-- COA, MSDS / SDS and TDS
-- Most grades ship in about one week
-
-- **cta**：See how we handle documents
+- 按钮：**Send your specification for a quote** → `/contact/`
 
 **区块：常见问题摘录（`home.faq`）**
 
@@ -313,11 +327,11 @@
 
 **区块：收尾 CTA（`home.cta`）**
 
-- **h2**：Tell us what you need
+- **h2**：Let's talk about your specification
 
-- **text**：Send product, grade, quantity and destination port. Get a quotation and document list in one reply.
+- **text**：Send us the product, grade, quantity and destination port. We reply with price, MOQ, lead time and the document list for that grade.
 
-- **button**：Request a quotation
+- **button**：Send your specification
 
 ### 2.2 产品中心 `/products/`
 
@@ -326,7 +340,7 @@
 - **H1**：Basic chemical product list
 - 导语：Products are grouped by application industry. Each product page lists CAS number, appearance, grade and packaging, together with the specification points we confirm before quoting. The HS code and any value shown as pending are confirmed per grade at quotation.
 
-- 行业筛选：7 个行业 + 全部；URL 参数 `?industry=<slug>`。
+- 行业筛选：8 个行业 + 全部；URL 参数 `?industry=<slug>`。
 - 计数模板：`{{count}} products`；空态：No products listed for this industry yet.
 - 行内按钮：**View details** → `/products/<slug>/`
 
@@ -353,16 +367,17 @@
 | slug | name | intro | 产品数 | 按钮 |
 |---|---|---|---|---|
 | `feed-additives` | Feed Additives | Acidifiers, preservatives and mineral sources for compound feed, premixes and silage, supplied in the feed grade specified for each product. | 12 | View products for this industry |
+| `food-additives` | Food Additives | Acidulants, buffering salts, preservatives and processing aids for beverages, dairy, bakery and confectionery. Food-grade availability is confirmed per product and grade at quotation. | 7 | View products for this industry |
 | `leather-processing` | Leather Processing | Bating and deliming acids, tanning salts, dyeing auxiliaries, buffering agents and bleaching chemicals for beamhouse, tanning and finishing operations. | 8 | View products for this industry |
-| `industrial-manufacturing` | Industrial Manufacturing | Oxalate and chloride salts for chemical feedstocks, surface treatment, de-icing, dust control, refrigeration and general industrial formulations. | 5 | View products for this industry |
+| `industrial-manufacturing` | Industrial Manufacturing | Chloride, oxalate, phosphate and acid salts for chemical feedstocks, surface treatment, de-icing, dust control, refrigeration and general industrial formulations. | 9 | View products for this industry |
 | `agriculture` | Agriculture | Water-soluble phosphorus and potassium, chelated iron, trace-element salts, humates and boron for fertiliser formulations, fertigation, foliar feeding and soil programs. | 11 | View products for this industry |
-| `water-treatment` | Water Treatment | Coagulants, flocculants and adsorbents for industrial water, drinking water, wastewater and sludge treatment, with additional salts supplied to the buyer’s process specification. | 8 | View products for this industry |
+| `water-treatment` | Water Treatment | Coagulants, flocculants, adsorbents and phosphate dispersants for industrial water, drinking water, wastewater and sludge treatment, supplied to the buyer's process specification. | 9 | View products for this industry |
 | `aluminum-industry` | Aluminium Industry | Synthetic cryolite and potassium fluoride salts for aluminium electrolysis, casting, brazing and resin-bonded abrasive manufacture. | 3 | View products for this industry |
 | `oilfield-drilling` | Oilfield Drilling | Formates, chloride salts, polyacrylamide and polyaluminium chloride supplied to buyer specification for drilling, completion and workover fluid programs. | 8 | View products for this industry |
 
 **收尾 CTA**：Not sure which grade fits your process? — Describe the application and the parameters you need. We will point you to the right product and grade. 按钮 **Ask about an application** → `/contact/`。
 
-### 2.4 行业页（7 页）
+### 2.4 行业页（8 页）
 
 #### `/industries/feed-additives/` — Feed Additives
 
@@ -392,6 +407,35 @@
 | Commercial terms stated up front | Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis. |
 
 **CTA**：Send us your feed specification — Tell us the assay, particle size and packaging your mill works with. We will quote against them. 按钮 **Request a Feed Additives quote** → `/contact/?industry=feed-additives`。
+
+#### `/industries/food-additives/` — Food Additives
+
+- **title**：`Food Additives | Citric Acid, Citrate, Preservatives`
+- **description**：`Citric acid monohydrate, trisodium citrate, potassium sorbate, calcium propionate and sodium bicarbonate for food processing. Grade confirmed at quotation.`
+- **H1**：Chemicals for food and beverage processing
+- **name**：Food Additives
+- **intro**：Acidulants, buffering salts, preservatives and processing aids for beverages, dairy, bakery and confectionery. Food-grade availability is confirmed per product and grade at quotation.
+- **该行业产品（7 条）**：`potash-alum`、`calcium-propionate`、`potassium-sorbate`、`sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate`
+
+**Typical applications**
+
+| title | text |
+|---|---|
+| Beverage and juice processing | Citric acid monohydrate and trisodium citrate dihydrate for acidification and buffering, quoted against your assay and pH. |
+| Dairy, bakery and processed foods | Trisodium citrate dihydrate as an emulsifying salt, and sodium bicarbonate for buffering and leavening; confirm the food-grade line you buy against. |
+| Preservation, texture and processing aids | Potassium sorbate and calcium propionate for mould control, potash alum and sodium hexametaphosphate for processing and texture. Confirm the grade available for your application at inquiry. |
+
+**Products for this industry**：The products below are supplied for Food Additives. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation.
+
+**Why buyers work with us**
+
+| title | text |
+|---|---|
+| Specification first | We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed. |
+| Documents are part of the delivery | COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying. |
+| Commercial terms stated up front | Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis. |
+
+**CTA**：Tell us the food-grade parameters you need — Send the standard you buy against and the packaging. We will confirm whether we can supply that grade and quote it. 按钮 **Request a Food Additives quote** → `/contact/?industry=food-additives`。
 
 #### `/industries/leather-processing/` — Leather Processing
 
@@ -424,18 +468,18 @@
 
 #### `/industries/industrial-manufacturing/` — Industrial Manufacturing
 
-- **title**：`Industrial Chemicals | Chlorides and Oxalate Salts`
-- **description**：`Calcium chloride, sodium chloride, magnesium chloride and potassium tetraoxalate for industrial formulations, surface treatment and de-icing. Quoted by grade.`
+- **title**：`Industrial Chemicals | Chlorides, Oxalates and Salts`
+- **description**：`Calcium chloride, sodium chloride, magnesium chloride, sodium hexametaphosphate and potassium tetraoxalate for industrial formulations. Quoted by grade.`
 - **H1**：Basic chemicals for industrial manufacture
 - **name**：Industrial Manufacturing
-- **intro**：Oxalate and chloride salts for chemical feedstocks, surface treatment, de-icing, dust control, refrigeration and general industrial formulations.
-- **该行业产品（5 条）**：`potassium-tetraoxalate-dihydrate`、`calcium-chloride-dihydrate`、`calcium-chloride-anhydrous`、`sodium-chloride`、`magnesium-chloride-hexahydrate`
+- **intro**：Chloride, oxalate, phosphate and acid salts for chemical feedstocks, surface treatment, de-icing, dust control, refrigeration and general industrial formulations.
+- **该行业产品（9 条）**：`potassium-tetraoxalate-dihydrate`、`calcium-chloride-dihydrate`、`calcium-chloride-anhydrous`、`sodium-chloride`、`magnesium-chloride-hexahydrate`、`sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate`
 
 **Typical applications**
 
 | title | text |
 |---|---|
-| Chemical feedstocks and formulations | Sodium Chloride for chlor-alkali and chemical feedstock, and Magnesium Chloride Hexahydrate for industrial processing and formulations. |
+| Chemical feedstocks and formulations | Sodium Chloride for chlor-alkali and chemical feedstock, Magnesium Chloride Hexahydrate and Sodium Hexametaphosphate for industrial processing, and Citric Acid Monohydrate, Trisodium Citrate Dihydrate and Sodium Bicarbonate for industrial formulations. |
 | Surface treatment and finishing | Potassium Tetraoxalate Dihydrate for rust and ink-stain removal, metal polishing, marble finishing and textile mordanting. |
 | De-icing, dust control and refrigeration | Calcium Chloride Dihydrate (Type IV, 74%) and Calcium Chloride Anhydrous (Type I, 94%) for de-icing, dust suppression, desiccation, refrigeration and concrete acceleration. |
 
@@ -483,11 +527,11 @@
 #### `/industries/water-treatment/` — Water Treatment
 
 - **title**：`Water Treatment Chemicals | Coagulants and Adsorbents`
-- **description**：`PAC, PAM, aluminium sulphate, ferric chloride and coconut shell activated carbon for coagulation, flocculation, sludge conditioning and water purification.`
+- **description**：`PAC, PAM, aluminium sulphate, ferric chloride, coconut shell activated carbon and sodium hexametaphosphate for coagulation, flocculation and water purification.`
 - **H1**：Chemicals for water and wastewater treatment
 - **name**：Water Treatment
-- **intro**：Coagulants, flocculants and adsorbents for industrial water, drinking water, wastewater and sludge treatment, with additional salts supplied to the buyer’s process specification.
-- **该行业产品（8 条）**：`polyacrylamide-anionic`、`polyacrylamide-cationic`、`polyaluminium-chloride`、`aluminium-sulphate`、`ammonium-chloride`、`activated-carbon-coconut-shell`、`ferrous-sulphate-monohydrate`、`ferric-chloride-anhydrous`
+- **intro**：Coagulants, flocculants, adsorbents and phosphate dispersants for industrial water, drinking water, wastewater and sludge treatment, supplied to the buyer's process specification.
+- **该行业产品（9 条）**：`polyacrylamide-anionic`、`polyacrylamide-cationic`、`polyaluminium-chloride`、`aluminium-sulphate`、`ammonium-chloride`、`activated-carbon-coconut-shell`、`ferrous-sulphate-monohydrate`、`ferric-chloride-anhydrous`、`sodium-hexametaphosphate`
 
 **Typical applications**
 
@@ -495,7 +539,7 @@
 |---|---|
 | Coagulation and flocculation | Polyaluminium Chloride (PAC), Aluminium Sulphate and Ferric Chloride Anhydrous for coagulation, with anionic and cationic polyacrylamide for flocculation and sludge dewatering. |
 | Adsorption and purification | Activated Carbon (Coconut Shell) for drinking-water and wastewater purification and for decolourisation of sugar, citric acid and pharmaceuticals. |
-| Product selection and grade confirmation | The current range also includes Ammonium Chloride and Ferrous Sulphate Monohydrate. Confirm the intended process and grade at inquiry so we can quote against your specification. |
+| Product selection and grade confirmation | The current range also includes Ammonium Chloride, Ferrous Sulphate Monohydrate and Sodium Hexametaphosphate. Confirm the intended process and grade at inquiry so we can quote against your specification. |
 
 **Products for this industry**：The products below are supplied for Water Treatment. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation.
 
@@ -567,7 +611,7 @@
 
 **CTA**：Send us your oilfield drilling specification — Tell us the parameters, quantity and destination. We will confirm the grade and documents before quoting. 按钮 **Request an Oilfield Drilling quote** → `/contact/?industry=oilfield-drilling`。
 
-### 2.5 产品页（42 页）
+### 2.5 产品页（46 页）
 
 每页 H1 取 `product.<slug>.name`，摘要与用途如下；行业顺序与 `products.json` 完全一致。
 
@@ -589,19 +633,19 @@
 | 14 | `calcium-chloride-anhydrous` | `industrial-manufacturing` / `oilfield-drilling` | Calcium Chloride Anhydrous (Type I, 94%) | White granules, powder or lumps, 94% CaCl₂, used for de-icing, dust suppression and as a desiccant. | Road and runway de-icing ／ Dust suppression ／ Desiccant and dehydrating agent ／ Refrigeration, ice-making and oilfield brines ／ Concrete accelerator and antifreeze |
 | 15 | `citric-acid-chelated-iron` | `agriculture` | Citric Acid Chelated Iron | Green to reddish-brown powder used as an iron source in water-soluble and foliar fertilisers. | Water-soluble fertiliser and foliar feed iron source ／ Correction of iron chlorosis in citrus, grape and vegetables ／ Hydroponic nutrient solution ／ Soil application |
 | 16 | `aluminium-sulphate` | `water-treatment` | Aluminium Sulphate | White to light yellow flakes, granules or powder used for water coagulation, paper sizing and textile dyeing. | Drinking-water and wastewater coagulation ／ Paper rosin sizing and retention ／ Fire-fighting foam concentrates ／ Titanium dioxide and catalyst manufacture ／ Textile dyeing and printing |
-| 17 | `potash-alum` | `leather-processing` | Potash Alum | Colourless or white crystals for water clarification, paper sizing, textile mordant, leather tanning and food use. | Water clarification and decolourisation ／ Paper rosin sizing ／ Mordant in textile dyeing and printing ／ Leather tanning ／ Food additive (food-grade line) |
+| 17 | `potash-alum` | `leather-processing` / `food-additives` | Potash Alum | Colourless or white crystals for water clarification, paper sizing, textile mordant, leather tanning and food use. | Water clarification and decolourisation ／ Paper rosin sizing ／ Mordant in textile dyeing and printing ／ Leather tanning ／ Food additive (food-grade line) |
 | 18 | `ammonium-chloride` | `leather-processing` / `water-treatment` | Ammonium Chloride | White crystals used in dry-cell batteries, metal treatment, soldering flux, fertiliser, dyeing and leather processing. | Zinc-carbon battery electrolyte ／ Galvanising and metal surface treatment ／ Flux for soldering and tinning ／ Ammonium chloride fertiliser (agricultural grade) ／ Dyeing and leather processing |
 | 19 | `activated-carbon-coconut-shell` | `water-treatment` | Activated Carbon (Coconut Shell) | Black granules or powder used for water purification, decolourisation, air purification and gold recovery. | Drinking-water and wastewater purification ／ Decolourisation of sugar, citric acid and pharmaceuticals ／ Air and gas purification ／ Gold recovery from cyanide leach liquor ／ Solvent recovery and catalyst support |
 | 20 | `sodium-molybdate` | `agriculture` | Sodium Molybdate | White crystalline sodium molybdate dihydrate with assay ≥ 99 % and molybdenum ≥ 39.3 %, for agricultural and industrial use. | Molybdenum micronutrient fertiliser ／ Trace-element supplement in compound fertilisers ／ Industrial catalysts ／ Pigments and ceramic colourants ／ Metal surface treatment |
 | 21 | `sodium-diformate` | `feed-additives` | Sodium Diformate | Feed-grade acidifier and preservative for poultry and weaned piglets, supplied to NYSL-1016-2026 specification. | Feed acidifier and preservative ／ Gut pH regulation for broilers and layers ／ Acidifier for weaned piglet diets ／ Mould and bacterial control in feed |
 | 22 | `potassium-diformate` | `feed-additives` | Potassium Diformate | Non-antibiotic growth-promoting acidifier for swine and poultry feed, at least 98% on a dry basis. | Non-antibiotic growth promoter alternative ／ Feed acidifier for piglets and poultry ／ Reduction of E. coli and Salmonella in the gut ／ Feed preservation and mould control |
-| 23 | `calcium-propionate` | `feed-additives` | Calcium Propionate | Feed and food preservative that inhibits mould in feed, silage and grain, conforming to GB 1886.356-2022. | Feed preservative and mould inhibitor ／ Silage and grain storage protection ／ Bakery and processed-food preservative (E282) ／ Calcium source in animal nutrition |
+| 23 | `calcium-propionate` | `feed-additives` / `food-additives` | Calcium Propionate | Feed and food preservative that inhibits mould in feed, silage and grain, conforming to GB 1886.356-2022. | Feed preservative and mould inhibitor ／ Silage and grain storage protection ／ Bakery and processed-food preservative (E282) ／ Calcium source in animal nutrition |
 | 24 | `formic-acid` | `feed-additives` / `leather-processing` | Formic Acid (85%) | Feed-grade formic acid 85% to NY/T 930-2006, used as an acidifier and preservative in feed and silage. | Feed acidifier and preservative ／ Silage preservation and pH reduction ／ Leather tanning and dyeing processes ／ Raw material for formate salts and organic synthesis |
 | 25 | `ferrous-sulphate-monohydrate` | `feed-additives` / `water-treatment` | Ferrous Sulphate Monohydrate | Feed-grade iron supplement with at least 91.3% FeSO4·H2O and 30.0% Fe, to GB 34465-2017. | Iron supplement in animal feed ／ Prevention of iron-deficiency anaemia in livestock ／ Trace-mineral premix formulation ／ Iron fertiliser for soil and foliar application |
 | 26 | `zinc-sulphate-monohydrate` | `feed-additives` / `agriculture` | Zinc Sulphate Monohydrate | Feed-grade zinc supplement with at least 94.7% ZnSO4·H2O and 34.5% Zn, to GB/T 25865-2010. | Zinc supplement in animal feed ／ Trace-mineral premix formulation ／ Zinc fertiliser for crops and foliar feeding ／ Raw material for chelated zinc products |
 | 27 | `dicalcium-phosphate` | `feed-additives` | Dicalcium Phosphate | Feed-grade calcium and phosphorus supplement, Type I to GB 22549-2017, with controlled fluorine and heavy metals. | Calcium and phosphorus supplement in feed ／ Mineral source for poultry and swine diets ／ Bone and eggshell formation support ／ Premix and compound-feed formulation |
 | 28 | `calcium-carbonate` | `feed-additives` | Calcium Carbonate | Feed-grade calcium source with at least 98.0% CaCO3 on a dry basis, with contaminant limits controlled to feed hygiene requirements. | Calcium supplement in animal feed ／ Limestone flour for layer and poultry diets ／ Mineral filler in feed premixes ／ pH and calcium adjustment in feed formulation |
-| 29 | `potassium-sorbate` | `feed-additives` | Potassium Sorbate | Preservative for feed and food, 98.0–101.0% on a dry basis to GB 1886.39-2015, inhibiting mould and yeast. | Feed preservative against mould and yeast ／ Food preservative for bakery and beverages (E202) ／ Shelf-life extension in moist feed and pet food ／ Preservative in dairy and processed foods |
+| 29 | `potassium-sorbate` | `feed-additives` / `food-additives` | Potassium Sorbate | Preservative for feed and food, 98.0–101.0% on a dry basis to GB 1886.39-2015, inhibiting mould and yeast. | Feed preservative against mould and yeast ／ Food preservative for bakery and beverages (E202) ／ Shelf-life extension in moist feed and pet food ／ Preservative in dairy and processed foods |
 | 30 | `sodium-acetate-trihydrate` | `leather-processing` | Sodium Acetate Trihydrate | Leather buffering, pH control and dyeing support, with specification and packing confirmed at quotation. | Leather buffering and pH adjustment ／ Dyeing and finishing auxiliary |
 | 31 | `oxalic-acid-dihydrate` | `leather-processing` | Oxalic Acid Dihydrate | Premium-grade oxalic acid dihydrate for leather bleaching and surface treatment, at least 99.6% assay. | Leather bleaching and cleaning ／ Surface treatment and rust removal |
 | 32 | `glacial-acetic-acid` | `leather-processing` | Glacial Acetic Acid | Type I glacial acetic acid for leather deliming and pH adjustment, at least 99.8% assay. | Leather deliming and pH adjustment ／ Dyeing and chemical processing auxiliary |
@@ -615,13 +659,18 @@
 | 40 | `sodium-chloride` | `industrial-manufacturing` | Sodium Chloride | Refined dry industrial salt for chlor-alkali and general industrial processing, supplied separately from food-grade salt. | Chlor-alkali and chemical feedstock ／ General industrial processing and formulations |
 | 41 | `magnesium-chloride-hexahydrate` | `industrial-manufacturing` | Magnesium Chloride Hexahydrate | White-flake magnesium chloride hexahydrate for industrial processing, with MgCl₂ content stated on an anhydrous-salt basis. | Magnesium source for industrial processing ／ Industrial formulations and auxiliary materials |
 | 42 | `potassium-chloride` | `oilfield-drilling` | Potassium Chloride | Type I industrial potassium chloride for oilfield drilling, completion and workover brines, with K₂O declared per lot. | Oilfield drilling and completion brines ／ Workover fluids and potassium-salt formulations |
+| 43 | `sodium-hexametaphosphate` | `water-treatment` / `food-additives` / `industrial-manufacturing` | Sodium Hexametaphosphate | White powder or granules for scale inhibition and dispersing. Food use is supplied from a separate food-grade line. | Scale and corrosion inhibition in cooling water and boilers ／ Dispersant in ceramics, drilling mud and paper coating ／ Sequestrant in textile processing ／ Food additive (separate food-grade line) |
+| 44 | `citric-acid-monohydrate` | `food-additives` / `industrial-manufacturing` | Citric Acid Monohydrate | Colourless or white crystals for beverages, detergents and metal descaling. Food use needs a separate food-grade line. | Acidulant in beverages, confectionery and preserves ／ Chelating and buffering agent in detergents and cleaners ／ Descaling and passivation of metal surfaces ／ Pharmaceutical and cosmetic formulation ／ Concrete retarder |
+| 45 | `trisodium-citrate-dihydrate` | `food-additives` / `industrial-manufacturing` | Trisodium Citrate Dihydrate | White crystalline powder or granules used as a buffering agent in beverages, dairy and processed cheese. | Buffering agent in beverages and dairy ／ Emulsifying salt in processed cheese ／ Chelating and builder agent in detergents ／ Rust and scale removal ／ Photography, electroplating and pharmaceutical formulation |
+| 46 | `sodium-bicarbonate` | `food-additives` / `industrial-manufacturing` | Sodium Bicarbonate | White crystalline powder for food, feed and industrial use. Food and feed uses come from separate grade lines. | Food leavening and buffering (food-grade line) ／ Animal feed supplement (feed-grade line) ／ Flue-gas desulphurisation ／ Detergent and personal-care products ／ Pharmaceutical antacid |
 
 **产品页共用区块与渲染规则**
 
-- 属性速览：Appearance / Grade / CAS No. / Chemical formula / Molecular weight / Standard / MOQ / Packaging / Shelf life；HS 因 42 条全待确认而隐藏。
+- 属性速览：Appearance / Grade / CAS No. / Chemical formula / Molecular weight / Standard / MOQ / Packaging / Shelf life；HS 因 46 条全待确认而隐藏。
 - 规格表：`dict.spec_item[specs[].item]` + `specs[].value`（或本地化 `spec_value`）+ `specs[].method`；空规格数组则整块不渲染。
-- 应用：使用上表 `applications.items[]`，不额外扩写食品或其他已删除行业用途。
-- 文件：42 条 `documents[]` 均为空，只显示 `documents.available_on_request`，不输出空下载卡。
+- 应用：使用上表 `applications.items[]`，不额外扩写未归属行业用途。
+- 食品用途等级线：归属 `food-additives` 的产品按报价确认对应食品级等级线；`summary` 已声明独立等级线的产品按该口径表述，工业级限值不得冒充食品级。
+- 文件：46 条 `documents[]` 均为空，只显示 `documents.available_on_request`，不输出空下载卡。
 - 相关产品：与当前产品任一行业交集的其他 published 产品，按共同行业数降序、`order` 升序取前 4，排除自身。
 - CTA：取各产品 `product.<slug>.cta`，跳转 `/contact/?product=<slug>` 并预选产品。
 
@@ -1252,7 +1301,7 @@
 | ja | 35 | 120 | 字符数 |
 | ko | 40 | 140 | 字符数 |
 
-**机械校验**：五语各 59 个 page-key，共 295 条 TDK；键集合完全一致，含 `guides` 与英文 404；按上述上限检查超限 0 条。
+**机械校验**：五语各 64 个 page-key，共 320 条 TDK；键集合完全一致，含 `guides`、8 个行业键、46 个产品键与英文 404；按上述上限检查超限 0 条。
 
 #### English（`en`，og_locale `en_US`）
 
@@ -1268,10 +1317,11 @@
 | `privacy` | /privacy/ | Privacy Policy \| How We Handle Inquiry Data | What personal data we collect through the inquiry form, why we collect it, how long we keep it, which processors are involved and what rights you have. |
 | `guides` | /guides/ | Basic Chemicals Buying & Export Guides \| EDO | Practical guides to specifying grades, export documents and packaging for basic chemical imports from China. MOQ from 1 MT, COA / MSDS / TDS provided. |
 | `industry.feed-additives` | /industries/feed-additives/ | Feed Additives \| Acidifiers, Preservatives, Minerals | Calcium Formate, Sodium Diformate and Dicalcium Phosphate for feed acidification, preservation and mineral nutrition. Limits confirmed at quotation. |
+| `industry.food-additives` | /industries/food-additives/ | Food Additives \| Citric Acid, Citrate, Preservatives | Citric acid monohydrate, trisodium citrate, potassium sorbate, calcium propionate and sodium bicarbonate for food processing. Grade confirmed at quotation. |
 | `industry.leather-processing` | /industries/leather-processing/ | Leather Chemicals \| Bating, Tanning, Dyeing | Potassium Formate, Potash Alum and Sodium Acetate Trihydrate for bating, tanning and buffering. Oxalic acid and specifications confirmed at quotation. |
-| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | Industrial Chemicals \| Chlorides and Oxalate Salts | Calcium chloride, sodium chloride, magnesium chloride and potassium tetraoxalate for industrial formulations, surface treatment and de-icing. Quoted by grade. |
+| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | Industrial Chemicals \| Chlorides, Oxalates and Salts | Calcium chloride, sodium chloride, magnesium chloride, sodium hexametaphosphate and potassium tetraoxalate for industrial formulations. Quoted by grade. |
 | `industry.agriculture` | /industries/agriculture/ | Agriculture Chemicals \| Crop Nutrition and Soil Inputs | Monopotassium Phosphate (MKP), Magnesium Sulphate Heptahydrate and Borax Decahydrate for fertigation and crop nutrition. Grade confirmed at quotation. |
-| `industry.water-treatment` | /industries/water-treatment/ | Water Treatment Chemicals \| Coagulants and Adsorbents | PAC, PAM, aluminium sulphate, ferric chloride and coconut shell activated carbon for coagulation, flocculation, sludge conditioning and water purification. |
+| `industry.water-treatment` | /industries/water-treatment/ | Water Treatment Chemicals \| Coagulants and Adsorbents | PAC, PAM, aluminium sulphate, ferric chloride, coconut shell activated carbon and sodium hexametaphosphate for coagulation, flocculation and water purification. |
 | `industry.aluminum-industry` | /industries/aluminum-industry/ | Aluminium Industry Chemicals \| Cryolite and Fluxes | Synthetic Cryolite, Potassium Fluoroborate and Potassium Fluoroaluminate for aluminium electrolysis, casting, brazing and resin-bonded abrasives. |
 | `industry.oilfield-drilling` | /industries/oilfield-drilling/ | Oilfield Drilling Chemicals \| Brines and Polymers | Potassium Formate, calcium chloride, Potassium Chloride and PAM for drilling and completion fluids. PAC and sodium formate quoted to specification. |
 | `product.calcium-formate` | /products/calcium-formate/ | Calcium Formate \| CAS 544-17-2 | Calcium formate for feed acidifying and as a cement set accelerator. Quoted against your assay, moisture and particle size. |
@@ -1316,6 +1366,10 @@
 | `product.sodium-chloride` | /products/sodium-chloride/ | Sodium Chloride Supplier \| EDO | Refined dry industrial salt for chlor-alkali and general industrial processing, supplied separately from food-grade salt. |
 | `product.magnesium-chloride-hexahydrate` | /products/magnesium-chloride-hexahydrate/ | Magnesium Chloride Hexahydrate Supplier \| EDO | White-flake magnesium chloride hexahydrate for industrial processing, with MgCl₂ content stated on an anhydrous-salt basis. |
 | `product.potassium-chloride` | /products/potassium-chloride/ | Potassium Chloride Supplier \| EDO | Type I industrial potassium chloride for oilfield drilling, completion and workover brines, with K₂O declared per lot. |
+| `product.sodium-hexametaphosphate` | /products/sodium-hexametaphosphate/ | Sodium Hexametaphosphate \| CAS 10124-56-8 | Sodium hexametaphosphate for scale inhibition, dispersing and textile sequestering. Food use supplied from a separate grade line. |
+| `product.citric-acid-monohydrate` | /products/citric-acid-monohydrate/ | Citric Acid Monohydrate \| CAS 5949-29-1 | Citric acid monohydrate for beverages, detergents and metal descaling. Food use requires a separate food-grade line. |
+| `product.trisodium-citrate-dihydrate` | /products/trisodium-citrate-dihydrate/ | Trisodium Citrate Dihydrate \| CAS 6132-04-3 | Trisodium citrate dihydrate for beverage buffering, processed cheese and detergents. Quoted against your assay and pH. |
+| `product.sodium-bicarbonate` | /products/sodium-bicarbonate/ | Sodium Bicarbonate \| CAS 144-55-8 | Sodium bicarbonate for food, feed, flue-gas and detergent use. Food and feed supplied from separate grade lines. |
 | `404` | /404.html | Page Not Found | The page you requested does not exist or has moved. Use the links on this page to return to the site. |
 
 #### Español（`es`，og_locale `es_ES`）
@@ -1332,10 +1386,11 @@
 | `privacy` | /privacy/ | Política de privacidad \| Cómo tratamos los datos de consulta | Qué datos personales recogemos en el formulario de consulta, por qué los recogemos, cuánto tiempo los conservamos y qué derechos tiene. |
 | `guides` | /guides/ | Guías de compra y exportación de químicos básicos \| EDO | Guías para especificar grados, preparar documentos de exportación y elegir envases de químicos básicos desde China. MOQ desde 1 TM, con COA / MSDS / TDS. |
 | `industry.feed-additives` | /industries/feed-additives/ | Aditivos para pienso \| Acidulantes y minerales | Formiato de calcio, Diformiato de sodio y Fosfato dicálcico para acidificación, conservación y nutrición mineral. Límites por grado confirmados al cotizar. |
+| `industry.food-additives` | /industries/food-additives/ | Aditivos alimentarios \| Ácido cítrico y conservantes | Ácido cítrico monohidrato, citrato trisódico, sorbato de potasio, propionato de calcio y bicarbonato de sodio para alimentación. Grado confirmado al cotizar. |
 | `industry.leather-processing` | /industries/leather-processing/ | Químicos para cuero \| Encalado, curtido y tintura | Formiato de potasio, Alumbre potásico y Acetato de sodio trihidratado para encalado, curtido y tamponado. Ácido oxálico y especificaciones al cotizar. |
-| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | Químicos industriales \| Cloruros y oxalato | Cloruro de calcio, cloruro de sodio, cloruro de magnesio y tetraoxalato de potasio para formulaciones, superficies y deshielo. Cotización por grado. |
+| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | Químicos industriales \| Cloruros, oxalato y sales | Cloruro de calcio, cloruro de sodio, cloruro de magnesio, hexametafosfato de sodio y tetraoxalato de potasio para formulaciones industriales. |
 | `industry.agriculture` | /industries/agriculture/ | Químicos agrícolas \| Nutrición vegetal y suelo | Fosfato monopotásico (MKP), Sulfato de magnesio heptahidratado y Bórax decahidratado para fertirrigación y nutrición vegetal. Grado al cotizar. |
-| `industry.water-treatment` | /industries/water-treatment/ | Tratamiento de agua \| Coagulantes y adsorbentes | PAC, PAM, sulfato de aluminio, cloruro férrico y carbón activado de coco para coagulación, floculación, acondicionamiento de lodos y purificación de agua. |
+| `industry.water-treatment` | /industries/water-treatment/ | Tratamiento de agua \| Coagulantes y adsorbentes | PAC, PAM, sulfato de aluminio, cloruro férrico, carbón activado de coco y hexametafosfato de sodio para coagulación, floculación y purificación de agua. |
 | `industry.aluminum-industry` | /industries/aluminum-industry/ | Químicos para aluminio \| Criolita y fundentes | Criolita sintética, Fluoroborato de potasio y Fluoroaluminato de potasio para electrólisis, fundición, soldadura fuerte y abrasivos con resina. |
 | `industry.oilfield-drilling` | /industries/oilfield-drilling/ | Químicos para perforación \| Salmueras y polímeros | Formiato de potasio, cloruro de calcio, Cloruro de potasio y PAM para perforación y terminación. PAC y formiato de sodio según especificación. |
 | `product.calcium-formate` | /products/calcium-formate/ | Formiato de calcio \| CAS 544-17-2 | Formiato de calcio para acidificar pienso y como acelerador de fraguado del cemento. Cotizado según ensayo, humedad y granulometría. |
@@ -1380,6 +1435,10 @@
 | `product.sodium-chloride` | /products/sodium-chloride/ | Cloruro de sodio \| EDO | Sal industrial seca refinada para cloro-álcali y procesos industriales, suministrada por separado de la sal alimentaria. |
 | `product.magnesium-chloride-hexahydrate` | /products/magnesium-chloride-hexahydrate/ | Cloruro de magnesio hexahidratado \| EDO | Cloruro de magnesio hexahidratado en escamas blancas para procesos industriales, con MgCl₂ expresado como sal anhidra. |
 | `product.potassium-chloride` | /products/potassium-chloride/ | Cloruro de potasio \| EDO | Cloruro de potasio industrial tipo I para salmueras de perforación, terminación y reparación, con K₂O declarado por lote. |
+| `product.sodium-hexametaphosphate` | /products/sodium-hexametaphosphate/ | Hexametafosfato de sodio \| CAS 10124-56-8 | Hexametafosfato de sodio para inhibición de incrustaciones, dispersión y textil. Uso alimentario en línea de grado aparte. |
+| `product.citric-acid-monohydrate` | /products/citric-acid-monohydrate/ | Ácido cítrico monohidrato \| CAS 5949-29-1 | Ácido cítrico monohidrato para bebidas, detergentes y desincrustación de metales. El uso alimentario exige línea de grado aparte. |
+| `product.trisodium-citrate-dihydrate` | /products/trisodium-citrate-dihydrate/ | Citrato trisódico \| CAS 6132-04-3 | Citrato trisódico dihidrato para tampón de bebidas, queso fundido y detergentes. Cotizado según ensayo y pH. |
+| `product.sodium-bicarbonate` | /products/sodium-bicarbonate/ | Bicarbonato de sodio \| CAS 144-55-8 | Bicarbonato de sodio para uso alimentario, de pienso, gases y detergentes. Uso alimentario y de pienso en líneas de grado aparte. |
 | `404` | /404.html | Página no encontrada | La página solicitada no existe o se ha movido. Use los enlaces de esta página para volver al sitio. |
 
 #### العربية（`ar`，og_locale `ar_AE`）
@@ -1396,10 +1455,11 @@
 | `privacy` | /privacy/ | سياسة الخصوصية \| كيف نتعامل مع بيانات الاستفسار | ما البيانات الشخصية التي نجمعها عبر نموذج الاستفسار، ولماذا نجمعها، ومدة الاحتفاظ بها، وأي جهات تعالجها، وما حقوقك. |
 | `guides` | /guides/ | أدلة شراء وتصدير المواد الكيميائية الأساسية \| EDO | أدلة عملية لتحديد الدرجة وتجهيز مستندات التصدير واختيار التعبئة للمواد الكيميائية الأساسية من الصين. حد أدنى من طن واحد مع شهادة التحليل وورقة السلامة. |
 | `industry.feed-additives` | /industries/feed-additives/ | إضافات الأعلاف \| محمّضات ومعادن | فورمات الكالسيوم وثنائي فورمات الصوديوم وفوسفات ثنائي الكالسيوم لتحميض الأعلاف وحفظها والتغذية المعدنية. تُؤكَّد حدود كل درجة عند التسعير. |
+| `industry.food-additives` | /industries/food-additives/ | إضافات غذائية \| حمض الستريك والمواد الحافظة | حمض الستريك أحادي الهيدرات وسترات الصوديوم وسوربات البوتاسيوم وبربيونات الكالسيوم وبيكربونات الصوديوم لتصنيع الأغذية. تُؤكَّد الدرجة عند عرض السعر. |
 | `industry.leather-processing` | /industries/leather-processing/ | مواد كيميائية للجلود \| دباغة وصباغة | فورمات البوتاسيوم وشب البوتاسيوم وأسيتات الصوديوم الثلاثي وحمض الأكساليك ثنائي الماء للمعالجة والدباغة والتنظيم والتبييض. المواصفات عند التسعير. |
-| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | مواد كيميائية صناعية \| كلوريدات وأوكسالات | كلوريد الكالسيوم وكلوريد الصوديوم وكلوريد المغنيسيوم ورباعي أوكسالات البوتاسيوم للتركيبات والأسطح وإزالة الجليد والغبار. تسعير حسب الدرجة. |
+| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | مواد كيميائية صناعية \| كلوريدات وأوكسالات وأملاح | كلوريد الكالسيوم وكلوريد الصوديوم وكلوريد المغنيسيوم وهيكساميتافوسفات الصوديوم ورباعي أوكسالات البوتاسيوم للتركيبات الصناعية. تسعير حسب الدرجة. |
 | `industry.agriculture` | /industries/agriculture/ | مواد كيميائية زراعية \| تغذية النبات والتربة | فوسفات البوتاسيوم الأحادي (MKP) وكبريتات المغنيسيوم سباعية الماء وحديد مخلب بحمض الستريك وبوراكس عشاري الماء للتسميد بالري وتغذية النبات. الدرجة عند التسعير. |
-| `industry.water-treatment` | /industries/water-treatment/ | معالجة المياه \| مخثِّرات ومواد ممتزة | PAC وPAM وكبريتات الألمنيوم وكلوريد الحديديك وكربون قشرة جوز الهند المنشط للتخثير والندف ومعالجة الحمأة وتنقية المياه. |
+| `industry.water-treatment` | /industries/water-treatment/ | معالجة المياه \| مخثِّرات ومواد ممتزة | PAC وPAM وكبريتات الألمنيوم وكلوريد الحديديك وكربون قشرة جوز الهند وهيكساميتافوسفات الصوديوم للتخثير والندف وتنقية المياه. |
 | `industry.aluminum-industry` | /industries/aluminum-industry/ | مواد كيميائية للألمنيوم \| كريوليت وصهارات | كريوليت اصطناعي وفلوروبورات البوتاسيوم وفلورو ألومينات البوتاسيوم للتحليل الكهربائي والسبك واللحام القوي والمواد الكاشطة المرتبطة بالراتنج. |
 | `industry.oilfield-drilling` | /industries/oilfield-drilling/ | مواد كيميائية لحفر النفط \| محاليل وبوليمرات | فورمات البوتاسيوم وكلوريد الكالسيوم وكلوريد البوتاسيوم وPAM لسوائل الحفر والإكمال والصيانة. PAC وفورمات الصوديوم بمواصفات المشتري. |
 | `product.calcium-formate` | /products/calcium-formate/ | فورمات الكالسيوم \| CAS 544-17-2 | فورمات الكالسيوم لتحميض الأعلاف وكمسرّع لبلوغ قوة الأسمنت. التسعير وفق نسبة المادة الفعالة والرطوبة وحجم الحبيبات. |
@@ -1444,6 +1504,10 @@
 | `product.sodium-chloride` | /products/sodium-chloride/ | كلوريد الصوديوم \| EDO | ملح صناعي جاف مكرر لصناعة الكلور والقلويات والمعالجة الصناعية، ويوفر منفصلًا عن ملح الطعام. |
 | `product.magnesium-chloride-hexahydrate` | /products/magnesium-chloride-hexahydrate/ | كلوريد المغنيسيوم سداسي الماء \| EDO | كلوريد المغنيسيوم سداسي الماء على شكل رقائق بيضاء للمعالجة الصناعية، مع حساب MgCl₂ على أساس الملح اللامائي. |
 | `product.potassium-chloride` | /products/potassium-chloride/ | كلوريد البوتاسيوم \| EDO | كلوريد البوتاسيوم الصناعي النوع الأول لسوائل الحفر والإكمال والصيانة، مع إعلان K₂O لكل دفعة. |
+| `product.sodium-hexametaphosphate` | /products/sodium-hexametaphosphate/ | هيكساميتافوسفات الصوديوم \| CAS 10124-56-8 | هيكساميتافوسفات الصوديوم لمنع التكلس والتشتيت وفي المنسوجات. الاستخدام الغذائي يُورَّد من خط درجة منفصل. |
+| `product.citric-acid-monohydrate` | /products/citric-acid-monohydrate/ | حمض الستريك أحادي الهيدرات \| CAS 5949-29-1 | حمض الستريك أحادي الهيدرات للمشروبات والمنظفات وإزالة تكلس المعادن. الاستخدام الغذائي يتطلب خط درجة غذائية منفصلًا. |
+| `product.trisodium-citrate-dihydrate` | /products/trisodium-citrate-dihydrate/ | سترات ثلاثي الصوديوم \| CAS 6132-04-3 | سترات ثلاثي الصوديوم ثنائية الهيدرات كمنظّم للمشروبات والأجبان المطبوخة والمنظفات. التسعير وفق نسبة المادة الفعالة. |
+| `product.sodium-bicarbonate` | /products/sodium-bicarbonate/ | بيكربونات الصوديوم \| CAS 144-55-8 | بيكربونات الصوديوم للاستخدام الغذائي والعلفي والصناعي. الاستخدامان الغذائي والعلفي يُورَّدان من خطي درجة منفصلين. |
 | `404` | /404.html | الصفحة غير موجودة | الصفحة التي طلبتها غير موجودة أو تم نقلها. استخدم الروابط في هذه الصفحة للعودة إلى الموقع. |
 
 #### 日本語（`ja`，og_locale `ja_JP`）
@@ -1460,10 +1524,11 @@
 | `privacy` | /privacy/ | プライバシーポリシー｜問い合わせデータの取り扱い | 問い合わせフォームで収集する個人データ、その目的、保管期間、関与する処理事業者、およびお客様の権利について説明します。 |
 | `guides` | /guides/ | 基礎化学品の調達・輸出ガイド \| EDO | グレード指定、輸出書類、包装選定の実務ガイド。中国からの基礎化学品輸出、最少ロット 1MT から、COA・MSDS・TDS 対応。 |
 | `industry.feed-additives` | /industries/feed-additives/ | 飼料添加物 \| 酸味料・保存剤・ミネラル | ギ酸カルシウム、二ギ酸ナトリウム、リン酸水素カルシウムを飼料の酸性化・保存・ミネラル栄養に。規格限度は見積時に確認します。 |
+| `industry.food-additives` | /industries/food-additives/ | 食品添加物 \| クエン酸・保存料 | クエン酸一水和物、クエン酸三ナトリウム、ソルビン酸カリウム、プロピオン酸カルシウム、炭酸水素ナトリウムを食品加工向けに。グレードは見積時に確認。 |
 | `industry.leather-processing` | /industries/leather-processing/ | 皮革用化学品 \| ベイティング・鞣し・染色 | ギ酸カリウム、カリミョウバン、酢酸ナトリウム三水和物、シュウ酸二水和物を皮革処理に。仕様は見積時に確認します。 |
-| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | 工業用化学品 \| 塩化物・シュウ酸塩 | 塩化カルシウム、塩化ナトリウム、塩化マグネシウム、テトラオキザレートカリウム二水和物を工業製剤・表面処理・融雪・防塵に。グレード別見積。 |
+| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | 工業用化学品 \| 塩化物・シュウ酸塩 | 塩化カルシウム、塩化ナトリウム、塩化マグネシウム、ヘキサメタリン酸ナトリウム、テトラオキザレートカリウムを工業製剤へ。グレード別見積。 |
 | `industry.agriculture` | /industries/agriculture/ | 農業用化学品 \| 作物栄養・土壌資材 | リン酸二水素カリウム（MKP）、硫酸マグネシウム七水和物、クエン酸キレート鉄、ホウ砂十水和物を灌水施肥と作物栄養に。グレードは見積時確認。 |
-| `industry.water-treatment` | /industries/water-treatment/ | 水処理用化学品 \| 凝集剤・吸着剤 | PAC、PAM、硫酸アルミニウム、塩化第二鉄、ヤシ殻活性炭を凝集・フロック形成・汚泥調整・水の浄化に供給します。 |
+| `industry.water-treatment` | /industries/water-treatment/ | 水処理用化学品 \| 凝集剤・吸着剤 | PAC、PAM、硫酸アルミニウム、塩化第二鉄、ヤシ殻活性炭、ヘキサメタリン酸ナトリウムを凝集・フロック形成・水の浄化に供給します。 |
 | `industry.aluminum-industry` | /industries/aluminum-industry/ | アルミニウム工業用化学品 \| フラックス | 合成クライオライト、テトラフルオロホウ酸カリウム、ヘキサフルオロアルミン酸カリウムをアルミニウム電解・鋳造・ろう付け・樹脂結合研削材に供給します。 |
 | `industry.oilfield-drilling` | /industries/oilfield-drilling/ | 油田掘削用化学品 \| ブライン・ポリマー | ギ酸カリウム、塩化カルシウム、塩化カリウム、PAMを掘削・完成坑・修井流体に。PACとギ酸ナトリウムは仕様に応じて供給します。 |
 | `product.calcium-formate` | /products/calcium-formate/ | ギ酸カルシウム \| CAS 544-17-2 | 飼料用酸味料・保存剤、セメントの初期強度促進剤として使用。純度、水分、粒度に合わせて見積します。 |
@@ -1508,6 +1573,10 @@
 | `product.sodium-chloride` | /products/sodium-chloride/ | 塩化ナトリウム \| EDO | 塩アルカリ・一般工業処理向け精製乾燥工業塩。食用塩とは区分して供給します。 |
 | `product.magnesium-chloride-hexahydrate` | /products/magnesium-chloride-hexahydrate/ | 塩化マグネシウム六水和物 \| EDO | 工業処理向け白色フレーク状塩化マグネシウム六水和物。MgCl₂含量は無水塩基準で表示します。 |
 | `product.potassium-chloride` | /products/potassium-chloride/ | 塩化カリウム \| EDO | 油田掘削・完成坑・修井ブライン向け工業用塩化カリウムⅠ類。K₂Oはロットごとに明示します。 |
+| `product.sodium-hexametaphosphate` | /products/sodium-hexametaphosphate/ | ヘキサメタリン酸ナトリウム \| CAS 10124-56-8 | スケール抑制、分散、繊維の金属イオン封鎖に使用。食品用途は別ラインの食品用グレードで供給します。 |
+| `product.citric-acid-monohydrate` | /products/citric-acid-monohydrate/ | クエン酸一水和物 \| CAS 5949-29-1 | 飲料、洗剤、金属の脱スケールに使用。食品用途は別ラインの食品用グレードが必要です。 |
+| `product.trisodium-citrate-dihydrate` | /products/trisodium-citrate-dihydrate/ | クエン酸三ナトリウム \| CAS 6132-04-3 | 飲料の緩衝剤、プロセスチーズの乳化塩、洗剤に使用。純度とpHに合わせて見積します。 |
+| `product.sodium-bicarbonate` | /products/sodium-bicarbonate/ | 炭酸水素ナトリウム \| CAS 144-55-8 | 食品、飼料、排煙脱硫、洗剤に使用。食品用途と飼料用途はそれぞれ別グレードのラインで供給します。 |
 | `404` | /404.html | ページが見つかりません | お探しのページは存在しないか、移動した可能性があります。このページのリンクからサイトへお戻りください。 |
 
 #### 한국어（`ko`，og_locale `ko_KR`）
@@ -1524,10 +1593,11 @@
 | `privacy` | /privacy/ | 개인정보 처리방침 \| 문의 데이터 처리 방식 | 문의 양식에서 수집하는 개인정보, 수집 목적, 보관 기간, 관여하는 처리 사업자 및 귀하의 권리에 대해 설명합니다. |
 | `guides` | /guides/ | 기초화학품 구매·수출 가이드 \| EDO | 등급 지정, 수출 서류, 포장 선정에 대한 실무 가이드. 중국산 기초화학품 수출, 최소 1MT부터, COA·MSDS·TDS 제공. |
 | `industry.feed-additives` | /industries/feed-additives/ | 사료 첨가제 \| 산미제·보존제·미네랄 | 포름산칼슘, 디포름산나트륨, 인산수소칼슘을 사료 산도 조절·보존·미네랄 영양에 공급합니다. 등급별 한계는 견적 시 확인합니다. |
+| `industry.food-additives` | /industries/food-additives/ | 식품 첨가물 \| 구연산·보존료 | 구연산 일수화물, 구연산삼나트륨, 소르빈산칼륨, 프로피온산칼슘, 탄산수소나트륨을 식품 가공용으로 공급합니다. 등급은 견적 시 확인. |
 | `industry.leather-processing` | /industries/leather-processing/ | 가죽용 화학품 \| 베이팅·묻두질·염색 | 포름산칼륨, 칼륨 명반, 아세트산나트륨 삼수화물, 옥살산 이수화물을 가죽 가공에 공급합니다. 사양은 견적 시 확인합니다. |
-| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | 공업용 화학품 \| 염화물·옥살산염 | 염화칼슘, 염화나트륨, 염화마그네슘, 테트라옥살산칼륨을 공업 제제·표면 처리·제설·분진 억제에 등급별로 견적합니다. |
+| `industry.industrial-manufacturing` | /industries/industrial-manufacturing/ | 공업용 화학품 \| 염화물·옥살산염 | 염화칼슘, 염화나트륨, 염화마그네슘, 헥사메타인산나트륨, 테트라옥살산칼륨을 공업 제제에 등급별로 견적합니다. |
 | `industry.agriculture` | /industries/agriculture/ | 농업용 화학품 \| 작물 영양·토양 자재 | 인산일칼륨(MKP), 황산마그네슘 칠수화물, 시트르산 킬레이트 철, 붕사 십수화물을 관비와 작물 영양에 공급합니다. 등급은 견적 시 확인합니다. |
-| `industry.water-treatment` | /industries/water-treatment/ | 수처리용 화학품 \| 응집제·흡착제 | PAC, PAM, 황산알루미늄, 염화제이철, 야자각 활성탄을 응집·플록 형성·슬러지 조정·수처리에 공급합니다. |
+| `industry.water-treatment` | /industries/water-treatment/ | 수처리용 화학품 \| 응집제·흡착제 | PAC, PAM, 황산알루미늄, 염화제이철, 야자각 활성탄, 헥사메타인산나트륨을 응집·플록 형성·수처리에 공급합니다. |
 | `industry.aluminum-industry` | /industries/aluminum-industry/ | 알루미늄 공업용 화학품 \| 플럭스 | 합성 빙정석, 테트라플루오로붕산칼륨, 헥사플루오로알루민산칼륨을 알루미늄 전해·주조·브레이징·수지 연마재에 공급합니다. |
 | `industry.oilfield-drilling` | /industries/oilfield-drilling/ | 유전 시추용 화학품 \| 브라인·폴리머 | 포름산칼륨, 염화칼슘, 염화칼륨, PAM을 시추·완결·작업 유체에 공급합니다. PAC와 포름산나트륨은 사양별 공급합니다. |
 | `product.calcium-formate` | /products/calcium-formate/ | 포름산칼슘 \| CAS 544-17-2 | 사료용 산미제·보존제, 시멘트 초기 강도 촉진제로 사용. 함량, 수분, 입도에 맞춰 견적합니다. |
@@ -1572,12 +1642,17 @@
 | `product.sodium-chloride` | /products/sodium-chloride/ | 염화나트륨 \| EDO | 염소-알칼리 및 일반 산업 공정용 정제 건조 공업염으로 식용염과 구분하여 공급합니다. |
 | `product.magnesium-chloride-hexahydrate` | /products/magnesium-chloride-hexahydrate/ | 염화마그네슘 육수화물 \| EDO | 산업 공정용 백색 플레이크형 염화마그네슘 육수화물로 MgCl₂ 함량은 무수염 기준으로 표시합니다. |
 | `product.potassium-chloride` | /products/potassium-chloride/ | 염화칼륨 \| EDO | 유전 시추, 완결 및 작업용 브라인용 I형 산업용 염화칼륨으로 K₂O는 로트별로 명시합니다. |
+| `product.sodium-hexametaphosphate` | /products/sodium-hexametaphosphate/ | 헥사메타인산나트륨 \| CAS 10124-56-8 | 스케일 억제, 분산, 섬유 금속 이온 봉쇄에 사용. 식품용은 별도 등급 라인으로 공급합니다. |
+| `product.citric-acid-monohydrate` | /products/citric-acid-monohydrate/ | 시트르산 일수화물 \| CAS 5949-29-1 | 음료, 세제, 금속 탈스케일에 사용. 식품용은 별도의 식품용 등급 라인이 필요합니다. |
+| `product.trisodium-citrate-dihydrate` | /products/trisodium-citrate-dihydrate/ | 시트르산삼나트륨 \| CAS 6132-04-3 | 음료 완충제, 가공 치즈 유화염, 세제에 사용. 함량과 pH에 맞춰 견적합니다. |
+| `product.sodium-bicarbonate` | /products/sodium-bicarbonate/ | 탄산수소나트륨 \| CAS 144-55-8 | 식품, 사료, 배연 탈황, 세제에 사용. 식품용과 사료용은 각각 별도 등급 라인으로 공급합니다. |
 | `404` | /404.html | 페이지를 찾을 수 없습니다 | 요청하신 페이지가 존재하지 않거나 이동되었습니다. 이 페이지의 링크를 이용해 사이트로 돌아가십시오. |
+
 ## 4. 化学与行业术语对照表
 
 本表直接读取五语语言包，是翻译与复核依据；新增内容不得另起译名。
 
-#### A. 产品名（42 条）
+#### A. 产品名（46 条）
 
 | slug | CAS | HS | en | es | ar | ja | ko |
 |---|---|---|---|---|---|---|---|
@@ -1623,12 +1698,17 @@
 | `sodium-chloride` | 7647-14-5 | [TBD] | Sodium Chloride | Cloruro de sodio | كلوريد الصوديوم | 塩化ナトリウム | 염화나트륨 |
 | `magnesium-chloride-hexahydrate` | 7791-18-6 | [TBD] | Magnesium Chloride Hexahydrate | Cloruro de magnesio hexahidratado | كلوريد المغنيسيوم سداسي الماء | 塩化マグネシウム六水和物 | 염화마그네슘 육수화물 |
 | `potassium-chloride` | 7447-40-7 | [TBD] | Potassium Chloride | Cloruro de potasio | كلوريد البوتاسيوم | 塩化カリウム | 염화칼륨 |
+| `sodium-hexametaphosphate` | 10124-56-8 | [TBD] | Sodium Hexametaphosphate | Hexametafosfato de sodio | هيكساميتافوسفات الصوديوم | ヘキサメタリン酸ナトリウム | 헥사메타인산나트륨 |
+| `citric-acid-monohydrate` | 5949-29-1 / 77-92-9 (anhydrous) | [TBD] | Citric Acid Monohydrate | Ácido cítrico monohidrato | حمض الستريك أحادي الهيدرات | クエン酸一水和物 | 시트르산 일수화물 |
+| `trisodium-citrate-dihydrate` | 6132-04-3 / 68-04-2 (anhydrous) | [TBD] | Trisodium Citrate Dihydrate | Citrato trisódico dihidrato | سترات ثلاثي الصوديوم ثنائية الهيدرات | クエン酸三ナトリウム二水和物 | 시트르산삼나트륨 이수화물 |
+| `sodium-bicarbonate` | 144-55-8 | [TBD] | Sodium Bicarbonate | Bicarbonato de sodio | بيكربونات الصوديوم | 炭酸水素ナトリウム | 탄산수소나트륨 |
 
-#### B. 行业名（7 个）
+#### B. 行业名（8 个）
 
 | slug | icon | en | es | ar | ja | ko |
 |---|---|---|---|---|---|---|
 | `feed-additives` | `feed` | Feed Additives | Aditivos para alimentación animal | إضافات الأعلاف | 飼料添加物 | 사료 첨가제 |
+| `food-additives` | `food` | Food Additives | Aditivos alimentarios | الإضافات الغذائية | 食品添加物 | 식품 첨가제 |
 | `leather-processing` | `leather` | Leather Processing | Curtido de cuero | معالجة الجلود | 皮革処理 | 가죽 가공 |
 | `industrial-manufacturing` | `industrial` | Industrial Manufacturing | Manufactura industrial | التصنيع الصناعي | 工業製造 | 산업 제조 |
 | `agriculture` | `agriculture` | Agriculture | Agricultura | الزراعة | 農業 | 농업 |
@@ -1636,7 +1716,7 @@
 | `aluminum-industry` | `aluminum` | Aluminium Industry | Industria del aluminio | صناعة الألمنيوم | アルミニウム工業 | 알루미늄 산업 |
 | `oilfield-drilling` | `oilfield` | Oilfield Drilling | Perforación Petrolera | حفر النفط | 油田掘削 | 유전 시추 |
 
-#### C. 规格项（147 项，`dict.spec_item`）
+#### C. 规格项（169 项，`dict.spec_item`）
 
 | key | en | es | ar | ja | ko |
 |---|---|---|---|---|---|
@@ -1787,8 +1867,30 @@
 | `alkali_chlorides_as_cl_pct` | Alkali chlorides (as Cl⁻) (%) | Cloruros alcalinos (como Cl⁻) (%) | الكلوريدات القلوية (بصيغة Cl⁻) (%) | アルカリ金属塩化物（Cl⁻として）（%） | 알칼리 염화물(Cl⁻ 기준)(%) |
 | `calcium_magnesium_ca_mg_pct` | Calcium + magnesium (Ca + Mg) (%) | Calcio + magnesio (Ca + Mg) (%) | الكالسيوم + المغنيسيوم (Ca + Mg) (%) | カルシウム＋マグネシウム（Ca + Mg）（%） | 칼슘+마그네슘(Ca + Mg)(%) |
 | `ph_30_g_l_solution` | pH (30 g/L solution) | pH (solución 30 g/L) | الأس الهيدروجيني (محلول 30 غ/لتر) | pH（30 g/L溶液） | pH(30 g/L 용액) |
+| `acidity_or_alkalinity` | Acidity or alkalinity | Acidez o alcalinidad | الحموضة أو القلوية | 酸性またはアルカリ性 | 산성 또는 알칼리성 |
+| `assay_on_dry_basis_pct` | Assay (on dry basis), % | Riqueza (sobre base seca), % | المحتوى (على أساس جاف)، % | 含量（乾燥基準）、% | 함량 (건조 기준), % |
+| `calcium_salt_g_100_g` | Calcium salt, g/100 g | Sal de calcio, g/100 g | ملح الكالسيوم، g/100 g | カルシウム塩、g/100 g | 칼슘염, g/100 g |
+| `calcium_salt_pct` | Calcium salt, % | Sal de calcio, % | ملح الكالسيوم، % | カルシウム塩、% | 칼슘염, % |
+| `chloride_g_100_g` | Chloride, g/100 g | Cloruro, g/100 g | الكلوريد، g/100 g | 塩化物、g/100 g | 염화물, g/100 g |
+| `chloride_pct` | Chloride, % | Cloruro, % | الكلوريد، % | 塩化物、% | 염화물, % |
+| `citric_acid_content_g_100_g` | Citric acid content, g/100 g | Contenido de ácido cítrico, g/100 g | محتوى حمض الستريك، g/100 g | クエン酸含量、g/100 g | 시트르산 함량, g/100 g |
+| `easy_carbonisable_substances` | Easy carbonisable substances | Sustancias fácilmente carbonizables | المواد سهلة التفحم | 易炭化性物質 | 탄화되기 쉬운 물질 |
+| `inactive_phosphate_as_p2o5_pct` | Inactive phosphate (as P₂O₅), % | Fosfato inactivo (como P₂O₅), % | الفوسفات غير النشط (محسوباً كـ P₂O₅)، % | 不活性リン酸（P₂O₅として）、% | 비활성 인산염 (P₂O₅ 기준), % |
+| `iron_mg_kg` | Iron, mg/kg | Hierro, mg/kg | الحديد، mg/kg | 鉄、mg/kg | 철, mg/kg |
+| `iron_salt_mg_kg` | Iron salt, mg/kg | Sal de hierro, mg/kg | ملح الحديد، mg/kg | 鉄塩、mg/kg | 철염, mg/kg |
+| `light_transmittance_pct` | Light transmittance, % | Transmitancia de luz, % | نفاذية الضوء، % | 透過率、% | 투과율, % |
+| `moisture_g_100_g` | Moisture, g/100 g | Humedad, g/100 g | الرطوبة، g/100 g | 水分、g/100 g | 수분, g/100 g |
+| `oxalate_g_100_g` | Oxalate, g/100 g | Oxalato, g/100 g | الأوكسالات، g/100 g | シュウ酸塩、g/100 g | 옥살산염, g/100 g |
+| `oxalate_pct` | Oxalate, % | Oxalato, % | الأوكسالات، % | シュウ酸塩、% | 옥살산염, % |
+| `solubility_test` | Solubility test | Ensayo de solubilidad | اختبار الذوبانية | 溶解性試験 | 용해성 시험 |
+| `sulphate_g_100_g` | Sulphate, g/100 g | Sulfato, g/100 g | الكبريتات، g/100 g | 硫酸塩、g/100 g | 황산염, g/100 g |
+| `sulphate_pct` | Sulphate, % | Sulfato, % | الكبريتات، % | 硫酸塩、% | 황산염, % |
+| `sulphated_ash_g_100_g` | Sulphated ash, g/100 g | Cenizas sulfatadas, g/100 g | الرماد الكبريتي، g/100 g | 硫酸灰分、g/100 g | 황산 회분, g/100 g |
+| `total_alkali_as_nahco3_pct` | Total alkali (as NaHCO₃), % | Álcali total (como NaHCO₃), % | القلوي الكلي (محسوباً كـ NaHCO₃)، % | 総アルカリ（NaHCO₃として）、% | 총 알칼리 (NaHCO₃ 기준), % |
+| `total_phosphate_as_p2o5_pct` | Total phosphate (as P₂O₅), % | Fosfato total (como P₂O₅), % | الفوسفات الكلي (محسوباً كـ P₂O₅)، % | 総リン酸（P₂O₅として）、% | 총 인산염 (P₂O₅ 기준), % |
+| `water_insoluble_matter` | Water-insoluble matter | Materia insoluble en agua | المواد غير الذائبة في الماء | 水不溶分 | 수불용분 |
 
-#### D. 外观（23 项，`dict.appearance`）
+#### D. 外观（24 项，`dict.appearance`）
 
 | key | en | es | ar | ja | ko |
 |---|---|---|---|---|---|
@@ -1815,6 +1917,7 @@
 | `colourless_clear_liquid` | Colourless clear liquid | Líquido incoloro y transparente | سائل عديم اللون شفاف | 無色透明の液体 | 무색 투명 액체 |
 | `white_to_slightly_yellow_powder_or_granules` | White to slightly yellow powder or granules | Polvo o gránulos blancos a ligeramente amarillos | مسحوق أو حبيبات بيضاء إلى صفراء قليلًا | 白色からわずかに黄色の粉末または顆粒 | 백색 내지 엷은 황색 분말 또는 과립 |
 | `blue_crystals_or_crystalline_powder` | Blue crystals or crystalline powder | Cristales o polvo cristalino azules | بلورات أو مسحوق بلوري أزرق | 青色結晶または結晶性粉末 | 청색 결정 또는 결정성 분말 |
+| `white_powder_or_granules` | White powder or granules | Polvo blanco o gránulos | مسحوق أبيض أو حبيبات | 白色の粉末または粒状 | 백색 분말 또는 입자 |
 
 #### E. 等级（14 项，`dict.grade`）
 
@@ -1858,9 +1961,9 @@
 | 位置 | 用途 | 建议尺寸 / 比例 | 内容描述 | 真实素材要求 |
 |---|---|---|---|---|
 | 全站 header / favicon | 品牌识别 | logo SVG 高 40px；favicon 32×32 | 使用当前真实 EDO 品牌资产，不用旧占位晶体标 | 必须使用用户确认的品牌文件 |
-| 首页与行业卡 ×7 | 行业识别 | SVG 48×48，移动 40×40 | `feed` / `leather` / `industrial` / `agriculture` / `water` / `aluminum` / `oilfield`，与 JSON 一一对应 | 可用设计图标；不得再出现已删除行业图标 |
-| 行业页头图 ×7 | 行业场景 | 1200×400，3:1 | 饲料、皮革、工业制造、农业、水处理、铝工业、油田钻井 | 抽象图可占位；写实场景必须用真实或有授权素材 |
-| 42 个产品页 | 产品外观/结构辅助 | SVG 320×320；实拍建议 1200×1200 | 不为产品虚构颜色、晶体或工厂实况；外观以 `dict.appearance` 文字为准 | 抽象图可占位；产品实拍必须真实，否则不放 |
+| 首页与行业卡 ×8 | 行业识别 | SVG 48×48，移动 40×40 | `feed` / `food` / `leather` / `industrial` / `agriculture` / `water` / `aluminum` / `oilfield`，与 JSON 一一对应 | 可用设计图标；图标与行业顺序必须同步 |
+| 行业页头图 ×8 | 行业场景 | 1200×400，3:1 | 饲料、食品、皮革、工业制造、农业、水处理、铝工业、油田钻井 | 抽象图可占位；写实场景必须用真实或有授权素材 |
+| 46 个产品页 | 产品外观/结构辅助 | SVG 320×320；实拍建议 1200×1200 | 不为产品虚构颜色、晶体或工厂实况；外观以 `dict.appearance` 文字为准 | 抽象图可占位；产品实拍必须真实，否则不放 |
 | 社交分享卡 | 五语分享 | 1200×630 | 当前品牌 logo + 定位语；五语各一张，阿语 RTL | 可用品牌设计稿，不使用虚构证书或客户 logo |
 | 质量页 | 文件流程 | SVG 800×300 | 规格确认 → COA/MSDS/TDS → 出货文件 | 可用示意图；证书扫描件必须真实，否则不放 |
 
@@ -1868,58 +1971,57 @@
 
 - 抽象图形、图标、流程图可以先占位；它们不得暗示未证实的产品外观、产能、认证或客户关系。
 - 工厂、实验室、仓库、团队、产品实拍、证书与客户案例必须使用真实且获授权的素材，否则不如不放。
-- 新增 13 个产品沿用同一产品页素材规则，不为其编造“实拍”或精确化学结构图。
+- 食品行业场景图只用于食品级产品线，不把工业级产品拍成食品生产场景。
 
 ## 6. 结构化数据与分享信息
 
 | 页面 | Schema 类型 | 当前字段与数量边界 |
 |---|---|---|
-| 首页 | Organization、WebSite | 名称、URL、真实联系方式；描述只覆盖当前七行业 |
-| 产品中心 | CollectionPage、ItemList、BreadcrumbList | ItemList 仅 42 个 published 产品 |
-| 行业总览 | CollectionPage、ItemList、BreadcrumbList | ItemList 仅当前 7 个行业 |
+| 首页 | Organization、WebSite | 名称、URL、真实联系方式；描述覆盖当前八行业 |
+| 产品中心 | CollectionPage、ItemList、BreadcrumbList | ItemList 仅 46 个 published 产品 |
+| 行业总览 | CollectionPage、ItemList、BreadcrumbList | ItemList 仅当前 8 个行业 |
 | 行业详情 | CollectionPage、BreadcrumbList | 只输出当前行业 URL 与产品关系 |
-| 产品详情 | Product、BreadcrumbList | 42 个当前 slug；不输出价格、库存、offers 或待确认 HS |
-| 指南 | WebPage、FAQPage、BreadcrumbList | 与 `site.json → schema.pages.guides` 及当前 dist 一致；3 篇指南作为页内内容呈现，不另输出 Article schema |
+| 产品详情 | Product、BreadcrumbList | 46 个当前 slug；不输出价格、库存、offers 或待确认 HS |
+| 指南 | WebPage、FAQPage、BreadcrumbList | 与 `site.json → schema.pages.guides` 及当前 dist 一致；不输出 Article schema |
 | FAQ | FAQPage、BreadcrumbList | 12 条 Question / AcceptedAnswer，与可见文案一致 |
 | 其他固定页 | AboutPage / ContactPage / WebPage + BreadcrumbList | 使用当前页面与真实联系信息 |
-
 - 社交分享：`og:title` / `og:description` 与 §3 当前 TDK 一致；`og:image` 1200×630 绝对 URL；`twitter:card = summary_large_image`。
 - 每页 5 个 hreflang alternate + x-default，x-default 指向英文；canonical 使用当前语言绝对 URL 并带尾斜杠。
-- sitemap、AI 索引导出与 ItemList 只接受 published 产品和当前行业，不接受历史 URL。
+- sitemap（315 条）、AI 索引导出与 ItemList 只接受 published 产品和当前行业，不接受历史下架 URL。
 
 ## 7. 上线前内容检查表
 
 | # | 检查项 | 当前状态 | 判定 |
 |---|---|---|---|
-| 1 | 产品清单 | 42 个 published，order 1–42 | PASS |
-| 2 | 行业清单与计数 | 7 行业；12 / 8 / 5 / 11 / 8 / 3 / 8（按 industry order） | PASS |
-| 3 | 下架与删除行业清理 | 现行页面、关键词、TDK、素材与索引计划均无历史条目 | PASS |
-| 4 | HS 编码 | 42 条全 `[TBD]`，列与详情项隐藏 | PASS（隐藏）；待用户回填 |
-| 5 | 规格数据 | 327 行、147 个规格标签；只展示限值，不展示 Typical result | PASS；公开口径待用户最终确认 |
-| 6 | 文档下载 | 42 条 documents 为空，无空卡或死链 | PASS |
-| 7 | MOQ | 41 条 20gp + sodium-molybdate one_tonne，五语 dict 完整 | PASS |
-| 8 | 五语结构 | 五语各 64 顶层键 / 2553 叶子节点，key 集合一致 | PASS |
-| 9 | 五语 TDK | 59 × 5 = 295 条，含 guides 与英文 404 | PASS |
-| 10 | 字典覆盖 | 147 spec_item / 23 appearance / 14 grade / 2 moq | PASS |
+| 1 | 产品清单 | 46 个 published，order 1–46 | PASS |
+| 2 | 行业清单与计数 | 8 行业；12 / 7 / 8 / 9 / 11 / 9 / 3 / 8（按 industry order），共 67 行 | PASS |
+| 3 | 页面与索引 | HTML 316 页、sitemap 315 条 | PASS |
+| 4 | HS 编码 | 46 条全 `[TBD]`，列与详情项隐藏 | PASS（隐藏）；待用户回填 |
+| 5 | 规格数据 | 366 行、169 个规格标签；只展示限值，不展示 Typical result | PASS；公开口径待用户最终确认 |
+| 6 | 文档下载 | 46 条 documents 为空，无空卡或死链 | PASS |
+| 7 | MOQ | 45 条 20gp + sodium-molybdate one_tonne，五语 dict 完整 | PASS |
+| 8 | 五语结构 | 五语各 69 顶层键 / 2780 叶子节点，key 集合一致 | PASS |
+| 9 | 五语 TDK | 64 × 5 = 320 条，含 guides 与英文 404 | PASS |
+| 10 | 字典覆盖 | 169 spec_item / 24 appearance / 14 grade / 2 moq | PASS |
 | 11 | facts 占位 | 0 个 `[TBD]` | PASS |
 | 12 | 认证清单 | certifications 为空，不渲染认证清单 | PASS（无认证声明） |
 | 13 | 营业时间 | [TBD] | BLOCK |
-| 14 | 行业归属与主等级 | 42 条均来自当前 JSON | PASS（数据一致）；待用户业务复核 |
+| 14 | 行业归属与食品等级线 | 46 条均来自当前 JSON；食品用途按对应等级线描述 | PASS（数据一致）；待用户业务复核 |
 
 ## 8. 开放问题（需用户 / 主理人裁决）
 
 | # | 问题 | 影响 | 建议 |
 |---|---|---|---|
-| 1 | 42 条 HS 编码及位数口径 | 错误编码会影响清关；当前全隐藏 | 由用户提供并统一复核后回填，未回填前不展示 |
-| 2 | 42 条行业归属与主等级 | 影响行业筛选、相关产品和采购路径 | 按 §2.4 / §2.5 逐条业务复核；内容侧不自行改映射 |
+| 1 | 46 条 HS 编码及位数口径 | 错误编码会影响清关；当前全隐藏 | 由用户提供并统一复核后回填，未回填前不展示 |
+| 2 | 46 条行业归属与主等级（含食品级等级线） | 影响行业筛选、相关产品和采购路径 | 按 §2.4 / §2.5 逐条业务复核；内容侧不自行改映射 |
 | 3 | 规格限值是否全部可公开 | 涉及商业信息；Typical result 与限值必须区分 | 只公开确认的 Specification 限值，批次结果以 COA 为准 |
 | 4 | 认证与注册的真实证据 | 决定质量页是否可显示认证清单 | 提供编号、机构、有效期前保持空数组 |
-| 5 | 新品五语译名的目标市场确认 | 影响采购检索与当地技术沟通 | 当前以五语 locale 为准；目标市场复核后统一改语言包与本文档 |
-| 6 | 真实产品与应用场景素材 | 影响可信度与外观判断 | 没有真实授权素材时继续使用抽象图，不用图库冒充实况 |
+| 5 | 真实产品与应用场景素材 | 影响可信度与外观判断 | 没有真实授权素材时继续使用抽象图，不用图库冒充实况 |
+| 6 | 五语译名的目标市场确认 | 影响采购检索与当地技术沟通 | 当前以五语 locale 为准，目标市场复核后统一改语言包与本文档 |
 
 ## 9. 变更记录（历史归档，不是现行计划）
 
-> **阅读边界**：以下 v1–v16 记录只描述当时状态。历史中的产品数、行业数、行业名称、产品 slug、MOQ 与推荐位均不得作为当前依据；当前状态只看 §0–§8 与磁盘 JSON。v17–v27 未在本文件逐条回写，v28 直接按当前真实目录重置。
+> **阅读边界**：v1–v16 与 v28 只描述当时状态，产品数、行业数、行业名称、产品 slug、MOQ 与推荐位均不得当作当前依据；v17–v27 未逐条回写。**v29 是当前唯一有效版本**，现行状态只看 §0–§8 与磁盘 JSON。
 
 | 版本 | 变更 | 原因 |
 |---|---|---|
@@ -1941,23 +2043,24 @@
 | v16 | **记录契约缺口 `W-FAQ-COUNT`（不改代码）**：`site-spec.md:158` / `:1075` / `:1989` 三处把 `faq.items` 定为 8–12 条，但 `validate.mjs` 无对应校验，第 13 条会静默越界。本轮**不加校验**（交付前引入新规则有回归风险），已在 §8 第 13 项登记为上线后待办；编号须先在 `site-spec.md` §5.8.2 登记再实现 | 主理人要求记录，不改代码 |
 | v17–v27 | 本文件未逐版回写；不再从旧文案推算中间状态 | 避免把历史规格卡或旧构建计数误当当前事实 |
 | v28 | **按当前 JSON 全面重置现行内容策划**：42 个 published 产品、7 个行业、59 个 SEO page-key（含 guides 与英文 404）、五语 295 条 TDK；删除食品行业现行页面/关键词/素材计划；移除下架产品 `cobalt-sulphate-heptahydrate`、`edta`、`eddha-fe-6`、`disodium-octaborate-tetrahydrate`、`sodium-hexametaphosphate`、`caustic-soda-flakes`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`soda-ash`、`sodium-bicarbonate`、`calcium-carbide`；纳入 13 个新品与油田钻井页；行业计数改为 feed 12 / leather 8 / industrial 5 / agriculture 11 / water 8 / aluminium 3 / oilfield 8；MOQ 改为 41 条 20gp + 钼酸钠 1 吨；规格规模改为 327 行 / 147 标签。明确 Typical result 不公开，规格限值不等于批次典型值或批次保证 | 独立验收发现旧策划仍停留在 v16 的 30 产品口径；首轮只改本文档；复核后获授权重写五语 7 个行业 intro / applications / SEO，并将 guides Schema 校正为实际 WebPage / FAQPage / BreadcrumbList |
+| v29 | **恢复食品行业与 4 个产品，现行目录变为 46 产品 / 8 行业**：恢复 `food-additives`（order 2）与 `sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate`；`potash-alum` / `calcium-propionate` / `potassium-sorbate` 追加食品归属。行业展开 67 行、HTML 316 / sitemap 315；五语各 64 个 SEO 键、合计 320 条 TDK；字典扩为 169 spec_item / 24 appearance / 14 grade / 2 moq；首页 H1 改为 `Your Spec. Our Standard.`，stats 改为 20+ / 150+，`home.inspection` 改为四步规格确认流程，首页与行业卡改为八行业。指南 Schema 保持实际 `WebPage / FAQPage / BreadcrumbList`，无 Article | 产品与五语语言包已先落盘；本次只同步本文档，不提交 |
 
 ## 文案关键取舍
 
-1. **现行计划只认 JSON，不从旧文档递推。** 42 个产品、7 个行业、55 条行业展开关系、59 个 SEO page-key 均机械提取，避免旧行业与旧产品重新混入。
-2. **一词一页，产品与行业不抢词。** 行业页承接应用采购词，42 个产品页承接产品名 + CAS，指南页承接选型/文件/包装信息词。
-3. **五语不另写“近似译文”。** 产品名、行业名、正文与 295 条 TDK 直接取语言包；策划文档只同步，不擅自改线上承诺。
-4. **典型值与规格限值严格分开。** 页面只展示规格限值和检验方法，不把 Typical result 当批次承诺；实际批次结果以出货 COA 为准。
-5. **缺失信息不包装成卖点。** 42 条 HS 全待确认即隐藏；documents 为空即不显示下载卡；认证为空即不声称持证。
-6. **MOQ 按真实差异表达。** 钼酸钠 1 吨，其余 41 条一个 20GP；不再保留“全部为 20GP”或“钼酸钠尚未建条目”的旧口径。
+1. **现行计划只认 JSON，不从旧文档递推。** 46 个产品、8 个行业、67 条归属关系、64 个 SEO page-key 均机械提取，历史 v28 的 42/7 口径不混入现行章节。
+2. **一词一页，产品与行业不抢词。** 行业页承接应用采购词，46 个产品页承接产品名 + CAS，指南页承接选型/文件/包装信息词。
+3. **五语不另写“近似译文”。** 产品名、行业名、正文与 320 条 TDK 直接取语言包；策划文档只同步，不擅自改线上承诺。
+4. **典型值与规格限值严格分开。** 页面只展示规格限值和检验方法，食品用途必须对应食品级等级线；实际批次结果以出货 COA 为准。
+5. **缺失信息不包装成卖点。** 46 条 HS 全待确认即隐藏；documents 为空即不显示下载卡；认证为空即不声称持证。
+6. **数字与流程按真实语言包呈现。** 首页 20+ 年经验、150+ 客户、四步规格确认流程与八行业卡片全部逐字同步，不沿用旧数字条或旧流程。
 
 ## 必须由用户提供的真实信息清单
 
 | # | 信息 | 落点 | 当前状态 |
 |---|---|---|---|
-| 1 | 42 条 HS 编码与位数口径 | `products.json → hs_code` | 全部待提供；当前隐藏 |
-| 2 | 42 条行业归属与主等级业务确认 | `industries[]` / `grade` / `grades[]` | 已按当前 JSON 同步，待用户复核 |
-| 3 | 规格限值公开授权与新品技术资料复核 | `specs[]` / 五语 `spec_value` | 当前只录限值，不公开 Typical result |
+| 1 | 46 条 HS 编码与位数口径 | `products.json → hs_code` | 全部待提供；当前隐藏 |
+| 2 | 46 条行业归属与主等级业务确认 | `industries[]` / `grade` / `grades[]` | 已按当前 JSON 同步，待用户复核 |
+| 3 | 食品级等级线与规格限值公开授权 | `product.<slug>.summary` / `specs[]` | 当前声明食品级按报价确认；Typical result 不公开 |
 | 4 | 正式 COA / SDS / TDS 文件（若要开放下载） | `documents[]` | 当前全部为空；只显示按需说明 |
 | 5 | 认证名称、编号、机构、有效期 | `site.json → certifications[]` | 空数组，不能添加认证暗示 |
 | 6 | 真实产品、工厂、实验室、团队与应用场景素材 | 产品与行业图片位 | 无真实授权素材则不放假照片 |
@@ -1966,5 +2069,5 @@
 
 ## 需要用户拍板的决策
 
-1. **HS 与规格公开边界**：请确认 42 条 HS 的 6/8/10 位口径与真实编码，并确认当前 327 行 Specification 限值是否全部可公开；Typical result 仍不公开。
-2. **行业映射与五语市场口径**：请确认 §2.4 / §2.5 的 42 条行业归属和主等级，以及 13 个新品的五语译名是否符合目标市场采购习惯。
+1. **HS 与规格公开边界**：请确认 46 条 HS 的 6/8/10 位口径与真实编码，并确认当前 366 行 Specification 限值是否全部可公开；Typical result 仍不公开。
+2. **行业映射与食品级口径**：请确认 §2.4 / §2.5 的 46 条行业归属和主等级，尤其是 7 个食品行业产品的食品级线与五语译名是否符合目标市场采购习惯。

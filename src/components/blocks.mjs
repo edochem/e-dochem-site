@@ -145,24 +145,26 @@ export function industrySceneCard(P, ind) {
 }
 
 /**
- * 首页品质核验视觉带（第 26 批）：配图 + 极简文案。
- * 配图为示意图（非自有员工/工厂实拍），alt 留空由相邻 h2 承载语义。
+ * 首页四步规格确认流程（第 28 批）：替代原「Checked against your specification」整栏。
+ * 读取 `home.inspection = { h2, text, steps: [{ title, text } × 4], cta }`，
+ * 编号 01–04 自动生成，CTA 指向联系页。
  */
-export function inspectionBand(P) {
-  const { i18n, routes, lang } = P;
-  const q = i18n.get('home.inspection');
-  const href = routes.navPath('quality', lang);
-  return `<section class="section section--tint inspection-band">
-  <div class="container inspection-band__inner">
-    <div class="inspection-band__media">
-      <img class="inspection-band__img" src="/images/scenes/quality-inspection.jpg" alt="" loading="lazy" decoding="async" width="664" height="480">
+export function specFlowBand(P, flow, contactHref) {
+  const steps = (flow?.steps || []).map((s, i) =>
+    `<li class="spec-flow__step">` +
+    `<span class="spec-flow__num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>` +
+    `<h3 class="spec-flow__title">${fmt(s.title)}</h3>` +
+    `<p class="spec-flow__text">${fmt(s.text)}</p>` +
+    `</li>`
+  ).join('');
+  return `<section class="section section--surface spec-flow">
+  <div class="container spec-flow__inner">
+    <div class="section__head spec-flow__head">
+      <h2>${fmt(flow.h2)}</h2>
+      <p>${fmt(flow.text)}</p>
     </div>
-    <div class="inspection-band__body">
-      <h2>${fmt(q.h2)}</h2>
-      <p class="lead">${fmt(q.text)}</p>
-      <ul class="inspection-band__points">${(q.points || []).map((pt) => `<li>${fmt(pt)}</li>`).join('')}</ul>
-      <p class="faq__more"><a href="${esc(href)}">${fmt(q.cta)}</a></p>
-    </div>
+    <ol class="spec-flow__list" role="list">${steps}</ol>
+    <p class="faq__more spec-flow__cta"><a href="${esc(contactHref)}">${fmt(flow.cta)}</a></p>
   </div>
 </section>`;
 }

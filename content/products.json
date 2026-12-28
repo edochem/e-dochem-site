@@ -1112,7 +1112,8 @@
   {
     "slug": "potash-alum",
     "industries": [
-      "leather-processing"
+      "leather-processing",
+      "food-additives"
     ],
     "cas": "7784-24-9 / 10043-67-1 (anhydrous)",
     "hs_code": "[TBD]",
@@ -1512,7 +1513,8 @@
   {
     "slug": "calcium-propionate",
     "industries": [
-      "feed-additives"
+      "feed-additives",
+      "food-additives"
     ],
     "cas": "4075-81-4",
     "hs_code": "[TBD]",
@@ -1901,7 +1903,8 @@
   {
     "slug": "potassium-sorbate",
     "industries": [
-      "feed-additives"
+      "feed-additives",
+      "food-additives"
     ],
     "cas": "24634-61-5",
     "hs_code": "[TBD]",
@@ -2646,6 +2649,305 @@
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
     "order": 42,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "sodium-hexametaphosphate",
+    "industries": [
+      "water-treatment",
+      "food-additives",
+      "industrial-manufacturing"
+    ],
+    "cas": "10124-56-8",
+    "hs_code": "[TBD]",
+    "formula": "(NaPO₃)₆",
+    "molecular_weight": "611.77",
+    "standard": "HG/T 2519—2017",
+    "appearance": "white_powder_or_granules",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade",
+      "first_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White powder or granules",
+        "method": "Visual"
+      },
+      {
+        "item": "total_phosphate_as_p2o5_pct",
+        "value": "≥ 68.0",
+        "method": "Quinoline phosphomolybdate gravimetry"
+      },
+      {
+        "item": "inactive_phosphate_as_p2o5_pct",
+        "value": "≤ 7.5",
+        "method": "Ion exchange – titration"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.05",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "iron_fe_pct",
+        "value": "≤ 0.05",
+        "method": "Spectrophotometric"
+      },
+      {
+        "item": "ph_10_g_l_solution",
+        "value": "5.8 – 7.3",
+        "method": "Glass electrode"
+      },
+      {
+        "item": "solubility_test",
+        "value": "Passes",
+        "method": "Visual"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 43,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "citric-acid-monohydrate",
+    "industries": [
+      "food-additives",
+      "industrial-manufacturing"
+    ],
+    "cas": "5949-29-1 / 77-92-9 (anhydrous)",
+    "hs_code": "[TBD]",
+    "formula": "C₆H₈O₇·H₂O",
+    "molecular_weight": "210.14",
+    "standard": "GB/T 8269.1—2025",
+    "appearance": "colourless_or_white_crystals",
+    "grade": "premium_grade",
+    "grades": [
+      "premium_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Colourless or white crystals",
+        "method": "Visual"
+      },
+      {
+        "item": "citric_acid_content_g_100_g",
+        "value": "99.5 – 100.5",
+        "method": "Titration"
+      },
+      {
+        "item": "light_transmittance_pct",
+        "value": "≥ 99.0",
+        "method": "Spectrophotometric"
+      },
+      {
+        "item": "moisture_g_100_g",
+        "value": "7.5 – 9.0",
+        "method": "Karl Fischer / loss on drying"
+      },
+      {
+        "item": "easy_carbonisable_substances",
+        "value": "≤ 1.0",
+        "method": "Colour comparison after acid digestion"
+      },
+      {
+        "item": "sulphated_ash_g_100_g",
+        "value": "≤ 0.05",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "chloride_g_100_g",
+        "value": "≤ 0.005",
+        "method": "Turbidimetric"
+      },
+      {
+        "item": "sulphate_g_100_g",
+        "value": "≤ 0.015",
+        "method": "Turbidimetric"
+      },
+      {
+        "item": "oxalate_g_100_g",
+        "value": "≤ 0.01",
+        "method": "Colorimetric"
+      },
+      {
+        "item": "calcium_salt_g_100_g",
+        "value": "≤ 0.02",
+        "method": "Titration"
+      },
+      {
+        "item": "iron_mg_kg",
+        "value": "≤ 5",
+        "method": "Spectrophotometric"
+      },
+      {
+        "item": "water_insoluble_matter",
+        "value": "Filter membrane essentially unchanged, no more than 3 visible particles",
+        "method": "Visual"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 44,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "trisodium-citrate-dihydrate",
+    "industries": [
+      "food-additives",
+      "industrial-manufacturing"
+    ],
+    "cas": "6132-04-3 / 68-04-2 (anhydrous)",
+    "hs_code": "[TBD]",
+    "formula": "C₆H₅Na₃O₇·2H₂O",
+    "molecular_weight": "294.10",
+    "standard": "GB 1886.25—2016",
+    "appearance": "white_crystalline_powder_or_granules",
+    "grade": "food_grade",
+    "grades": [
+      "food_grade",
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystalline powder or granules",
+        "method": "Visual"
+      },
+      {
+        "item": "assay_on_dry_basis_pct",
+        "value": "99.0 – 100.5",
+        "method": "Anhydrous citric acid titration"
+      },
+      {
+        "item": "light_transmittance_pct",
+        "value": "≥ 95.0",
+        "method": "Spectrophotometric"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "10.0 – 13.0",
+        "method": "Loss on drying / Karl Fischer"
+      },
+      {
+        "item": "acidity_or_alkalinity",
+        "value": "Passes test",
+        "method": "Indicator test"
+      },
+      {
+        "item": "chloride_pct",
+        "value": "≤ 0.005",
+        "method": "Turbidimetric"
+      },
+      {
+        "item": "sulphate_pct",
+        "value": "≤ 0.01",
+        "method": "Turbidimetric"
+      },
+      {
+        "item": "oxalate_pct",
+        "value": "≤ 0.01",
+        "method": "Colorimetric"
+      },
+      {
+        "item": "calcium_salt_pct",
+        "value": "≤ 0.02",
+        "method": "Titration"
+      },
+      {
+        "item": "iron_salt_mg_kg",
+        "value": "≤ 5",
+        "method": "Spectrophotometric"
+      },
+      {
+        "item": "lead_pb_mg_kg",
+        "value": "≤ 2.0",
+        "method": "GB 5009.12"
+      },
+      {
+        "item": "arsenic_as_mg_kg",
+        "value": "≤ 1.0",
+        "method": "GB 5009.11"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 45,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "sodium-bicarbonate",
+    "industries": [
+      "food-additives",
+      "industrial-manufacturing"
+    ],
+    "cas": "144-55-8",
+    "hs_code": "[TBD]",
+    "formula": "NaHCO₃",
+    "molecular_weight": "84.01",
+    "standard": "GB/T 1606—2025",
+    "appearance": "white_crystalline_powder",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade",
+      "premium_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "total_alkali_as_nahco3_pct",
+        "value": "≥ 99.5",
+        "method": "Acid–base titration"
+      },
+      {
+        "item": "loss_on_drying_pct",
+        "value": "≤ 0.10",
+        "method": "Gravimetric, 105 °C"
+      },
+      {
+        "item": "ph_10_g_l_solution",
+        "value": "≤ 8.3",
+        "method": "Glass electrode"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 0.05",
+        "method": "Potentiometric titration"
+      },
+      {
+        "item": "iron_fe_pct",
+        "value": "≤ 0.001",
+        "method": "Spectrophotometric"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.01",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "sulphate_as_so4_pct",
+        "value": "≤ 0.02",
+        "method": "Turbidimetric"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 46,
     "featured": false,
     "documents": [],
     "status": "published"

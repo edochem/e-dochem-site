@@ -972,15 +972,74 @@ select.field__control { appearance: none; padding-inline-end: 40px; }
 .guide-article__intro { margin-block-start: var(--space-4); color: var(--color-text-2); }
 .guide-article .point-list { margin-block-start: var(--space-6); }
 
-/* ---------- 首页品质核验视觉带（第 26 批） ---------- */
-.section--tint { background-color: var(--color-brand-tint); }
-/* 特异性 0,2,0 覆盖 layout.css .section + .section 的 padding-block-start:0 */
-.section.inspection-band { padding-block: var(--space-9); }
-.inspection-band__inner { display: grid; gap: var(--space-7); align-items: center; }
-@media (min-width: 1024px) { .inspection-band__inner { grid-template-columns: 1.05fr 1fr; gap: var(--space-10); } }
-.inspection-band__media { display: flex; justify-content: center; }
-.inspection-band__img { display: block; width: 100%; max-width: 664px; height: auto; }
-.inspection-band__body .lead { margin-block-start: var(--space-4); }
-.inspection-band__points { list-style: none; margin: var(--space-6) 0 0; padding: 0; display: grid; gap: var(--space-3); }
-.inspection-band__points li { position: relative; padding-inline-start: var(--space-6); font-size: var(--text-small-size); color: var(--color-text-2); }
-.inspection-band__points li::before { content: ""; position: absolute; inset-inline-start: 0; inset-block-start: 0.55em; width: 8px; height: 8px; background-color: var(--color-accent); border-radius: var(--radius-sm); }
+/* ---------- 首页四步规格确认流程（v20） ---------- */
+/* 特异性 0,2,0 覆盖 layout.css .section + .section 的 padding-block-start: 0 */
+.section.spec-flow { padding-block: var(--space-9); }
+
+.spec-flow__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--grid-gutter);
+  grid-template-columns: minmax(0, 1fr);          /* ≤600px 单列 */
+}
+
+.spec-flow__step {
+  min-width: 0;                                    /* 防止长词撑破 grid 轨道 */
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--card-pad);
+}
+
+.spec-flow__num {
+  display: block;
+  margin-block-end: var(--space-3);
+  font-size: var(--text-stat-size);
+  line-height: var(--text-stat-lh);
+  font-weight: var(--text-stat-weight);
+  letter-spacing: var(--text-stat-tracking);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+}
+
+.spec-flow__title {
+  margin-block-end: var(--space-2);
+  font-size: var(--text-h4-size);
+  line-height: var(--text-h4-lh);
+  font-weight: var(--text-h4-weight);
+  color: var(--color-text);
+}
+
+.spec-flow__text {
+  margin: 0;
+  font-size: var(--text-small-size);
+  line-height: var(--text-small-lh);
+  color: var(--color-text-2);
+}
+
+/* CTA 沿用 .faq__more 的 margin-block-start 与 base.css 的 a 默认态，仅补 44px 点击区 */
+.spec-flow__cta a {
+  display: inline-block;
+  position: relative;
+}
+.spec-flow__cta a::after {
+  content: "";
+  position: absolute;
+  inset: -11px 0;                                  /* 14px/1.6 行盒 22.4px + 22px = 44.4px，只上下外扩 */
+}
+.spec-flow__cta a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+@media (min-width: 601px) {
+  .spec-flow__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }  /* 2×2 */
+}
+@media (min-width: 1024px) {
+  .spec-flow__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }  /* 4 等宽横排 */
+}

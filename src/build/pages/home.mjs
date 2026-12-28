@@ -1,6 +1,6 @@
 // home.mjs — 首页（site-spec §3.1）
 import { esc, fmt } from '../render.mjs';
-import { ctaBar, industrySceneCard, inspectionBand, productCard, statsBar, valueProps } from '../../components/blocks.mjs';
+import { ctaBar, industrySceneCard, specFlowBand, productCard, statsBar, valueProps } from '../../components/blocks.mjs';
 import * as S from '../schema.mjs';
 
 export function homePage(P) {
@@ -57,9 +57,9 @@ export function homePage(P) {
 
   const cta = ctaBar(P, H.cta, contactHref);
 
-  // 精简首页：仅保留 7 个区块（首屏 → 数字 → 品质核验图 → 行业 → 主推产品 → 卖点 → CTA）。
+  // 精简首页：仅保留 7 个区块（首屏 → 数字 → 四步规格确认流程 → 行业 → 主推产品 → 卖点 → CTA）。
   // 单据细则、询盘流程、市场覆盖、FAQ 由各自内页承接，避免首页信息重复、文字过载。
-  const body = hero + statsBar(P, H.stats) + inspectionBand(P) + industries + products + valueProps(P, H.value_props) + cta;
+  const body = hero + statsBar(P, H.stats) + specFlowBand(P, H.inspection, contactHref) + industries + products + valueProps(P, H.value_props) + cta;
 
   const jsonLd = S.serialize(S.buildGraph(P.schemaTypes, {
     Organization: () => S.organization(P.site, P),
