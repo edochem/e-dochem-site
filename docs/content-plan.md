@@ -135,7 +135,7 @@
 |---|---|---|---|---|
 | home | Proveedor y Exportador de Químicos Básicos en China \| EDO | مورّد ومصدّر مواد كيميائية أساسية في الصين \| EDO | 中国の基礎化学品サプライヤー・輸出 \| EDO | 중국 기초화학품 공급업체·수출 \| EDO |
 | products | Lista de productos \| Químicos básicos por aplicación | قائمة المنتجات \| مواد كيميائية أساسية حسب التطبيق | 製品リスト \| 用途別の基礎化学品 | 제품 목록 \| 적용 분야별 기초화학품 |
-| industries | Industrias a las que suministramos \| Siete áreas | القطاعات التي نورّدها \| سبعة مجالات تطبيق | 供給業界 \| 7つの用途分野 | 공급 산업 \| 7개 적용 분야 |
+| industries | Industrias a las que suministramos \| Ocho áreas | القطاعات التي نورّدها \| ثمانية مجالات تطبيق | 供給業界 \| 8つの用途分野 | 공급 산업 \| 8개 적용 분야 |
 | guides | Guías de compra y exportación de químicos básicos \| EDO | أدلة شراء وتصدير المواد الكيميائية الأساسية \| EDO | 基礎化学品の調達・輸出ガイド \| EDO | 기초화학품 구매·수출 가이드 \| EDO |
 | about | Sobre nosotros \| Proveedor exportador de químicos básicos | من نحن \| مورد ومصدّر مواد كيميائية أساسية | 会社概要 \| 基礎化学品の輸出サプライヤー EDO | 회사 소개 \| 기초화학품 수출 공급업체 EDO |
 | quality | Calidad y documentos \| COA, MSDS, TDS a petición | الجودة والمستندات \| شهادة تحليل وورقة سلامة عند الطلب | 品質と書類 \| COA・MSDS・TDS をご請求により提出 | 품질 및 서류 \| COA·MSDS·TDS 요청 시 제출 |
@@ -359,10 +359,10 @@
 
 ### 2.3 应用行业 `/industries/`
 
-- **title**：`Industries We Supply | Seven Application Areas`
-- **description**：`Seven industries, one supply route: feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. Find products for your process.`
+- **title**：`Industries We Supply | Eight Application Areas`
+- **description**：`Eight industries, one supply route: food additives, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling.`
 - **H1**：Industries we supply
-- 导语：Seven application areas. Each page explains what the chemicals are used for, which products we supply for that use, and which specification points buyers normally confirm first.
+- 导语：Eight application areas. Each page explains what the chemicals are used for, which products we supply for that use, and which specification points buyers normally confirm first.
 
 | slug | name | intro | 产品数 | 按钮 |
 |---|---|---|---|---|
@@ -692,7 +692,7 @@
 
 - EDO is a trading supplier of powder and crystalline basic chemicals, not a manufacturer. What we bring to a buyer is not a factory floor but nearly 20 years of hands-on experience in selling and exporting these products — knowing which grade fits which process, which specification points decide acceptance, and which documents an importing country will ask for.
 - That experience matters most where it reduces your risk. Before we quote, we confirm the assay, impurity limits, particle size and packaging you actually need, so the offer is built on your specification rather than a catalogue grade. We tell you which of COA, MSDS and TDS are available for that grade, and we set out price, MOQ, lead time and payment terms in writing so you can compare offers on the same basis.
-- We supply for seven application areas — animal feed, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling — and ship mainly from Shanghai, Qingdao, Ningbo and Tianjin. If a figure or document is not yet confirmed, we say so and confirm it at quotation. We would rather answer a hard question early than surprise you after an order is placed.
+- We supply for eight application areas — food additives, animal feed, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling — and ship mainly from Shanghai, Qingdao, Ningbo and Tianjin. If a figure or document is not yet confirmed, we say so and confirm it at quotation. We would rather answer a hard question early than surprise you after an order is placed.
 
 
 
@@ -1309,7 +1309,7 @@
 |---|---|---|---|
 | `home` | / | Basic Chemicals Supplier & Exporter in China \| EDO | EDO exports powder & crystalline basic chemicals from China to your specification, with COA, MSDS and TDS. 20,000 MT/yr capacity, MOQ from 1 MT. |
 | `products` | /products/ | Product List \| Basic Chemicals by Application | Browse our basic chemical product list by industry. Each product page shows CAS number, appearance, packaging and specification points. |
-| `industries` | /industries/ | Industries We Supply \| Seven Application Areas | Seven industries, one supply route: feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. Find products for your process. |
+| `industries` | /industries/ | Industries We Supply \| Eight Application Areas | Eight industries, one supply route: food additives, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. |
 | `about` | /about/ | About Us \| Experienced Basic Chemical Supplier & Exporter | Trading supplier of basic chemicals with close to 20 years of team sales and export experience. Spec-first quoting, COA/MSDS/TDS, four loading ports. |
 | `quality` | /quality/ | Quality & Documents \| COA, MSDS, TDS on Request | See which documents we can provide with each shipment: certificate of analysis, safety data sheet, technical data sheet, packing list and origin certificate. |
 | `faq` | /faq/ | FAQ \| Samples, MOQ, Packaging, Export Terms | Answers on samples, COA and MSDS, minimum order quantity, packaging, payment, lead time and export markets for our basic chemical products. |
@@ -1378,7 +1378,7 @@
 |---|---|---|---|
 | `home` | / | Proveedor y Exportador de Químicos Básicos en China \| EDO | EDO exporta químicos básicos en polvo y cristales desde China a su especificación, con COA, MSDS y TDS. Capacidad 20.000 t/año, MOQ desde 1 TM. |
 | `products` | /products/ | Lista de productos \| Químicos básicos por aplicación | Consulte nuestra lista de productos químicos básicos por industria. Cada ficha muestra número CAS, aspecto, embalaje y parámetros de especificación. |
-| `industries` | /industries/ | Industrias a las que suministramos \| Siete áreas | Siete industrias y una sola vía de suministro: alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera. |
+| `industries` | /industries/ | Industrias a las que suministramos \| Ocho áreas | Ocho industrias y una sola vía de suministro: alimentos, alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera. |
 | `about` | /about/ | Sobre nosotros \| Proveedor exportador de químicos básicos | Proveedor de químicos básicos con casi 20 años de experiencia del equipo en ventas y exportación. Cotización por especificación, COA/MSDS/TDS y cuatro puertos. |
 | `quality` | /quality/ | Calidad y documentos \| COA, MSDS, TDS a petición | Documentos que facilitamos con cada embarque: certificado de análisis, hoja de datos de seguridad, hoja técnica, lista de embalaje y certificado de origen. |
 | `faq` | /faq/ | Preguntas frecuentes \| Muestras, mínimo y exportación | Respuestas sobre muestras, COA y MSDS, cantidad mínima de pedido, embalaje, pago, plazo y mercados de exportación de nuestros químicos básicos. |
@@ -1447,7 +1447,7 @@
 |---|---|---|---|
 | `home` | / | مورّد ومصدّر مواد كيميائية أساسية في الصين \| EDO | تصدّر EDO مواد كيميائية أساسية مسحوقة وبلورية من الصين بمواصفاتكم مع شهادة التحليل وورقة السلامة. طاقة 20.000 طن/سنة، حد أدنى من طن واحد. |
 | `products` | /products/ | قائمة المنتجات \| مواد كيميائية أساسية حسب التطبيق | تصفّح قائمة منتجاتنا من المواد الكيميائية الأساسية حسب القطاع. تعرض كل صفحة رقم CAS والمظهر والتعبئة ومعايير المواصفة. |
-| `industries` | /industries/ | القطاعات التي نورّدها \| سبعة مجالات تطبيق | سبعة قطاعات ومسار توريد واحد: الأعلاف والجلود والصناعة والزراعة ومعالجة المياه والألمنيوم وحفر النفط. تعرّف على المنتجات المناسبة لعمليتك. |
+| `industries` | /industries/ | القطاعات التي نورّدها \| ثمانية مجالات تطبيق | ثمانية قطاعات ومسار توريد واحد: الأغذية والأعلاف والجلود والصناعة والزراعة ومعالجة المياه والألمنيوم وحفر النفط. تعرّف على المنتجات المناسبة لعمليتك. |
 | `about` | /about/ | من نحن \| مورد ومصدّر مواد كيميائية أساسية | مورد تجاري للمواد الكيميائية الأساسية بخبرة فريق تقارب 20 عامًا في البيع والتصدير. تسعير حسب المواصفة، مع شهادة التحليل وورقة السلامة وورقة البيانات. |
 | `quality` | /quality/ | الجودة والمستندات \| شهادة تحليل وورقة سلامة عند الطلب | تعرّف على المستندات التي يمكننا توفيرها مع كل شحنة: شهادة التحليل وورقة بيانات السلامة وورقة البيانات الفنية وقائمة التعبئة وشهادة المنشأ. |
 | `faq` | /faq/ | الأسئلة الشائعة \| عينات، حد أدنى، تعبئة، تصدير | إجابات حول العينات وشهادة التحليل وورقة بيانات السلامة والحد الأدنى للطلب والتعبئة والدفع ومدة التسليم وأسواق التصدير لمنتجاتنا الكيميائية الأساسية. |
@@ -1516,7 +1516,7 @@
 |---|---|---|---|
 | `home` | / | 中国の基礎化学品サプライヤー・輸出 \| EDO | EDO はご仕様に合わせた粉末・結晶状基礎化学品を中国から輸出。COA・MSDS・TDS 対応、年間能力 2万トン、最少ロット 1MT から。 |
 | `products` | /products/ | 製品リスト \| 用途別の基礎化学品 | 業界別に基礎化学品の製品リストをご覧いただけます。各製品ページに CAS番号、外観、包装、仕様項目を掲載。 |
-| `industries` | /industries/ | 供給業界 \| 7つの用途分野 | 飼料、皮革、工業、農業、水処理、アルミニウム、油田掘削の7分野を一つの供給ルートで対応。工程に合う製品を確認できます。 |
+| `industries` | /industries/ | 供給業界 \| 8つの用途分野 | 食品、飼料、皮革、工業、農業、水処理、アルミニウム、油田掘削の8分野を一つの供給ルートで対応。工程に合う製品を確認できます。 |
 | `about` | /about/ | 会社概要 \| 基礎化学品の輸出サプライヤー EDO | 約20年の販売・輸出経験を持つチームの基礎化学品商社。仕様に応じた見積、COA・MSDS・TDS 対応、4つの積出港からの供給。 |
 | `quality` | /quality/ | 品質と書類 \| COA・MSDS・TDS をご請求により提出 | 出荷ごとに提出できる書類：分析証明書、安全データシート、技術データシート、パッキングリスト、原産地証明書。 |
 | `faq` | /faq/ | よくある質問 \| サンプル・最小発注量・包装・輸出 | サンプル、COA・MSDS、最小発注量、包装、支払、納期、輸出市場に関する質問への回答。 |
@@ -1585,7 +1585,7 @@
 |---|---|---|---|
 | `home` | / | 중국 기초화학품 공급업체·수출 \| EDO | EDO는 고객 사양에 맞춘 분말·결정 기초화학품을 중국에서 수출합니다. COA·MSDS·TDS 제공, 연간 2만톤, 최소 1MT부터. |
 | `products` | /products/ | 제품 목록 \| 적용 분야별 기초화학품 | 산업별로 기초화학품 제품 목록을 확인하세요. 각 제품 페이지에 CAS 번호, 외관, 포장, 사양 항목이 있습니다. |
-| `industries` | /industries/ | 공급 산업 \| 7개 적용 분야 | 사료, 가죽, 산업, 농업, 수처리, 알루미늄, 유전 시추의 7개 산업에 하나의 공급 경로로 대응합니다. 공정에 맞는 제품을 확인하세요. |
+| `industries` | /industries/ | 공급 산업 \| 8개 적용 분야 | 식품, 사료, 가죽, 산업, 농업, 수처리, 알루미늄, 유전 시추의 8개 산업에 하나의 공급 경로로 대응합니다. 공정에 맞는 제품을 확인하세요. |
 | `about` | /about/ | 회사 소개 \| 기초화학품 수출 공급업체 EDO | 약 20년의 판매·수출 경험을 가진 팀의 기초화학품 무역 공급업체. 사양 기준 견적, COA·MSDS·TDS 제공, 4개 선적항 대응. |
 | `quality` | /quality/ | 품질 및 서류 \| COA·MSDS·TDS 요청 시 제출 | 출하마다 제출 가능한 서류: 분석성적서, 물질안전보건자료, 기술자료, 패킹리스트, 원산지증명서. |
 | `faq` | /faq/ | 자주 묻는 질문 \| 샘플·최소주문수량·포장·수출 | 기초화학품의 샘플, COA·MSDS, 최소주문수량, 포장, 결제, 납기, 수출 시장에 대한 답변. |

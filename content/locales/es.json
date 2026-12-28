@@ -480,7 +480,7 @@
   },
   "industries": {
     "h1": "Industrias a las que suministramos",
-    "intro": "Siete áreas de aplicación. Cada página explica para qué se utilizan los productos químicos, qué productos suministramos para ese uso y qué parámetros suelen confirmar primero los compradores.",
+    "intro": "Ocho áreas de aplicación. Cada página explica para qué se utilizan los productos químicos, qué productos suministramos para ese uso y qué parámetros suelen confirmar primero los compradores.",
     "card_cta": "Ver los productos de esta industria",
     "product_count_template": "{{count}} productos",
     "cta": {
@@ -785,7 +785,7 @@
       "paragraphs": [
         "EDO es un proveedor comercial de productos químicos básicos en polvo y cristales, no un fabricante. Lo que ofrecemos al comprador no es una planta de producción, sino casi 20 años de experiencia práctica en la venta y exportación de estos productos: saber qué grado conviene a cada proceso, qué puntos de especificación determinan la aceptación y qué documentos exige el país de importación.",
         "Esa experiencia aporta valor donde más reduce su riesgo. Antes de cotizar confirmamos el ensayo, los límites de impurezas, el tamaño de partícula y el embalaje que realmente necesita, para que la oferta se base en su especificación y no en un grado de catálogo. Le indicamos qué documentos —COA, MSDS y TDS— están disponibles para ese grado y por escrito el precio, el MOQ, el plazo y las condiciones de pago, para que pueda comparar ofertas en igualdad de condiciones.",
-        "Suministramos para siete áreas de aplicación —alimentación animal, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera— y expedimos principalmente desde Shanghái, Qingdao, Ningbo y Tianjin. Si un dato o documento aún no está confirmado, lo decimos y lo confirmamos en la cotización. Preferimos resolver una pregunta difícil al inicio antes que sorprenderle después de confirmar el pedido."
+        "Suministramos para ocho áreas de aplicación —aditivos alimentarios, alimentación animal, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera— y expedimos principalmente desde Shanghái, Qingdao, Ningbo y Tianjin. Si un dato o documento aún no está confirmado, lo decimos y lo confirmamos en la cotización. Preferimos resolver una pregunta difícil al inicio antes que sorprenderle después de confirmar el pedido."
       ]
     },
     "facts": {
@@ -1167,7 +1167,7 @@
     "lang_links_label": "Elija un idioma"
   },
   "footer": {
-    "tagline": "Productos químicos básicos para alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera.",
+    "tagline": "Productos químicos básicos para alimentos, alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera.",
     "copyright": "© {{site.legal.copyright_year}} {{site.brand.legal_name}}. Todos los derechos reservados.",
     "nav_title": "Navegación",
     "contact_title": "Contacto",
@@ -1193,8 +1193,8 @@
       "description": "Consulte nuestra lista de productos químicos básicos por industria. Cada ficha muestra número CAS, aspecto, embalaje y parámetros de especificación."
     },
     "industries": {
-      "title": "Industrias a las que suministramos | Siete áreas",
-      "description": "Siete industrias y una sola vía de suministro: alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera."
+      "title": "Industrias a las que suministramos | Ocho áreas",
+      "description": "Ocho industrias y una sola vía de suministro: alimentos, alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera."
     },
     "about": {
       "title": "Sobre nosotros | Proveedor exportador de químicos básicos",

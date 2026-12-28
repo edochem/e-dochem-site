@@ -480,7 +480,7 @@
   },
   "industries": {
     "h1": "Industries we supply",
-    "intro": "Seven application areas. Each page explains what the chemicals are used for, which products we supply for that use, and which specification points buyers normally confirm first.",
+    "intro": "Eight application areas. Each page explains what the chemicals are used for, which products we supply for that use, and which specification points buyers normally confirm first.",
     "card_cta": "View products for this industry",
     "product_count_template": "{{count}} products",
     "cta": {
@@ -785,7 +785,7 @@
       "paragraphs": [
         "EDO is a trading supplier of powder and crystalline basic chemicals, not a manufacturer. What we bring to a buyer is not a factory floor but nearly 20 years of hands-on experience in selling and exporting these products — knowing which grade fits which process, which specification points decide acceptance, and which documents an importing country will ask for.",
         "That experience matters most where it reduces your risk. Before we quote, we confirm the assay, impurity limits, particle size and packaging you actually need, so the offer is built on your specification rather than a catalogue grade. We tell you which of COA, MSDS and TDS are available for that grade, and we set out price, MOQ, lead time and payment terms in writing so you can compare offers on the same basis.",
-        "We supply for seven application areas — animal feed, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling — and ship mainly from Shanghai, Qingdao, Ningbo and Tianjin. If a figure or document is not yet confirmed, we say so and confirm it at quotation. We would rather answer a hard question early than surprise you after an order is placed."
+        "We supply for eight application areas — food additives, animal feed, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling — and ship mainly from Shanghai, Qingdao, Ningbo and Tianjin. If a figure or document is not yet confirmed, we say so and confirm it at quotation. We would rather answer a hard question early than surprise you after an order is placed."
       ]
     },
     "facts": {
@@ -1167,7 +1167,7 @@
     "lang_links_label": "Choose a language"
   },
   "footer": {
-    "tagline": "Basic chemicals for feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling.",
+    "tagline": "Basic chemicals for food, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling.",
     "copyright": "© {{site.legal.copyright_year}} {{site.brand.legal_name}}. All rights reserved.",
     "nav_title": "Navigation",
     "contact_title": "Contact",
@@ -1193,8 +1193,8 @@
       "description": "Browse our basic chemical product list by industry. Each product page shows CAS number, appearance, packaging and specification points."
     },
     "industries": {
-      "title": "Industries We Supply | Seven Application Areas",
-      "description": "Seven industries, one supply route: feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. Find products for your process."
+      "title": "Industries We Supply | Eight Application Areas",
+      "description": "Eight industries, one supply route: food additives, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling."
     },
     "about": {
       "title": "About Us | Experienced Basic Chemical Supplier & Exporter",
