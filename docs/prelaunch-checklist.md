@@ -913,3 +913,25 @@ CSP 自洽（0 处内联样式与脚本）、部署配置合法性（12 条 head
 | 公网 CI 部署 | ✅ 已验收（提交 `e723437`） | 五语页面 60/60；9 新品 45 个详情页全 200；饲料分类每语 12 产品且无碳酸氢钠；sitemap 285、llms.txt 40 产品、CSS `app.eff2c244.css` 全部生效 |
 | 全站部署脚本 | ⚠️ PASS 82 / FAIL 8（既知项） | 无尾斜杠 `/products` 等 4 项返回 200，由 canonical 收敛；HTTP→HTTPS 为 302 而非脚本期待的 301；裸域未接入返回 436 共 3 项。均为本批前已存在策略，不是产品更新回归 |
 | 规格与供货复核 | ⏳ 运营待办 | 新产品规格按当前整理口径上线，实际报价与批次 COA 优先；如有真实 COA 再校准，不展示虚构认证或典型值 |
+
+---
+
+## 增量 · 第二十八批（行业目录完整重置 + 13 个新品，2026-12-28）
+
+对应 `docs/site-spec.md` 第二十八批（条目 109–116）与 `docs/content-plan.md` v28。
+
+| 项 | 状态 | 证据 |
+|---|---|---|
+| 行业完整重置 | ✅ 本地核验 | 删除食品行业；当前 7 行业：饲料 12 / 皮革 8 / 工业 5 / 农业 11 / 水处理 8 / 铝工业 3 / 油田 8；跨行业展开 55 行 |
+| 新增产品 | ✅ 本地核验 | 新增 13 个 published 产品，总数 42；13 × 5 = 65 个详情页全部生成，canonical、五语 hreflang、Product / BreadcrumbList JSON-LD、规格表与包装均通过断言 |
+| 旧内容退出 | ✅ 本地核验 | 下架 11 个旧产品；55 个旧产品页与 5 个食品行业页均不生成，sitemap / llms.txt / 内部链接无旧 URL |
+| 特殊产品身份 | ✅ 本地核验 | PAC 仅 1 个产品条目；PAM 保留阴/阳离子 2 个变体；二水与无水氯化钙均归属工业和油田；腐植酸钾/钠按混合物建档；十水硼砂未混用四水八硼酸钠 CAS 或规格 |
+| 结构化数据残留修复 | ✅ 已修复 | 独立验收发现五语首页 Organization.knowsAbout 仍含 Food additives；已从 `src/build/schema.mjs` 删除并重建，dist 与 src 中 Food additives / food-additives 均为 0 |
+| 五语行业自然语言残留 | ✅ 已修复 | 七个行业的 intro / applications / SEO 按当前产品集合重写；下架产品五语名称与别名、错行业产品扫描 failureCount=0；content-plan 的 295 条 TDK 与行业英文正文同步，guides Schema 声明与实现一致 |
+| 构建校验 | ✅ 阻断 0 / HTML 291 / sitemap 290 / 警告 178 / 占位 49 | `node src/build.mjs`、`npm run check` 通过；渲染后 V35 / V41 / V27 / CSP 全过；W04 / W14 清零，其余警告均为 HS 待回填、文档按需提供、行业 FAQ 缺省等既有口径 |
+| 产品与索引集合 | ✅ 全量断言 | HTML 291、sitemap 290（唯一 URL）、llms.txt 42 产品；35 个五语行业页产品集合与顺序和 products.json 完全一致；16,763 个站内引用死链 0 |
+| 产品中心体积 | ✅ 五语均低于红线 | en 56,226 / es 58,492 / ar 66,071 / ja 59,678 / ko 58,377 B，均 < 81,920 B |
+| 视觉核验 | ✅ Chrome headless | 英文 1440px 首页为 7 张行业卡 4+3 布局；阿语 500px 产品卡片字段、CTA 与 RTL 正常，无重叠或横向溢出 |
+| 典型值检查边界 | ⚠️ 覆盖范围已明确 | 原工具仅覆盖原始源文档可映射的 17 节；13 个新品无 Typical result 源映射，不能宣称由该脚本验证。另查 13 新品 products.json 与五语 product 子树，typical 字段/表述命中 0；规格为当前整理口径，最终以报价与批次 COA 复核 |
+| 文档一致性 | ✅ 已同步 | `site-spec.md` 现行正文、`content-plan.md` 现行目录与五语 TDK、`design-spec.md` v19 和本检查表均更新；历史批次记录仅作当时状态保留 |
+| 公网 CI 部署 | ⏳ 待提交后验收 | 需核验 65 个新品页 200、55 个旧产品页与 5 个食品行业页 404、sitemap 290、llms.txt 42、五语分类数量与 CSP/HSTS |

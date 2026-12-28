@@ -493,7 +493,7 @@ for (const page of rendered) {
 fs.writeFileSync(path.join(outDir, 'sitemap.xml'),
   buildSitemap(sitemapEntries, site, isoDate));
 fs.writeFileSync(path.join(outDir, 'robots.txt'), buildRobots(site));
-fs.writeFileSync(path.join(outDir, 'llms.txt'), buildLlmsTxt(site, locales.en, products));
+fs.writeFileSync(path.join(outDir, 'llms.txt'), buildLlmsTxt(site, locales.en, publishedProducts));
 written.add('sitemap.xml');
 written.add('robots.txt');
 written.add('llms.txt');

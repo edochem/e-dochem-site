@@ -29,10 +29,7 @@
       "black_granules_or_powder": "검은색 입상 또는 분말",
       "colourless_or_white_crystals": "무색 또는 백색 결정",
       "colourless_or_white_crystals_or_crystalline_powder": "무색 또는 백색 결정 또는 결정성 분말",
-      "dark_red_brown_to_black_micro_granules_or_powder": "암적갈색에서 흑색의 미세 입상 또는 분말",
       "green_to_reddish_brown_crystalline_powder": "녹색에서 적갈색의 결정성 분말",
-      "grey_to_brownish_lumps": "회색에서 갈색의 덩어리",
-      "rose_red_crystals": "장미적색 결정",
       "slightly_pink_crystalline_powder": "약간 분홍빛을 띤 결정성 분말",
       "white_crystalline_powder": "백색 결정성 분말",
       "white_crystalline_powder_or_flakes": "백색 결정성 분말 또는 플레이크",
@@ -45,19 +42,17 @@
       "white_or_light_grey_powder": "백색 또는 담회색 분말",
       "white_powder_or_crystalline_granules": "백색 분말 또는 결정성 입자",
       "white_powder_or_crystals": "백색 분말 또는 결정",
-      "white_powder_or_dense_granules": "백색 분말 또는 고밀도 입자",
-      "white_powder_or_granules": "백색 분말 또는 입자",
       "white_powder_crystals_or_granules": "백색 분말, 결정 또는 입자",
       "white_to_light_yellow_flakes_granules_or_powder": "백색에서 담황색의 플레이크, 입자 또는 분말",
       "yellow_to_brownish_yellow_powder": "황색에서 황갈색의 분말",
       "white_to_off_white_granules": "백색 내지 미백색 과립",
       "colourless_clear_liquid": "무색 투명 액체",
-      "white_to_slightly_yellow_powder_or_granules": "백색 내지 엷은 황색 분말 또는 과립"
+      "white_to_slightly_yellow_powder_or_granules": "백색 내지 엷은 황색 분말 또는 과립",
+      "blue_crystals_or_crystalline_powder": "청색 결정 또는 결정성 분말"
     },
     "grade": {
       "agricultural_grade": "농업용 등급",
       "anionic": "음이온성",
-      "battery_grade": "전지용 등급",
       "cationic": "양이온성",
       "feed_grade": "사료용 등급",
       "first_grade": "1급품",
@@ -76,7 +71,6 @@
       "one_tonne": "1톤"
     },
     "spec_item": {
-      "acidity_or_alkalinity": "산성 또는 알칼리성",
       "alkalinity_as_ca_oh_2_pct": "알칼리도 (Ca(OH)₂ 기준), %",
       "aluminium_al_pct": "알루미늄 (Al), %",
       "aluminium_oxide_al2o3_pct": "산화알루미늄 (Al₂O₃), %",
@@ -87,65 +81,41 @@
       "arsenic_as_mg_kg": "비소 (As), mg/kg",
       "arsenic_as_pct": "비소 (As), %",
       "ash_pct": "회분, %",
-      "assay_c10h16n2o8_pct": "함량 (C₁₀H₁₆N₂O₈), %",
       "assay_kh3_c2o4_2_2h2o_pct": "함량 KH₃(C₂O₄)₂·2H₂O, %",
-      "assay_na2b8o13_4h2o_pct": "함량 (Na₂B₈O₁₃·4H₂O), %",
-      "assay_on_dry_basis_pct": "함량 (건조 기준), %",
       "attached_moisture_pct": "부착 수분, %",
       "basicity": "염기성",
       "basicity_pct": "염기성, %",
-      "boric_oxide_equivalent_b2o3_pct": "산화붕소 환산량 (B₂O₃), %",
       "boron_b_pct": "붕소 (B), %",
-      "bulk_density_g_ml": "벌크 밀도, g/mL",
       "cadmium_cd_mg_kg": "카드뮴 (Cd), mg/kg",
       "cadmium_cd_pct": "카드뮴 (Cd), %",
       "calcium_ca_pct": "칼슘 (Ca), %",
       "calcium_chloride_cacl2_pct": "염화칼슘 (CaCl₂), %",
       "calcium_formate_pct": "포름산칼슘, %",
       "calcium_oxide_cao_pct": "산화칼슘 (CaO), %",
-      "calcium_salt_g_100_g": "칼슘염, g/100 g",
-      "calcium_salt_pct": "칼슘염, %",
-      "chelated_iron_fe_pct": "킬레이트 철 (Fe), %",
-      "chelation_value_mg_caco3_g": "킬레이트 값 (mg CaCO₃/g)",
       "chloride_as_cl_pct": "염화물 (Cl 기준), %",
       "chloride_as_kcl_pct": "염화물 (KCl 기준), %",
-      "chloride_as_nacl_dry_basis_pct": "염화물 (NaCl 기준, 건조 기준), %",
       "chloride_cl_pct": "염화물 (Cl), %",
-      "chloride_g_100_g": "염화물, g/100 g",
-      "chloride_pct": "염화물, %",
       "chromium_cr_pct": "크롬 (Cr), %",
-      "citric_acid_content_g_100_g": "시트르산 함량, g/100 g",
-      "cobalt_co_pct": "코발트 (Co), %",
       "copper_cu_pct": "구리 (Cu), %",
       "cryolite_ratio_naf_alf3": "빙정석 비율 (NaF / AlF₃)",
       "degree_of_hydrolysis_pct": "가수분해도, %",
       "dissolution_time_min": "용해 시간, min",
       "dissolution_time_standard_type_min": "용해 시간 (표준형), min",
-      "easy_carbonisable_substances": "탄화되기 쉬운 물질",
       "effective_ph_range": "유효 pH 범위",
       "fineness_through_250_um_sieve_pct": "미세도 (250 μm 체 통과분), %",
-      "fines_below_2_5_mm_pct": "미분 (2.5 mm 미만), %",
       "fluorine_f_pct": "불소 (F), %",
       "formate_hcoo_pct": "포르메이트 (HCOO⁻), %",
       "free_boric_acid_h3bo3_pct": "유리 붕산 (H₃BO₃), %",
-      "gas_yield_20_deg_c_101_3_kpa_l_kg": "가스 발생량 (20 °C, 101.3 kPa), L/kg",
       "hardness_strength_pct": "경도 (강도), %",
       "heavy_metals_as_pb_pct": "중금속 (Pb 기준), %",
-      "hydrogen_sulphide_in_acetylene_pct_v_v": "아세틸렌 중 황화수소, % (v/v)",
       "ignition_residue_pct": "강열 잔분, %",
-      "inactive_phosphate_as_p2o5_pct": "비활성 인산염 (P₂O₅ 기준), %",
       "iodine_adsorption_value_mg_g": "요오드 흡착가, mg/g",
       "ionicity_pct": "이온화도, %",
       "iron_content_fe_pct": "철 함량 (Fe), %",
-      "iron_fe2o3_pct": "철 (Fe₂O₃), %",
-      "iron_fe_dry_basis_pct": "철 (Fe, 건조 기준), %",
       "iron_fe_pct": "철 (Fe), %",
-      "iron_mg_kg": "철, mg/kg",
       "iron_oxide_fe2o3_pct": "산화철 (Fe₂O₃), %",
-      "iron_salt_mg_kg": "철염, mg/kg",
       "lead_pb_mg_kg": "납 (Pb), mg/kg",
       "lead_pb_pct": "납 (Pb), %",
-      "light_transmittance_pct": "투과율, %",
       "loss_on_drying_pct": "건조 감량, %",
       "loss_on_heating_pct": "가열 감량, %",
       "loss_on_ignition_550_deg_c_30_min_pct": "강열 감량 (550 °C, 30 min), %",
@@ -157,19 +127,11 @@
       "mercury_hg_pct": "수은 (Hg), %",
       "methylene_blue_adsorption_value_mg_g": "메틸렌블루 흡착가, mg/g",
       "moisture_free_water_pct": "수분 (유리수), %",
-      "moisture_g_100_g": "수분, g/100 g",
       "moisture_h2o_pct": "수분 (H₂O), %",
       "moisture_loss_on_drying_pct": "수분 (건조 감량), %",
       "moisture_pct": "수분, %",
-      "nickel_ni_pct": "니켈 (Ni), %",
       "nitrate_no3_pct": "질산염 (NO₃), %",
-      "ortho_ortho_isomer_o_o_pct": "오르토-오르토 이성체 (o-o), %",
-      "oxalate_g_100_g": "옥살산염, g/100 g",
-      "oxalate_pct": "옥살산염, %",
-      "particle_size_25_50_mm_pct": "입도 (25 – 50 mm), %",
       "particle_size_2_00_0_63_mm_pct": "입도 (2.00 – 0.63 mm), %",
-      "particle_size_2_4_mm_granule_pct": "입도 (2 – 4 mm 입자), %",
-      "particle_size_residue_on_180_um_sieve_pct": "입도 (180 μm 체 잔류분), %",
       "particle_size_retained_on_1_00_mm_pct": "입도 (1.00 mm 잔류분), %",
       "particle_size_through_0_5_mm_sieve_pct": "입도 (0.5 mm 체 통과분), %",
       "ph_10_g_l_solution": "pH (10 g/L 용액)",
@@ -179,9 +141,7 @@
       "ph_200_g_l_solution": "pH (200 g/L 용액)",
       "ph_50_g_l_solution": "pH (50 g/L 용액)",
       "ph_aqueous_solution": "pH (수용액)",
-      "ph_saturated_solution": "pH (포화 용액)",
       "ph_suspension": "pH (현탁액)",
-      "phosphine_in_acetylene_pct_v_v": "아세틸렌 중 포스핀, % (v/v)",
       "phosphorus_pentoxide_p2o5_pct": "오산화인 (P₂O₅), %",
       "potassium_aluminium_sulphate_pct": "황산알루미늄칼륨, %",
       "potassium_carbonate_k2co3_pct": "탄산칼륨 (K₂CO₃), %",
@@ -191,7 +151,6 @@
       "potassium_hydroxide_koh_pct": "수산화칼륨 (KOH), %",
       "potassium_k_pct": "칼륨 (K), %",
       "residual_acrylamide_monomer_pct": "잔류 아크릴아미드 단량체, %",
-      "sieve_residue_325_mesh_pct": "체 잔류분 (325 메시), %",
       "silica_sio2_pct": "실리카 (SiO₂), %",
       "silicon_si_pct": "규소 (Si), %",
       "sodium_carbonate_na2co3_pct": "탄산나트륨 (Na₂CO₃), %",
@@ -201,24 +160,15 @@
       "sodium_na_pct": "나트륨 (Na), %",
       "solid_content_pct": "고형분, %",
       "solubility_in_water": "물에 대한 용해도",
-      "solubility_test": "용해성 시험",
       "specific_surface_area_m2_g": "비표면적, m²/g",
       "sulphate_as_so4_pct": "황산염 (SO₄ 기준), %",
-      "sulphate_g_100_g": "황산염, g/100 g",
-      "sulphate_pct": "황산염, %",
       "sulphate_so4_pct": "황산염 (SO₄), %",
-      "sulphated_ash_g_100_g": "황산 회분, g/100 g",
       "sulphide_as_na2s_pct": "황화물 (Na₂S 기준), %",
       "sulphur_compounds_as_k2so4_pct": "황 화합물 (K₂SO₄ 기준), %",
-      "total_alkali_as_na2co3_dry_basis_pct": "총 알칼리 (Na₂CO₃ 기준, 건조 기준), %",
-      "total_alkali_as_na2co3_wet_basis_pct": "총 알칼리 (Na₂CO₃ 기준, 습윤 기준), %",
-      "total_alkali_as_nahco3_pct": "총 알칼리 (NaHCO₃ 기준), %",
       "total_alkali_chlorides_as_nacl_pct": "총 알칼리 염화물 (NaCl 기준), %",
       "total_arsenic_as_mg_kg": "총 비소 (As), mg/kg",
       "total_magnesium_as_mgcl2_pct": "총 마그네슘 (MgCl₂ 기준), %",
-      "total_phosphate_as_p2o5_pct": "총 인산염 (P₂O₅ 기준), %",
       "viscosity_average_molecular_weight": "점도 평균 분자량",
-      "water_insoluble_matter": "수불용분",
       "water_insoluble_matter_pct": "수불용분, %",
       "water_pct": "수분, %",
       "zinc_zn_pct": "아연 (Zn), %",
@@ -249,7 +199,25 @@
       "hydrochloric_acid_insoluble_matter_pct": "염산 불용물(%)",
       "potassium_sorbate_dry_basis_pct": "소륭산칼륨, 건조 기준(%)",
       "aldehyde_as_hcho_pct": "알데히드(HCHO 기준)(%)",
-      "clarity_and_free_alkali": "청명도 및 유리알칼리"
+      "clarity_and_free_alkali": "청명도 및 유리알칼리",
+      "sodium_acetate_trihydrate_pct": "아세트산나트륨 삼수화물(%)",
+      "oxalic_acid_dihydrate_pct": "옥살산 이수화물(%)",
+      "acetic_acid_pct": "초산(%)",
+      "ferric_chloride_fecl3_pct": "염화철(III)(FeCl₃)(%)",
+      "ferrous_chloride_fecl2_pct": "염화철(II)(FeCl₂)(%)",
+      "monopotassium_phosphate_kh2po4_pct": "인산일칼륨(KH₂PO₄)(%)",
+      "water_soluble_p2o5_pct": "수용성 P₂O₅(%)",
+      "potassium_oxide_k2o_pct": "산화칼륨(K₂O)(%)",
+      "water_soluble_magnesium_mg_pct": "수용성 마그네슘(Mg)(%)",
+      "water_soluble_sulphur_s_pct": "수용성 황(S)(%)",
+      "copper_sulphate_pentahydrate_pct": "황산구리 오수화물(%)",
+      "soluble_humic_acid_dry_basis_pct": "수용성 휴믹산, 건조 기준(%)",
+      "ph_1_100_dilution": "pH(1:100 희석)",
+      "borax_decahydrate_pct": "붕사 십수화물(Na₂B₄O₇·10H₂O)(%)",
+      "magnesium_chloride_mgcl2_pct": "염화마그네슘(MgCl₂)(%)",
+      "alkali_chlorides_as_cl_pct": "알칼리 염화물(Cl⁻ 기준)(%)",
+      "calcium_magnesium_ca_mg_pct": "칼슘+마그네슘(Ca + Mg)(%)",
+      "ph_30_g_l_solution": "pH(30 g/L 용액)"
     },
     "spec_unit_note": "기준값은 등급별로 견적 시 확정하며, 출하 로트의 COA가 우선합니다.",
     "spec_col_item": "검사항목",
@@ -259,7 +227,7 @@
   "home": {
     "h1": "믿을 수 있는 화학, 정확한 공급.",
     "hero": {
-      "sub": "사료·식품·가죽·산업·농업·수처리·알루미늄용 분말 및 결정 기초화학품. 견적 시 COA·MSDS·TDS를 함께 제공합니다.",
+      "sub": "사료, 가죽, 산업, 농업, 수처리, 알루미늄, 유전 시추용 분말 및 결정형 기초 화학 제품. 모든 견적에 COA, MSDS, TDS를 제공합니다.",
       "cta_primary": "견적 요청",
       "cta_secondary": "제품 보기",
       "trust_strip": [
@@ -285,10 +253,9 @@
     "industries": {
       "h2": "산업별 적용",
       "intro": "용도별로 적합한 등급을 빠르게 찾아보세요.",
-      "cta": "8개 산업 보기",
+      "cta": "7개 산업 보기",
       "captions": {
         "feed-additives": "동물 사료용 미네랄 영양",
-        "food-additives": "식품 등급 원료 및 가공 보조제",
         "leather-processing": "태닝·마감 공정용 화학품",
         "industrial-manufacturing": "산업 공정용 기초 원료",
         "agriculture": "작물·토양 관리용 영양제",
@@ -476,7 +443,7 @@
   },
   "industries": {
     "h1": "공급하는 산업",
-    "intro": "여덟 가지 적용 분야입니다. 각 페이지에서 해당 화학품이 어디에 쓰이는지, 그 용도에 공급하는 제품이 무엇인지, 그리고 구매자가 보통 먼저 확인하는 사양 항목이 무엇인지 설명합니다.",
+    "intro": "7개 적용 분야입니다. 각 페이지에서 화학 제품의 용도, 해당 용도에 공급하는 제품, 구매자가 먼저 확인하는 사양 항목을 설명합니다.",
     "card_cta": "이 산업의 제품 보기",
     "product_count_template": "{{count}}개 제품",
     "cta": {
@@ -488,21 +455,21 @@
   "industry.feed-additives": {
     "name": "사료 첨가제",
     "h1": "가축 사료 및 프레믹스용 화학품",
-    "intro": "배합사료, 프레믹스, 광물 블록에 사용되는 사료 등급 산미제, 미량원소원, 완충제입니다.",
+    "intro": "배합사료, 프레믹스, 사일리지용 산미제, 보존제, 미네랄 공급원을 각 제품에 지정된 사료 등급으로 공급합니다.",
     "applications": {
       "h2": "주요 용도",
       "items": [
         {
-          "title": "배합사료 배합",
-          "text": "사료의 pH를 낮추는 산미제·보존제로, 함량과 수분에 맞춰 견적합니다."
+          "title": "사료 산도 조절",
+          "text": "포름산칼슘, 나트륨·칼륨 디포름산염, 포름산(85%)를 사료 산미와 pH 조절에 사용하며, 함량과 수분은 등급별로 확인합니다."
         },
         {
-          "title": "프레믹스와 미량원소",
-          "text": "망간 등 미량원소원으로, 중금속 한계를 등급별로 확인합니다."
+          "title": "사료와 사일리지 보존",
+          "text": "프로피온산칼슘, 소륭산칼륨, 포름산(85%)를 곰팡이 억제와 사료·사일리지 보존에 사용합니다."
         },
         {
-          "title": "반추동물 사료 완충",
-          "text": "제1위 완충용 탄산수소나트륨으로, 별도의 사료용 등급 라인에서 공급합니다."
+          "title": "미네랄 영양과 프레믹스",
+          "text": "인산수소칼슘, 탄산칼슘 및 망간·철·아연 황산염을 칼슘, 인, 미량원소 보급에 사용합니다."
         }
       ]
     },
@@ -533,72 +500,24 @@
       "button": "사료 첨가물 견적 요청"
     }
   },
-  "industry.food-additives": {
-    "name": "식품 첨가제",
-    "h1": "식품 및 음료 가공용 화학품",
-    "intro": "음료, 유제품, 과자, 가공식품용 산미제, 완충염, 금속 이온 봉쇄제로, 전용 식품용 등급 라인에서 공급합니다.",
-    "applications": {
-      "h2": "주요 용도",
-      "items": [
-        {
-          "title": "음료 및 과즙 가공",
-          "text": "산미와 완충에 사용하는 시트르산과 시트르산삼나트륨으로, 함량과 pH에 맞춰 견적합니다."
-        },
-        {
-          "title": "유제품과 가공 치즈",
-          "text": "유화염인 시트르산삼나트륨과, 완충·팽창에 사용하는 탄산수소나트륨입니다."
-        },
-        {
-          "title": "통조림, 과자, 제빵",
-          "text": "산미제와 팽창제로, 식품용 등급 라인은 기재된 공업용 등급과 별도로 공급합니다."
-        }
-      ]
-    },
-    "products": {
-      "h2": "이 산업용 제품",
-      "intro": "아래 제품은 식품 첨가제 분야에 공급됩니다. 제품 페이지에서 CAS 번호, 외관, 포장, 견적 전 확인하는 사양 항목을 확인하실 수 있습니다. HS 코드는 견적 시 확정합니다."
-    },
-    "why_us": {
-      "h2": "구매자가 당사와 거래하는 이유",
-      "points": [
-        {
-          "title": "사양이 먼저",
-          "text": "카탈로그의 고정 등급이 아니라 고객의 사양에 맞춰 견적합니다. 함량, 불순물 한계, 입도, 포장은 주문 확정 전에 확인합니다."
-        },
-        {
-          "title": "서류는 납품의 일부",
-          "text": "COA·MSDS·TDS를 제품의 일부로 다룹니다. 구매하시는 등급에서 제출 가능한 서류는 견적 시 명시합니다."
-        },
-        {
-          "title": "거래 조건을 먼저 명시",
-          "text": "가격, 최소주문수량, 납기, 결제 조건을 견적서에 명시해 동일한 기준으로 비교할 수 있게 합니다."
-        }
-      ]
-    },
-    "cta": {
-      "h2": "식품용 등급 조건을 알려 주십시오",
-      "text": "구매 기준 규격과 포장을 보내 주십시오. 해당 등급 공급 가능 여부를 확인하고 견적합니다.",
-      "button": "식품 첨가물 견적 요청"
-    }
-  },
   "industry.leather-processing": {
     "name": "가죽 가공",
     "h1": "가죽 빔하우스 및 무두질용 화학품",
-    "intro": "빔하우스, 무두질, 가죽 염색 공정에서 사용되는 베이팅산, 무두질염, 염색 조제입니다.",
+    "intro": "빔하우스, 묻두질, 마무리 공정용 베이팅·탈회산, 묻두질염, 염색 조제, 완충제, 표백제입니다.",
     "applications": {
       "h2": "주요 용도",
       "items": [
         {
           "title": "베이팅과 탈회",
-          "text": "베이팅산으로 사용하는 포름산칼륨과 포름산나트륨으로, 함량과 수분에 맞춰 견적합니다."
+          "text": "포름산칼륨, 포름산나트륨, 빙초산를 베이팅, 탈회, pH 조절에 사용하며 함량과 수분에 맞춰 견적합니다."
         },
         {
-          "title": "무두질",
-          "text": "가죽 무두질에 사용하는 칼륨 명반으로, 황산알루미늄칼륨 함량을 등급별로 확인합니다."
+          "title": "묻두질과 염색",
+          "text": "칼륨 명반, 염화암모늄, 포름산(85%)를 가죽 묻두질, 염색 및 관련 공정에 사용합니다."
         },
         {
-          "title": "염색과 가죽 가공",
-          "text": "염색과 가죽 가공에 사용하는 염화암모늄으로, 공정이 요구하는 등급으로 공급합니다."
+          "title": "표백·세정·완충",
+          "text": "옥살산 이수화물을 가죽 표백과 세정에, 아세트산나트륨 삼수화물을 완충, pH 조절, 염색 지원에 사용합니다."
         }
       ]
     },
@@ -632,21 +551,21 @@
   "industry.industrial-manufacturing": {
     "name": "산업 제조",
     "h1": "산업 제조용 기초화학품",
-    "intro": "화학 공업, 유리, 세제, 섬유, 제지, 야금, 용접의 원료로 사용되는 알칼리, 염류, 산, 공정 조제입니다.",
+    "intro": "화학 원료, 표면 처리, 제설, 분진 억제, 냉동 및 일반 공업 제제용 옥살산염과 염화물입니다.",
     "applications": {
       "h2": "주요 용도",
       "items": [
         {
-          "title": "화학 공업 원료",
-          "text": "포름산염, 옥살산염, 탄산염, 염화물을 원료로 공급하며, 함량과 불순물 한계에 맞춰 견적합니다."
+          "title": "화학 원료와 공업 제제",
+          "text": "염화나트륨을 염소·알칼리 및 화학 원료에, 염화마그네슘 육수화물을 공업 처리와 제제에 사용합니다."
         },
         {
-          "title": "유리, 세제, 섬유",
-          "text": "소다회, 가성소다, 탄산칼륨, EDTA를 유리 용융, 세제 배합, 섬유 가공에 사용합니다."
+          "title": "표면 처리와 마감",
+          "text": "테트라옥살산칼륨 이수화물을 녹·잉크 얼룩 제거, 금속 연마, 대리석 마감, 섬유 매염에 사용합니다."
         },
         {
-          "title": "야금, 용접, 제지",
-          "text": "아세틸렌 제조와 제강 탈황에 탄화칼슘, 브레이징 플럭스에 플루오린화물, 제지 공정 조제를 공급합니다."
+          "title": "제설·분진·냉동",
+          "text": "염화칼슘 이수화물(IV형, 74%)와 무수 염화칼슘(I형, 94%)를 제설, 분진 억제, 건조, 냉동, 콘크리트 촉진에 사용합니다."
         }
       ]
     },
@@ -680,21 +599,21 @@
   "industry.agriculture": {
     "name": "농업",
     "h1": "비료 원료와 토양 영양원",
-    "intro": "비료 제조, 관비, 엽면 살포에 사용되는 킬레이트 미량원소, 붕소원, 단질 비료염입니다.",
+    "intro": "비료 제제, 관비, 엽면 시용 및 토양 프로그램용 수용성 인·칼륨, 킬레이트 철, 미량원소염, 후메이트 및 붕소입니다.",
     "applications": {
       "h2": "주요 용도",
       "items": [
         {
-          "title": "비료 제조",
-          "text": "비료 생산의 원료로 염화암모늄, 탄산칼륨, 황산망간을 사용합니다."
+          "title": "관비와 수용성 영양",
+          "text": "인산일칼륨(MKP), 황산마그네슘 칠수화물, 시트르산 킬레이트 철을 수용성 비료, 관비, 엽면 영양에 사용합니다."
         },
         {
-          "title": "관비와 엽면 시용",
-          "text": "알칼리성·석회질 토양용으로 EDDHA-Fe 6%와 시트르산 킬레이트 철을 공급하며, 용해성을 확인합니다."
+          "title": "미량원소와 붕소 제제",
+          "text": "망간·아연·구리 황산염, 몰리브덴산나트륨, 붕사 십수화물을 미량원소·붕소 비료 제제에 사용합니다."
         },
         {
-          "title": "미량원소 혼합",
-          "text": "가용성 붕소원으로 사붕산이나트륨 사수화물을, 미량원소 배합에 황산망간을 사용합니다."
+          "title": "토양과 비료 제제",
+          "text": "휴믹산칼륨과 휴믹산나트륨을 토양 개량과 비료 혼합에 사용합니다. 탄산칼륨도 농업용으로 제공하며 용도와 등급은 문의 시 확인합니다."
         }
       ]
     },
@@ -728,21 +647,21 @@
   "industry.water-treatment": {
     "name": "수처리",
     "h1": "상수 및 폐수 처리용 화학품",
-    "intro": "상수, 폐수, 산업 폐수, 냉각수 처리에 사용되는 응집제, 플록 형성제, 스케일 방지제, 흡착제입니다.",
+    "intro": "공업용수, 상수, 폐수 및 슬러지 처리용 응집제, 플록 형성제, 흡착제와 구매자 공정 사양에 맞춘 염류를 공급합니다.",
     "applications": {
       "h2": "주요 용도",
       "items": [
         {
           "title": "응집과 플록 형성",
-          "text": "정화에 폴리염화알루미늄, 황산알루미늄, 칼륨 명반을 사용하고, 슬러지 탈수에 폴리아크릴아미드를 사용합니다."
+          "text": "폴리염화알루미늄(PAC), 황산알루미늄, 무수 염화철(III)를 응집에, 음이온·양이온 폴리아크릴아미드를 플록 형성과 슬러지 탈수에 사용합니다."
         },
         {
-          "title": "스케일과 부식 방지",
-          "text": "냉각수와 보일러의 스케일 방지제·금속 이온 봉쇄제로 헥사메타인산나트륨과 EDTA를 사용합니다."
+          "title": "흡착과 정화",
+          "text": "활성탄 (야자각)를 상수·폐수 정화와 설탕, 구연산, 의약품 탈색에 사용합니다."
         },
         {
-          "title": "pH 조절과 흡착",
-          "text": "pH 조절에 가성소다와 소다회를 사용하고, 색도·냄새·유기물 제거에 야자각 활성탄을 사용합니다."
+          "title": "제품과 등급 확인",
+          "text": "현행 제품군에는 염화암모늄와 황산제일철 일수화물도 포함됩니다. 공정과 등급을 문의 시 확인해 사양에 맞춰 견적합니다."
         }
       ]
     },
@@ -776,21 +695,21 @@
   "industry.aluminum-industry": {
     "name": "알루미늄 산업",
     "h1": "알루미늄 제련 및 가공용 화학품",
-    "intro": "알루미늄 전해, 주조, 브레이징, 연마재 제조, 알루미나 생산에 사용되는 플루오린화물, 플럭스, 알칼리입니다.",
+    "intro": "알루미늄 전해, 주조, 브레이징 및 수지 결합 연마재 제조용 합성 빙정석과 불화칼륨염을 공급합니다.",
     "applications": {
       "h2": "주요 용도",
       "items": [
         {
           "title": "알루미늄 전해",
-          "text": "플럭스와 전해질 성분으로 합성 빙정석을 사용하며, 불소 함량과 빙정석 비율에 맞춰 견적합니다."
+          "text": "합성 빙정석를 플럭스와 전해질 성분으로 사용하며 불소 함량과 빙정석 비율에 맞춰 견적합니다."
         },
         {
-          "title": "주조, 브레이징, 납땜",
-          "text": "주조와 용접의 플럭스로 테트라플루오로붕산칼륨과 헥사플루오로알루민산칼륨을 사용합니다."
+          "title": "주조와 브레이징",
+          "text": "테트라플루오로붕산칼륨과 헥사플루오로알루민산칼륨을 알루미늄·마그네슘 주조, 브레이징, 납땜 플럭스로 사용합니다."
         },
         {
-          "title": "연마재와 알루미나 생산",
-          "text": "수지 결합 연마재의 활성 충진제로 플루오린화물을 사용하고, 알루미나 생산에 가성소다를 사용합니다."
+          "title": "수지 결합 연마재",
+          "text": "현행 세 제품 모두 수지 결합 연마재의 활성 충전재로 사용됩니다. 함량과 입도는 문의 시 확인합니다."
         }
       ]
     },
@@ -829,7 +748,7 @@
       "paragraphs": [
         "EDO는 분말·결정 형태의 기초화학품을 공급하는 무역 공급업체이며 제조사가 아닙니다. 구매자에게 드릴 수 있는 것은 생산 설비가 아니라, 약 20년간 이 제품들을 판매하고 수출하며 쌓은 실무 경험입니다. 어떤 등급이 어떤 공정에 맞는지, 합격을 좌우하는 사양 항목이 무엇인지, 수입국이 어떤 서류를 요구하는지 아는 것이 바로 그 가치입니다.",
         "이 경험은 리스크를 줄이는 지점에서 가장 힘을 발휘합니다. 견적 전에 함량·불순물 한도·입자 크기·포장을 실제 필요한 조건으로 확인하여, 카탈로그의 고정 등급이 아닌 고객 사양을 기준으로 견적합니다. 해당 등급으로 COA·MSDS·TDS 중 무엇을 제공할 수 있는지 미리 알려주고, 가격·최소 주문량·납기·결제 조건을 서면으로 제시하므로 동일한 조건으로 비교하실 수 있습니다.",
-        "동물 사료, 식품 가공, 가죽, 산업 제조, 농업, 수처리, 알루미늄, 유전 시추의 여덟 가지 적용 분야에 공급하며, 주로 상하이·칭다오·닝보·톈진에서 출하합니다. 아직 확정되지 않은 수치나 서류가 있으면 그 사실을 먼저 알리고 견적 시 확인합니다. 주문 후 놀라게 하기보다, 처음에 어려운 질문에 답하는 편을 택합니다."
+        "동물 사료, 가죽, 산업 제조, 농업, 수처리, 알루미늄, 유전 시추의 7개 적용 분야에 공급하며 주로 상하이, 칭다오, 닝보, 톈진에서 출하합니다. 아직 확인되지 않은 수치나 문서는 그 사실을 알리고 견적 시 확정합니다. 주문 후 예상치 못한 상황보다 어려운 질문을 먼저 해결하는 편을 선택합니다."
       ]
     },
     "facts": {
@@ -1211,7 +1130,7 @@
     "lang_links_label": "언어 선택"
   },
   "footer": {
-    "tagline": "사료, 식품, 가죽, 산업, 농업, 수처리, 알루미늄을 위한 기초화학품.",
+    "tagline": "사료, 가죽, 산업, 농업, 수처리, 알루미늄, 유전 시추용 기초 화학 제품.",
     "copyright": "© {{site.legal.copyright_year}} {{site.brand.legal_name}}. 모든 권리 보유.",
     "nav_title": "탐색",
     "contact_title": "연락처",
@@ -1237,8 +1156,8 @@
       "description": "산업별로 기초화학품 제품 목록을 확인하세요. 각 제품 페이지에 CAS 번호, 외관, 포장, 사양 항목이 있습니다."
     },
     "industries": {
-      "title": "공급 산업 | 8개 적용 분야",
-      "description": "사료, 식품, 가죽, 산업, 농업, 수처리, 알루미늄, 유전 시추의 8개 산업에 하나의 공급 경로로 대응합니다. 공정에 맞는 제품을 확인하세요."
+      "title": "공급 산업 | 7개 적용 분야",
+      "description": "사료, 가죽, 산업, 농업, 수처리, 알루미늄, 유전 시추의 7개 산업에 하나의 공급 경로로 대응합니다. 공정에 맞는 제품을 확인하세요."
     },
     "about": {
       "title": "회사 소개 | 기초화학품 수출 공급업체 EDO",
@@ -1257,32 +1176,28 @@
       "description": "필요한 제품, 등급, 수량을 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류를 담은 견적을 회신합니다."
     },
     "industry.feed-additives": {
-      "title": "사료 첨가물 | 산미제·미량원소",
-      "description": "배합사료와 프레믹스용 포름산칼슘, 황산망간, 탄산수소나트륨. 함량과 중금속 한계에 맞춰 견적합니다."
-    },
-    "industry.food-additives": {
-      "title": "식품 첨가물 | 시트르산·시트르산나트륨",
-      "description": "식품 가공용 시트르산 일수화물, 시트르산삼나트륨, 헥사메타인산나트륨, 칼륨 명반, 탄산수소나트륨. 식품용 등급은 별도 라인으로 공급."
+      "title": "사료 첨가제 | 산미제·보존제·미네랄",
+      "description": "포름산칼슘, 디포름산나트륨, 인산수소칼슘을 사료 산도 조절·보존·미네랄 영양에 공급합니다. 등급별 한계는 견적 시 확인합니다."
     },
     "industry.leather-processing": {
-      "title": "가죽용 화학품 | 베이팅·무두질·염색",
-      "description": "가죽 베이팅, 무두질, 염색용 포름산칼륨, 포름산나트륨, 칼륨 명반, 염화암모늄. 함량과 수분에 맞춰 견적합니다."
+      "title": "가죽용 화학품 | 베이팅·묻두질·염색",
+      "description": "포름산칼륨, 칼륨 명반, 아세트산나트륨 삼수화물, 옥살산 이수화물을 가죽 가공에 공급합니다. 사양은 견적 시 확인합니다."
     },
     "industry.industrial-manufacturing": {
-      "title": "공업용 화학품 | 알칼리·염류·공정 조제",
-      "description": "화학 공업, 유리, 세제, 섬유, 야금용 가성소다, 소다회, 포름산염, 염화칼슘, EDTA, 탄화칼슘."
+      "title": "공업용 화학품 | 염화물·옥살산염",
+      "description": "염화칼슘, 염화나트륨, 염화마그네슘, 테트라옥살산칼륨을 공업 제제·표면 처리·제설·분진 억제에 등급별로 견적합니다."
     },
     "industry.agriculture": {
-      "title": "농업용 화학품 | 킬레이트 철·붕소·비료염",
-      "description": "비료 제조, 관비, 엽면 시용용 EDDHA-Fe 6%, 시트르산 킬레이트 철, 사붕산이나트륨, 황산망간, 염화암모늄."
+      "title": "농업용 화학품 | 작물 영양·토양 자재",
+      "description": "인산일칼륨(MKP), 황산마그네슘 칠수화물, 시트르산 킬레이트 철, 붕사 십수화물을 관비와 작물 영양에 공급합니다. 등급은 견적 시 확인합니다."
     },
     "industry.water-treatment": {
-      "title": "수처리용 화학품 | 응집제·플록 형성제",
-      "description": "상수, 폐수, 냉각수 처리용 폴리염화알루미늄, 폴리아크릴아미드, 황산알루미늄, 헥사메타인산나트륨, EDTA, 활성탄."
+      "title": "수처리용 화학품 | 응집제·흡착제",
+      "description": "PAC, PAM, 황산알루미늄, 염화제이철, 야자각 활성탄을 응집·플록 형성·슬러지 조정·수처리에 공급합니다."
     },
     "industry.aluminum-industry": {
-      "title": "알루미늄 공업용 화학품 | 빙정석·플럭스",
-      "description": "알루미늄 전해, 주조, 브레이징, 연마재 제조용 합성 빙정석, 테트라플루오로붕산칼륨, 헥사플루오로알루민산칼륨, 가성소다."
+      "title": "알루미늄 공업용 화학품 | 플럭스",
+      "description": "합성 빙정석, 테트라플루오로붕산칼륨, 헥사플루오로알루민산칼륨을 알루미늄 전해·주조·브레이징·수지 연마재에 공급합니다."
     },
     "privacy": {
       "title": "개인정보 처리방침 | 문의 데이터 처리 방식",
@@ -1332,10 +1247,6 @@
       "title": "황산망간 일수화물 | CAS 10034-96-5",
       "description": "사료용 프레믹스와 미량요소 비료에 사용. 망간 함량과 중금속에 맞춰 견적합니다."
     },
-    "product.cobalt-sulphate-heptahydrate": {
-      "title": "황산코발트 칠수화물 | CAS 10026-24-1",
-      "description": "양극재 전구체, 세라믹 유약·안료, 전기 도금에 사용. 코발트 함량에 맞춰 견적합니다."
-    },
     "product.potassium-carbonate": {
       "title": "탄산칼륨 | CAS 584-08-7",
       "description": "광학 유리, 칼륨염, 비료에 사용. 함량, 염화물, 황산염 한계에 맞춰 견적합니다."
@@ -1352,26 +1263,6 @@
       "title": "시트르산 킬레이트 철 | CAS 3522-50-7",
       "description": "수용성 비료·엽면 시비용 철원으로 사용. 철 함량, 용해성, 입도에 맞춰 견적합니다."
     },
-    "product.edta": {
-      "title": "EDTA | CAS 60-00-4",
-      "description": "수처리, 섬유, 제지, 전기 도금, 세제용 킬레이트제. 함량, pH, 킬레이트 값에 맞춰 견적합니다."
-    },
-    "product.eddha-fe-6": {
-      "title": "EDDHA-Fe 6% | CAS 16455-61-1",
-      "description": "알칼리성·석회질 토양용 고안정성 철 킬레이트. 킬레이트 철 함량과 오르토 이성체에 맞춰 견적합니다."
-    },
-    "product.disodium-octaborate-tetrahydrate": {
-      "title": "사붕산이나트륨 | CAS 12280-03-4",
-      "description": "엽면 살포용 붕소 비료, 목재 보존, 난연제에 사용되는 사붕산이나트륨 사수화물. 함량에 맞춰 견적합니다."
-    },
-    "product.sodium-hexametaphosphate": {
-      "title": "헥사메타인산나트륨 | CAS 10124-56-8",
-      "description": "스케일 억제, 분산, 섬유 금속 이온 봉쇄에 사용. 식품용은 별도 등급 라인으로 공급합니다."
-    },
-    "product.caustic-soda-flakes": {
-      "title": "가성소다 플레이크 | CAS 1310-73-2",
-      "description": "pH 조절, 비누화, 알루미나, 수처리에 사용. NaOH 함량과 탄산염에 맞춰 견적합니다."
-    },
     "product.aluminium-sulphate": {
       "title": "황산알루미늄 | CAS 10043-01-3",
       "description": "수처리 응집, 제지 사이징, 섬유 염색에 사용. Al2O3 함량과 염기도에 맞춰 견적합니다."
@@ -1380,22 +1271,6 @@
       "title": "칼륨 명반 | CAS 7784-24-9",
       "description": "수질 정화, 제지 사이징, 섬유 매염, 가죽 무두질에 사용. 식품용은 별도 라인으로 공급합니다."
     },
-    "product.citric-acid-monohydrate": {
-      "title": "시트르산 일수화물 | CAS 5949-29-1",
-      "description": "음료, 세제, 금속 탈스케일에 사용. 식품용은 별도의 식품용 등급 라인이 필요합니다."
-    },
-    "product.trisodium-citrate-dihydrate": {
-      "title": "시트르산삼나트륨 | CAS 6132-04-3",
-      "description": "음료 완충제, 가공 치즈 유화염, 세제에 사용. 함량과 pH에 맞춰 견적합니다."
-    },
-    "product.soda-ash": {
-      "title": "소다회 | CAS 497-19-8",
-      "description": "유리, 세제, 야금, 수질 연화에 사용. 총 알칼리, 염화물, 황산염 한계에 맞춰 견적합니다."
-    },
-    "product.sodium-bicarbonate": {
-      "title": "탄산수소나트륨 | CAS 144-55-8",
-      "description": "식품, 사료, 배연 탈황, 세제에 사용. 식품용과 사료용은 각각 별도 등급 라인으로 공급합니다."
-    },
     "product.ammonium-chloride": {
       "title": "염화암모늄 | CAS 12125-02-9",
       "description": "건전지, 아연 도금, 납땜 플럭스, 비료, 가죽 가공에 사용. 함량에 맞춰 견적합니다."
@@ -1403,10 +1278,6 @@
     "product.activated-carbon-coconut-shell": {
       "title": "활성탄 야자각 | CAS 7440-44-0",
       "description": "수질 정화, 탈색, 금 회수에 사용되는 야자각 활성탄. 요오드 흡착가에 맞춰 견적합니다."
-    },
-    "product.calcium-carbide": {
-      "title": "탄화칼슘 | CAS 75-20-7",
-      "description": "아세틸렌 제조와 제강 탈황에 사용. 가스 발생량과 미분 함량에 맞춰 견적합니다."
     },
     "product.sodium-molybdate": {
       "title": "몰리브덴산나트륨 | CAS 10102-40-6",
@@ -1417,8 +1288,8 @@
       "description": "등급 지정, 수출 서류, 포장 선정에 대한 실무 가이드. 중국산 기초화학품 수출, 최소 1MT부터, COA·MSDS·TDS 제공."
     },
     "industry.oilfield-drilling": {
-      "title": "유전 시추용 화학품 | 사양별 공급 | EDO",
-      "description": "유전 시추 및 관련 유체용 분말·결정 기초화학품을 구매자 사양대로 공급합니다. COA·MSDS·TDS 제공."
+      "title": "유전 시추용 화학품 | 브라인·폴리머",
+      "description": "포름산칼륨, 염화칼슘, 염화칼륨, PAM을 시추·완결·작업 유체에 공급합니다. PAC와 포름산나트륨은 사양별 공급합니다."
     },
     "product.sodium-diformate": {
       "title": "디포름산나트륨 | CAS 90867-38-2",
@@ -1455,6 +1326,58 @@
     "product.potassium-sorbate": {
       "title": "소륭산칼륨 | CAS 24634-61-5",
       "description": "사료·식품 보존제 소륭산칼륨. GB 1886.39-2015 적합, 건조 기준 98.0–101.0%. 사료·베이커리의 곰팡이·효모 억제."
+    },
+    "product.sodium-acetate-trihydrate": {
+      "title": "아세트산나트륨 삼수화물 | EDO",
+      "description": "가죽 처리의 완충, pH 조절 및 염색 지원용이며 사양과 포장은 견적 시 확정합니다."
+    },
+    "product.oxalic-acid-dihydrate": {
+      "title": "옥살산 이수화물 | EDO",
+      "description": "가죽 표백 및 표면 처리용 프리미엄급 옥살산 이수화물로 순도는 99.6% 이상입니다."
+    },
+    "product.glacial-acetic-acid": {
+      "title": "빙초산 | EDO",
+      "description": "가죽 탈회 및 pH 조절용 I형 빙초산으로 초산 함량은 99.8% 이상입니다."
+    },
+    "product.ferric-chloride-anhydrous": {
+      "title": "무수 염화철(III) | EDO",
+      "description": "산업용수 및 폐수 처리용 II형 무수 염화철(III)로 GB/T 1621-2023에 대응합니다."
+    },
+    "product.monopotassium-phosphate": {
+      "title": "인산일칼륨(MKP) | EDO",
+      "description": "수용성 양분용 비료급 MKP로 수용성 P₂O₅ 51.0% 이상, K₂O 33.8% 이상입니다."
+    },
+    "product.magnesium-sulphate-heptahydrate": {
+      "title": "황산마그네슘 칠수화물 | EDO",
+      "description": "GB/T 26568-2011에 따라 수용성 Mg와 S를 명시한 농업용 황산마그네슘 칠수화물입니다."
+    },
+    "product.copper-sulphate-pentahydrate": {
+      "title": "황산구리 오수화물 | EDO",
+      "description": "농업용 영양제 배합용 황산구리 오수화물로 순도와 구리 함량은 로트별로 확인합니다."
+    },
+    "product.potassium-humate": {
+      "title": "휴믹산칼륨 | EDO",
+      "description": "광물 유래 휴믹산칼륨 복합 유기 혼합물로 수용성 휴믹산과 K₂O는 로트별로 명시합니다."
+    },
+    "product.sodium-humate": {
+      "title": "휴믹산나트륨 | EDO",
+      "description": "광물 유래 휴믹산나트륨 복합 유기 혼합물로 수용성 휴믹산과 불용분은 로트별로 명시합니다."
+    },
+    "product.borax-decahydrate": {
+      "title": "붕사 십수화물 | EDO",
+      "description": "붕소 영양제 배합용 십수화 사붕산나트륨으로 사수화 팔붕산이나트륨과 구분되는 제품입니다."
+    },
+    "product.sodium-chloride": {
+      "title": "염화나트륨 | EDO",
+      "description": "염소-알칼리 및 일반 산업 공정용 정제 건조 공업염으로 식용염과 구분하여 공급합니다."
+    },
+    "product.magnesium-chloride-hexahydrate": {
+      "title": "염화마그네슘 육수화물 | EDO",
+      "description": "산업 공정용 백색 플레이크형 염화마그네슘 육수화물로 MgCl₂ 함량은 무수염 기준으로 표시합니다."
+    },
+    "product.potassium-chloride": {
+      "title": "염화칼륨 | EDO",
+      "description": "유전 시추, 완결 및 작업용 브라인용 I형 산업용 염화칼륨으로 K₂O는 로트별로 명시합니다."
     }
   },
   "product.calcium-formate": {
@@ -2258,79 +2181,6 @@
       "button": "황산망간 일수화물 견적 요청"
     }
   },
-  "product.cobalt-sulphate-heptahydrate": {
-    "name": "황산코발트 칠수화물",
-    "summary": "장미적색 결정. 삼원계 양극재 전구체, 세라믹 유약·안료, 전기 도금욕, 촉매로 사용됩니다. 사료 첨가물은 별도 등급입니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PE 자루 25 kg (점보 내장)",
-    "packaging_detail": "점보백 내 PE 밀봉 자루 25 kg",
-    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "장미적색 결정"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "삼원계 양극재 전구체",
-        "세라믹 유약 및 안료",
-        "전기 도금욕",
-        "촉매",
-        "사료 첨가물 (별도 등급)"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "황산코발트 칠수화물 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "황산코발트 칠수화물 견적 요청"
-    }
-  },
   "product.potassium-carbonate": {
     "name": "탄산칼륨",
     "summary": "백색 입자 또는 분말. 광학 유리·전자 유리, 칼륨염·의약품·농약의 원료, 이산화탄소 흡수, 고무 첨가제로 사용됩니다.",
@@ -2623,369 +2473,6 @@
       "button": "시트르산 킬레이트 철 견적 요청"
     }
   },
-  "product.edta": {
-    "name": "EDTA (에틸렌디아민사아세트산)",
-    "summary": "백색 결정성 분말. 수처리·보일러 세정, 섬유·제지 가공, 전기 도금·금속 마감, 세제 빌더, EDTA염의 원료로 사용됩니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PP 자루 25 kg / 점보 500 kg",
-    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 500 kg",
-    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "백색 결정성 분말"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "수처리 및 보일러 세정용 킬레이트제",
-        "섬유 및 제지 가공",
-        "전기 도금 및 금속 마감",
-        "세제 빌더",
-        "EDTA염 및 킬레이트 미량요소의 원료"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "EDTA (에틸렌디아민사아세트산) 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "EDTA (에틸렌디아민사아세트산) 견적 요청"
-    }
-  },
-  "product.eddha-fe-6": {
-    "name": "EDDHA-Fe 6%",
-    "summary": "암적갈색에서 흑색의 미세 입자 또는 입자. 알칼리성·석회질 토양에서도 안정한 철 킬레이트로 철 결핍 황화증 교정에 사용됩니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "호일 라이너 자루 1 / 5 / 20 / 25 kg",
-    "packaging_detail": "호일 라이너 부착 자루 1 kg / 5 kg / 20 kg / 25 kg",
-    "shelf_life": "미개봉 시 36개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "암적갈색에서 흑색의 분말, 미세 입자 또는 입자",
-      "solubility_in_water": "100% 용해되어 투명한 암적색 용액을 형성"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "감귤, 포도, 핵과류, 아보카도, 관상식물의 철 결핍 황화증 교정",
-        "석회질 토양에서의 관비 및 토양 시용",
-        "잔디 및 묘목 생산"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "EDDHA-Fe 6% 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "EDDHA-Fe 6% 견적 요청"
-    }
-  },
-  "product.disodium-octaborate-tetrahydrate": {
-    "name": "사붕산이나트륨 사수화물",
-    "summary": "백색 결정성 분말로 유동성이 양호. 엽면 살포·관비용 가용성 붕소원, 유채·면·과수의 붕소 결핍 교정, 목재 보존에 사용됩니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PP 자루 25 kg / 점보 1000 kg",
-    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
-    "shelf_life": "미개봉 시 36개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "백색 결정성 분말, 유동성 양호"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "엽면 살포 및 관비용 붕소 비료",
-        "유채, 면, 과수의 붕소 결핍 교정",
-        "목재 보존 및 방충",
-        "난연제 및 유리 배합"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "사붕산이나트륨 사수화물 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "사붕산이나트륨 사수화물 견적 요청"
-    }
-  },
-  "product.sodium-hexametaphosphate": {
-    "name": "헥사메타인산나트륨",
-    "summary": "백색 분말 또는 입자. 냉각수·보일러의 스케일 억제, 세라믹 분산, 섬유 금속 이온 봉쇄에 사용. 식품용은 별도 등급 라인으로 공급합니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PP 자루 25 kg / 점보 1000 kg",
-    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
-    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "백색 분말 또는 입자",
-      "solubility_test": "적합"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "냉각수 및 보일러의 스케일·부식 억제",
-        "세라믹, 굴착 이수, 제지 코팅의 분산제",
-        "섬유 가공의 금속 이온 봉쇄제",
-        "식품 첨가물 (별도 식품용 등급 라인)"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "헥사메타인산나트륨 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "헥사메타인산나트륨 견적 요청"
-    }
-  },
-  "product.caustic-soda-flakes": {
-    "name": "가성소다 플레이크",
-    "summary": "백색 플레이크. 중화·pH 조절, 비누·세제 비누화, 알루미나·야금 처리, 펄프·제지·섬유 머서화, 수처리에 사용됩니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PP 자루 25 kg / 점보 / 강제 드럼통",
-    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg, 점보백 1000 kg, 강제 드럼통",
-    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "백색 플레이크"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "중화 및 pH 조절",
-        "비누 및 세제의 비누화",
-        "알루미나 및 야금 처리",
-        "펄프, 제지, 섬유 머서화",
-        "수처리 및 이온 교환 수지 재생"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "가성소다 플레이크 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "가성소다 플레이크 견적 요청"
-    }
-  },
   "product.aluminium-sulphate": {
     "name": "황산알루미늄",
     "summary": "백색에서 담황색의 플레이크, 입자 또는 분말. 음용수·폐수 응집, 제지 로진 사이징, 소화 거품, 섬유 염색·날염에 사용됩니다.",
@@ -3133,300 +2620,6 @@
       "button": "칼륨 명반 견적 요청"
     }
   },
-  "product.citric-acid-monohydrate": {
-    "name": "시트르산 일수화물",
-    "summary": "무색 또는 백색 결정. 음료·과자·통조림의 산미제, 세제 킬레이트제, 금속 탈스케일에 사용. 식품용은 별도 식품용 등급 라인이 필요합니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "크라프트 자루 25 kg / 점보 1000 kg",
-    "packaging_detail": "PE 라이너 부착 크라프트지 자루 25 kg / 점보백 1000 kg",
-    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "무색 또는 백색 결정",
-      "water_insoluble_matter": "여과막에 실질적 변화 없음, 육안 입자 3개 이하"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "음료, 과자, 통조림의 산미제",
-        "세제·청소제의 킬레이트제 및 완충제",
-        "금속 표면의 탈스케일 및 부동태화",
-        "의약품 및 화장품 배합",
-        "콘크리트 응결 지연제"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "시트르산 일수화물 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "시트르산 일수화물 견적 요청"
-    }
-  },
-  "product.trisodium-citrate-dihydrate": {
-    "name": "시트르산삼나트륨 이수화물",
-    "summary": "백색 결정성 분말 또는 입자. 음료·유제품의 완충제, 가공 치즈의 유화염, 세제 킬레이트제, 녹·스케일 제거에 사용됩니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PP 자루 25 kg / 점보 1000 kg",
-    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
-    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "백색 결정성 분말 또는 입자",
-      "acidity_or_alkalinity": "시험에 적합"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "음료 및 유제품의 완충제",
-        "가공 치즈의 유화염",
-        "세제의 킬레이트제 및 빌더",
-        "녹 및 스케일 제거",
-        "사진, 전기 도금, 의약품 배합"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "시트르산삼나트륨 이수화물 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "시트르산삼나트륨 이수화물 견적 요청"
-    }
-  },
-  "product.soda-ash": {
-    "name": "소다회 (탄산나트륨)",
-    "summary": "백색 분말 또는 입자. 판유리·용기 유리, 세제·비누 제조, 알루미나·비철 야금, 수질 연화·pH 조절, 규산나트륨 제조에 사용됩니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PP 자루 25 / 50 kg, 1000 kg, 벌크",
-    "packaging_detail": "PP 직조 자루 25 kg / 50 kg, 점보백 1000 kg, 벌크",
-    "shelf_life": "미개봉 시 36개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "백색 분말 또는 입자"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "판유리 및 용기 유리",
-        "세제 및 비누 제조",
-        "알루미나 및 비철 야금",
-        "수질 연화 및 pH 조절",
-        "규산나트륨 및 인산나트륨 생산"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "소다회 (탄산나트륨) 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "소다회 (탄산나트륨) 견적 요청"
-    }
-  },
-  "product.sodium-bicarbonate": {
-    "name": "탄산수소나트륨",
-    "summary": "백색 결정성 분말. 식품의 팽창·완충, 사료 첨가물, 배연 탈황, 세제, 의약품 제산제로 사용. 식품용과 사료용은 각각 별도 등급 라인으로 공급합니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "PP 자루 25 / 50 kg, 점보 1000 kg",
-    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 50 kg, 점보백 1000 kg",
-    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "백색 결정성 분말"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "식품의 팽창 및 완충 (식품용 등급 라인)",
-        "사료 첨가물 (사료용 등급 라인)",
-        "배연 탈황",
-        "세제 및 퍼스널케어 제품",
-        "의약품 제산제"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "탄산수소나트륨 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "탄산수소나트륨 견적 요청"
-    }
-  },
   "product.ammonium-chloride": {
     "name": "염화암모늄",
     "summary": "백색 결정 또는 결정성 분말. 아연·탄소 전지의 전해액, 아연 도금·금속 표면 처리, 납땜 플럭스, 비료, 염색, 가죽 가공에 사용됩니다.",
@@ -3571,77 +2764,6 @@
       "h2": "활성탄 (야자각) 견적이 필요하신가요",
       "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
       "button": "활성탄 (야자각) 견적 요청"
-    }
-  },
-  "product.calcium-carbide": {
-    "name": "탄화칼슘",
-    "summary": "회색에서 갈색의 덩어리로 미분이 없음. 용접·절단·화학 합성용 아세틸렌 제조, 제강의 탈황·탈산, 칼슘 시아나마이드 제조에 사용됩니다.",
-    "attributes": {
-      "appearance": "외관",
-      "grade": "등급",
-      "cas": "CAS 번호",
-      "hs_code": "HS 코드",
-      "moq": "최소주문수량",
-      "packaging": "포장",
-      "shelf_life": "사용기한"
-    },
-    "packaging": "강제 드럼통 50-200 kg / 1 t 벌크",
-    "packaging_detail": "건조 질소 충전 강제 드럼통 50 kg / 100 kg / 200 kg; 1 t 벌크 컨테이너",
-    "shelf_life": "12개월, 건조하고 밀폐된 상태로 보관",
-    "specs": {
-      "h2": "사양",
-      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
-    },
-    "spec_value": {
-      "appearance": "회색에서 갈색의 덩어리, 미분 없음"
-    },
-    "applications": {
-      "h2": "용도",
-      "items": [
-        "용접, 절단, 화학 합성용 아세틸렌 제조",
-        "제강에서의 탈황 및 탈산",
-        "칼슘 시아나마이드의 제조"
-      ]
-    },
-    "documents": {
-      "h2": "서류",
-      "coa": "COA — 분석성적서",
-      "msds": "MSDS — 물질안전보건자료",
-      "tds": "TDS — 기술자료",
-      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
-    },
-    "order": {
-      "h2": "주문 절차",
-      "steps": [
-        {
-          "title": "사양 보내기",
-          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
-        },
-        {
-          "title": "견적 받기",
-          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
-        },
-        {
-          "title": "등급 확인",
-          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
-        },
-        {
-          "title": "생산 및 포장",
-          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
-        },
-        {
-          "title": "서류와 출항",
-          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
-        }
-      ]
-    },
-    "related": {
-      "h2": "관련 제품"
-    },
-    "cta": {
-      "h2": "탄화칼슘 견적이 필요하신가요",
-      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
-      "button": "탄화칼슘 견적 요청"
     }
   },
   "product.sodium-molybdate": {
@@ -3814,27 +2936,27 @@
   "industry.oilfield-drilling": {
     "name": "유전 시추",
     "h1": "유전 시추 및 시추 유체용 화학품",
-    "intro": "유전 시추 및 관련 유체 용도에 맞춰 구매자 사양대로 공급하는 분말·결정 형태의 기초화학품입니다. 필요한 제원을 알려주시면 견적 전에 등급·포장·서류를 확인해 드립니다.",
+    "intro": "시추, 완결, 작업 유체 프로그램용 포름산염, 염화물, 폴리아크릴아미드, 폴리염화알루미늄을 구매자 사양으로 공급합니다.",
     "applications": {
-      "h2": "주문 전 확인 사항",
+      "h2": "유체 용도와 조달 확인 사항",
       "items": [
         {
-          "title": "유체 시스템 제원",
-          "text": "점도, 여과 제어, pH, 고형분 허용치는 유체 시스템과 지층에 따라 달라집니다. 고객이 지정한 분석값과 상한 기준에 맞춰 견적합니다."
+          "title": "포름산염과 염화물 브라인",
+          "text": "포름산칼륨, 염화칼슘 이수화물(IV형, 74%), 무수 염화칼슘(I형, 94%), 염화칼륨을 시추·완결·작업 브라인 제제에 사용합니다."
         },
         {
-          "title": "포장 및 현장 취급",
-          "text": "봉투 또는 산적 포장, 방습 조치, 라벨 표시는 주문 전에 합의하여 현장에서 바로 사용하실 수 있도록 납품합니다."
+          "title": "시추 유체용 폴리아크릴아미드",
+          "text": "음이온·양이온 폴리아크릴아미드를 유전 시추와 증진 회수에 사용하며 등급과 제원은 견적 시 확인합니다."
         },
         {
-          "title": "조달 서류",
-          "text": "공급 등급의 COA·MSDS·TDS를 합의된 인코텀즈 및 납기와 함께 견적 시 제공합니다."
+          "title": "제품 범위와 주문 확인",
+          "text": "현행 유전 제품군에는 포름산나트륨와 폴리염화알루미늄(PAC)도 포함됩니다. 유체 용도, 등급, 포장, 서류는 문의 시 확인합니다."
         }
       ]
     },
     "products": {
       "h2": "이 산업용 제품",
-      "intro": "유전 시추용 제품 목록을 준비 중입니다. 사양과 목적지를 알려주시면 가능한 제품과 등급을 직접 확인해 드립니다."
+      "intro": "아래 제품은 유전 시추 분야에 공급됩니다. 제품 페이지에서 CAS 번호, 외관, 포장, 견적 전 확인하는 사양 항목을 확인하실 수 있습니다. HS 코드는 견적 시 확정합니다."
     },
     "cta": {
       "h2": "유전 시추 사양을 보내주세요",
@@ -4505,6 +3627,916 @@
       "h2": "소륭산칼륨 견적이 필요하신가요",
       "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
       "button": "소륭산칼륨 견적 요청"
+    }
+  },
+  "product.sodium-acetate-trihydrate": {
+    "name": "아세트산나트륨 삼수화물",
+    "summary": "가죽 처리의 완충, pH 조절 및 염색 지원용이며 사양과 포장은 견적 시 확정합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "무색 또는 백색 결정"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "가죽 처리 완충 및 pH 조절",
+        "염색 및 마감 보조제"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "아세트산나트륨 삼수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "아세트산나트륨 삼수화물 견적 요청"
+    }
+  },
+  "product.oxalic-acid-dihydrate": {
+    "name": "옥살산 이수화물",
+    "summary": "가죽 표백 및 표면 처리용 프리미엄급 옥살산 이수화물로 순도는 99.6% 이상입니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "무색 또는 백색 결정"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "가죽 표백 및 세정",
+        "표면 처리 및 녹 제거"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "옥살산 이수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "옥살산 이수화물 견적 요청"
+    }
+  },
+  "product.glacial-acetic-acid": {
+    "name": "빙초산",
+    "summary": "가죽 탈회 및 pH 조절용 I형 빙초산으로 초산 함량은 99.8% 이상입니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "플라스틱 드럼 25 kg / 250 kg / IBC 1000 kg",
+    "packaging_detail": "HDPE 드럼 25 kg 또는 250 kg / IBC 컨테이너 1000 kg, 부식성 액체에 적합한 포장",
+    "shelf_life": "미개봉 시 24개월, 서늘하고 통풍이 잘되는 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "무색 투명 액체"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "가죽 탈회 및 pH 조절",
+        "염색 및 화학 처리 보조제"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "빙초산 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "빙초산 견적 요청"
+    }
+  },
+  "product.ferric-chloride-anhydrous": {
+    "name": "무수 염화철(III)",
+    "summary": "산업용수 및 폐수 처리용 II형 무수 염화철(III)로 GB/T 1621-2023에 대응합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "녹색에서 적갈색의 결정성 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "산업용수 처리 응집",
+        "폐수 처리 및 슬러지 컨디셔닝"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "무수 염화철(III) 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "무수 염화철(III) 견적 요청"
+    }
+  },
+  "product.monopotassium-phosphate": {
+    "name": "인산일칼륨(MKP)",
+    "summary": "수용성 양분용 비료급 MKP로 수용성 P₂O₅ 51.0% 이상, K₂O 33.8% 이상입니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 결정성 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "수용성 비료 및 관수 시비",
+        "작물의 인산 및 칼륨 영양"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "인산일칼륨(MKP) 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "인산일칼륨(MKP) 견적 요청"
+    }
+  },
+  "product.magnesium-sulphate-heptahydrate": {
+    "name": "황산마그네슘 칠수화물",
+    "summary": "GB/T 26568-2011에 따라 수용성 Mg와 S를 명시한 농업용 황산마그네슘 칠수화물입니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "무색 또는 백색 결정"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "작물의 마그네슘 및 황 영양",
+        "수용성 비료 및 관수 시비"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "황산마그네슘 칠수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "황산마그네슘 칠수화물 견적 요청"
+    }
+  },
+  "product.copper-sulphate-pentahydrate": {
+    "name": "황산구리 오수화물",
+    "summary": "농업용 영양제 배합용 황산구리 오수화물로 순도와 구리 함량은 로트별로 확인합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "청색 결정 또는 결정성 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "작물 영양용 구리 미량원소",
+        "비료 배합용 구리 공급원"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "황산구리 오수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "황산구리 오수화물 견적 요청"
+    }
+  },
+  "product.potassium-humate": {
+    "name": "휴믹산칼륨",
+    "summary": "광물 유래 휴믹산칼륨 복합 유기 혼합물로 수용성 휴믹산과 K₂O는 로트별로 명시합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "검은색 입상 또는 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "토양 개량 및 비료 배합",
+        "작물 재배용 칼륨 및 휴믹산 공급원"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "휴믹산칼륨 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "휴믹산칼륨 견적 요청"
+    }
+  },
+  "product.sodium-humate": {
+    "name": "휴믹산나트륨",
+    "summary": "광물 유래 휴믹산나트륨 복합 유기 혼합물로 수용성 휴믹산과 불용분은 로트별로 명시합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "검은색 입상 또는 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "토양 개량 및 비료 배합",
+        "농업용 혼합제의 휴믹산나트륨 공급원"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "휴믹산나트륨 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "휴믹산나트륨 견적 요청"
+    }
+  },
+  "product.borax-decahydrate": {
+    "name": "붕사 십수화물",
+    "summary": "붕소 영양제 배합용 십수화 사붕산나트륨으로 사수화 팔붕산이나트륨과 구분되는 제품입니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 결정성 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "비료 배합용 붕소 공급원",
+        "작물 영양용 붕소 미량원소"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "붕사 십수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "붕사 십수화물 견적 요청"
+    }
+  },
+  "product.sodium-chloride": {
+    "name": "염화나트륨",
+    "summary": "염소-알칼리 및 일반 산업 공정용 정제 건조 공업염으로 식용염과 구분하여 공급합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 결정 또는 결정성 분말"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "염소-알칼리 및 화학 원료",
+        "일반 산업 공정 및 배합"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "염화나트륨 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "염화나트륨 견적 요청"
+    }
+  },
+  "product.magnesium-chloride-hexahydrate": {
+    "name": "염화마그네슘 육수화물",
+    "summary": "산업 공정용 백색 플레이크형 염화마그네슘 육수화물로 MgCl₂ 함량은 무수염 기준으로 표시합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 플레이크"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "산업 공정용 마그네슘 공급원",
+        "산업용 배합 및 보조 원료"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "염화마그네슘 육수화물 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "염화마그네슘 육수화물 견적 요청"
+    }
+  },
+  "product.potassium-chloride": {
+    "name": "염화칼륨",
+    "summary": "유전 시추, 완결 및 작업용 브라인용 I형 산업용 염화칼륨으로 K₂O는 로트별로 명시합니다.",
+    "attributes": {
+      "appearance": "외관",
+      "grade": "등급",
+      "cas": "CAS 번호",
+      "hs_code": "HS 코드",
+      "moq": "최소주문수량",
+      "packaging": "포장",
+      "shelf_life": "사용기한"
+    },
+    "packaging": "PP 자루 25 kg / 점보 1000 kg",
+    "packaging_detail": "PE 라이너 부착 PP 직조 자루 25 kg / 점보백 1000 kg",
+    "shelf_life": "미개봉 시 24개월, 건조한 장소에 보관",
+    "specs": {
+      "h2": "사양",
+      "note": "기준값은 등급별로 견적 시 확정합니다. 필요한 함량과 불순물 한계를 보내 주시면 그 조건에 맞춰 견적합니다."
+    },
+    "spec_value": {
+      "appearance": "백색 분말, 결정 또는 입자"
+    },
+    "applications": {
+      "h2": "용도",
+      "items": [
+        "유전 시추 및 완결 브라인",
+        "작업액 및 칼륨염 배합"
+      ]
+    },
+    "documents": {
+      "h2": "서류",
+      "coa": "COA — 분석성적서",
+      "msds": "MSDS — 물질안전보건자료",
+      "tds": "TDS — 기술자료",
+      "available_on_request": "COA·MSDS·TDS는 견적서와 함께 요청 시 제출합니다. 목적지가 요구하는 서식과 언어를 알려 주십시오."
+    },
+    "order": {
+      "h2": "주문 절차",
+      "steps": [
+        {
+          "title": "사양 보내기",
+          "text": "제품, 등급, 함량, 포장, 목적항을 알려 주십시오."
+        },
+        {
+          "title": "견적 받기",
+          "text": "가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다."
+        },
+        {
+          "title": "등급 확인",
+          "text": "초도 주문 전에 샘플을 준비해 고객사 분석실에서 확인할 수 있습니다."
+        },
+        {
+          "title": "생산 및 포장",
+          "text": "합의된 사양에 따라 제품을 준비하고, 포장 및 선적 전 검사를 진행합니다."
+        },
+        {
+          "title": "서류와 출항",
+          "text": "최종 서류 일체를 발급해 출하물과 함께 보내 드립니다."
+        }
+      ]
+    },
+    "related": {
+      "h2": "관련 제품"
+    },
+    "cta": {
+      "h2": "염화칼륨 견적이 필요하신가요",
+      "text": "등급, 수량, 포장, 목적지를 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류 일체를 회신합니다.",
+      "button": "염화칼륨 견적 요청"
     }
   }
 }

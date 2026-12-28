@@ -6,7 +6,6 @@ export const LANGS = ['en', 'es', 'ar', 'ja', 'ko'];
 /** §5.3 industries.json 的 slug ↔ icon 固定对应 */
 export const INDUSTRY_SLUGS = [
   'feed-additives',
-  'food-additives',
   'leather-processing',
   'industrial-manufacturing',
   'agriculture',
@@ -15,7 +14,7 @@ export const INDUSTRY_SLUGS = [
   'oilfield-drilling',
 ];
 
-export const INDUSTRY_ICONS = ['feed', 'food', 'leather', 'industrial', 'agriculture', 'water', 'aluminum', 'oilfield'];
+export const INDUSTRY_ICONS = ['feed', 'leather', 'industrial', 'agriculture', 'water', 'aluminum', 'oilfield'];
 
 /** §5.5.2 nav 键白名单（含 v2 正式扩展的 breadcrumb_collapse_label、v3 主导航无障碍名称 main_nav_label） */
 export const NAV_KEYS = [

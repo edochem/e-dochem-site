@@ -52,7 +52,7 @@
 **企业官网（corporate）** —— B2B 基础化工品外贸进出口企业官网。
 
 附加模块（不改变主类别）：
-- **产品目录 + 行业解决方案**（数据驱动，30 条产品 × 7 个应用行业，产品可跨行业）
+- **产品目录 + 行业解决方案**（数据驱动，42 个 published 产品 × 7 个应用行业，产品可跨行业；跨行业展开共 55 行）
 - **多语言国际化**（五语，含阿拉伯语 RTL）
 - **询盘表单**（自建无状态函数 `/api/inquiry` → Resend 发信，无数据库）
 
@@ -88,10 +88,11 @@
 
 ```
 /                                          首页
-├── /products/                             产品中心（30 条，按行业分组）
-│   └── /products/<product-slug>/          产品详情 ×30
+├── /products/                             产品中心（42 个 published 产品，按行业分组）
+│   └── /products/<product-slug>/          产品详情 ×42
 ├── /industries/                           应用行业总览（7 个）
 │   └── /industries/<industry-slug>/       行业详情 ×7
+├── /guides/                               选型与应用指南（五语各 1 页）
 ├── /about/                                关于我们
 ├── /quality/                              质量与认证
 ├── /faq/                                  常见问题
@@ -114,31 +115,31 @@
 规则：
 
 1. **URL 路径本身不翻译**。`product-slug` 与 `industry-slug` 在五语中完全相同，只有前缀不同。理由：避免五套 slug 的映射表与死链风险；化学品的英文通用名是国际采购圈的通用标识。
-2. **全站统一带尾斜杠**（根路径 `/` 除外）。canonical 一律带尾斜杠。**`/products` → `/products/` 的 301 降级为「依赖平台目录索引规范化 + canonical 兜底」，不再作为必须配置的硬性要求**（v3 更正：EdgeOne 的 `redirects` 上限 100 条 < 所需的 225 条，通配写法会打断静态资源加载；详见 §7.7）。**上线前必须实测无尾斜杠路径的响应**，实测结果记入上线检查表。
+2. **全站统一带尾斜杠**（根路径 `/` 除外）。canonical 一律带尾斜杠。**`/products` → `/products/` 的 301 降级为「依赖平台目录索引规范化 + canonical 兜底」，不再作为必须配置的硬性要求**（v3 更正：EdgeOne 的 `redirects` 上限 100 条 < 当前所需的 290 条，通配写法会打断静态资源加载；详见 §7.7）。**上线前必须实测无尾斜杠路径的响应**，实测结果记入上线检查表。
 3. **不使用子域名**（不用 `es.example.com`）。理由：子域名会把权重分散到五个域，且需要五套证书与站点地图；目录前缀是 Google 官方推荐的多语言实现方式。
 4. **不做语言自动跳转**（不按 `Accept-Language` 或 IP 自动重定向）。理由：会干扰爬虫抓取、导致用户无法切换语言、且涉及隐私。语言切换只由用户主动触发。
 5. 页面总量估算见 §2.3。
 
 ### 2.3 页面总量估算
 
-设产品数 `N`、隐私页开关 `P`（0 或 1）：
+设语言数 `L`、产品数 `N`、隐私页开关 `P`（0 或 1）、选型指南开关 `G`（0 或 1；当前为 1，每语言 1 页）：
 
 ```
-单语言页面数 = 7（固定页）+ 7（行业详情）+ N（产品详情）+ P
-总 HTML 文件数 = 单语言页面数 × 5 + 1（根 404）
+目录单语言页面数 = 7（固定页）+ 7（行业详情）+ N（产品详情）+ P
+总 HTML 文件数 = 目录单语言页面数 × L + G × L（指南）+ 1（根 404）
+sitemap URL 数 = 总 HTML 文件数 - 1（不含根 404）
 ```
 
-| 场景 | N | P | 单语言 | 总计 |
-|---|---|---|---|---|
-| **当前产品线（v3，真实资料 + 变体拆分）** | **30** | 1 | **45** | **226** |
-| 不设隐私页 | 30 | 0 | 44 | 221 |
-| 删日语 + 韩语（保留 en/es/ar） | 30 | 1 | 45 | 136 |
-| 最小可上线形态（三语 + 无隐私页） | 30 | 0 | 44 | 133 |
-| ~~v1 示例产品线（已废弃）~~ | ~~35~~ | ~~1~~ | ~~50~~ | ~~251~~ |
+| 场景 | L | N | P | G | 单语言（含指南） | HTML | sitemap |
+|---|---|---|---|---|---|---|---|
+| **当前产品线（第二十八批）** | 5 | **42** | 1 | 1 | **58** | **291** | **290** |
+| 不设隐私页 | 5 | 42 | 0 | 1 | 57 | 286 | 285 |
+| 删日语 + 韩语（保留 en/es/ar） | 3 | 42 | 1 | 1 | 58 | 175 | 174 |
+| 最小可上线形态（三语 + 无隐私页） | 3 | 42 | 0 | 1 | 57 | 172 | 171 |
 
-> **v3 变更**：产品线来自用户提供的真实资料 TDS-SDS-2026-01 Rev 1.0（源文档 28 个产品），其中聚丙烯酰胺与氯化钙按变体拆分为 4 条（§5.4.7），**目录共 30 条产品**。页面总量 **226**。v1 的 35 条 / 251 页、v2 的 28 条 / 216 页数字全篇作废。
+> **第二十八批现行口径**：目录含 **42 个 published 产品、7 个行业**，跨行业展开 **55 行**；本批新增 13 个产品并下架 11 个旧产品，删除食品行业。原源文档 28 个产品与变体拆分规则仍是数据来源说明，但不再代表当前产品总数。当前 **HTML 291 / sitemap 290**；历史批次中的其他页面数仅作当时记录。
 
-不计入页面数的产物：`sitemap.xml`、`robots.txt`、`favicon.svg`、CSS/JS、SVG 图形、og:image。
+不计入页面数的产物：`sitemap.xml`、`robots.txt`、`favicon.png`、CSS/JS、SVG/PNG/JPG 图形、og:image。
 
 ---
 
@@ -161,20 +162,21 @@
 | 联系与询盘 | `/contact/` | **全站唯一转化终点** | ① H1 + 导语 ② 询盘表单（主区块，桌面端左侧）③ 直联方式（邮箱 / 电话 / WhatsApp / 地址 / 营业时间，右侧）④ 提交后会发生什么（3 步）⑤ 响应时效说明 | 表单提交（核心转化）；`mailto:` 与 WhatsApp 为备选 | 自建函数 `/api/inquiry` |
 | 隐私政策 | `/privacy/` | 表单收集个人数据，目标市场含欧美，合规必备 | ① H1 ② 收集哪些数据 ③ 用途 ④ 保存期限 ⑤ 用户权利 ⑥ 数据控制者联系方式 ⑦ 语言版本说明 | 无（纯合规页，不设 CTA） | 否 |
 
+**补充固定页（第十三批已上线）**：`/guides/` 为五语选型与应用指南，共 5 页；提供采购与出口指南、FAQ 及联系 CTA，页面数据同为静态语言包，不需要后端。它计入 §2.3 的 `G × L`，不计入上表沿用的 7 类固定页。
+
 ### 3.2 行业详情页（7 × 5 语 = 35 页）
 
 URL：`/industries/<industry-slug>/`
 
-| 行业 | slug | 页面用途 |
-|---|---|---|
-| 动物饲料添加剂 | `feed-additives` | 说明该行业需要什么级别的产品、我方能供什么 |
-| 食品添加剂 | `food-additives` | 同上 |
-| 皮革处理 | `leather-processing` | 同上 |
-| 工业生产 | `industrial-manufacturing` | 同上 |
-| 农业 | `agriculture` | 同上 |
-| 水处理 | `water-treatment` | 同上 |
-| 铝工业 | `aluminum-industry` | 同上 |
-| 油田钻井 | `oilfield-drilling` | 同上（第十五批新增；当前 0 产品，渲染空态，待用户确认产品归属） |
+| 行业 | slug | 当前 published 产品数 | 页面用途 |
+|---|---|---:|---|
+| 动物饲料添加剂 | `feed-additives` | 12 | 说明该行业需要什么级别的产品、我方能供什么 |
+| 皮革处理 | `leather-processing` | 8 | 同上 |
+| 工业生产 | `industrial-manufacturing` | 5 | 同上 |
+| 农业 | `agriculture` | 11 | 同上 |
+| 水处理 | `water-treatment` | 8 | 同上 |
+| 铝工业 | `aluminum-industry` | 3 | 同上 |
+| 油田钻井 | `oilfield-drilling` | 8 | 同上（第二十八批已按用户清单归属 8 个产品，非空态） |
 
 关键区块（按渲染顺序）：
 1. 面包屑：首页 / 应用行业 / `<行业名>`
@@ -204,7 +206,7 @@ URL：`/industries/<industry-slug>/`
 
 该页转化动作：主 CTA「获取 `<行业名>` 报价」→ `/contact/?industry=<industry-slug>`（预填行业上下文，见 §5.6.7）
 
-### 3.3 产品详情页（30 × 5 语 = 150 页）
+### 3.3 产品详情页（42 × 5 语 = 210 页）
 
 URL：`/products/<product-slug>/`
 
@@ -237,9 +239,9 @@ URL：`/404.html`（静态托管的自定义错误页）
 
 | # | 功能 | 所属页面 | 验收标准 |
 |---|---|---|---|
-| F01 | 五语静态页面生成 | 全站 | `npm run build` 产出 226 个 HTML；每页 `<html lang dir>` 正确；无任何页面缺语言版本 |
-| F02 | 产品数据驱动渲染 | 产品中心、行业详情、产品详情 | 30 条产品全部出现在产品中心对应行业分组下（跨行业产品在各分组各出现一次）；每条产品的 CAS / 化学式 / 分子量 / 依据标准 / 外观 / 等级 / MOQ 与 `products.json` 一致，包装来自语言包；HS 列按 §5.4.4 条件渲染 |
-| F03 | 行业数据驱动渲染 | 首页、行业总览、行业详情 | 7 个行业全部出现，顺序按 `order` 升序；行业页产品表只含该行业产品 |
+| F01 | 五语静态页面生成 | 全站 | `npm run build` 产出 291 个 HTML；每页 `<html lang dir>` 正确；无任何页面缺语言版本 |
+| F02 | 产品数据驱动渲染 | 产品中心、行业详情、产品详情 | 42 个 published 产品全部出现在产品中心对应行业分组下（跨行业产品在各分组各出现一次，合计 55 行）；每条产品的 CAS / 化学式 / 分子量 / 依据标准 / 外观 / 等级 / MOQ 与 `products.json` 一致，包装来自语言包；HS 列按 §5.4.4 条件渲染 |
+| F03 | 行业数据驱动渲染 | 首页、行业总览、行业详情 | 7 个行业全部出现，顺序按 `order` 1–7 升序；行业页产品表只含该行业产品，数量依次为饲料 12 / 皮革 8 / 工业 5 / 农业 11 / 水处理 8 / 铝工业 3 / 油田 8 |
 | F04 | 询盘表单（JS 增强 + 无 JS 兜底） | 联系页 | JS 可用时：提交不跳转页面，成功/失败文案来自 `contact.form.*`；JS 禁用时：原生 POST 到 endpoint 并跳转到 `success_redirect` |
 | F05 | 表单前端校验 | 联系页 | 必填项、邮箱格式、消息最短长度、consent 勾选全部生效；错误提示定位到字段且可被读屏朗读；首个错误字段自动获得焦点 |
 | F06 | 反垃圾（honeypot + 时效 + 频率） | 联系页 | `website` 字段非空即拦截；提交耗时 < 2 秒即拦截；60 秒内重复提交即拦截；三者均不发请求 |
@@ -249,7 +251,7 @@ URL：`/404.html`（静态托管的自定义错误页）
 | F10 | 响应式导航 | 全站 | 桌面端横向导航；移动端可展开/可关闭/可跳转；可点击区域 ≥ 44×44px；`Esc` 可关闭 |
 | F11 | SEO head（TDK + canonical + hreflang + og） | 全站 | 每页 title/description 唯一且非空；canonical 指向自身语言 URL；hreflang 五条 + x-default 全部正确；og 标签齐全 |
 | F12 | 结构化数据（JSON-LD） | 全站 | 按 `site.schema.pages` 注入；用富媒体测试工具校验全部通过；JSON-LD 内无 `[TBD]` |
-| F13 | sitemap.xml + robots.txt | 根 | sitemap 含全部 225 个内容页（不含 404），每条带五语 alternate；robots.txt 声明 sitemap 且未屏蔽任何语言目录 |
+| F13 | sitemap.xml + robots.txt | 根 | sitemap 含全部 290 个内容页（不含 404），每条带五语 alternate；robots.txt 声明 sitemap 且未屏蔽任何语言目录 |
 | F14 | 构建期校验 | 构建脚本 | §5.8 全部「阻断」规则生效；故意写错数据能触发失败并给出可读错误（文件 + 字段路径 + 原因） |
 | F15 | 占位数据报告 | 构建脚本 | 产出 `reports/tbd-report.txt`，列出每一处 `[TBD]` 与 `{{UPPER_SNAKE}}` 的来源文件、字段路径、影响页面 URL |
 | F16 | 移动端可用 | 全站 | 320px–1920px 无横向滚动；表格在窄屏转为卡片或可横向滚动且有提示 |
@@ -336,9 +338,9 @@ URL：`/404.html`（静态托管的自定义错误页）
 | `brand.name` | string | 是 | 品牌简称，用于页头/页脚。占位 `{{BRAND_NAME}}` |
 | `brand.legal_name` | string | 是 | 法定全称，用于页脚版权与 JSON-LD |
 | `brand.short_name` | string | 是 | 短名，用于移动端页头与 og |
-| `brand.logo` | string | 是 | 根绝对路径，当前 `/images/brand/logo.svg` |
-| `brand.logo_dark` | string | 否 | 深色底用 logo |
-| `brand.favicon` | string | 是 | 根绝对路径，当前 `/favicon.svg` |
+| `brand.logo` | string | 是 | 根绝对路径，当前 `/images/brand/logo.png` |
+| `brand.logo_dark` | string | 否 | 深色底用 logo，当前 `/images/brand/logo-white.png` |
+| `brand.favicon` | string | 是 | 根绝对路径，当前 `/favicon.png` |
 | `contact.email` | string | 是 | 销售邮箱。**占位状态下正式构建阻断**（见 §5.8） |
 | `contact.phone` | string | 否 | 电话（含国际区号） |
 | `contact.whatsapp` | string | 否 | WhatsApp 号码；为空则不渲染 WhatsApp 入口 |
@@ -440,9 +442,9 @@ URL：`/404.html`（静态托管的自定义错误页）
     "name": "{{BRAND_NAME}}",
     "legal_name": "{{BRAND_NAME}}",
     "short_name": "{{BRAND_NAME}}",
-    "logo": "/images/brand/logo.svg",
-    "logo_dark": "/images/brand/logo-dark.svg",
-    "favicon": "/favicon.svg"
+    "logo": "/images/brand/logo.png",
+    "logo_dark": "/images/brand/logo-white.png",
+    "favicon": "/favicon.png"
   },
   "contact": {
     "email": "{{EMAIL}}",
@@ -491,8 +493,8 @@ URL：`/404.html`（静态托管的自定义错误页）
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `slug` | string | 是 | 固定 8 个值之一，见下表 |
-| `order` | number | 是 | 1–8 的正整数，全局唯一 |
+| `slug` | string | 是 | 固定 7 个值之一，见下表 |
+| `order` | number | 是 | 1–7 的正整数，全局唯一 |
 | `icon` | string | 是 | 图标枚举，见下表 |
 
 **`slug` 与 `icon` 的固定对应关系**（与磁盘现状一致，不得改动）：
@@ -500,22 +502,26 @@ URL：`/404.html`（静态托管的自定义错误页）
 | order | slug | icon | 中文名 |
 |---|---|---|---|
 | 1 | `feed-additives` | `feed` | 动物饲料添加剂 |
-| 2 | `food-additives` | `food` | 食品添加剂 |
-| 3 | `leather-processing` | `leather` | 皮革处理 |
-| 4 | `industrial-manufacturing` | `industrial` | 工业生产 |
-| 5 | `agriculture` | `agriculture` | 农业 |
-| 6 | `water-treatment` | `water` | 水处理 |
-| 7 | `aluminum-industry` | `aluminum` | 铝工业 |
-| 8 | `oilfield-drilling` | `oilfield` | 油田钻井（第十五批新增） |
+| 2 | `leather-processing` | `leather` | 皮革处理 |
+| 3 | `industrial-manufacturing` | `industrial` | 工业生产 |
+| 4 | `agriculture` | `agriculture` | 农业 |
+| 5 | `water-treatment` | `water` | 水处理 |
+| 6 | `aluminum-industry` | `aluminum` | 铝工业 |
+| 7 | `oilfield-drilling` | `oilfield` | 油田钻井 |
 
-**校验**：`slug` 必须是这 8 个值且不重复；`order` 唯一；`icon` 必须在白名单 `{feed, food, leather, industrial, agriculture, water, aluminum, oilfield}` 内（未知图标 → 构建失败）；数组长度必须等于 `INDUSTRY_SLUGS.length`（当前 8）。
+**校验**：`slug` 必须是这 7 个值且不重复；`order` 唯一且覆盖 1–7；`icon` 必须在白名单 `{feed, leather, industrial, agriculture, water, aluminum, oilfield}` 内（未知图标 → 构建失败）；数组长度必须等于 `INDUSTRY_SLUGS.length`（当前 7）。`food-additives` 与 `food` 均已移除，不得重新出现在当前行业数据、语言包入口或场景图映射中。
 
 **示例**（即当前文件内容）：
 
 ```json
 [
   { "slug": "feed-additives", "order": 1, "icon": "feed" },
-  { "slug": "food-additives", "order": 2, "icon": "food" }
+  { "slug": "leather-processing", "order": 2, "icon": "leather" },
+  { "slug": "industrial-manufacturing", "order": 3, "icon": "industrial" },
+  { "slug": "agriculture", "order": 4, "icon": "agriculture" },
+  { "slug": "water-treatment", "order": 5, "icon": "water" },
+  { "slug": "aluminum-industry", "order": 6, "icon": "aluminum" },
+  { "slug": "oilfield-drilling", "order": 7, "icon": "oilfield" }
 ]
 ```
 
@@ -523,7 +529,7 @@ URL：`/404.html`（静态托管的自定义错误页）
 
 **职责**：产品的结构化数据。**不含任何可翻译文案**——产品名、摘要、应用场景、包装描述在语言包 `product.<slug>` 中；外观 / 等级 / 规格项标签通过 `dict` 枚举字典翻译；六个技术字段保持英文原样（§5.4.5）。
 
-**Schema**：顶层为数组，**30 个元素**（源文档 28 个产品 + 聚丙烯酰胺与氯化钙按变体拆分，见 §5.4.7）。
+**Schema**：顶层为数组，**42 个元素，当前全部为 `published`**（原源文档产品经变体拆分、后续新增与第二十八批下架后的现行集合，见 §5.4.7 与文末第二十八批）。
 
 #### 5.4.1 字段表
 
@@ -532,7 +538,7 @@ URL：`/404.html`（静态托管的自定义错误页）
 | `slug` | string | 是 | 全站唯一；用英文通用名小写连字符 |
 | `industries` | array\<string\> | 是 | **v2 变更（取代原 `industry` string）**。1–3 个行业 slug，**第一个为主行业**（用于面包屑、相关产品排序基准）。必须全部存在于 `industries.json`，不得重复 |
 | `cas` | string | 是 | CAS 号。**可能含多个值**（源文档存在 `10043-52-4 (anhydrous) / 10035-04-8 (dihydrate)` 这类写法），按源文档原文保留，用 ` / ` 分隔。非翻译字段（§5.4.5） |
-| `hs_code` | string | 是 | HS 编码。当前 30 条**全部为 `[TBD]`**（真实资料不含 HS）。**触发 §5.4.4 的条件渲染规则** |
+| `hs_code` | string | 是 | HS 编码。当前 42 条**全部为 `[TBD]`**（原源文档不含 HS，后增产品亦待回填）。**触发 §5.4.4 的条件渲染规则** |
 | `formula` | string | 是 | **v2 新增**。化学式，**含 Unicode 下标**（如 `Ca(HCOO)₂`、`Alₙ(OH)ₘCl₍₃ₙ₋ₘ₎`）。非翻译字段 |
 | `molecular_weight` | string | 是 | **v2 新增**。分子量。源文档存在 `111.0 / 147.0`、`435.2 (nominal)`、`Polymer — not applicable` 等写法，**按原文保留为字符串**，不强行转数字。非翻译字段 |
 | `standard` | string | 是 | **v2 新增**。依据标准（如 `GB 7300.806—2025`、`GB/T 7701.2 · T/CI 338—2024 (reference)`）。非翻译字段 |
@@ -547,14 +553,14 @@ URL：`/404.html`（静态托管的自定义错误页）
 | `shelf_life` | string | 是 | 保质期。源文档有真实值（如 `24 months in unopened packaging, dry conditions`）。**含英文叙述，可在语言包用 `product.<slug>.shelf_life` 覆盖**（§5.5.6） |
 | `order` | number | 是 | **全局唯一**正整数；列表按升序 |
 | `featured` | boolean | 是 | 是否进入首页主推位（全站 ≤ 6 条） |
-| `documents[]` | array | 是 | 文档条目数组，**元素 schema 见 §5.4.8**。**v2：30 个产品全部保持空数组**（用户已决定 SDS 与批次 COA 暂不上线，见 §5.4.6） |
+| `documents[]` | array | 是 | 文档条目数组，**元素 schema 见 §5.4.8**。**当前 42 个产品全部保持空数组**（用户已决定 SDS 与批次 COA 暂不上线，见 §5.4.6） |
 | `status` | string | 否 | `published`（默认）/ `draft`。`draft` 产品不出现在任何列表、sitemap、表单下拉中 |
 
 **已删除字段（v2）**：`industry`（string，被 `industries` 取代）、`packaging`（枚举，被语言包 `product.<slug>.packaging` + `packaging_detail` 取代）。**这两个字段若仍出现在 `products.json` 中 → 构建失败（V36，迁移守卫）**。
 
 **`specs[]` 不设 `variant` 字段（v3 确认）**：多变体产品已按**方案 B 拆成独立产品条目**（§5.4.7），变体差异体现在各自的 `slug` 与 `specs[]` 限值上，**不需要也不允许**在规格行上再挂变体标记。`products.json` 中若任一 `specs[]` 元素出现 `variant` → **构建失败（V43，迁移守卫）**；设计侧的「表内分组行」（`spec-group` / `rowgroup`）方案**随之作废**，规格表恒为**一张平表三列**，不做行分组。
 
-> **当前磁盘状态提示**：`content/products.json` 中 `polyacrylamide` 与 `calcium-chloride` 两个条目的 `specs[]` **仍带 `variant` 字段**（且尚未拆分为 4 条）。这两处必须由内容侧按 §5.4.7 拆分约定处理：拆成 4 个 slug、移除全部 `variant` 键。**在拆分完成前 V08 与 V43 均会阻断构建**，这是预期行为。
+> **当前磁盘状态提示**：`content/products.json` 已完成聚丙烯酰胺与氯化钙的 4 个变体拆分，不再保留父条目，也不存在 `specs[].variant`；第二十八批后共 42 个 published 产品。V08 与 V43 继续作为迁移守卫，后续新增或拆分产品仍须遵守本节契约。
 
 #### 5.4.2 示例
 
@@ -562,7 +568,7 @@ URL：`/404.html`（静态托管的自定义错误页）
 [
   {
     "slug": "calcium-formate",
-    "industries": ["feed-additives", "industrial-manufacturing"],
+    "industries": ["feed-additives"],
     "cas": "544-17-2",
     "hs_code": "[TBD]",
     "formula": "Ca(HCOO)₂",
@@ -578,7 +584,7 @@ URL：`/404.html`（静态托管的自定义错误页）
       { "item": "ph_10g_l_solution", "value": "6.5 – 7.5", "method": "Glass electrode" },
       { "item": "total_arsenic", "value": "≤ 2.0", "method": "GB/T 13079" }
     ],
-    "moq": "[TBD]",
+    "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
     "order": 1,
     "featured": true,
@@ -600,7 +606,7 @@ v1 的枚举白名单已**作废**。真实产品线的外观与等级远超原�
 | **反向约束** | `dict` 中存在但 `products.json` 未使用的键 → **警告**（不失败），提示清理死键 |
 | **新增流程** | 新增枚举值 = 改 `products.json` + 同步补五语 `dict`。**不需要改本规格卡，也不需要改构建脚本** |
 
-> **`moq` 枚举化后，`[TBD]` 不再是合法值（第八批，迁移必读）**：`[TBD]` 不匹配 `^[a-z0-9]+(_[a-z0-9]+)*$`，**一旦 `moq` 纳入 V07 覆盖范围，30 条 `[TBD]` 会立即阻断构建**。因此内容侧必须**先**把 `moq` 填成真实枚举（用户已提供「其他产品 MOQ 是 20GP」→ `20gp`）并补齐五语 `dict.moq`，**再**由前端把 `moq` 加入 V07 字段列表与三层白名单（`DICT_OBJECT_KEYS` / `used` / `TYPE_KEY`，**三处缺一不可，见 §5.5.3 实现注意事项**）。两步顺序颠倒 = 构建必然失败。
+> **`moq` 枚举化后，`[TBD]` 不再是合法值（第八批，迁移必读）**：`[TBD]` 不匹配 `^[a-z0-9]+(_[a-z0-9]+)*$`，**一旦 `moq` 纳入 V07 覆盖范围，当前 42 条若仍填 `[TBD]` 会立即阻断构建**。因此内容侧必须**先**把 `moq` 填成真实枚举（用户已提供「其他产品 MOQ 是 20GP」→ `20gp`）并补齐五语 `dict.moq`，**再**由前端把 `moq` 加入 V07 字段列表与三层白名单（`DICT_OBJECT_KEYS` / `used` / `TYPE_KEY`，**三处缺一不可，见 §5.5.3 实现注意事项**）。两步顺序颠倒 = 构建必然失败。
 >
 > **个别产品 MOQ 确实未定时的出口**：使用**显式占位枚举** `tbd`（合法 `snake_case`），五语 `dict.moq.tbd` 提供「待定 / TBD / pendiente」等本地化文案。**不要**用 `[TBD]`——它会撞 V07；也**不要**留空——`moq` 为必填字段。
 
@@ -608,32 +614,33 @@ v1 的枚举白名单已**作废**。真实产品线的外观与等级远超原�
 
 白色结晶粉末 / 白色结晶粉末或片状 / 白色粉末、结晶或颗粒 / 白色结晶或结晶粉末 / 白色颗粒或粉末 / 白色粉末或结晶 / 白色粉末或结晶颗粒 / 白色或浅灰色粉末 / 白色片状、颗粒或粉末 / 白色粉末或颗粒 / 白色片状 / 无色或白色结晶或结晶粉末 / 无色或白色结晶 / 白色结晶粉末或颗粒 / 白色粉末或致密颗粒（共 15 种不同表述，覆盖 20 个白色 / 无色产品）
 
-**非白色外观的完整清单（共 8 个，其余 22 个为白色 / 无色；拆分后聚丙烯酰胺与氯化钙各由 1 条变 2 条，均为白色）**——已逐条核对源文档 Field 表的 Appearance 行：
+**当前 42 个产品中需特别注意的非纯白 / 非无色外观（共 9 个，其余 33 个为白色 / 无色）**——以现行 `products.json` 与规格 Appearance 行为准：
 
-| 产品 | 源文档 Appearance 原文 |
+| 产品 | Appearance 原文 |
 |---|---|
-| Polyaluminium Chloride (PAC) | Yellow to brownish-yellow powder |
+| Polyaluminium Chloride (PAC) | Yellow to brownish-yellow powder or granules |
 | Citric Acid Chelated Iron（柠檬酸螯合铁，CAS 3522-50-7） | Green to reddish-brown crystalline powder |
 | Manganese Sulphate Monohydrate | Slightly pink crystalline powder |
-| Cobalt Sulphate Heptahydrate | Rose-red crystals |
-| EDDHA-Fe 6% | Dark red-brown to black micro-granules or powder |
 | Activated Carbon (Coconut Shell) | Black granules or powder |
-| Calcium Carbide | Grey to brownish lumps |
 | Aluminium Sulphate | White to light yellow flakes, granules or powder |
+| Ferric Chloride Anhydrous | Green to reddish-brown crystalline powder |
+| Copper Sulphate Pentahydrate | Blue crystals or crystalline powder |
+| Potassium Humate | Black granules or powder |
+| Sodium Humate | Black granules or powder |
 
 > **事实更正（v2 补正）**：本节此前把「绿至红棕色结晶粉末」误记为**碱式硫酸铬**。经核对源文档，**源文档的 28 个产品中没有碱式硫酸铬**——全文仅 2 处出现 chromium，均为杂质检测项（PAC 的 `Chromium (Cr), % ≤ 0.005`、硫酸钴的 `Chromium (Cr), % ≤ 0.001`），不是产品。该外观属于 **§1.14 Citric Acid Chelated Iron（柠檬酸螯合铁，CAS 3522-50-7）**。上表为准确版本，**以此为准**。
 
 > **视觉方向联动（v3 更正，本条为最终裁决）**：**全站抽象图形不表达产品颜色**。图形一律用品牌色与中性色描边，**不得**按 `appearance` 枚举着色，也**不得**沿用「全站白色晶体」的假设。
 >
-> 理由：30 个产品中约 20 个为白色 / 无色、8 个不是（上表）；任何「画成白色」的图形都会与这 8 个产品矛盾，而按 `appearance` 上色会引入二十多种颜色、破坏 v2 定下的「全站只有深蓝 + 青绿两个有色相家族」原则，且把装饰图形变成事实性表述——**画错颜色比不画更糟**。
+> 理由：当前 42 个产品中 33 个为白色 / 无色、9 个不是（上表）；任何「画成白色」的图形都会与这 9 个产品矛盾，而按 `appearance` 上色会引入二十多种颜色、破坏 v2 定下的「全站只有深蓝 + 青绿两个有色相家族」原则，且把装饰图形变成事实性表述——**画错颜色比不画更糟**。
 >
-> **产品外观由 `dict.appearance` 的文字与属性速览承担**（文字是事实，图形是装饰）。上表 8 项非白色外观清单的作用是**校验文案是否录对**，不是给图形取色。
+> **产品外观由 `dict.appearance` 的文字与属性速览承担**（文字是事实，图形是装饰）。上表 9 项非纯白 / 非无色外观清单的作用是**校验文案是否录对**，不是给图形取色。
 >
 > **本条取代此前「抽象图形必须按 `appearance` 枚举着色」的表述**（该表述已作废，v2 变更记录第 6 项与「需同步给其他成员」第 1 条同步作废）。ui-designer 已按本裁决执行（`docs/design-spec.md` §11.1 硬规则 + §15.3 逐项核查：五个几何母题本身即为中性描边、未填充白色，图形资产无需改动）。
 
 #### 5.4.4 HS 列的条件渲染规则（v2 新增）
 
-真实资料不含 HS 编码，30 条全部为 `[TBD]`。为避免上线时出现一整列占位符：
+真实资料不含已确认的 HS 编码，当前 42 条全部为 `[TBD]`。为避免上线时出现一整列占位符：
 
 ```
 hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD]")
@@ -669,7 +676,7 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 
 #### 5.4.6 数据来源与合规红线（v2 新增）
 
-**数据来源**：产品规格数据来自用户提供的技术文档 **TDS-SDS-2026-01 Rev 1.0**（`content/source/product-technical-documentation-en.md`，2026 年 12 月版）。该文档包含 28 个产品的 COA 规格摘要与 16 节 GHS 格式 SDS。
+**数据来源**：原源文档产品的规格数据来自用户提供的技术文档 **TDS-SDS-2026-01 Rev 1.0**（`content/source/product-technical-documentation-en.md`，2026 年 12 月版）。该文档包含 28 个产品的 COA 规格摘要与 16 节 GHS 格式 SDS。**后续新增产品不必然存在该源文档映射**；第二十八批 13 个新品均没有该源文档的 Typical result 映射，其规格与宣传必须按实际报价、批次 COA 等有效资料复核，不得借原源文档或自动脚本结果背书。
 
 **用户已作出的两项决定（不可由内容侧自行推翻）**：
 
@@ -701,7 +708,7 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 | `**Shelf life:**` 行 | `shelf_life` | 原文保留；建议同时在语言包提供 `product.<slug>.shelf_life` 本地化覆盖 |
 | `**Applications:**` 行 | 语言包 `product.<slug>.applications.items[]` | 需本地化为五语 |
 | 规格摘要表 `Main applications` 列 | `industries[]` 的判定依据 | 由内容侧判断映射到 1–3 个行业 slug |
-| 规格摘要表 `HS Code` | — | **源文档无此列**，故 30 条全部 `[TBD]` |
+| 规格摘要表 `HS Code` | — | **原源文档无此列**；现行 42 条（含后增产品）均为 `[TBD]`，按 §5.4.4 隐藏 HS 列 |
 
 **规格表中的 Appearance 行**：源文档每个产品的 Test item 表**首行即为 Appearance**（含 `Visual` 检验方法）。因此 `specs[]` 中允许出现 `item: "appearance"` 的条目，**与产品级 `appearance` 字段并存**：产品级字段用于表格列与属性速览，规格表中的该行照常渲染（标签取 `dict.spec_item.appearance`，值取限值原文如 `White or off-white crystalline powder`）。这不是重复，是采购方看规格表的习惯。
 
@@ -709,20 +716,20 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 
 源文档 §3.3 声明：Typical result 是**行业参考数据**，**不构成对任何具体批次的保证**；§3.2 要求发布前用自有批次或第三方实验室数据替换该列。因此该列**不得进入任何字段**——不只是 `specs[].value`，也包括 `molecular_weight`、`standard`、`dict.*` 标签与语言包文案。
 
-**判定方式（推荐：全量脚本比对，替代抽检）**：
+**判定方式（推荐：脚本全量扫描输入并明确映射边界，替代「脚本通过即覆盖全部产品」的误读）**：
 
 1. **解析源文档**：按 `### 1.N` 切分产品节，定位每节的 `| Test item | Specification | Typical result | Test method |` 表（**注意：个别产品有 2 张表**，见下方「多变体」），逐行取出 `Specification` 与 `Typical result` 两列。
 2. **建立产品映射**：用源文档标题行的 CAS 号（正则 `\d{2,7}-\d{2}-\d`）与 `products.json` 的 `cas` 字段做包含匹配，得到「源文档节 ↔ 产品条目」的映射。映射不上的节必须人工确认（源文档 §1.0 规格摘要节无 CAS，属预期）。
 3. **正向校验（典型值未泄漏）**：对每个产品，遍历该节全部 `Typical result` 值，在该产品的**全部字段**中检索（`specs[].value`、`molecular_weight`、`standard`、`formula`、`appearance` 等），命中即不合规。**判定用全等匹配**（`value === typical`），避免子串误报——`≥ 0.002` 与典型值 `0.002`、`≥ 31.8` 与典型值 `1.8` 都是子串巧合，不是泄漏。
 4. **反向校验（录入保真）**：对每个 `specs[].value`，确认它能在该节 `Specification` 列中**逐字找到**（不做四舍五入或改写）。找不到即不合规。
 5. **行数校验**：该产品 `specs[]` 行数应等于源文档该节 Test item 表行数之和（多变体产品按表数累加）。行数不符需人工说明原因。
-6. **输出报告**：`reports/typical-value-check.txt`，含每个产品的「映射状态 / 典型值命中数 / 限值缺失数 / 行数比对 / 结论」。任一产品命中即判定不合规，需回退重录。
+6. **输出报告**：`reports/typical-value-check.txt`，含每个源文档节的「映射状态 / 典型值命中数 / 限值缺失数 / 行数比对 / 结论」以及未映射产品汇总。任一已映射产品命中不合规项即需回退重录；未映射产品不得标为脚本验证通过。
 
-**执行范围**：**全量**（全部产品、全部规格行），不做抽样。抽检只在脚本不可用时作为降级手段，且抽样不少于 5 个产品（建议覆盖不同行业与不同规格项数量）。
+**执行范围与覆盖边界**：脚本扫描全部源文档节与现行产品并尝试映射，但正向、反向和行数自动比对**只对映射成功的原源文档产品生效**。当前 42 个产品中，17 个源文档节映射到 19 个当前产品；23 个当前产品未映射，其中包含第二十八批 13 个新品。未映射不等于合规，也不等于脚本已验证；13 个新品及其余未映射产品必须按实际报价、批次 COA 等有效资料人工复核。脚本报「未发现不合规项」只适用于其实际覆盖范围，**不得宣称 42 个产品全部通过**。
 
 **为什么必须人工核对**：构建无法自动识别数值来源——`99.1` 与 `≥ 98.0` 在数据里都是普通字符串，无法区分哪个来自 Typical result 列。这是本项目中**唯一无法用构建校验兜住的合规红线**。
 
-> **重要：这一项由人工核对负责，不计入构建校验的通过范围。** 构建通过（`npm run build` 无错误）**不等于**典型值合规。`reports/typical-value-check.txt` 必须作为独立交付物随上线检查表一并提交；该文件缺失或含不合规项时，上线检查表判定为**不可上线**。
+> **重要：这一项由人工核对负责，不计入构建校验的通过范围。** 构建通过（`npm run build` 无错误）**不等于**典型值合规。`reports/typical-value-check.txt` 必须作为独立交付物随上线检查表一并提交，并同时披露映射与未映射清单；该文件缺失、含不合规项，或未映射产品尚未完成实际报价 / 批次 COA 复核时，上线检查表判定为**不可上线**。
 
 > **判定的反例（易错点）**：源文档中同一产品的 Specification 与 Typical result 可能**数值相同**（例如某项限值与典型值恰好一致，源文档中 Calcium Formate 的 Appearance 行即如此）。此时该数值本身合法（它来自 Specification 列），但**必须确认它确实是限值而非典型值**——判定依据是「能否在 Specification 列逐字找到」（反向校验），不是「数值是否与典型值不同」（正向校验）。正向校验用全等匹配正是为了不误杀这类合法值。
 
@@ -744,17 +751,17 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 3. **CAS 不得推测**：源文档给了多个 CAS 时按变体分配（氯化钙：无水 `10043-52-4` / 二水 `10035-04-8`）；**源文档只给一个 CAS 时，同源变体共用该 CAS**（PAM 源文档只给 `9003-05-8`，两个变体共用）。**任何情况下不得自行编造或推测 CAS**。
 4. **变体差异必须体现在 `specs[]` 的限值上**：不得为了去重而合并限值不同的项。例：氯化钙二水 `calcium_chloride_cacl2_pct` 为 `≥ 74.0`、无水为 `≥ 94.0`，两者必须各自保留；PAM 阴离子的 `degree_of_hydrolysis_pct` 与阳离子的 `ionicity_pct` 是不同指标，不得互相替代。
 
-**V08 保持原判定不变**（同一产品内 `specs[].item` 不重复）——拆分后冲突自然消失，**`specs[]` 不新增 `variant` 字段**（v3 确认：设计侧曾按当时数据设计过 `variant` 分组行，**该方案作废**；规格表恒为一张平表三列，不做行分组）。产品数由 28 增至 30，页面总量 216 → 226（§2.3）。
+**V08 保持原判定不变**（同一产品内 `specs[].item` 不重复）——拆分后冲突自然消失，**`specs[]` 不新增 `variant` 字段**（v3 确认：设计侧曾按当时数据设计过 `variant` 分组行，**该方案作废**；规格表恒为一张平表三列，不做行分组）。该次拆分曾使产品数由 28 增至 30、页面总量由 216 增至 226；第二十八批后的现行数量为 42 个 published 产品、HTML 291 / sitemap 290（§2.3）。
 
-> **V08 / V43 阻断说明**：`specs[].variant` 属于迁移守卫范围（V43），`products.json` 中残留即构建失败。当前 `polyacrylamide` 与 `calcium-chloride` 两个条目仍带 `variant` 且尚未拆分，**内容侧完成拆分前构建必然失败**——这是预期行为，不是校验规则过严。
+> **V08 / V43 阻断说明**：`specs[].variant` 属于迁移守卫范围（V43），`products.json` 中残留即构建失败。当前磁盘已完成上述拆分并移除全部 `variant`，42 个产品均按本契约生成；后续若重新引入父条目或 `variant`，仍必须阻断。
 
-**等级与行业归属一致性（v2 补记）**：
+**饲料添加剂等级与行业归属一致性（第二十八批现行口径）**：
 
-凡 `industries` 含 `food-additives` 或 `feed-additives`、但 `grades` 中**不含**对应等级（`food_grade` / `feed_grade`）的产品，其语言包 `product.<slug>.summary` **必须声明该用途使用单独等级线**。理由：把工业级产品挂到食品 / 饲料行业下而不声明等级差异，等于暗示它可以用于食品 / 饲料，属合规风险。
+凡 `industries` 含 `feed-additives`、但 `grades` 中不含 `feed_grade` 的产品，其语言包 `product.<slug>.summary` **必须声明饲料用途使用单独等级线**。理由：把非饲料等级产品挂到饲料行业下而不声明等级差异，等于暗示其可直接用于饲料，属合规风险。食品行业已删除，不再设对应的当前行业归属或宣传规则。
 
-当前适用产品（3 个）：`sodium-bicarbonate`（碳酸氢钠）、`sodium-hexametaphosphate`（六偏磷酸钠）、`citric-acid-monohydrate`（一水柠檬酸）——三者的 `grades` 均为工业 / 优等品级，不含 `food_grade`，但归属 `food-additives`。用户已确认确实供应食品级产品线，故保留该行业归属，**但必须写明「食品用途使用单独等级线」**。
+当前适用产品仅 1 个：`sodium-formate`（甲酸钠）——归属 `feed-additives`、`leather-processing` 与 `oilfield-drilling`，`grade` 为 `first_grade`，不含 `feed_grade`，因此摘要必须明确「饲料用途使用单独饲料等级线，报价前确认」。不得把已下架的旧食品产品重新写为当前供应或当前适用产品。
 
-**皮革处理行业（更正）**：源文档 Applications 明确写了 4 个产品的皮革用途（甲酸钾 `leather bating`、甲酸钠 `leather bating acid`、钾明矾 `leather tanning`、氯化铵 `dyeing and leather processing`），**`leather-processing` 当前有 4 个产品，不是 0**。§3.2 与 §5.5.6 的空态规则**作为能力保留**（未来仍可能出现 0 产品的行业），但不再以本行业为例。
+**皮革处理行业（第二十八批现行口径）**：`leather-processing` 当前有 **8 个 published 产品**：`potassium-formate`、`sodium-formate`、`potash-alum`、`ammonium-chloride`、`formic-acid`、`sodium-acetate-trihydrate`、`oxalic-acid-dihydrate`、`glacial-acetic-acid`。§3.2 与 §5.5.6 的空态规则仅作为未来能力保留，当前 7 个行业均有产品，油田钻井也有 8 个产品。
 
 **校验**：`slug` 唯一且符合正则；`industries` 非空、长度 1–3、全部存在于 `industries.json`、无重复；`grade` === `grades[0]`；`grades` 长度 1–4 且无重复；`order` 全局唯一正整数；`featured=true` 的产品数 **≤ 6**；每个 `specs[].item` 在同一产品内不重复；`specs[].value` 非空；**`specs[].method` 整产品全空放行、部分空阻断（V32）**；`formula` / `molecular_weight` / `standard` 非空；不得出现已废弃字段 `industry` / `packaging`（V36）；**不得出现 `specs[].variant`（V43）**。
 
@@ -794,7 +801,7 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 3. **语言匹配**：文档卡片按 `lang` 过滤，优先级为「当前页面语言 → `en`」；同 `type` 同 `lang` 有多条时全部渲染。当前语言与 `en` 都没有的 `type` → 该类型不渲染。
 4. **文件数**：`documents[]` 中**实际会渲染**的条目数（排除 `withdrawn` 与无效 `url`）用于 `products.documents.count_template` 的 `{{count}}`。计数为 0 时**整块不渲染**（不显示「0 files」）。
 5. **卡片内容**：文件名（`filename`）+ 大小（`filesize`）+ 更新时间（`updated`，标签取 `products.documents.updated_label`）+ 语言标签 + 下载按钮（文案取 `products.documents.download`）。
-6. **`documents[]` 为空数组时**（当前 30 个产品的状态）：产品页文档区块只渲染 `product.<slug>.documents.h2` + `available_on_request` 文案，**不渲染卡片、不渲染计数、不渲染任何下载链接**。
+6. **`documents[]` 为空数组时**（当前 42 个产品的状态）：产品页文档区块只渲染 `product.<slug>.documents.h2` + `available_on_request` 文案，**不渲染卡片、不渲染计数、不渲染任何下载链接**。
 
 **示例**（将来用户提供正式文件时的形态，**当前不落地**）：
 
@@ -846,7 +853,7 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 5. `meta.lang` 必须等于文件名；`meta.dir` 必须等于 `site.json` 中该语言 `locales[].dir`（不一致 → 构建失败）。
 6. 字符串值中允许三类令牌：`{{site.<点分路径>}}`、`{{link:<nav-key>}}`、上下文占位符 `{{count}}` / `{{product}}` / `{{industry}}`（见 §5.1.1）；**禁止 `{{UPPER_SNAKE}}`**；**禁止硬编码邮箱、电话、域名、品牌名**（构建用正则检测邮箱/电话模式，命中 → 构建失败）。
 7. **v2 变更 / 第八批扩展**：`dict` 的**对象型子对象**（`DICT_OBJECT_KEYS`）固定为 `appearance` / `grade` / `spec_item` / **`moq`（第八批新增）** 四个；**字符串型键**为 `spec_unit_note` / `spec_col_item` / `spec_col_value` / `spec_col_method`（后三个为 v3 规格表表头）。**`dict.packaging` 已删除**（包装改为语言包自由文本）；语言包中若仍存在 `dict.packaging` → 构建失败（V33）。
-8. **v2 变更**：`product.<slug>` 的键集合随产品线变化（30 条），以 `products.json` 的 slug 集合为准；语言包中若存在 `products.json` 中没有的 `product.<slug>` 键 → 构建失败（V10 的键集合一致性检查覆盖此项）。
+8. **v2 变更**：`product.<slug>` 的键集合随产品线变化（第二十八批当前 42 条），以 `products.json` 的 slug 集合为准；语言包中若存在 `products.json` 中没有的 `product.<slug>` 键 → 构建失败（V10 的键集合一致性检查覆盖此项）。
 
 #### 5.5.2 `meta` 与 `nav`
 
@@ -1006,7 +1013,7 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 
 `home`、`products`、`industries`、`industry.<slug>`（×7）、`product.<slug>`（×N）、`about`、`quality`、`faq`、`contact`、`privacy`、`404`
 
-**page-key 总数 = 46**（当前产品线）：`home` 1 + `products` 1 + `industries` 1 + `industry.<slug>` 7 + `product.<slug>` 30 + `about` 1 + `quality` 1 + `faq` 1 + `contact` 1 + `privacy` 1 + `404` 1 = **46**。五语各 46 个，合计 230 条 TDK。产品数变化时该总数随之变化，构建按实际 slug 集合校验（V12）。
+**page-key 总数 = 59**（第二十八批当前产品线）：`home` 1 + `products` 1 + `industries` 1 + `industry.<slug>` 7 + `product.<slug>` 42 + `about` 1 + `quality` 1 + `faq` 1 + `contact` 1 + `privacy` 1 + `guides` 1 + `404` 1 = **59**。五语各 59 个，合计 **295 条 TDK**。产品数变化时该总数随之变化，构建按实际 slug 集合校验（V12）。
 
 每个键的值结构固定：
 
@@ -1346,7 +1353,7 @@ hsColumnVisible = products.some(p => p.status !== "draft" && p.hs_code !== "[TBD
 
 #### 5.7.5 sitemap.xml
 
-- 根路径 `/sitemap.xml`，单文件（225 条 URL，远低于 50,000 条 / 50MB 上限）。
+- 根路径 `/sitemap.xml`，单文件（290 条 URL，远低于 50,000 条 / 50MB 上限）。
 - 只含**真实可访问的内容页**，不含 404、不含 draft 产品页。
 - 每条 `<url>` 含 `<loc>`（绝对 URL）、`<lastmod>`（构建日期，ISO 8601）、以及 5 条 `<xhtml:link rel="alternate" hreflang="...">` + 1 条 `x-default`。
 - 声明命名空间：`xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"` 与 `xmlns:xhtml="http://www.w3.org/1999/xhtml"`。
@@ -1606,7 +1613,7 @@ Sitemap: {canonical_base}/sitemap.xml
 
 | 项 | 选择 | 理由 |
 |---|---|---|
-| 生成方式 | **零依赖静态生成**：自写 Node 构建脚本 + JSON 数据/语言包 → 纯静态 HTML | ① 内容为低频变更的产品目录，静态化后无运行时故障面；② 五语 × 45 页共 225 页，静态生成天然支持；③ 零 npm 依赖 = 零供应链风险、零构建环境差异，任何装了 Node 22 的机器都能构建；④ 产物是纯 HTML，SEO 与可访问性最好 |
+| 生成方式 | **零依赖静态生成**：自写 Node 构建脚本 + JSON 数据/语言包 → 纯静态 HTML | ① 内容为低频变更的产品目录，静态化后无运行时故障面；② 当前 290 个内容页、291 个 HTML（含根 404），静态生成天然支持；③ 零 npm 依赖 = 零供应链风险、零构建环境差异，任何装了 Node 22 的机器都能构建；④ 产物是纯 HTML，SEO 与可访问性最好 |
 | 运行时 | Node.js 22，ESM（`.mjs`），仅用内置模块 `node:fs` `node:path` `node:url` `node:crypto` | 约束明确不引入第三方框架；内置模块足以完成文件读写、路径处理、内容哈希 |
 | 模板机制 | **JS 模板字符串函数**（每个页面类型一个导出函数），不自研模板 DSL | ① 无需写解析器，零依赖；② 天然支持循环、条件、转义；③ 错误栈直接指向源码行，调试成本最低；④ 模板与构建脚本同语言，无需额外学习成本 |
 | 样式方案 | **原生 CSS + CSS Custom Properties + `@layer`**，无预处理器 | 零依赖约束下不引入 Sass/PostCSS；设计令牌通过 CSS 变量由 `design-spec.md` 提供，全站唯一样式来源；`@layer` 保证覆盖顺序可控 |
@@ -1685,24 +1692,26 @@ dist/
 ├── 404.html                       全站 404（仅英文）
 ├── products/
 │   ├── index.html
-│   └── <product-slug>/index.html  ×30
+│   └── <product-slug>/index.html  ×42
 ├── industries/
 │   ├── index.html
 │   └── <industry-slug>/index.html ×7
+├── guides/index.html
 ├── about/index.html
 ├── quality/index.html
 ├── faq/index.html
 ├── contact/index.html
 ├── privacy/index.html
-├── es/  ar/  ja/  ko/             同上结构，各 45 页
+├── es/  ar/  ja/  ko/             同上结构，各 58 页（英文另有根 404，共 59 页）
 ├── assets/
 │   ├── app.<hash>.css
 │   └── app.<hash>.js
 ├── images/
-│   ├── brand/  icons/  abstract/  og/
-├── favicon.svg
+│   ├── brand/  icons/  abstract/  scenes/  og/
+├── favicon.png
 ├── sitemap.xml
-└── robots.txt
+├── robots.txt
+└── llms.txt
 ```
 
 | 产物 | 约束 |
@@ -1710,12 +1719,12 @@ dist/
 | HTML | 语义化标签；每页唯一 H1；`<head>` 内联关键 CSS 不做（保持单文件 CSS + 强缓存，避免首屏渲染阻塞） |
 | CSS | **单文件** `app.<hash>.css`，`<hash>` 为内容哈希前 8 位；全站共享 |
 | JS | **单文件** `app.<hash>.js`，仅交互必需；`<script defer>`；无第三方脚本 |
-| 图片 | 全部 SVG；仅 og:image 为 PNG（≤ 200KB） |
-| 缓存 | HTML：`Cache-Control: no-cache`（每次校验）；`/assets/*`：`public, max-age=31536000, immutable`（**文件名带内容哈希，内容变更即换名**）；`/images/*`：`public, max-age=86400, must-revalidate`（**文件名不带哈希，见下**）；`/favicon.svg`：`public, max-age=604800` |
+| 图片 | 图标与抽象图形使用 SVG；品牌、行业场景与 og:image 使用 PNG/JPG，并按设计规范压缩 |
+| 缓存 | HTML：`Cache-Control: no-cache`（每次校验）；`/assets/*`：`public, max-age=31536000, immutable`（**文件名带内容哈希，内容变更即换名**）；`/images/*`：`public, max-age=86400, must-revalidate`（**文件名不带哈希，见下**）；`/favicon.png`：`public, max-age=604800` |
 
-> **`/images/*` 不能用 `immutable`（v3 更正）**：本规格卡此前把 `/images/*` 与 `/assets/*` 一并写成 `immutable`，理由是「文件名带哈希，内容变更即换名」——**该前提对图片不成立**。实测 `dist/images/` 下 5 个文件名均**不带内容哈希**（`brand/logo.svg`、`brand/logo-dark.svg`、`abstract/hero-lattice.svg`、`abstract/empty-void.svg`、`og/default-og.png`），只有 `/assets/` 下的 `app.<hash>.css` / `app.<hash>.js` 带哈希。按 `immutable` 配置的后果：**改 logo 或换 og:image 之后，访客一年内拿不到新图**（浏览器不会回源校验）。
+> **`/images/*` 不能用 `immutable`（v3 更正）**：本规格卡此前把 `/images/*` 与 `/assets/*` 一并写成 `immutable`，理由是「文件名带哈希，内容变更即换名」——**该前提对图片不成立**。实测 `dist/images/` 下现行品牌、场景与 og 图片文件名均**不带内容哈希**（如 `brand/logo.png`、`brand/logo-white.png`、`scenes/*.jpg`、`og/default-og.png`），只有 `/assets/` 下的 `app.<hash>.css` / `app.<hash>.js` 带哈希。按 `immutable` 配置的后果：**改 logo 或换 og:image 之后，访客一年内拿不到新图**（浏览器不会回源校验）。
 >
-> **裁决：采纳短缓存 `public, max-age=86400, must-revalidate`**，不为图片加内容哈希。理由：① 只有 5 个 SVG + 1 个 PNG，加哈希的收益（省一次 revalidate）极小；② 图片是**品牌资产**，改图时换文件名反而制造运营负担（旧文件名残留、外部引用失效、og:image 路径变更需同步全站 meta）；③ 加哈希要改构建脚本，超出本次范围。
+> **裁决：采纳短缓存 `public, max-age=86400, must-revalidate`**，不为图片加内容哈希。理由：① 图片数量增长后，短缓存兼顾更新与重复访问；② 图片是**品牌与营销资产**，改图时换文件名会制造运营负担（旧文件名残留、外部引用失效、og:image 路径变更需同步全站 meta）；③ 加哈希要改构建脚本，当前无此必要。
 >
 > **将来若前端给图片加了内容哈希**，可改回 `immutable`，但需重新裁决——`immutable` 的前提是「内容变更即换名」，前提不成立时配 `immutable` 就是把用户的更新屏蔽一年。
 
@@ -1730,7 +1739,7 @@ dist/
 | `deploy/edgeone.json` | **主配置（唯一生效）**：构建命令 `npm run build`、产物目录 `dist`、`nodeVersion`、**`headers` 数组**（9 条：缓存头 + 安全头）、**`redirects` 数组**（2 条）。**交付时 `cp deploy/edgeone.json ./edgeone.json`** | **EdgeOne Pages** |
 | `deploy/headers` | **备用格式**：与 `edgeone.json` 的 `headers` 数组内容一致的 Cloudflare / Netlify 写法（`dist/_headers`） | Cloudflare Pages / Netlify |
 | `deploy/redirects` | **备用格式**：与 `edgeone.json` 的 `redirects` 数组内容一致的 Cloudflare / Netlify 写法（`dist/_redirects`） | Cloudflare Pages / Netlify |
-| `deploy/optional/edgeone.hsts.json` | **可选片段**：HSTS，**默认不启用**（启用条件见下） | EdgeOne（合并进主配置后生效） |
+| `deploy/optional/edgeone.hsts.json` | **历史可选片段**：HSTS；当前正式站已启用 `max-age=31536000`，现行状态见下方安全头与 §8.4 | EdgeOne（当前由正式站配置下发） |
 | `deploy/optional/edgeone.www.json` | **可选片段**：apex → www 主域规范化。**第八批：主域方向已确定为 www（`canonical_base` = `https://www.e-dochem.com`），已具备启用条件**，部署侧正在合并进主配置 | EdgeOne（同上） |
 | `deploy/verify-deploy.mjs` | 部署后实测脚本：尾斜杠、404 状态码、响应头、HTTP→HTTPS | — |
 | `deploy/README.md` | 部署步骤、构建命令、缓存与重定向说明、**与规格的偏离清单**、回滚方式、环境变量清单（**只有变量名与用途，无值**） | — |
@@ -1747,7 +1756,7 @@ dist/
 | `Referrer-Policy` | `strict-origin-when-cross-origin` | 默认下发 |
 | `X-Frame-Options` | `SAMEORIGIN` | 默认下发（与 CSP `frame-ancestors 'self'` 并存，两者不冲突） |
 | `Content-Security-Policy` | `default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'` | 默认下发。**第十二批：端点改为同域相对路径 `/api/inquiry`，`connect-src` 与 `form-action` 均为 `'self'`，不再放行任何第三方域名** |
-| `Strict-Transport-Security` | `max-age=31536000; includeSubDomains` | **默认不启用**，放 `deploy/optional/edgeone.hsts.json`（见下） |
+| `Strict-Transport-Security` | `max-age=31536000` | **当前正式站已启用**；不含 `includeSubDomains`，避免连带锁定尚未确认的子域 |
 
 > **CSP 的 `form-action` 必须覆盖表单提交目标**，否则无 JS 兜底提交会被浏览器拦截。构建时从 `site.form.endpoint` 推导：`https://` 绝对地址 → 提取域名写入；**同域相对路径（当前 `/api/inquiry`）→ 写 `'self'`，不放行任何第三方域名**；占位状态 → 写占位值并发 W-CSP 警告。
 >
@@ -1757,11 +1766,11 @@ dist/
 >
 > **实现陷阱（已在 `src/build/csp.mjs` 修复，勿回退）**：`new URL('/api/inquiry')` 会抛异常。早先缺相对路径分支时异常落进 `catch`，origin 被写成原始字符串，CSP 里出现 `form-action 'self' /api/inquiry` 这种**语法无效**的值——浏览器会忽略该指令，等于没有防护。
 
-**HSTS 为什么默认不启用（v3 更正）**：
+**HSTS 的历史启用约束与当前状态（v3 更正，第二十八批同步）**：
 
-HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会**连带锁死所有子域**（包括尚未启用 HTTPS 的子域）。当前用户**尚未绑定正式域名、尚未验证 HTTPS**，此时下发等于把一个不可逆的决定提前做了。
+HSTS 一旦下发，**在 `max-age` 内无法安全撤销**；`includeSubDomains` 会**连带锁死所有子域**（包括尚未启用 HTTPS 的子域）。早期尚未绑定正式域名、尚未验证 HTTPS 时，默认不启用是正确约束。
 
-**启用条件（三条同时满足才合并 `optional/edgeone.hsts.json`）**：① 正式域名已绑定且 HTTPS 证书验证通过；② 用户确认**子域清单**（哪些子域已具备 HTTPS）；③ **建议先用 `max-age=300` 灰度一个发布周期**，确认无子域被误锁后再升到 `max-age=31536000; includeSubDomains`。
+**当前正式域名已绑定且 HTTPS 已验证，正式站响应头已启用 `Strict-Transport-Security: max-age=31536000`，不含 `includeSubDomains`。** 后续若要加入 `includeSubDomains`，仍须先确认全部子域均具备 HTTPS，并先用短 `max-age` 灰度；不得把早期可选片段中的默认配置误写成当前线上状态。
 
 **缓存头**：
 
@@ -1769,8 +1778,8 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 |---|---|---|
 | `/`、`/*/`、`/*.html`、`/sitemap.xml`、`/robots.txt` | `no-cache` | HTML 每次校验，改文案后立即生效 |
 | `/assets/*` | `public, max-age=31536000, immutable` | 文件名带内容哈希，内容变更即换名 |
-| `/images/*` | `public, max-age=86400, must-revalidate` | **文件名不带内容哈希**（`brand/logo.svg`、`brand/logo-dark.svg`、`abstract/hero-lattice.svg`、`abstract/empty-void.svg`、`og/default-og.png`），配 `immutable` 会让改 logo / 换 og 图后访客一年拿不到新图。**条件式说明：若将来给图片文件名加内容哈希，可改回 `immutable`**（前提是「内容变更即换名」成立） |
-| `/favicon.svg` | `public, max-age=604800` | 文件名固定、变更低频，一周缓存足够 |
+| `/images/*` | `public, max-age=86400, must-revalidate` | **文件名不带内容哈希**（如 `brand/logo.png`、`brand/logo-white.png`、`scenes/*.jpg`、`og/default-og.png`），配 `immutable` 会让改 logo / 换 og 图后访客一年拿不到新图。**条件式说明：若将来给图片文件名加内容哈希，可改回 `immutable`**（前提是「内容变更即换名」成立） |
+| `/favicon.png` | `public, max-age=604800` | 文件名固定、变更低频，一周缓存足够 |
 
 **URL 规范化（v3 更正：尾斜杠补全在 EdgeOne 上做不了）**：
 
@@ -1783,21 +1792,21 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | HTTP → HTTPS | 平台自动，**需实测** | — |
 | 404 返回 **404 状态码** | **未配置，依赖平台默认行为** | 见下 |
 
-> **尾斜杠补全为什么做不了**：EdgeOne 的 `source` 最多含一个 `*` 且区分不了目录与文件——写 `/*` → `/:splat/` 会把 `/assets/app.<hash>.css` 重定向成 `/assets/app.<hash>.css/`，**直接打断全部 CSS / JS / 图片加载**；精确枚举需要 45 路由 × 5 语 = **225 条**，而 `redirects` 上限是 **100 条**。
+> **尾斜杠补全为什么做不了**：EdgeOne 的 `source` 最多含一个 `*` 且区分不了目录与文件——写 `/*` → `/:splat/` 会把 `/assets/app.<hash>.css` 重定向成 `/assets/app.<hash>.css/`，**直接打断全部 CSS / JS / 图片加载**；精确枚举当前需要 **290 条**（58 路由 × 5 语），而 `redirects` 上限是 **100 条**。
 >
 > **裁决：本规格卡删除「用重定向规则补全尾斜杠」的要求**，改为三条：
 >
 > 1. **依赖平台默认行为**（目录索引规范化）；
-> 2. **以每页 `canonical` 兜底**——canonical 已实测 **225/225 全部指向自身语言版本**（带尾斜杠），搜索引擎只认 canonical 版本，重复内容风险被大幅收敛；
+> 2. **以每页 `canonical` 兜底**——canonical 已实测 **290/290 全部指向自身语言版本**（带尾斜杠），搜索引擎只认 canonical 版本，重复内容风险被大幅收敛；
 > 3. **部署后必须实测**——`deploy/verify-deploy.mjs` **已含相应断言**，逐个测 `/products`、`/about`、`/es/products`、`/ar/contact` 等无尾斜杠路径。
 >
-> **理由**：① 225 条 vs 100 条上限是**平台硬约束**，不是配置写法问题；② 用通配规则换来的「表面合规」会**打断全部静态资源加载**，代价远大于收益。
+> **理由**：① 290 条 vs 100 条上限是**平台硬约束**，不是配置写法问题；② 用通配规则换来的「表面合规」会**打断全部静态资源加载**，代价远大于收益。
 >
 > **这不是「已确认没问题」，而是「未验证」**。回退顺序：① 控制台**规则引擎**是否支持更高上限或目录级匹配（**未验证，需实测**）；② 若平台返回 200 而非 301，靠 canonical 收敛并**在上线检查表中记为已知风险**。
 
 > **404 状态码（部署后必测）**：不存在的路径**必须返回 404 状态码**，不得返回 200 + `404.html` 内容——后者会让搜索引擎**把错误页当正常页收录**。`src/serve.mjs` 本地预览行为正确，但**平台行为未验证、官方文档未写**。回退方案：EdgeOne 控制台「**规则引擎 → HTTP 应答**」或「自定义错误页面」把 `dist/404.html` 配成 404 响应体。
 
-> **`headers` 多条规则的优先级（主理人裁决，v3 更正）**：EdgeOne **未文档化多条 `headers` 规则的优先级**——多条规则同时命中同一路径时，是合并、覆盖还是取最后一条，官方文档没有说明。当前配置**已通过让 `Cache-Control` 的路径互不重叠来规避**（`/*` 这条只放安全头、**不放 `Cache-Control`**，`Cache-Control` 分别挂在 `/`、`/*/`、`/*.html`、`/sitemap.xml`、`/robots.txt`、`/assets/*`、`/images/*`、`/favicon.svg`）。
+> **`headers` 多条规则的优先级（主理人裁决，v3 更正）**：EdgeOne **未文档化多条 `headers` 规则的优先级**——多条规则同时命中同一路径时，是合并、覆盖还是取最后一条，官方文档没有说明。当前配置**已通过让 `Cache-Control` 的路径互不重叠来规避**（`/*` 这条只放安全头、**不放 `Cache-Control`**，`Cache-Control` 分别挂在 `/`、`/*/`、`/*.html`、`/sitemap.xml`、`/robots.txt`、`/assets/*`、`/images/*`、`/favicon.png`）。
 >
 > **静态资源响应上的安全头缺失无安全影响**（CSP 与 `X-Frame-Options` **只对文档响应生效**，资源响应上这两个头不参与任何判定）。因此**不要求**断言 `/assets/*` 与 `/images/*` 上的安全头；必须断言的是 ① **文档响应**同时带安全头与 `Cache-Control`（脚本 `H-*` / `CSP-1..8` / `C-HTML` 已覆盖）② **各资源路径**的 `Cache-Control` 正确（`C-CSS` / `C-JS` / `C-IMG` 已覆盖）。**`headers` 多条规则的优先级本身仍未文档化**，若部署后实测发现**文档响应**的安全头被覆盖，则属**真实缺陷**，须回退到控制台规则引擎处理。
 
@@ -1931,7 +1940,7 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | H1 | 每页唯一；H1 文案与 title 主词一致或高度相关 |
 | canonical | 每页一条，指向自身语言版本，绝对 URL，带尾斜杠 |
 | hreflang | 每页 5 条 + x-default，含自引用，五语互指，绝对 URL |
-| sitemap | 含全部 225 个内容页；每条带五语 alternate；不含 404 与 draft |
+| sitemap | 含全部 290 个内容页；每条带五语 alternate；不含 404 与 draft |
 | robots.txt | 声明 sitemap；不屏蔽任何语言目录 |
 | URL | 语义化、小写、连字符、带尾斜杠；无查询参数参与内容（`?product=` 等仅用于预填，不改变页面内容） |
 | 死链 | 站内链接 100% 可用；无重定向链 |
@@ -1973,7 +1982,7 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | 隐私 | `/privacy/` 页存在且与实际收集行为一致；表单 consent 必勾并链接隐私政策 |
 | 数据最小化 | 表单只收 10 个业务字段；不收集 IP、UA、Cookie（除非启用统计，属 P2） |
 | 备案 | 若目标市场含中国大陆且服务器在中国大陆，页脚放备案号；否则留空 |
-| **HSTS**（v3 更正） | **默认不启用**。启用条件：① 正式域名已绑定且 HTTPS 验证通过；② 用户确认子域清单（`includeSubDomains` 会锁死所有子域）；③ **先用 `max-age=300` 灰度一个发布周期**再升到 `max-age=31536000; includeSubDomains`。理由：HSTS 下发后在 `max-age` 内**无法撤销**，不可逆的决定不能提前做（§7.7） |
+| **HSTS**（v3 更正，第二十八批同步） | **当前正式站已启用 `max-age=31536000`，不含 `includeSubDomains`**。后续若增加 `includeSubDomains`，须先确认全部子域 HTTPS 并用短 `max-age` 灰度；HSTS 在长缓存期内无法安全撤销（§7.7） |
 | **响应头生效性**（v3 新增，**上线前必测**） | 用 `curl -I` 抽测首页与一个产品页：确认 CSP / `X-Content-Type-Options` / `Referrer-Policy` / `X-Frame-Options` **确实下发**。EdgeOne 只读 `edgeone.json`，独立 `headers` / `redirects` 文件不生效——**配置交付了不等于生效**（§7.7） |
 | 部署前 | 确认 `reports/tbd-report.txt` 为空、`flags.show_tbd_placeholder=false`、`flags.sample_product_list=false` |
 
@@ -2003,23 +2012,23 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | `certifications` | **空数组** | **用户明确「认证暂无」** → 质量页认证区块整块不渲染（W09 提示） |
 | `moq`（30 条） | **第八批改为枚举**，不再是 `[TBD]` | 用户已提供「其他产品 MOQ 是 20GP」→ `20gp`；**注意 `[TBD]` 会撞 V07**，个别未定产品用显式占位枚举 `tbd`（§5.4.3） |
 
-**剩余占位符现状（第十二批更新，2026-12-18）** —— 上表是第八批快照，**保留原文不改**；当前磁盘现状如下：
+**剩余占位符现状（第二十八批更新，2026-12-28）** —— 上表是第八批快照，**保留原文不改**；当前磁盘现状如下：
 
 | 项 | 现状 | 说明 |
 |---|---|---|
-| `flags.show_tbd_placeholder` | **已改为 `false`（正式模式）** | 正式模式构建实测通过：阻断 0、231 页 HTML、sitemap 230 条、警告 142 条 |
+| `flags.show_tbd_placeholder` | **已改为 `false`（正式模式）** | 正式模式构建实测通过：阻断 0、291 页 HTML、sitemap 290 条、警告 178 条 |
 | `form.provider` / `form.endpoint` | **已回填** `"edgeone-functions"` / `"/api/inquiry"` | 端点由第三方服务改为自建函数，见 §5.6.8；V28 / W-CSP 对表单端点已不触发 |
 | `contact.phone` | **已回填** `+86 153 0165 8758` | 与 `contact.whatsapp` 同号 |
 | `contact.email` | **已回填** `info@e-dochem.com` | V28 对该字段已不触发 |
 | `contact.address` | **已回填** `Building 78, No. 4399 Wusi Road, Haiwan Town, Fengxian District, Shanghai, China` | 2026-12-18 用户裁决用「78 幢 + 海湾镇」版本 |
 | `brand.legal_name` | **已回填** `Shanghai E-DO International LLC` | 首字母大写（用户 12-18 裁决），非全大写 |
-| `hs_code`（31 条） | 仍为 `[TBD]` | **用户明确「先不用展示」** → 整列隐藏，**不可见、不阻断** |
+| `hs_code`（42 条） | 仍为 `[TBD]` | **用户明确「先不用展示」** → 整列隐藏，**不可见、不阻断** |
 | `contact.channels.hours_value` | 仍为占位（5 语） | 条件渲染，**整行不输出**；待用户提供营业时间文案 |
-| `social[]`（2 条） | 仍为占位：`{{LINKEDIN_URL}}`、`{{WHATSAPP_URL}}` | `isPlaceholder()` 守卫跳过，**不渲染死链**。WhatsApp 号码本身已在 `contact.whatsapp` 回填，页面上的 WhatsApp 入口走 `contact.whatsapp` 而非这条 social 链接；**真正缺的只有 LinkedIn 公司主页** |
+| `social[]`（2 条） | 仍为占位：`{{LINKEDIN_URL}}`、`{{WECHAT_URL}}` | `isPlaceholder()` 守卫跳过，**不渲染死链**。WhatsApp 号码本身已在 `contact.whatsapp` 回填，页面上的 WhatsApp 入口走 `contact.whatsapp` 而非 social 链接；**真正缺的只有 LinkedIn 公司主页与微信号链接配置** |
 | `certifications` | 空数组 | 用户明确「认证暂无」→ 质量页认证区块整块不渲染 |
-| `facts` | 全部已回填 | 2026-12-17 用户提供成立年份、出口地区、产能、员工数、交期等 |
+| `facts` | 全部已回填 | 2026-12-17 起陆续回填出口地区、产能、员工数、交期等；以当前 `site.json` 为准 |
 
-> **剩余 38 处占位全部对访客不可见**：31 处 `hs_code`（整列隐藏）+ 5 处 `hours_value`（整行不输出）+ 2 处 `social`（守卫跳过）。这是「已交付但未填」而非「带洞上线」——正式模式构建产物中含 `[TBD]` 的页面数为 **0**、含 `{{UPPER_SNAKE}}` 的为 **0**、230 个 JSON-LD 块含占位的为 **0**。
+> **剩余 49 处占位全部对访客不可见**：42 处 `hs_code`（整列隐藏）+ 5 处 `hours_value`（整行不输出）+ 2 处 `social`（守卫跳过）。这是「已交付但未填」而非「带洞上线」——正式模式构建产物中含 `[TBD]` 的页面数为 **0**、含 `{{UPPER_SNAKE}}` 的为 **0**、**290 个内容页**的 JSON-LD 含占位为 **0**。
 
 ### 9.1 品牌与联系（类别 C，最高优先级）
 
@@ -2028,9 +2037,9 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | ☑ | 品牌简称 `brand.name` | 页头、页脚、og | 已回填 `EDO` | 全站可见 |
 | ☑ | 法定全称 `brand.legal_name` | 页脚版权、consent 文案、JSON-LD | 已回填 `Shanghai E-DO International LLC`（**首字母大写**，2026-12-18 用户裁决，非全大写） | 合规相关 |
 | ☑ | 品牌简称（短名）`brand.short_name` | 移动端页头 | 已回填 `EDO` | 移动端 |
-| ☑ | Logo（SVG，浅色底）`brand.logo` | 页头 | 已就位，产物中存在 `dist/images/brand/logo.svg` | 全站 |
-| ☑ | Logo（深色底）`brand.logo_dark` | 页脚 | 已就位，产物中存在 `dist/images/brand/logo-dark.svg` | 页脚 |
-| ☑ | Favicon `brand.favicon` | 浏览器标签 | 已就位，产物中存在 `dist/favicon.svg` | 浏览器标签 |
+| ☑ | Logo（PNG，浅色底）`brand.logo` | 页头 | 已就位，产物中存在 `dist/images/brand/logo.png` | 全站 |
+| ☑ | Logo（PNG，深色底）`brand.logo_dark` | 页脚 | 已就位，产物中存在 `dist/images/brand/logo-white.png` | 页脚 |
+| ☑ | Favicon `brand.favicon` | 浏览器标签 | 已就位，产物中存在 `dist/favicon.png` | 浏览器标签 |
 | ☑ | **官网域名** `seo.canonical_base` | 全站 canonical / hreflang / sitemap | **第八批已回填 `https://www.e-dochem.com`**（主域方向 www）。V23 / V24 现已真实生效 | SEO 致命 |
 | ☑ | **销售邮箱** `contact.email` | 联系页、页脚、失败兜底 | 已回填 `info@e-dochem.com`；**V28 对该字段已不触发** | 转化致命 |
 | ☑ | 电话 `contact.phone` | 联系页、页脚 | 已回填 `+86 153 0165 8758`（与 WhatsApp 同号） | 备选转化 |
@@ -2038,26 +2047,27 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | ☑ | 地址 `contact.address` | 联系页、页脚、JSON-LD | 已回填 `Building 78, No. 4399 Wusi Road, Haiwan Town, Fengxian District, Shanghai, China`（2026-12-18 用户裁决用「78 幢 + 海湾镇」版本） | 信任 |
 | ☐ | 营业时间 `contact.channels.hours_value` | 联系页 | **仍缺（5 语全为 `[TBD]`）**；条件渲染整行不输出，访客看不到占位 | 低 |
 | ☑ | **表单 endpoint** `form.endpoint` | 联系页表单 | **第十二批已回填 `/api/inquiry`**（自建函数，同域相对路径）。V28 / W-CSP 已不触发。**此前「第三方表单服务 + `{{FORM_ENDPOINT}}`」的方案作废** | 转化致命 |
-| ☐ | **表单发信环境变量**（`RESEND_API_KEY` / `INQUIRY_TO_EMAIL` / `INQUIRY_FROM_EMAIL`） | — | **仍缺，须在 EdgeOne 控制台配置后重新部署**。缺失时函数返回 500 并指名缺哪个，**表单提交会失败且询盘内容丢失**。构建期发现不了 | 转化致命 |
-| ☐ | 社交链接 `social[]` | 页脚 | **LinkedIn 仍缺**（`{{LINKEDIN_URL}}`），守卫跳过不渲染死链；WhatsApp 链接同为占位但页面走 `contact.whatsapp`，不影响 | 低 |
+| ☑ | **表单发信环境变量**（`RESEND_API_KEY` / `INQUIRY_TO_EMAIL` / `INQUIRY_FROM_EMAIL`） | — | **已在 EdgeOne 配置，密钥不入库**；函数端点已随正式站部署。浏览器提交与 `info@e-dochem.com` 实际收信仍需用户做一次端到端确认 | 转化致命 |
+| ☐ | 社交链接 `social[]` | 页脚 | **LinkedIn 与 WeChat 外链配置仍为占位**，守卫跳过不渲染死链；微信号 `edochem` 已通过 `contact.wechat` 展示，不依赖 WeChat 外链 | 低 |
 | ☐ | 备案号 `legal.icp` | 页脚 | 空串，不渲染 | 合规（视地区） |
 
-> **本表与「剩余占位符现状」表的分工**：上表逐项给现状与影响，供上线前逐条勾；「剩余占位符现状」表给全局快照。**两表都不得写成「已完成」而掩盖缺口**——目前真正未完成的是三项：营业时间文案、LinkedIn 链接、EdgeOne 环境变量（后者是转化致命项）。
+> **本表与「剩余占位符现状」表的分工**：上表逐项给现状与影响，供上线前逐条勾；「剩余占位符现状」表给全局快照。**两表都不得写成「已完成」而掩盖缺口**——目前内容侧仍缺营业时间文案与 LinkedIn / WeChat 外链配置；EdgeOne 环境变量已配置，但表单浏览器提交、邮件送达与垃圾邮件文件夹检查仍待用户做一次真实端到端验收。
 
 ### 9.2 公司事实与商务条款（类别 B）
 
-| 勾选 | 数据项 | 出现在哪 | 缺失时页面如何占位 |
+| 勾选 | 数据项 | 出现在哪 | 当前状态 |
 |---|---|---|---|
-| ☐ | 成立年份 `facts.founded_year` | 首页信任条、关于页 | `[TBD]`；信任条该项在正式构建中隐藏 |
-| ☐ | 出口国家/地区数 `facts.export_countries` | 首页信任条、关于页 | 同上 |
-| ☐ | 年产能 `facts.annual_capacity` | 关于页 | `[TBD]` |
-| ☐ | 员工人数 `facts.employees` | 关于页 | `[TBD]` |
-| ☐ | 常规交期 `facts.lead_time` | 联系页响应时效、产品页采购流程 | `[TBD]`；**不写具体天数** |
-| ☐ | 样品政策 `facts.sample_policy` | FAQ、产品页 | `[TBD]` |
-| ☐ | 付款方式 `facts.payment_terms` | FAQ、联系页 | `[TBD]` |
-| ☐ | 支持的贸易术语 `facts.incoterms` | FAQ、联系页 | `[TBD]` |
-| ☐ | 主要装运港 `facts.main_ports` | 关于页、FAQ | `[TBD]` |
-| ☐ | 常规起订量 `facts.moq_default` | FAQ | `[TBD]` |
+| ☑ | 出口市场 `facts.export_countries` | 首页信任条、关于页 | 已回填八大出口区域；首页数字条另按已确认口径展示 `30+` 个国家/地区 |
+| ☑ | 年产能 `facts.annual_capacity` | 关于页 | 已回填 `20000` 吨 |
+| ☑ | 员工人数 `facts.employees` | 关于页 | 已回填 `5-15` 人 |
+| ☑ | 常规交期 `facts.lead_time` | 联系页响应时效、产品页采购流程 | 已回填 `7`；页面按「大部分产品现货，款到后约一周」表述 |
+| ☑ | 样品政策 `facts.sample_policy` | FAQ、产品页 | 已回填免费提供样品检测 |
+| ☑ | 付款方式 `facts.payment_terms` | FAQ、联系页 | 已回填 `T/T, L/C at sight` |
+| ☑ | 支持的贸易术语 `facts.incoterms` | FAQ、联系页 | 已回填 `EXW, FOB, CFR, CIF` |
+| ☑ | 主要装运港 `facts.main_ports` | 关于页、FAQ | 已回填上海、青岛、宁波、天津 |
+| ☑ | 常规起订量 `facts.moq_default` | FAQ | 已回填 `20GP`；钼酸钠按产品数据单独为 1 吨 |
+
+> `facts.founded_year` 已于第十六批从键白名单、配置与页面中移除，**无需提供、全站不展示公司成立年份**；创始人 Mr Wang 近 20 年从业经验只归属个人/团队，不写成公司历史。
 
 ### 9.3 认证与资质（类别 B）
 
@@ -2070,22 +2080,22 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 
 > **红线**：ISO / HACCP / Halal / Kosher / GMP / REACH 等任何认证，**在用户提供证书编号前一律不得出现在页面上**。宁可整块不渲染，也不得写「已通过 ISO 9001」这类无据表述。
 
-### 9.4 产品数据（类别 B，30 条逐条核对）
+### 9.4 产品数据（类别 B，42 条逐条核对）
 
-产品数据**已由用户提供真实资料**（TDS-SDS-2026-01 Rev 1.0），`flags.sample_product_list` 应置 `false`。以下为**仍需用户确认或回填**的项：
+现行 `content/products.json` 含 **42 个 published 产品**，`flags.sample_product_list` 为 `false`。原源文档产品来自 TDS-SDS-2026-01 Rev 1.0，后续新增产品按各批有效资料录入；以下为仍需用户确认或回填的项：
 
 | 勾选 | 数据项 | 出现在哪 | 缺失时页面如何占位 |
 |---|---|---|---|
-| ☐ | **30 条产品清单确认**（是否全部为在售产品、是否有应下架项） | 全站 | 已按真实资料录入；确认前 `flags.sample_product_list` 保持 `false` 但需用户签字确认 |
-| ☐ | **每条产品的行业归属确认**（`industries[]`，1–3 个，第一个为主行业） | 行业页产品表、产品页 chip 组 | 已按源文档 Main applications 判定；**需用户确认映射是否准确**（错判会让采购方在错误的行业页找不到货） |
+| ☑ | **42 条产品清单确认**（是否全部为在售产品、是否有应下架项） | 全站 | 第二十八批已按用户明确清单完成新增与下架；后续再调整需重新确认 |
+| ☑ | **每条产品的行业归属确认**（`industries[]`，1–3 个，第一个为主行业） | 行业页产品表、产品页 chip 组 | 第二十八批已由用户清单确认 7 行业、55 条跨行业展开；后续调整需重新确认，错判会让采购方在错误的行业页找不到货 |
 | ☐ | 每条产品的五语名称 | 产品页 H1、表格、表单下拉 | 语言包缺失 → 构建失败（类别 A） |
-| ☐ | CAS 号复核（30 条已录入，含多值写法） | 产品页、产品表、JSON-LD | 已录入；**需用户逐条复核**；多值写法需确认是否保留括号说明 |
-| ☐ | **HS 编码（30 条全部缺失）** | 产品页、产品表 | 全部 `[TBD]` → **触发 §5.4.4，HS 列整列隐藏**。需用户确认位数口径（6 / 8 / 10 位）后回填 |
+| ☐ | CAS 号复核（42 条已录入，含多值写法） | 产品页、产品表、JSON-LD | 已录入；**需用户逐条复核**；多值写法需确认是否保留括号说明 |
+| ☐ | **HS 编码（42 条全部缺失）** | 产品页、产品表 | 全部 `[TBD]` → **触发 §5.4.4，HS 列整列隐藏**。需用户确认位数口径（6 / 8 / 10 位）后回填 |
 | ☐ | 外观枚举确认（含黑色颗粒、灰黑块状等非白色项） | 产品页、产品表 | 已按源文档录入；需确认枚举 code 与 `dict` 文案。**抽象图形不参与外观表达**（§5.4.3 v3 裁决） |
 | ☐ | 等级枚举确认（多等级产品的主等级选择） | 产品页、产品表 | 已按源文档录入；**主等级选择需用户确认**（影响首页与表格的默认展示） |
-| ☐ | 规格项限值与检验方法（每条 5–10 项） | 产品页规格表 | 已按源文档 Specification 与 Test method 列录入；**需用户确认限值是否可公开** |
+| ☐ | 规格项限值与检验方法（每条 5–10 项） | 产品页规格表 | 原源文档可映射产品按 Specification 与 Test method 列录入；后增产品须按实际报价 / 批次 COA 复核，**并需用户确认限值是否可公开** |
 | ☐ | 包装短文案与完整描述（语言包） | 产品表、产品页 | 语言包缺失 → 构建失败（类别 A） |
-| ☐ | 起订量 MOQ（30 条全部缺失） | 产品页、产品表 | `[TBD]` |
+| ☐ | 起订量 MOQ（42 条已录入） | 产品页、产品表 | 当前 41 条为 `20gp`、`sodium-molybdate` 为 `one_tonne`；需用户复核是否存在其他例外，不得再写成全部 `[TBD]` |
 | ☐ | 保质期（源文档有真实值，含英文叙述） | 产品页 | 已录入；建议在语言包提供本地化覆盖 |
 | ☐ | 应用场景（每条 3–5 项，五语） | 产品页 | 语言包缺失 → 构建失败（类别 A） |
 | ☐ | 产品缩略图（**可选**） | 产品页 | 无图时使用抽象图形，**抽象图形不表达产品颜色**——统一用品牌色与中性色描边，**不得按 `appearance` 着色、不得画成白色晶体**（§5.4.3 v3 裁决）。外观信息由 `dict.appearance` 文字承担 |
@@ -2123,7 +2133,7 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | ☐ | **SDS 由合格安全专业人员审核签字**，记录修订号与修订日期 | §3.2 第 6 条、§3.3 | **签字前不得以任何形式提供 SDS**；文档区块文案只能写「可按需提供」。签字后以 `status: "final"` 上线 |
 | ☐ | **真实批次 COA**：用自有批次或第三方实验室数据替换 Typical result 列 | §3.2 第 3 条 | 典型值不公开；替换后的真实批次数据**由用户决定是否上线**（当前 `documents[]` 保持空数组） |
 
-> **这两项到位前，页面不得提供任何 SDS 或批次 COA 下载**（v2 追加）。当前 30 个产品的 `documents[]` 全部为空数组，产品页文档区块只显示 `available_on_request` 文案，**不渲染卡片、不渲染计数、不渲染任何下载链接**。扩展 `documents[]` schema（§5.4.8）是为将来用户提供正式文件时不返工，**不是**为了现在放模板文件上线。
+> **这两项到位前，页面不得提供任何 SDS 或批次 COA 下载**（v2 追加）。当前 42 个产品的 `documents[]` 全部为空数组，产品页文档区块只显示 `available_on_request` 文案，**不渲染卡片、不渲染计数、不渲染任何下载链接**。扩展 `documents[]` schema（§5.4.8）是为将来用户提供正式文件时不返工，**不是**为了现在放模板文件上线。
 > 用户提供正式文件后：SDS 必须以 `status: "final"` 录入（`template` 会被 V37 阻断）；COA 若仍为模板，须以 `status: "template"` 录入并显示警告 chip，同时由内容侧人工确认文件内不含典型值（W16 提示）。
 | ☐ | 运输分类（UN 号 / 类别 / 包装类别）按现行 IMDG Code 版次确认 | §3.2 第 4 条 | 站点不展示运输分类；确认结果供销售报价时使用 |
 | ☐ | REACH 注册状态与欧盟进口商核实；SDS 需备目的地国家语言版本 | §3.2 第 5 条 | 站点不展示 REACH 声明；**在用户提供证据前不得写「REACH 已注册」** |
@@ -2141,18 +2151,18 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 
 | 砍掉 | 代价 | 页面数变化 |
 |---|---|---|
-| 第 1 档：全部 P1（F19–F26） | 少了筛选、文档下载、mailto 预填、WhatsApp、相关产品、行业 FAQ、多语言 og 图、站内搜索。**核心转化路径完整保留** | 不变（226） |
-| 第 2 档：日语 + 韩语 | 只保留 en / es / ar。**语言按前缀独立生成，删语言只需从 `site.locales[]` 与 `content/locales/` 移除对应项，不影响其他语言**。日韩是目标市场，长期必须补回 | 226 → 136 |
-| 第 3 档：隐私页（决策 1 若选不设） | 合规风险，**不建议砍**（表单收集个人数据 + 欧美目标市场） | 226 → 221 |
+| 第 1 档：全部 P1（F19–F26） | 少了筛选、文档下载、mailto 预填、WhatsApp、相关产品、行业 FAQ、多语言 og 图、站内搜索。**核心转化路径完整保留** | 不变（291） |
+| 第 2 档：日语 + 韩语 | 只保留 en / es / ar。**语言按前缀独立生成，删语言只需从 `site.locales[]` 与 `content/locales/` 移除对应项，不影响其他语言**。日韩是目标市场，长期必须补回 | 291 → 175 |
+| 第 3 档：隐私页（决策 1 若选不设） | 合规风险，**不建议砍**（表单收集个人数据 + 欧美目标市场） | 291 → 286 |
 | **不可砍** | 五语中的 en / es / ar、询盘表单、SEO head、canonical/hreflang/sitemap、结构化数据、构建校验、RTL 支持 | — |
 
-**最小可上线形态**：en + es + ar 三语、无 P1、无隐私页 = **133 个页面**（44 × 3 + 1）。但这已砍到合规边缘，仅在极端时间压力下使用。
+**最小可上线形态**：en + es + ar 三语、无 P1、无隐私页 = **172 个 HTML 页面**（57 × 3 + 1，含三语指南与根 404；sitemap 171）。但这已砍到合规边缘，仅在极端时间压力下使用。
 
 ---
 
 ## 最大风险
 
-**HS 编码 30 条全缺、MOQ 30 条全缺、`facts` 全部 `[TBD]`、认证清单为空——站点在技术上可交付且产品数据已来自真实资料，但 HS 编码缺失会直接导致采购方无法自行预估关税与清关成本（当前已按 §5.4.4 整列隐藏以规避假信息，代价是丢失一个采购决策关键字段）；同时 SDS 未签字不得提供、COA 典型值不得公开，文档区块的「可按需提供」是一个尚未确认可兑现的承诺。**
+**HS 编码 42 条全缺、认证清单为空——站点在技术上可交付，42 条 MOQ 已录入（41 条 `20gp`、1 条 `one_tonne`），`facts` 已有真实值、不再全部 `[TBD]`。HS 编码缺失会直接导致采购方无法自行预估关税与清关成本（当前已按 §5.4.4 整列隐藏以规避假信息，代价是丢失一个采购决策关键字段）；第二十八批 13 个新品没有原源文档 Typical result 映射，规格仍须以实际报价 / 批次 COA 复核。同时 SDS 未签字不得提供、COA 典型值不得公开，文档区块的「可按需提供」是一个尚未确认可兑现的承诺。**
 
 ---
 
@@ -2170,13 +2180,13 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
    - **注意**：换平台后 `deploy/headers` / `deploy/redirects` 需复制进 `dist/`（`src/build.mjs` 当前不拷贝 `deploy/`，需手工复制或由前端加一步）。
 
 3. **HS 编码与行业归属的处理方式？**（v2 更新：原「35 条示例产品」问题已由真实资料解决；**第八批更新：HS 已由用户明确「先不用展示」**）
-   - 现状：30 条产品来自用户提供的 TDS-SDS-2026-01 Rev 1.0（源文档 28 个产品 + 2 条变体拆分），**HS 编码 30 条全缺**（源文档无此列），`flags.sample_product_list` 应置 `false`。
+   - 现状：当前 **42 个 published 产品**为混合来源——原源文档 28 个产品经变体拆分并经历后续下架，加上各批新增产品；第二十八批新增 13 个、下架 11 个。**HS 编码 42 条全缺**，`flags.sample_product_list` 为 `false`。
    - **第八批结论：按选项 A 执行且用户已确认**——先按 §5.4.4 **整列隐藏 HS**（产品表与属性区均不渲染）。用户后续回填任一条 HS 并确认位数口径（6 / 8 / 10 位）后，整列自动出现。
    - 另需用户确认：**每条产品的 `industries[]` 行业归属**（内容侧按源文档 Main applications 判定，1–3 个，第一个为主行业）。错判会让采购方在错误的行业页找不到货，**这是本次变更引入的新风险点**。
 
 4. **（v3 新增）接受两项部署降级？**——这两项由平台硬约束决定，**已按降级落地，需用户知情确认**：
-   - **尾斜杠 301 不保证**：`/products` 访问时**不保证** 301 到 `/products/`。原因：EdgeOne `redirects` 上限 100 条 < 所需的 225 条，通配写法会打断全部 CSS/JS/图片加载。兜底：每页 canonical（已实测 225/225 指向自身）+ 上线前实测（§7.7、§8.3）。**风险**：若无尾斜杠路径返回 200，同一页面会有两个可访问 URL，搜索引擎靠 canonical 收敛。
-   - **HSTS 默认不启用**：启用条件为「正式域名已绑定 + HTTPS 验证通过 + 用户确认子域清单」，并建议先 `max-age=300` 灰度（§7.7、§8.4）。**风险**：未启用期间缺少 HSTS 保护，但 HTTPS 本身由平台强制。**第八批更新**：域名已确定为 `https://www.e-dochem.com`，**启用条件 ① 已满足**，仍需 ② 子域清单确认与 ③ 灰度流程。
+   - **尾斜杠 301 不保证**：`/products` 访问时**不保证** 301 到 `/products/`。原因：EdgeOne `redirects` 上限 100 条 < 当前所需的 290 条，通配写法会打断全部 CSS/JS/图片加载。兜底：每页 canonical（已实测 290/290 指向自身）+ 上线前实测（§7.7、§8.3）。**风险**：若无尾斜杠路径返回 200，同一页面会有两个可访问 URL，搜索引擎靠 canonical 收敛。
+   - **HSTS 当前已启用**：正式域名已绑定且 HTTPS 已验证，当前响应头为 `Strict-Transport-Security: max-age=31536000`，不再处于「默认未启用」状态。启用前的子域确认与灰度过程作为历史记录保留；后续调整仍须评估 `includeSubDomains` 与长缓存的不可逆影响（§7.7、§8.4）。
    - **若用户不接受降级**：尾斜杠需在 EdgeOne 控制台用规则引擎补齐（**该能力未验证**），或改用支持目录级重定向的托管平台。
 
 5. **（第八批新增）主域方向已定：www**——`seo.canonical_base` = `https://www.e-dochem.com`，**`deploy/optional/edgeone.www.json` 的 apex → www 301 已具备启用条件**（部署侧正在合并进主配置）。**该决策已关闭，不再需要用户拍板**；此处保留记录以便追溯：方向一旦与 `canonical_base` 不一致，canonical / sitemap / hreflang 会全部指向被 301 走的地址，**SEO 直接失效**——合并配置时必须核对方向。
@@ -3224,3 +3234,41 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 ### 规则与总量状态
 
 **未新增、未重编规则编号**；产品 31 → **40**，页面 241 → **286**，sitemap 240 → **285**。警告 150 → **180**、占位 38 → **47**，主要来自新增产品的 HS 待回填、文档按需提供与规格提示；油田钻井仍按真实空态保留 W13，不代填归属。
+
+---
+
+## v3 契约变更记录 · 第二十八批（行业目录完整重置 + 13 个新品）
+
+> **变更日期**：2026-12-28
+> **触发原因**：用户要求去掉食品添加剂类目，并按明确清单完整重置皮革、水处理、农业、工业、油田钻井产品，同时铝工业移除片碱；用户选择「按清单完整重置」，确认补建缺失产品并下架不再属于任何保留类目的旧产品。
+> **变更范围**：`content/products.json`、`content/industries.json`、五语 `content/locales/*.json`、`src/build/contract.mjs`、`src/build/assets.mjs`、`src/build/schema.mjs`、`src/build.mjs`、`docs/`。
+> **规则编号状态**：**未新增、未重编任何规则编号**；行业数量继续由 `INDUSTRY_SLUGS.length` 动态驱动，既有五语、SEO、CSP、产品与行业数据契约不变。
+
+### 逐条变更
+
+| # | 变更 | 落在哪节 / 文件 | 关键决定 |
+|---|---|---|---|
+| 109 | **删除食品添加剂行业** | `content/industries.json`、`src/build/contract.mjs`、`src/build/assets.mjs`、`src/build/schema.mjs`、五语行业与 SEO 文案 | `food-additives` 行业、icon 白名单、场景图构建映射及五语入口全部移除；行业由 8 个调整为 **7 个**，order 重排为 1–7；首页、About、页脚、行业总览、Organization description 同步为七行业且不含食品；**Organization.knowsAbout 同步去除 `Food additives`（`src/build/schema.mjs` 已修）** |
+| 110 | **按用户清单完整重置行业归属** | `content/products.json` | 饲料 12、皮革 8、工业 5、农业 11、水处理 8、铝工业 3、油田钻井 8；跨行业展开共 **55 行**。水处理与油田中的 PAC / 聚合氯化铝统一映射 `polyaluminium-chloride`，PAM 保留阴离子与阳离子两个变体；二水与无水氯化钙均归属工业和油田；铝工业不再含片碱 |
+| 111 | **新增 13 个 published 产品** | `content/products.json`、五语 `product.<slug>` 与 `dict` | 新增三水乙酸钠、二水草酸、冰醋酸、无水氯化铁、磷酸二氢钾、七水硫酸镁、五水硫酸铜、腐植酸钾、腐植酸钠、十水硼砂、氯化钠、六水氯化镁、氯化钾。产品总数 40 → **42**；默认 MOQ `20gp`，HS 继续 `[TBD]` 并隐藏，五语名称、用途、包装、保质期、CTA、SEO 与规格标签齐全 |
+| 112 | **下架 11 个旧产品并清理旧 URL** | `content/products.json`、五语 `product.<slug>` 与对应 SEO | 下架 `cobalt-sulphate-heptahydrate`、`edta`、`eddha-fe-6`、`disodium-octaborate-tetrahydrate`、`sodium-hexametaphosphate`、`caustic-soda-flakes`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`soda-ash`、`sodium-bicarbonate`、`calcium-carbide`；构建产物不保留其 55 个五语详情页，食品行业 5 页亦不再生成，历史数据可由 Git 恢复 |
+| 113 | **化学物质身份与宣传边界** | 13 个新品的 CAS / formula / molecular_weight / standard / specs | 三水乙酸钠 CAS `6131-90-4`、二水草酸 `6153-56-6`、无水氯化铁 `7705-08-0`、十水硼砂 `1303-96-4` 等均按具体水合物建档；腐植酸钾/钠按天然混合物写 `Complex organic mixture` 与 `Not applicable (mixture)`，不虚构固定分子式或分子量；硫酸铜仅写作物营养和肥料配方用途，不作农药功效宣传；规格最终以实际报价与批次 COA 为准 |
+| 114 | **索引仅发布有效产品与行业** | `src/build.mjs`、sitemap、`llms.txt` | `buildLlmsTxt` 输入由全部产品改为 `publishedProducts`，避免未来 draft 产品进入 AI 索引；本批 sitemap 仅含 42 个发布产品及 7 个行业，`llms.txt` 同样为 42 个产品，不包含下架产品或食品行业旧链接 |
+| 115 | **清理 SEO 与死字典警告** | 五语 `content/locales/*.json` | 英文行业 SEO description 与西语指南 SEO description 均缩至各语言上限内；按 `products.json` 实际使用的 appearance、grade、specs[].item 清理五语未使用字典键，不删除仍在用标签，W04 / W14 清零 |
+| 116 | **五语行业正文与 SEO 去除旧产品自然语言残留** | 五语 `industry.<slug>`、`seo["industry.<slug>"]`、`docs/content-plan.md` | 独立复验发现旧产品不仅存在于 URL，也残留于行业 intro / applications / meta description。已按当前 products.json 重写五语七个行业范围与真实应用场景，清除碳酸氢钠、片碱、纯碱、EDTA、EDDHA、电石、八硼酸盐等下架产品，以及钾明矾、硫酸铝、氯化铵等错行业举例；检验方法中的合法 EDTA 与硼砂产品的辨别性对照不做机械删除。五语下架名称/别名及错行业产品扫描 failureCount=0，content-plan 的 295 条 TDK 与行业英文正文同步 |
+
+### 磁盘现状核对（第二十八批，2026-12-28）
+
+| 项 | 现状 | 结论 |
+|---|---|---|
+| `node src/build.mjs` / `npm run check` | 阻断 **0** / HTML **291** / sitemap **290** / 警告 **178** / 占位 **49** | ✅ 渲染后 V35 / V41 / V27 / CSP 全过；W04 / W14 均为 0。`npm run check:typical` 仅覆盖原源文档可映射的 17 节；13 个新品无 Typical result 源映射，另查其 products.json 与五语 product 子树 typical 字段/表述命中 0，最终仍须以报价与批次 COA 复核 |
+| 产品与行业数量 | **42** 产品、**7** 行业、行业展开 **55** 行 | ✅ 七行业数量逐项与用户清单一致 |
+| 新品五语页面 | 13 × 5 = **65** 页 | ✅ 全部生成，canonical、Product / BreadcrumbList JSON-LD、`lang/dir` 正确，阿语 RTL 正常，无 `[TBD]` 泄露 |
+| 旧 URL 清理 | 11 × 5 = **55** 个下架产品页 + **5** 个食品行业页 | ✅ 全部不再生成；sitemap 与 `llms.txt` 无旧条目 |
+| 内部链接 | 扫描 **291** 个 HTML 的站内 `href` | ✅ 死链 **0**；无下架产品或食品行业链接残留 |
+| 产品中心体积 | en 56,226 / es 58,492 / ar 66,071 / ja 59,678 / ko 58,377 B | ✅ 五语均低于 80 KiB（81,920 B）红线，最大阿语页较上批进一步下降 |
+| CSS | `app.eff2c244.css` | ✅ 本批无样式代码变更，CSP 不变 |
+
+### 规则与总量状态
+
+**未新增、未重编规则编号**；产品 40 → **42**，行业 8 → **7**，行业展开行 76 → **55**，页面 286 → **291**，sitemap 285 → **290**。HTML 增加 5 的净变化来自：新增 65 个产品页，移除 55 个旧产品页与 5 个食品行业页。

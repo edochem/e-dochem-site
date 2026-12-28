@@ -21,7 +21,7 @@ export function organization(site, ctx) {
     alternateName: clean(site.brand.name),
     url: site.seo.canonical_base + '/',
     logo: site.seo.canonical_base + site.brand.logo,
-    description: 'Exporter and supplier of powder and crystalline basic chemicals for animal feed, food, leather, industrial manufacturing, agriculture, water treatment, aluminium and oilfield drilling, supplying to buyer specification with COA, MSDS and TDS. A trading supplier, not a manufacturer.',
+    description: 'Exporter and supplier of powder and crystalline basic chemicals for animal feed, leather, industrial manufacturing, agriculture, water treatment, aluminium and oilfield drilling, supplying to buyer specification with COA, MSDS and TDS. A trading supplier, not a manufacturer.',
   };
   if (notTbd(site.contact?.email)) node.email = clean(site.contact.email);
   if (site.contact?.phone && !site.contact.phone.includes('{{')) node.telephone = clean(site.contact.phone);
@@ -39,7 +39,7 @@ export function organization(site, ctx) {
   if (regions.length) node.areaServed = regions.map((name) => ({ '@type': 'Place', name }));
   // knowsAbout：向搜索引擎与 AI 声明实体专业领域（仅真实应用行业与代表产品，不虚构认证）
   node.knowsAbout = [
-    'Basic chemicals export', 'Feed additives', 'Food additives', 'Leather processing chemicals',
+    'Basic chemicals export', 'Feed additives', 'Leather processing chemicals',
     'Industrial chemicals', 'Agricultural chemicals', 'Water treatment chemicals',
     'Aluminium industry chemicals', 'Oilfield drilling chemicals', 'Calcium formate', 'Sodium formate',
     'Sodium molybdate', 'Polyacrylamide', 'Polyaluminium chloride', 'Manganese sulfate',

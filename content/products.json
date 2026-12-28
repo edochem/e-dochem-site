@@ -2,8 +2,7 @@
   {
     "slug": "calcium-formate",
     "industries": [
-      "feed-additives",
-      "industrial-manufacturing"
+      "feed-additives"
     ],
     "cas": "544-17-2",
     "hs_code": "[TBD]",
@@ -83,9 +82,8 @@
   {
     "slug": "potassium-formate",
     "industries": [
-      "industrial-manufacturing",
-      "agriculture",
-      "leather-processing"
+      "leather-processing",
+      "oilfield-drilling"
     ],
     "cas": "590-29-4",
     "hs_code": "[TBD]",
@@ -154,9 +152,9 @@
   {
     "slug": "sodium-formate",
     "industries": [
-      "industrial-manufacturing",
+      "feed-additives",
       "leather-processing",
-      "feed-additives"
+      "oilfield-drilling"
     ],
     "cas": "141-53-7",
     "hs_code": "[TBD]",
@@ -301,7 +299,7 @@
     "slug": "polyacrylamide-anionic",
     "industries": [
       "water-treatment",
-      "industrial-manufacturing"
+      "oilfield-drilling"
     ],
     "cas": "9003-05-8",
     "hs_code": "[TBD]",
@@ -366,7 +364,7 @@
     "slug": "polyacrylamide-cationic",
     "industries": [
       "water-treatment",
-      "industrial-manufacturing"
+      "oilfield-drilling"
     ],
     "cas": "9003-05-8",
     "hs_code": "[TBD]",
@@ -431,7 +429,7 @@
     "slug": "polyaluminium-chloride",
     "industries": [
       "water-treatment",
-      "industrial-manufacturing"
+      "oilfield-drilling"
     ],
     "cas": "1327-41-9",
     "hs_code": "[TBD]",
@@ -515,8 +513,7 @@
   {
     "slug": "potassium-fluoroborate",
     "industries": [
-      "aluminum-industry",
-      "industrial-manufacturing"
+      "aluminum-industry"
     ],
     "cas": "14075-53-7",
     "hs_code": "[TBD]",
@@ -585,8 +582,7 @@
   {
     "slug": "synthetic-cryolite",
     "industries": [
-      "aluminum-industry",
-      "industrial-manufacturing"
+      "aluminum-industry"
     ],
     "cas": "15096-52-3",
     "hs_code": "[TBD]",
@@ -670,8 +666,7 @@
   {
     "slug": "potassium-fluoroaluminate",
     "industries": [
-      "aluminum-industry",
-      "industrial-manufacturing"
+      "aluminum-industry"
     ],
     "cas": "13775-52-5",
     "hs_code": "[TBD]",
@@ -828,109 +823,8 @@
     "status": "published"
   },
   {
-    "slug": "cobalt-sulphate-heptahydrate",
-    "industries": [
-      "industrial-manufacturing"
-    ],
-    "cas": "10026-24-1",
-    "hs_code": "[TBD]",
-    "formula": "CoSO₄·7H₂O",
-    "molecular_weight": "281.11",
-    "standard": "GB/T 26523—2022",
-    "appearance": "rose_red_crystals",
-    "grade": "refined_grade",
-    "grades": [
-      "refined_grade",
-      "battery_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "Rose-red crystals",
-        "method": "Visual"
-      },
-      {
-        "item": "cobalt_co_pct",
-        "value": "≥ 20.5",
-        "method": "Potentiometric titration"
-      },
-      {
-        "item": "water_insoluble_matter_pct",
-        "value": "≤ 0.01",
-        "method": "Gravimetric"
-      },
-      {
-        "item": "nickel_ni_pct",
-        "value": "≤ 0.002",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "iron_fe_pct",
-        "value": "≤ 0.001",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "copper_cu_pct",
-        "value": "≤ 0.001",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "manganese_mn_pct",
-        "value": "≤ 0.002",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "zinc_zn_pct",
-        "value": "≤ 0.001",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "calcium_ca_pct",
-        "value": "≤ 0.001",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "magnesium_mg_pct",
-        "value": "≤ 0.003",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "chromium_cr_pct",
-        "value": "≤ 0.001",
-        "method": "ICP-OES"
-      },
-      {
-        "item": "cadmium_cd_pct",
-        "value": "≤ 0.001",
-        "method": "ICP-MS"
-      },
-      {
-        "item": "lead_pb_pct",
-        "value": "≤ 0.001",
-        "method": "ICP-MS"
-      },
-      {
-        "item": "arsenic_as_pct",
-        "value": "≤ 0.001",
-        "method": "Atomic fluorescence spectrometry"
-      },
-      {
-        "item": "sodium_na_pct",
-        "value": "≤ 0.003",
-        "method": "Flame photometry"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 12,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
     "slug": "potassium-carbonate",
     "industries": [
-      "industrial-manufacturing",
       "agriculture"
     ],
     "cas": "584-08-7",
@@ -982,7 +876,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 13,
+    "order": 12,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -990,7 +884,8 @@
   {
     "slug": "calcium-chloride-dihydrate",
     "industries": [
-      "industrial-manufacturing"
+      "industrial-manufacturing",
+      "oilfield-drilling"
     ],
     "cas": "10035-04-8",
     "hs_code": "[TBD]",
@@ -1036,7 +931,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 14,
+    "order": 13,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -1044,7 +939,8 @@
   {
     "slug": "calcium-chloride-anhydrous",
     "industries": [
-      "industrial-manufacturing"
+      "industrial-manufacturing",
+      "oilfield-drilling"
     ],
     "cas": "10043-52-4",
     "hs_code": "[TBD]",
@@ -1090,7 +986,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 15,
+    "order": 14,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -1154,335 +1050,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 16,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "edta",
-    "industries": [
-      "water-treatment",
-      "industrial-manufacturing"
-    ],
-    "cas": "60-00-4",
-    "hs_code": "[TBD]",
-    "formula": "C₁₀H₁₆N₂O₈",
-    "molecular_weight": "292.24",
-    "standard": "Enterprise standard / GB/T 1401 (salts)",
-    "appearance": "white_crystalline_powder",
-    "grade": "industrial_grade",
-    "grades": [
-      "industrial_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "White crystalline powder",
-        "method": "Visual"
-      },
-      {
-        "item": "assay_c10h16n2o8_pct",
-        "value": "≥ 99.0",
-        "method": "Complexometric / acid–base titration"
-      },
-      {
-        "item": "moisture_pct",
-        "value": "≤ 0.2",
-        "method": "Loss on drying, 105 °C"
-      },
-      {
-        "item": "chloride_cl_pct",
-        "value": "≤ 0.05",
-        "method": "Potentiometric titration"
-      },
-      {
-        "item": "sulphate_so4_pct",
-        "value": "≤ 0.05",
-        "method": "Turbidimetric"
-      },
-      {
-        "item": "iron_fe_pct",
-        "value": "≤ 0.001",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "heavy_metals_as_pb_pct",
-        "value": "≤ 0.001",
-        "method": "Sulphide colorimetry"
-      },
-      {
-        "item": "chelation_value_mg_caco3_g",
-        "value": "≥ 330",
-        "method": "Titration with calcium standard"
-      },
-      {
-        "item": "ph_saturated_solution",
-        "value": "2.5 – 3.0",
-        "method": "Glass electrode"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 17,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "eddha-fe-6",
-    "industries": [
-      "agriculture"
-    ],
-    "cas": "16455-61-1",
-    "hs_code": "[TBD]",
-    "formula": "C₁₈H₁₆N₂O₆FeNa",
-    "molecular_weight": "435.2 (nominal)",
-    "standard": "Enterprise standard; EU Fertilising Products Regulation (EU) 2019/1009 chelated micronutrient",
-    "appearance": "dark_red_brown_to_black_micro_granules_or_powder",
-    "grade": "agricultural_grade",
-    "grades": [
-      "agricultural_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "Dark red-brown to black powder, micro-granule or granule",
-        "method": "Visual"
-      },
-      {
-        "item": "chelated_iron_fe_pct",
-        "value": "6.0 ± 0.3",
-        "method": "AAS / ICP-OES"
-      },
-      {
-        "item": "ortho_ortho_isomer_o_o_pct",
-        "value": "≥ 4.8",
-        "method": "HPLC"
-      },
-      {
-        "item": "water_insoluble_matter_pct",
-        "value": "≤ 0.1",
-        "method": "Gravimetric"
-      },
-      {
-        "item": "moisture_pct",
-        "value": "≤ 5.0",
-        "method": "Loss on drying, 105 °C"
-      },
-      {
-        "item": "ph_1_pct_aqueous_solution",
-        "value": "7.0 – 9.0",
-        "method": "Glass electrode"
-      },
-      {
-        "item": "solubility_in_water",
-        "value": "100% soluble, clear dark red solution",
-        "method": "Visual, 1% solution"
-      },
-      {
-        "item": "chloride_cl_pct",
-        "value": "≤ 0.1",
-        "method": "Potentiometric titration"
-      },
-      {
-        "item": "particle_size_2_4_mm_granule_pct",
-        "value": "≥ 90",
-        "method": "Test sieve"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "36 months in unopened packaging, dry conditions",
-    "order": 18,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "disodium-octaborate-tetrahydrate",
-    "industries": [
-      "agriculture",
-      "industrial-manufacturing"
-    ],
-    "cas": "12280-03-4",
-    "hs_code": "[TBD]",
-    "formula": "Na₂B₈O₁₃·4H₂O",
-    "molecular_weight": "412.52",
-    "standard": "Enterprise standard (agricultural boron fertiliser)",
-    "appearance": "white_crystalline_powder",
-    "grade": "agricultural_grade",
-    "grades": [
-      "agricultural_grade",
-      "industrial_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "White crystalline powder, free-flowing",
-        "method": "Visual"
-      },
-      {
-        "item": "assay_na2b8o13_4h2o_pct",
-        "value": "≥ 99.0",
-        "method": "Titration after ion exchange"
-      },
-      {
-        "item": "boron_b_pct",
-        "value": "≥ 20.5",
-        "method": "Titration / ICP-OES"
-      },
-      {
-        "item": "boric_oxide_equivalent_b2o3_pct",
-        "value": "66.0 – 68.5",
-        "method": "Calculated from B"
-      },
-      {
-        "item": "water_insoluble_matter_pct",
-        "value": "≤ 0.1",
-        "method": "Gravimetric"
-      },
-      {
-        "item": "ph_1_pct_aqueous_solution",
-        "value": "7.0 – 8.5",
-        "method": "Glass electrode"
-      },
-      {
-        "item": "moisture_free_water_pct",
-        "value": "≤ 1.0",
-        "method": "Loss on drying, 105 °C"
-      },
-      {
-        "item": "sieve_residue_325_mesh_pct",
-        "value": "≤ 0.5",
-        "method": "Test sieve"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "36 months in unopened packaging, dry conditions",
-    "order": 19,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "sodium-hexametaphosphate",
-    "industries": [
-      "water-treatment",
-      "food-additives",
-      "industrial-manufacturing"
-    ],
-    "cas": "10124-56-8",
-    "hs_code": "[TBD]",
-    "formula": "(NaPO₃)₆",
-    "molecular_weight": "611.77",
-    "standard": "HG/T 2519—2017",
-    "appearance": "white_powder_or_granules",
-    "grade": "industrial_grade",
-    "grades": [
-      "industrial_grade",
-      "first_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "White powder or granules",
-        "method": "Visual"
-      },
-      {
-        "item": "total_phosphate_as_p2o5_pct",
-        "value": "≥ 68.0",
-        "method": "Quinoline phosphomolybdate gravimetry"
-      },
-      {
-        "item": "inactive_phosphate_as_p2o5_pct",
-        "value": "≤ 7.5",
-        "method": "Ion exchange – titration"
-      },
-      {
-        "item": "water_insoluble_matter_pct",
-        "value": "≤ 0.05",
-        "method": "Gravimetric"
-      },
-      {
-        "item": "iron_fe_pct",
-        "value": "≤ 0.05",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "ph_10_g_l_solution",
-        "value": "5.8 – 7.3",
-        "method": "Glass electrode"
-      },
-      {
-        "item": "solubility_test",
-        "value": "Passes",
-        "method": "Visual"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 20,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "caustic-soda-flakes",
-    "industries": [
-      "industrial-manufacturing",
-      "water-treatment",
-      "aluminum-industry"
-    ],
-    "cas": "1310-73-2",
-    "hs_code": "[TBD]",
-    "formula": "NaOH",
-    "molecular_weight": "40.00",
-    "standard": "GB/T 209—2018",
-    "appearance": "white_flakes",
-    "grade": "industrial_grade",
-    "grades": [
-      "industrial_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "White flakes",
-        "method": "Visual"
-      },
-      {
-        "item": "sodium_hydroxide_naoh_pct",
-        "value": "≥ 99.0",
-        "method": "Acid–base titration"
-      },
-      {
-        "item": "sodium_carbonate_na2co3_pct",
-        "value": "≤ 0.5",
-        "method": "Acid–base titration"
-      },
-      {
-        "item": "sodium_chloride_nacl_pct",
-        "value": "≤ 0.03",
-        "method": "Potentiometric titration"
-      },
-      {
-        "item": "iron_fe2o3_pct",
-        "value": "≤ 0.005",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "silica_sio2_pct",
-        "value": "≤ 0.01",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "sulphate_so4_pct",
-        "value": "≤ 0.005",
-        "method": "Turbidimetric"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 21,
+    "order": 15,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -1490,8 +1058,7 @@
   {
     "slug": "aluminium-sulphate",
     "industries": [
-      "water-treatment",
-      "industrial-manufacturing"
+      "water-treatment"
     ],
     "cas": "10043-01-3",
     "hs_code": "[TBD]",
@@ -1537,7 +1104,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 22,
+    "order": 16,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -1545,8 +1112,6 @@
   {
     "slug": "potash-alum",
     "industries": [
-      "water-treatment",
-      "food-additives",
       "leather-processing"
     ],
     "cas": "7784-24-9 / 10043-67-1 (anhydrous)",
@@ -1599,309 +1164,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 23,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "citric-acid-monohydrate",
-    "industries": [
-      "food-additives",
-      "industrial-manufacturing"
-    ],
-    "cas": "5949-29-1 / 77-92-9 (anhydrous)",
-    "hs_code": "[TBD]",
-    "formula": "C₆H₈O₇·H₂O",
-    "molecular_weight": "210.14",
-    "standard": "GB/T 8269.1—2025",
-    "appearance": "colourless_or_white_crystals",
-    "grade": "premium_grade",
-    "grades": [
-      "premium_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "Colourless or white crystals",
-        "method": "Visual"
-      },
-      {
-        "item": "citric_acid_content_g_100_g",
-        "value": "99.5 – 100.5",
-        "method": "Titration"
-      },
-      {
-        "item": "light_transmittance_pct",
-        "value": "≥ 99.0",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "moisture_g_100_g",
-        "value": "7.5 – 9.0",
-        "method": "Karl Fischer / loss on drying"
-      },
-      {
-        "item": "easy_carbonisable_substances",
-        "value": "≤ 1.0",
-        "method": "Colour comparison after acid digestion"
-      },
-      {
-        "item": "sulphated_ash_g_100_g",
-        "value": "≤ 0.05",
-        "method": "Gravimetric"
-      },
-      {
-        "item": "chloride_g_100_g",
-        "value": "≤ 0.005",
-        "method": "Turbidimetric"
-      },
-      {
-        "item": "sulphate_g_100_g",
-        "value": "≤ 0.015",
-        "method": "Turbidimetric"
-      },
-      {
-        "item": "oxalate_g_100_g",
-        "value": "≤ 0.01",
-        "method": "Colorimetric"
-      },
-      {
-        "item": "calcium_salt_g_100_g",
-        "value": "≤ 0.02",
-        "method": "Titration"
-      },
-      {
-        "item": "iron_mg_kg",
-        "value": "≤ 5",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "water_insoluble_matter",
-        "value": "Filter membrane essentially unchanged, no more than 3 visible particles",
-        "method": "Visual"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 24,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "trisodium-citrate-dihydrate",
-    "industries": [
-      "food-additives",
-      "industrial-manufacturing"
-    ],
-    "cas": "6132-04-3 / 68-04-2 (anhydrous)",
-    "hs_code": "[TBD]",
-    "formula": "C₆H₅Na₃O₇·2H₂O",
-    "molecular_weight": "294.10",
-    "standard": "GB 1886.25—2016",
-    "appearance": "white_crystalline_powder_or_granules",
-    "grade": "food_grade",
-    "grades": [
-      "food_grade",
-      "industrial_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "White crystalline powder or granules",
-        "method": "Visual"
-      },
-      {
-        "item": "assay_on_dry_basis_pct",
-        "value": "99.0 – 100.5",
-        "method": "Anhydrous citric acid titration"
-      },
-      {
-        "item": "light_transmittance_pct",
-        "value": "≥ 95.0",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "moisture_pct",
-        "value": "10.0 – 13.0",
-        "method": "Loss on drying / Karl Fischer"
-      },
-      {
-        "item": "acidity_or_alkalinity",
-        "value": "Passes test",
-        "method": "Indicator test"
-      },
-      {
-        "item": "chloride_pct",
-        "value": "≤ 0.005",
-        "method": "Turbidimetric"
-      },
-      {
-        "item": "sulphate_pct",
-        "value": "≤ 0.01",
-        "method": "Turbidimetric"
-      },
-      {
-        "item": "oxalate_pct",
-        "value": "≤ 0.01",
-        "method": "Colorimetric"
-      },
-      {
-        "item": "calcium_salt_pct",
-        "value": "≤ 0.02",
-        "method": "Titration"
-      },
-      {
-        "item": "iron_salt_mg_kg",
-        "value": "≤ 5",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "lead_pb_mg_kg",
-        "value": "≤ 2.0",
-        "method": "GB 5009.12"
-      },
-      {
-        "item": "arsenic_as_mg_kg",
-        "value": "≤ 1.0",
-        "method": "GB 5009.11"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 25,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "soda-ash",
-    "industries": [
-      "industrial-manufacturing",
-      "water-treatment"
-    ],
-    "cas": "497-19-8",
-    "hs_code": "[TBD]",
-    "formula": "Na₂CO₃",
-    "molecular_weight": "105.99",
-    "standard": "GB/T 210—2022",
-    "appearance": "white_powder_or_dense_granules",
-    "grade": "premium_grade",
-    "grades": [
-      "premium_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "White powder or granules",
-        "method": "Visual"
-      },
-      {
-        "item": "total_alkali_as_na2co3_dry_basis_pct",
-        "value": "≥ 99.2",
-        "method": "Acid–base titration"
-      },
-      {
-        "item": "total_alkali_as_na2co3_wet_basis_pct",
-        "value": "≥ 97.9",
-        "method": "Acid–base titration"
-      },
-      {
-        "item": "chloride_as_nacl_dry_basis_pct",
-        "value": "≤ 0.70",
-        "method": "Potentiometric titration"
-      },
-      {
-        "item": "iron_fe_dry_basis_pct",
-        "value": "≤ 0.0035",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "water_insoluble_matter_pct",
-        "value": "≤ 0.03",
-        "method": "Gravimetric"
-      },
-      {
-        "item": "bulk_density_g_ml",
-        "value": "≥ 0.90",
-        "method": "Cup method"
-      },
-      {
-        "item": "particle_size_residue_on_180_um_sieve_pct",
-        "value": "≥ 70.0",
-        "method": "Test sieve"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "36 months in unopened packaging, dry conditions",
-    "order": 26,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "sodium-bicarbonate",
-    "industries": [
-      "food-additives",
-      "industrial-manufacturing"
-    ],
-    "cas": "144-55-8",
-    "hs_code": "[TBD]",
-    "formula": "NaHCO₃",
-    "molecular_weight": "84.01",
-    "standard": "GB/T 1606—2025",
-    "appearance": "white_crystalline_powder",
-    "grade": "industrial_grade",
-    "grades": [
-      "industrial_grade",
-      "premium_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "White crystalline powder",
-        "method": "Visual"
-      },
-      {
-        "item": "total_alkali_as_nahco3_pct",
-        "value": "≥ 99.5",
-        "method": "Acid–base titration"
-      },
-      {
-        "item": "loss_on_drying_pct",
-        "value": "≤ 0.10",
-        "method": "Gravimetric, 105 °C"
-      },
-      {
-        "item": "ph_10_g_l_solution",
-        "value": "≤ 8.3",
-        "method": "Glass electrode"
-      },
-      {
-        "item": "chloride_as_cl_pct",
-        "value": "≤ 0.05",
-        "method": "Potentiometric titration"
-      },
-      {
-        "item": "iron_fe_pct",
-        "value": "≤ 0.001",
-        "method": "Spectrophotometric"
-      },
-      {
-        "item": "water_insoluble_matter_pct",
-        "value": "≤ 0.01",
-        "method": "Gravimetric"
-      },
-      {
-        "item": "sulphate_as_so4_pct",
-        "value": "≤ 0.02",
-        "method": "Turbidimetric"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 27,
+    "order": 17,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -1909,9 +1172,8 @@
   {
     "slug": "ammonium-chloride",
     "industries": [
-      "industrial-manufacturing",
-      "agriculture",
-      "leather-processing"
+      "leather-processing",
+      "water-treatment"
     ],
     "cas": "12125-02-9",
     "hs_code": "[TBD]",
@@ -1968,7 +1230,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "36 months in unopened packaging, dry conditions",
-    "order": 28,
+    "order": 18,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -1976,8 +1238,7 @@
   {
     "slug": "activated-carbon-coconut-shell",
     "industries": [
-      "water-treatment",
-      "industrial-manufacturing"
+      "water-treatment"
     ],
     "cas": "7440-44-0 / 64365-11-3",
     "hs_code": "[TBD]",
@@ -2043,61 +1304,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "36 months in unopened packaging, dry conditions",
-    "order": 29,
-    "featured": false,
-    "documents": [],
-    "status": "published"
-  },
-  {
-    "slug": "calcium-carbide",
-    "industries": [
-      "industrial-manufacturing"
-    ],
-    "cas": "75-20-7",
-    "hs_code": "[TBD]",
-    "formula": "CaC₂",
-    "molecular_weight": "64.10",
-    "standard": "GB 10665—2004",
-    "appearance": "grey_to_brownish_lumps",
-    "grade": "first_grade",
-    "grades": [
-      "first_grade"
-    ],
-    "specs": [
-      {
-        "item": "appearance",
-        "value": "Grey to brownish lumps, free from fines",
-        "method": "Visual"
-      },
-      {
-        "item": "gas_yield_20_deg_c_101_3_kpa_l_kg",
-        "value": "≥ 295",
-        "method": "GB 10665 gasometer method"
-      },
-      {
-        "item": "phosphine_in_acetylene_pct_v_v",
-        "value": "≤ 0.06",
-        "method": "Gas chromatography"
-      },
-      {
-        "item": "hydrogen_sulphide_in_acetylene_pct_v_v",
-        "value": "≤ 0.10",
-        "method": "Gas chromatography"
-      },
-      {
-        "item": "particle_size_25_50_mm_pct",
-        "value": "≥ 90",
-        "method": "Test sieve"
-      },
-      {
-        "item": "fines_below_2_5_mm_pct",
-        "value": "≤ 5",
-        "method": "Test sieve"
-      }
-    ],
-    "moq": "20gp",
-    "shelf_life": "12 months, dry and sealed",
-    "order": 30,
+    "order": 19,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2105,8 +1312,7 @@
   {
     "slug": "sodium-molybdate",
     "industries": [
-      "agriculture",
-      "industrial-manufacturing"
+      "agriculture"
     ],
     "cas": "10102-40-6",
     "hs_code": "[TBD]",
@@ -2170,7 +1376,7 @@
     ],
     "moq": "one_tonne",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 31,
+    "order": 20,
     "featured": true,
     "documents": [],
     "status": "published"
@@ -2249,7 +1455,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "12 months in unopened packaging, dry conditions",
-    "order": 32,
+    "order": 21,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2298,7 +1504,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 33,
+    "order": 22,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2306,8 +1512,7 @@
   {
     "slug": "calcium-propionate",
     "industries": [
-      "feed-additives",
-      "food-additives"
+      "feed-additives"
     ],
     "cas": "4075-81-4",
     "hs_code": "[TBD]",
@@ -2369,7 +1574,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 34,
+    "order": 23,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2378,8 +1583,7 @@
     "slug": "formic-acid",
     "industries": [
       "feed-additives",
-      "leather-processing",
-      "industrial-manufacturing"
+      "leather-processing"
     ],
     "cas": "64-18-6",
     "hs_code": "[TBD]",
@@ -2431,7 +1635,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, cool and ventilated storage",
-    "order": 35,
+    "order": 24,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2440,7 +1644,7 @@
     "slug": "ferrous-sulphate-monohydrate",
     "industries": [
       "feed-additives",
-      "agriculture"
+      "water-treatment"
     ],
     "cas": "17375-41-6",
     "hs_code": "[TBD]",
@@ -2491,7 +1695,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 36,
+    "order": 25,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2551,7 +1755,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 37,
+    "order": 26,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2630,7 +1834,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 38,
+    "order": 27,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2689,7 +1893,7 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
-    "order": 39,
+    "order": 28,
     "featured": false,
     "documents": [],
     "status": "published"
@@ -2697,8 +1901,7 @@
   {
     "slug": "potassium-sorbate",
     "industries": [
-      "feed-additives",
-      "food-additives"
+      "feed-additives"
     ],
     "cas": "24634-61-5",
     "hs_code": "[TBD]",
@@ -2765,7 +1968,684 @@
     ],
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 29,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "sodium-acetate-trihydrate",
+    "industries": [
+      "leather-processing"
+    ],
+    "cas": "6131-90-4",
+    "hs_code": "[TBD]",
+    "formula": "CH₃COONa·3H₂O",
+    "molecular_weight": "136.08",
+    "standard": "Enterprise standard",
+    "appearance": "colourless_or_white_crystals",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Colourless or white crystals",
+        "method": "Visual"
+      },
+      {
+        "item": "sodium_acetate_trihydrate_pct",
+        "value": "≥ 99.0",
+        "method": "Titration"
+      },
+      {
+        "item": "ph_50_g_l_solution",
+        "value": "7.5 – 9.0",
+        "method": "pH meter, 25 °C"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.005",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 0.003",
+        "method": "Turbidimetric"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 30,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "oxalic-acid-dihydrate",
+    "industries": [
+      "leather-processing"
+    ],
+    "cas": "6153-56-6",
+    "hs_code": "[TBD]",
+    "formula": "C₂H₂O₄·2H₂O",
+    "molecular_weight": "126.07",
+    "standard": "GB/T 1626-2008",
+    "appearance": "colourless_or_white_crystals",
+    "grade": "premium_grade",
+    "grades": [
+      "premium_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Colourless or white crystals",
+        "method": "Visual"
+      },
+      {
+        "item": "oxalic_acid_dihydrate_pct",
+        "value": "≥ 99.6",
+        "method": "Titration"
+      },
+      {
+        "item": "sulphate_so4_pct",
+        "value": "≤ 0.08",
+        "method": "GB/T 1626-2008"
+      },
+      {
+        "item": "ignition_residue_pct",
+        "value": "≤ 0.08",
+        "method": "GB/T 1626-2008"
+      },
+      {
+        "item": "iron_fe_pct",
+        "value": "≤ 0.0015",
+        "method": "GB/T 1626-2008"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 0.0003",
+        "method": "GB/T 1626-2008"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 31,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "glacial-acetic-acid",
+    "industries": [
+      "leather-processing"
+    ],
+    "cas": "64-19-7",
+    "hs_code": "[TBD]",
+    "formula": "C₂H₄O₂",
+    "molecular_weight": "60.05",
+    "standard": "GB/T 1628-2020 (Type I)",
+    "appearance": "colourless_clear_liquid",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Colourless clear liquid",
+        "method": "Visual"
+      },
+      {
+        "item": "acetic_acid_pct",
+        "value": "≥ 99.8",
+        "method": "GB/T 1628-2020"
+      },
+      {
+        "item": "water_pct",
+        "value": "≤ 0.15",
+        "method": "Karl Fischer"
+      },
+      {
+        "item": "formic_acid_pct",
+        "value": "≤ 0.03",
+        "method": "Gas chromatography"
+      },
+      {
+        "item": "evaporation_residue_pct",
+        "value": "≤ 0.005",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "colour_pt_co_hazen",
+        "value": "≤ 10",
+        "method": "GB/T 3143"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, cool and ventilated conditions",
+    "order": 32,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "ferric-chloride-anhydrous",
+    "industries": [
+      "water-treatment"
+    ],
+    "cas": "7705-08-0",
+    "hs_code": "[TBD]",
+    "formula": "FeCl₃",
+    "molecular_weight": "162.20",
+    "standard": "GB/T 1621-2023 (Type II)",
+    "appearance": "green_to_reddish_brown_crystalline_powder",
+    "grade": "water_treatment_grade",
+    "grades": [
+      "water_treatment_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Green to reddish-brown crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "ferric_chloride_fecl3_pct",
+        "value": "≥ 96.0",
+        "method": "GB/T 1621-2023"
+      },
+      {
+        "item": "ferrous_chloride_fecl2_pct",
+        "value": "≤ 2.0",
+        "method": "GB/T 1621-2023"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 1.5",
+        "method": "GB/T 1621-2023"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 33,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "monopotassium-phosphate",
+    "industries": [
+      "agriculture"
+    ],
+    "cas": "7778-77-0",
+    "hs_code": "[TBD]",
+    "formula": "KH₂PO₄",
+    "molecular_weight": "136.08",
+    "standard": "HG/T 2321-2016",
+    "appearance": "white_crystalline_powder",
+    "grade": "agricultural_grade",
+    "grades": [
+      "agricultural_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "monopotassium_phosphate_kh2po4_pct",
+        "value": "≥ 98.0",
+        "method": "HG/T 2321-2016"
+      },
+      {
+        "item": "water_soluble_p2o5_pct",
+        "value": "≥ 51.0",
+        "method": "HG/T 2321-2016"
+      },
+      {
+        "item": "potassium_oxide_k2o_pct",
+        "value": "≥ 33.8",
+        "method": "HG/T 2321-2016"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "≤ 0.5",
+        "method": "Loss on drying"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.3",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "ph_30_g_l_solution",
+        "value": "4.3 – 4.9",
+        "method": "pH meter"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 34,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "magnesium-sulphate-heptahydrate",
+    "industries": [
+      "agriculture"
+    ],
+    "cas": "10034-99-8",
+    "hs_code": "[TBD]",
+    "formula": "MgSO₄·7H₂O",
+    "molecular_weight": "246.47",
+    "standard": "GB/T 26568-2011",
+    "appearance": "colourless_or_white_crystals",
+    "grade": "agricultural_grade",
+    "grades": [
+      "agricultural_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Colourless or white crystals",
+        "method": "Visual"
+      },
+      {
+        "item": "water_soluble_magnesium_mg_pct",
+        "value": "≥ 9.5",
+        "method": "GB/T 26568-2011"
+      },
+      {
+        "item": "water_soluble_sulphur_s_pct",
+        "value": "≥ 12.5",
+        "method": "GB/T 26568-2011"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 2.5",
+        "method": "GB/T 26568-2011"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.5",
+        "method": "GB/T 26568-2011"
+      },
+      {
+        "item": "ph_1_pct_aqueous_solution",
+        "value": "5.0 – 9.0",
+        "method": "GB/T 26568-2011"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 35,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "copper-sulphate-pentahydrate",
+    "industries": [
+      "agriculture"
+    ],
+    "cas": "7758-99-8",
+    "hs_code": "[TBD]",
+    "formula": "CuSO₄·5H₂O",
+    "molecular_weight": "249.68",
+    "standard": "Enterprise standard",
+    "appearance": "blue_crystals_or_crystalline_powder",
+    "grade": "agricultural_grade",
+    "grades": [
+      "agricultural_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Blue crystals or crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "copper_sulphate_pentahydrate_pct",
+        "value": "≥ 98.0",
+        "method": "Titration"
+      },
+      {
+        "item": "copper_cu_pct",
+        "value": "≥ 24.5",
+        "method": "Atomic absorption"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.02",
+        "method": "Gravimetric"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 0.02",
+        "method": "Turbidimetric"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 36,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "potassium-humate",
+    "industries": [
+      "agriculture"
+    ],
+    "cas": "68514-28-3",
+    "hs_code": "[TBD]",
+    "formula": "Complex organic mixture",
+    "molecular_weight": "Not applicable (mixture)",
+    "standard": "GB/T 33804-2025 (Type II)",
+    "appearance": "black_granules_or_powder",
+    "grade": "agricultural_grade",
+    "grades": [
+      "agricultural_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Black granules or powder",
+        "method": "Visual"
+      },
+      {
+        "item": "soluble_humic_acid_dry_basis_pct",
+        "value": "≥ 50.0",
+        "method": "GB/T 33804-2025"
+      },
+      {
+        "item": "potassium_oxide_k2o_pct",
+        "value": "≥ 10.0",
+        "method": "GB/T 33804-2025"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 10.0",
+        "method": "GB/T 33804-2025"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "≤ 15.0",
+        "method": "GB/T 33804-2025"
+      },
+      {
+        "item": "ph_1_100_dilution",
+        "value": "7.0 – 12.0",
+        "method": "GB/T 33804-2025"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 37,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "sodium-humate",
+    "industries": [
+      "agriculture"
+    ],
+    "cas": "68131-04-4",
+    "hs_code": "[TBD]",
+    "formula": "Complex organic mixture",
+    "molecular_weight": "Not applicable (mixture)",
+    "standard": "HG/T 3278-2018 (First grade)",
+    "appearance": "black_granules_or_powder",
+    "grade": "agricultural_grade",
+    "grades": [
+      "agricultural_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "Black granules or powder",
+        "method": "Visual"
+      },
+      {
+        "item": "soluble_humic_acid_dry_basis_pct",
+        "value": "≥ 50.0",
+        "method": "HG/T 3278-2018"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 10.0",
+        "method": "HG/T 3278-2018"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "≤ 15.0",
+        "method": "HG/T 3278-2018"
+      },
+      {
+        "item": "ph_1_100_dilution",
+        "value": "9.0 – 11.0",
+        "method": "HG/T 3278-2018"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 38,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "borax-decahydrate",
+    "industries": [
+      "agriculture"
+    ],
+    "cas": "1303-96-4",
+    "hs_code": "[TBD]",
+    "formula": "Na₂B₄O₇·10H₂O",
+    "molecular_weight": "381.37",
+    "standard": "GB/T 537-2009",
+    "appearance": "white_crystalline_powder",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "borax_decahydrate_pct",
+        "value": "≥ 99.5",
+        "method": "GB/T 537-2009"
+      },
+      {
+        "item": "boron_b_pct",
+        "value": "≥ 11.3",
+        "method": "Calculated from assay"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.04",
+        "method": "GB/T 537-2009"
+      },
+      {
+        "item": "chloride_as_cl_pct",
+        "value": "≤ 0.03",
+        "method": "GB/T 537-2009"
+      },
+      {
+        "item": "iron_fe_pct",
+        "value": "≤ 0.002",
+        "method": "GB/T 537-2009"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 39,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "sodium-chloride",
+    "industries": [
+      "industrial-manufacturing"
+    ],
+    "cas": "7647-14-5",
+    "hs_code": "[TBD]",
+    "formula": "NaCl",
+    "molecular_weight": "58.44",
+    "standard": "GB/T 5462-2015",
+    "appearance": "white_crystals_or_crystalline_powder",
+    "grade": "refined_grade",
+    "grades": [
+      "refined_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White crystals or crystalline powder",
+        "method": "Visual"
+      },
+      {
+        "item": "sodium_chloride_nacl_pct",
+        "value": "≥ 99.1",
+        "method": "GB/T 5462-2015"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "≤ 0.30",
+        "method": "GB/T 5462-2015"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.05",
+        "method": "GB/T 5462-2015"
+      },
+      {
+        "item": "sulphate_so4_pct",
+        "value": "≤ 0.30",
+        "method": "GB/T 13025.8"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
     "order": 40,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "magnesium-chloride-hexahydrate",
+    "industries": [
+      "industrial-manufacturing"
+    ],
+    "cas": "7791-18-6",
+    "hs_code": "[TBD]",
+    "formula": "MgCl₂·6H₂O",
+    "molecular_weight": "203.30",
+    "standard": "QB/T 2605-2003 (White flakes)",
+    "appearance": "white_flakes",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White flakes",
+        "method": "Visual"
+      },
+      {
+        "item": "magnesium_chloride_mgcl2_pct",
+        "value": "≥ 46.0",
+        "method": "QB/T 2605-2003"
+      },
+      {
+        "item": "calcium_ca_pct",
+        "value": "≤ 0.14",
+        "method": "QB/T 2605-2003"
+      },
+      {
+        "item": "sulphate_so4_pct",
+        "value": "≤ 1.0",
+        "method": "QB/T 2605-2003"
+      },
+      {
+        "item": "alkali_chlorides_as_cl_pct",
+        "value": "≤ 0.5",
+        "method": "QB/T 2605-2003"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.10",
+        "method": "QB/T 2605-2003"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 41,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "potassium-chloride",
+    "industries": [
+      "oilfield-drilling"
+    ],
+    "cas": "7447-40-7",
+    "hs_code": "[TBD]",
+    "formula": "KCl",
+    "molecular_weight": "74.55",
+    "standard": "GB/T 6549-2011 (Type I)",
+    "appearance": "white_powder_crystals_or_granules",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "appearance",
+        "value": "White powder, crystals or granules",
+        "method": "Visual"
+      },
+      {
+        "item": "potassium_oxide_k2o_pct",
+        "value": "≥ 62.0",
+        "method": "GB/T 6549-2011"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "≤ 2.0",
+        "method": "GB/T 6549-2011"
+      },
+      {
+        "item": "calcium_magnesium_ca_mg_pct",
+        "value": "≤ 0.3",
+        "method": "GB/T 6549-2011"
+      },
+      {
+        "item": "sodium_chloride_nacl_pct",
+        "value": "≤ 1.2",
+        "method": "GB/T 6549-2011"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "≤ 0.1",
+        "method": "GB/T 6549-2011"
+      }
+    ],
+    "moq": "20gp",
+    "shelf_life": "24 months in unopened packaging, dry conditions",
+    "order": 42,
     "featured": false,
     "documents": [],
     "status": "published"

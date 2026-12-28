@@ -29,10 +29,7 @@
       "black_granules_or_powder": "Gránulos o polvo negro",
       "colourless_or_white_crystals": "Cristales incoloros o blancos",
       "colourless_or_white_crystals_or_crystalline_powder": "Cristales incoloros o blancos, o polvo cristalino",
-      "dark_red_brown_to_black_micro_granules_or_powder": "Microgránulos o polvo de rojo pardusco oscuro a negro",
       "green_to_reddish_brown_crystalline_powder": "Polvo cristalino de verde a pardo rojizo",
-      "grey_to_brownish_lumps": "Terrones de grises a parduscos",
-      "rose_red_crystals": "Cristales rojo rosado",
       "slightly_pink_crystalline_powder": "Polvo cristalino ligeramente rosado",
       "white_crystalline_powder": "Polvo cristalino blanco",
       "white_crystalline_powder_or_flakes": "Polvo cristalino blanco o escamas",
@@ -45,19 +42,17 @@
       "white_or_light_grey_powder": "Polvo blanco o gris claro",
       "white_powder_or_crystalline_granules": "Polvo blanco o gránulos cristalinos",
       "white_powder_or_crystals": "Polvo blanco o cristales",
-      "white_powder_or_dense_granules": "Polvo blanco o gránulos densos",
-      "white_powder_or_granules": "Polvo blanco o gránulos",
       "white_powder_crystals_or_granules": "Polvo, cristales o gránulos blancos",
       "white_to_light_yellow_flakes_granules_or_powder": "Escamas, gránulos o polvo de blanco a amarillo claro",
       "yellow_to_brownish_yellow_powder": "Polvo de amarillo a amarillo pardusco",
       "white_to_off_white_granules": "Gránulos blancos a blanco apagado",
       "colourless_clear_liquid": "Líquido incoloro y transparente",
-      "white_to_slightly_yellow_powder_or_granules": "Polvo o gránulos blancos a ligeramente amarillos"
+      "white_to_slightly_yellow_powder_or_granules": "Polvo o gránulos blancos a ligeramente amarillos",
+      "blue_crystals_or_crystalline_powder": "Cristales o polvo cristalino azules"
     },
     "grade": {
       "agricultural_grade": "Grado agrícola",
       "anionic": "Aniónico",
-      "battery_grade": "Grado para baterías",
       "cationic": "Catiónico",
       "feed_grade": "Grado para alimentación animal",
       "first_grade": "Primera calidad",
@@ -76,7 +71,6 @@
       "one_tonne": "Una tonelada"
     },
     "spec_item": {
-      "acidity_or_alkalinity": "Acidez o alcalinidad",
       "alkalinity_as_ca_oh_2_pct": "Alcalinidad (como Ca(OH)₂), %",
       "aluminium_al_pct": "Aluminio (Al), %",
       "aluminium_oxide_al2o3_pct": "Óxido de aluminio (Al₂O₃), %",
@@ -87,65 +81,41 @@
       "arsenic_as_mg_kg": "Arsénico (As), mg/kg",
       "arsenic_as_pct": "Arsénico (As), %",
       "ash_pct": "Cenizas, %",
-      "assay_c10h16n2o8_pct": "Riqueza (C₁₀H₁₆N₂O₈), %",
       "assay_kh3_c2o4_2_2h2o_pct": "Riqueza KH₃(C₂O₄)₂·2H₂O, %",
-      "assay_na2b8o13_4h2o_pct": "Riqueza (Na₂B₈O₁₃·4H₂O), %",
-      "assay_on_dry_basis_pct": "Riqueza (sobre base seca), %",
       "attached_moisture_pct": "Humedad adherida, %",
       "basicity": "Basicidad",
       "basicity_pct": "Basicidad, %",
-      "boric_oxide_equivalent_b2o3_pct": "Equivalente en óxido bórico (B₂O₃), %",
       "boron_b_pct": "Boro (B), %",
-      "bulk_density_g_ml": "Densidad a granel, g/mL",
       "cadmium_cd_mg_kg": "Cadmio (Cd), mg/kg",
       "cadmium_cd_pct": "Cadmio (Cd), %",
       "calcium_ca_pct": "Calcio (Ca), %",
       "calcium_chloride_cacl2_pct": "Cloruro de calcio (CaCl₂), %",
       "calcium_formate_pct": "Formiato de calcio, %",
       "calcium_oxide_cao_pct": "Óxido de calcio (CaO), %",
-      "calcium_salt_g_100_g": "Sal de calcio, g/100 g",
-      "calcium_salt_pct": "Sal de calcio, %",
-      "chelated_iron_fe_pct": "Hierro quelado (Fe), %",
-      "chelation_value_mg_caco3_g": "Valor de quelación (mg CaCO₃/g)",
       "chloride_as_cl_pct": "Cloruro (como Cl), %",
       "chloride_as_kcl_pct": "Cloruro (como KCl), %",
-      "chloride_as_nacl_dry_basis_pct": "Cloruro (como NaCl, base seca), %",
       "chloride_cl_pct": "Cloruro (Cl), %",
-      "chloride_g_100_g": "Cloruro, g/100 g",
-      "chloride_pct": "Cloruro, %",
       "chromium_cr_pct": "Cromo (Cr), %",
-      "citric_acid_content_g_100_g": "Contenido de ácido cítrico, g/100 g",
-      "cobalt_co_pct": "Cobalto (Co), %",
       "copper_cu_pct": "Cobre (Cu), %",
       "cryolite_ratio_naf_alf3": "Relación de criolita (NaF / AlF₃)",
       "degree_of_hydrolysis_pct": "Grado de hidrólisis, %",
       "dissolution_time_min": "Tiempo de disolución, min",
       "dissolution_time_standard_type_min": "Tiempo de disolución (tipo estándar), min",
-      "easy_carbonisable_substances": "Sustancias fácilmente carbonizables",
       "effective_ph_range": "Intervalo de pH efectivo",
       "fineness_through_250_um_sieve_pct": "Finura (a través de tamiz de 250 μm), %",
-      "fines_below_2_5_mm_pct": "Finos (inferiores a 2,5 mm), %",
       "fluorine_f_pct": "Flúor (F), %",
       "formate_hcoo_pct": "Formiato (HCOO⁻), %",
       "free_boric_acid_h3bo3_pct": "Ácido bórico libre (H₃BO₃), %",
-      "gas_yield_20_deg_c_101_3_kpa_l_kg": "Rendimiento de gas (20 °C, 101,3 kPa), L/kg",
       "hardness_strength_pct": "Dureza (resistencia), %",
       "heavy_metals_as_pb_pct": "Metales pesados (como Pb), %",
-      "hydrogen_sulphide_in_acetylene_pct_v_v": "Sulfuro de hidrógeno en acetileno, % (v/v)",
       "ignition_residue_pct": "Residuo de ignición, %",
-      "inactive_phosphate_as_p2o5_pct": "Fosfato inactivo (como P₂O₅), %",
       "iodine_adsorption_value_mg_g": "Índice de adsorción de yodo, mg/g",
       "ionicity_pct": "Ionicidad, %",
       "iron_content_fe_pct": "Contenido de hierro (Fe), %",
-      "iron_fe2o3_pct": "Hierro (Fe₂O₃), %",
-      "iron_fe_dry_basis_pct": "Hierro (Fe, base seca), %",
       "iron_fe_pct": "Hierro (Fe), %",
-      "iron_mg_kg": "Hierro, mg/kg",
       "iron_oxide_fe2o3_pct": "Óxido de hierro (Fe₂O₃), %",
-      "iron_salt_mg_kg": "Sal de hierro, mg/kg",
       "lead_pb_mg_kg": "Plomo (Pb), mg/kg",
       "lead_pb_pct": "Plomo (Pb), %",
-      "light_transmittance_pct": "Transmitancia de luz, %",
       "loss_on_drying_pct": "Pérdida por desecación, %",
       "loss_on_heating_pct": "Pérdida por calentamiento, %",
       "loss_on_ignition_550_deg_c_30_min_pct": "Pérdida por ignición (550 °C, 30 min), %",
@@ -157,19 +127,11 @@
       "mercury_hg_pct": "Mercurio (Hg), %",
       "methylene_blue_adsorption_value_mg_g": "Índice de adsorción de azul de metileno, mg/g",
       "moisture_free_water_pct": "Humedad (agua libre), %",
-      "moisture_g_100_g": "Humedad, g/100 g",
       "moisture_h2o_pct": "Humedad (H₂O), %",
       "moisture_loss_on_drying_pct": "Humedad (pérdida por desecación), %",
       "moisture_pct": "Humedad, %",
-      "nickel_ni_pct": "Níquel (Ni), %",
       "nitrate_no3_pct": "Nitrato (NO₃), %",
-      "ortho_ortho_isomer_o_o_pct": "Isómero orto-orto (o-o), %",
-      "oxalate_g_100_g": "Oxalato, g/100 g",
-      "oxalate_pct": "Oxalato, %",
-      "particle_size_25_50_mm_pct": "Tamaño de partícula (25 – 50 mm), %",
       "particle_size_2_00_0_63_mm_pct": "Tamaño de partícula (2,00 – 0,63 mm), %",
-      "particle_size_2_4_mm_granule_pct": "Tamaño de partícula (gránulo de 2 – 4 mm), %",
-      "particle_size_residue_on_180_um_sieve_pct": "Tamaño de partícula (residuo en tamiz de 180 μm), %",
       "particle_size_retained_on_1_00_mm_pct": "Tamaño de partícula (retenido en 1,00 mm), %",
       "particle_size_through_0_5_mm_sieve_pct": "Tamaño de partícula (a través de tamiz de 0,5 mm), %",
       "ph_10_g_l_solution": "pH (disolución de 10 g/L)",
@@ -179,9 +141,7 @@
       "ph_200_g_l_solution": "pH (disolución de 200 g/L)",
       "ph_50_g_l_solution": "pH (disolución de 50 g/L)",
       "ph_aqueous_solution": "pH (disolución acuosa)",
-      "ph_saturated_solution": "pH (disolución saturada)",
       "ph_suspension": "pH (suspensión)",
-      "phosphine_in_acetylene_pct_v_v": "Fosfina en acetileno, % (v/v)",
       "phosphorus_pentoxide_p2o5_pct": "Pentóxido de fósforo (P₂O₅), %",
       "potassium_aluminium_sulphate_pct": "Sulfato de potasio y aluminio, %",
       "potassium_carbonate_k2co3_pct": "Carbonato de potasio (K₂CO₃), %",
@@ -191,7 +151,6 @@
       "potassium_hydroxide_koh_pct": "Hidróxido de potasio (KOH), %",
       "potassium_k_pct": "Potasio (K), %",
       "residual_acrylamide_monomer_pct": "Monómero de acrilamida residual, %",
-      "sieve_residue_325_mesh_pct": "Residuo de tamiz (325 mallas), %",
       "silica_sio2_pct": "Sílice (SiO₂), %",
       "silicon_si_pct": "Silicio (Si), %",
       "sodium_carbonate_na2co3_pct": "Carbonato de sodio (Na₂CO₃), %",
@@ -201,24 +160,15 @@
       "sodium_na_pct": "Sodio (Na), %",
       "solid_content_pct": "Contenido de sólidos, %",
       "solubility_in_water": "Solubilidad en agua",
-      "solubility_test": "Ensayo de solubilidad",
       "specific_surface_area_m2_g": "Superficie específica, m²/g",
       "sulphate_as_so4_pct": "Sulfato (como SO₄), %",
-      "sulphate_g_100_g": "Sulfato, g/100 g",
-      "sulphate_pct": "Sulfato, %",
       "sulphate_so4_pct": "Sulfato (SO₄), %",
-      "sulphated_ash_g_100_g": "Cenizas sulfatadas, g/100 g",
       "sulphide_as_na2s_pct": "Sulfuro (como Na₂S), %",
       "sulphur_compounds_as_k2so4_pct": "Compuestos de azufre (como K₂SO₄), %",
-      "total_alkali_as_na2co3_dry_basis_pct": "Álcali total (como Na₂CO₃, base seca), %",
-      "total_alkali_as_na2co3_wet_basis_pct": "Álcali total (como Na₂CO₃, base húmeda), %",
-      "total_alkali_as_nahco3_pct": "Álcali total (como NaHCO₃), %",
       "total_alkali_chlorides_as_nacl_pct": "Cloruros de álcali total (como NaCl), %",
       "total_arsenic_as_mg_kg": "Arsénico total (As), mg/kg",
       "total_magnesium_as_mgcl2_pct": "Magnesio total (como MgCl₂), %",
-      "total_phosphate_as_p2o5_pct": "Fosfato total (como P₂O₅), %",
       "viscosity_average_molecular_weight": "Peso molecular medio en viscosidad",
-      "water_insoluble_matter": "Materia insoluble en agua",
       "water_insoluble_matter_pct": "Materia insoluble en agua, %",
       "water_pct": "Agua, %",
       "zinc_zn_pct": "Zinc (Zn), %",
@@ -249,7 +199,25 @@
       "hydrochloric_acid_insoluble_matter_pct": "Materia insoluble en ácido clorhídrico (%)",
       "potassium_sorbate_dry_basis_pct": "Sorbato de potasio, base seca (%)",
       "aldehyde_as_hcho_pct": "Aldehído (como HCHO) (%)",
-      "clarity_and_free_alkali": "Claridad y álcali libre"
+      "clarity_and_free_alkali": "Claridad y álcali libre",
+      "sodium_acetate_trihydrate_pct": "Acetato de sodio trihidratado (%)",
+      "oxalic_acid_dihydrate_pct": "Ácido oxálico dihidratado (%)",
+      "acetic_acid_pct": "Ácido acético (%)",
+      "ferric_chloride_fecl3_pct": "Cloruro férrico (FeCl₃) (%)",
+      "ferrous_chloride_fecl2_pct": "Cloruro ferroso (FeCl₂) (%)",
+      "monopotassium_phosphate_kh2po4_pct": "Fosfato monopotásico (KH₂PO₄) (%)",
+      "water_soluble_p2o5_pct": "P₂O₅ soluble en agua (%)",
+      "potassium_oxide_k2o_pct": "Óxido de potasio (K₂O) (%)",
+      "water_soluble_magnesium_mg_pct": "Magnesio soluble en agua (Mg) (%)",
+      "water_soluble_sulphur_s_pct": "Azufre soluble en agua (S) (%)",
+      "copper_sulphate_pentahydrate_pct": "Sulfato de cobre pentahidratado (%)",
+      "soluble_humic_acid_dry_basis_pct": "Ácido húmico soluble, base seca (%)",
+      "ph_1_100_dilution": "pH (dilución 1:100)",
+      "borax_decahydrate_pct": "Bórax decahidratado (Na₂B₄O₇·10H₂O) (%)",
+      "magnesium_chloride_mgcl2_pct": "Cloruro de magnesio (MgCl₂) (%)",
+      "alkali_chlorides_as_cl_pct": "Cloruros alcalinos (como Cl⁻) (%)",
+      "calcium_magnesium_ca_mg_pct": "Calcio + magnesio (Ca + Mg) (%)",
+      "ph_30_g_l_solution": "pH (solución 30 g/L)"
     },
     "spec_unit_note": "Los valores se confirman por grado en la cotización; prevalece el COA del lote enviado.",
     "spec_col_item": "Ensayo",
@@ -259,7 +227,7 @@
   "home": {
     "h1": "Química en la que puede confiar.",
     "hero": {
-      "sub": "Químicos básicos en polvo y cristales para piensos, alimentos, cuero, industria, agricultura, agua y aluminio. COA, MSDS y TDS con cada cotización.",
+      "sub": "Productos químicos básicos en polvo y cristales para alimentación animal, cuero, industria, agricultura, tratamiento de agua, aluminio y perforación petrolera. COA, MSDS y TDS con cada cotización.",
       "cta_primary": "Solicitar cotización",
       "cta_secondary": "Ver productos",
       "trust_strip": [
@@ -285,10 +253,9 @@
     "industries": {
       "h2": "Aplicaciones por industria",
       "intro": "Elija su aplicación y encuentre el grado adecuado.",
-      "cta": "Ver las ocho industrias",
+      "cta": "Ver las siete industrias",
       "captions": {
         "feed-additives": "Nutrición mineral para alimentación animal",
-        "food-additives": "Ingredientes y auxiliares de grado alimenticio",
         "leather-processing": "Químicos para curtido y acabado",
         "industrial-manufacturing": "Materias primas para procesos industriales",
         "agriculture": "Nutrientes para cultivos y suelos",
@@ -476,7 +443,7 @@
   },
   "industries": {
     "h1": "Industrias a las que suministramos",
-    "intro": "Ocho áreas de aplicación. Cada página explica para qué se utilizan los productos químicos, qué productos suministramos para ese uso y qué parámetros suelen confirmar primero los compradores.",
+    "intro": "Siete áreas de aplicación. Cada página explica para qué se utilizan los productos químicos, qué productos suministramos para ese uso y qué parámetros suelen confirmar primero los compradores.",
     "card_cta": "Ver los productos de esta industria",
     "product_count_template": "{{count}} productos",
     "cta": {
@@ -488,21 +455,21 @@
   "industry.feed-additives": {
     "name": "Aditivos para alimentación animal",
     "h1": "Productos químicos para alimentación animal y premezclas",
-    "intro": "Acidulantes, fuentes de oligoelementos y tampones de grado para pienso, usados en pienso compuesto, premezclas y bloques minerales.",
+    "intro": "Acidulantes, conservantes y fuentes minerales para pienso compuesto, premezclas y ensilado, suministrados en el grado para pienso especificado para cada producto.",
     "applications": {
       "h2": "Aplicaciones típicas",
       "items": [
         {
-          "title": "Formulación de pienso compuesto",
-          "text": "Acidulantes y conservantes que reducen el pH del pienso, cotizados según su ensayo y humedad."
+          "title": "Acidificación del pienso",
+          "text": "Formiato de calcio, diformiatos de sodio y potasio y Ácido fórmico (85%) para acidificar el pienso y regular el pH, con ensayo y humedad confirmados por grado."
         },
         {
-          "title": "Premezclas y oligoelementos",
-          "text": "Fuentes de manganeso y otros oligoelementos con límites de metales pesados confirmados por grado."
+          "title": "Conservación de pienso y ensilado",
+          "text": "Propionato de calcio, Sorbato de potasio y Ácido fórmico (85%) para el control de mohos y la conservación de pienso o ensilado."
         },
         {
-          "title": "Tamponado de la dieta de rumiantes",
-          "text": "Bicarbonato de sodio para el tamponado ruminal, suministrado desde una línea de grado para pienso aparte."
+          "title": "Nutrición mineral y premezclas",
+          "text": "Fosfato dicálcico, Carbonato de calcio y sulfatos de manganeso, hierro y zinc como fuentes de calcio, fósforo y oligoelementos."
         }
       ]
     },
@@ -533,72 +500,24 @@
       "button": "Solicitar cotización de Aditivos para pienso"
     }
   },
-  "industry.food-additives": {
-    "name": "Aditivos alimentarios",
-    "h1": "Productos químicos para el procesamiento de alimentos y bebidas",
-    "intro": "Acidulantes, sales tampón y secuestrantes para bebidas, lácteos, confitería y alimentos procesados, suministrados desde líneas de grado alimentario dedicadas.",
-    "applications": {
-      "h2": "Aplicaciones típicas",
-      "items": [
-        {
-          "title": "Procesado de bebidas y zumos",
-          "text": "Ácido cítrico y citrato trisódico para acidificación y tamponado, cotizados según su ensayo y pH."
-        },
-        {
-          "title": "Lácteos y queso fundido",
-          "text": "Citrato trisódico como sal emulsionante, y bicarbonato de sodio para tamponado y fermentación."
-        },
-        {
-          "title": "Conservas, confitería y panadería",
-          "text": "Acidulantes y gasificantes, con líneas de grado alimentario suministradas aparte de los grados industriales listados."
-        }
-      ]
-    },
-    "products": {
-      "h2": "Productos para esta industria",
-      "intro": "Los productos siguientes se suministran para Aditivos alimentarios. Abra la ficha de producto para ver el número CAS, el aspecto, el embalaje y los parámetros de especificación que confirmamos antes de cotizar. El código SA se confirma con la cotización."
-    },
-    "why_us": {
-      "h2": "Por qué los compradores trabajan con nosotros",
-      "points": [
-        {
-          "title": "Primero la especificación",
-          "text": "Cotizamos según su especificación, no según un grado fijo de catálogo. El ensayo, los límites de impurezas, el tamaño de partícula y el embalaje se confirman antes de cerrar el pedido."
-        },
-        {
-          "title": "Los documentos son parte de la entrega",
-          "text": "El COA, la MSDS y la TDS se tratan como parte del producto. En la cotización le indicamos qué documentos están disponibles para el grado que compra."
-        },
-        {
-          "title": "Condiciones comerciales por delante",
-          "text": "El precio, la cantidad mínima, el plazo y las condiciones de pago figuran en la cotización, para que pueda comparar ofertas sobre la misma base."
-        }
-      ]
-    },
-    "cta": {
-      "h2": "Indíquenos los parámetros de grado alimentario que necesita",
-      "text": "Envíenos la norma contra la que compra y el embalaje. Confirmaremos si podemos suministrar ese grado y lo cotizaremos.",
-      "button": "Solicitar cotización de Aditivos alimentarios"
-    }
-  },
   "industry.leather-processing": {
     "name": "Curtido de cuero",
     "h1": "Productos químicos para pelambre y curtido de cuero",
-    "intro": "Ácidos de encalado, sales curtientes y auxiliares de tintura para operaciones de pelambre, curtido y tintura de cuero.",
+    "intro": "Ácidos de encalado y desencalado, sales curtientes, auxiliares de tintura, tampones y productos de blanqueo para pelambre, curtido y acabado.",
     "applications": {
       "h2": "Aplicaciones típicas",
       "items": [
         {
           "title": "Encalado y desencalado",
-          "text": "Formiato de potasio y formiato de sodio como ácidos de encalado, cotizados según su ensayo y humedad."
+          "text": "Formiato de potasio, Formiato de sodio y Ácido acético glacial para encalado, desencalado y ajuste de pH, cotizados según ensayo y humedad."
         },
         {
-          "title": "Curtido",
-          "text": "Alumbre potásico para el curtido de cuero, con contenido de sulfato de aluminio y potasio confirmado por grado."
+          "title": "Curtido y tintura",
+          "text": "Alumbre potásico, Cloruro de amonio y Ácido fórmico (85%) para curtido de cuero, tintura y etapas de proceso relacionadas."
         },
         {
-          "title": "Tintura y procesamiento de cuero",
-          "text": "Cloruro de amonio para tintura y procesamiento de cuero, en el grado que exige su proceso."
+          "title": "Blanqueo, limpieza y tamponado",
+          "text": "Ácido oxálico dihidratado para blanqueo y limpieza de cuero, y Acetato de sodio trihidratado para tamponado, ajuste de pH y apoyo a la tintura."
         }
       ]
     },
@@ -632,21 +551,21 @@
   "industry.industrial-manufacturing": {
     "name": "Manufactura industrial",
     "h1": "Productos químicos básicos para manufactura industrial",
-    "intro": "Álcalis, sales, ácidos y coadyuvantes de proceso usados como materias primas en fabricación química, vidrio, detergentes, textiles, papel, metalurgia y soldadura.",
+    "intro": "Sales de oxalato y cloruro para materias primas químicas, tratamiento de superficies, deshielo, control de polvo, refrigeración y formulaciones industriales.",
     "applications": {
       "h2": "Aplicaciones típicas",
       "items": [
         {
-          "title": "Fabricación química",
-          "text": "Formiatos, oxalatos, carbonatos y cloruros como materias primas, cotizados según su ensayo y límites de impurezas."
+          "title": "Materias primas y formulaciones",
+          "text": "Cloruro de sodio para cloro-álcalis y materia prima química, y Cloruro de magnesio hexahidratado para procesos y formulaciones industriales."
         },
         {
-          "title": "Vidrio, detergentes y textiles",
-          "text": "Sosa calcinada, sosa cáustica, carbonato de potasio y EDTA para fusión de vidrio, formulación de detergentes y procesado textil."
+          "title": "Tratamiento y acabado de superficies",
+          "text": "Tetraoxalato de potasio dihidrato para eliminar óxido y manchas de tinta, pulir metal, acabar mármol y mordentar textiles."
         },
         {
-          "title": "Metalurgia, soldadura y papel",
-          "text": "Carburo de calcio para acetileno y desulfuración del acero, fluoruros para fundentes de soldadura y coadyuvantes para papel."
+          "title": "Deshielo, polvo y refrigeración",
+          "text": "Cloruro de calcio dihidrato (Tipo IV, 74 %) y Cloruro de calcio anhidro (Tipo I, 94 %) para deshielo, supresión de polvo, desecación, refrigeración y aceleración del hormigón."
         }
       ]
     },
@@ -680,21 +599,21 @@
   "industry.agriculture": {
     "name": "Agricultura",
     "h1": "Materias primas para fertilizantes y nutrientes del suelo",
-    "intro": "Micronutrientes quelados, fuentes de boro y sales fertilizantes simples para fabricación de fertilizantes, fertirrigación y aplicación foliar.",
+    "intro": "Fósforo y potasio solubles, hierro quelado, sales de oligoelementos, humatos y boro para fertilizantes, fertirrigación, aplicación foliar y programas de suelo.",
     "applications": {
       "h2": "Aplicaciones típicas",
       "items": [
         {
-          "title": "Fabricación de fertilizantes",
-          "text": "Cloruro de amonio, carbonato de potasio y sulfato de manganeso como materias primas para producir fertilizantes."
+          "title": "Fertirrigación y nutrición soluble",
+          "text": "Fosfato monopotásico (MKP), Sulfato de magnesio heptahidratado y Hierro quelado con ácido cítrico para fertilizantes solubles, fertirrigación y nutrición foliar."
         },
         {
-          "title": "Fertirrigación y uso foliar",
-          "text": "EDDHA-Fe 6 % y hierro quelado con ácido cítrico para suelos alcalinos y calcáreos, con solubilidad confirmada."
+          "title": "Formulaciones de oligoelementos y boro",
+          "text": "Sulfatos de manganeso, zinc y cobre, Molibdato de sodio y Bórax decahidratado para formulaciones de oligoelementos y boro."
         },
         {
-          "title": "Mezclas de oligoelementos",
-          "text": "Octaborato de disodio tetrahidrato como fuente de boro soluble, y sulfato de manganeso para mezclas de micronutrientes."
+          "title": "Suelo y mezclas fertilizantes",
+          "text": "Humato de potasio y Humato de sodio para acondicionamiento del suelo y mezclas. Carbonato de potasio también figura en agricultura; confirme formulación y grado al consultar."
         }
       ]
     },
@@ -728,21 +647,21 @@
   "industry.water-treatment": {
     "name": "Tratamiento de agua",
     "h1": "Productos químicos para tratamiento de agua y aguas residuales",
-    "intro": "Coagulantes, floculantes, inhibidores de incrustaciones y adsorbentes para agua potable, aguas residuales, efluentes industriales y agua de refrigeración.",
+    "intro": "Coagulantes, floculantes y adsorbentes para agua industrial, agua potable, aguas residuales y lodos, con sales adicionales suministradas según el proceso del comprador.",
     "applications": {
       "h2": "Aplicaciones típicas",
       "items": [
         {
           "title": "Coagulación y floculación",
-          "text": "Cloruro de polialuminio, sulfato de aluminio y alumbre potásico para clarificación, con poliacrilamida para deshidratación de lodos."
+          "text": "Cloruro de polialuminio (PAC), Sulfato de aluminio y Cloruro férrico anhidro para coagulación, con poliacrilamida aniónica y catiónica para floculación y deshidratación de lodos."
         },
         {
-          "title": "Control de incrustaciones y corrosión",
-          "text": "Hexametafosfato de sodio y EDTA como inhibidores de incrustaciones y secuestrantes en agua de refrigeración y calderas."
+          "title": "Adsorción y purificación",
+          "text": "Carbón activado (cáscara de coco) para purificar agua potable y residual y decolorar azúcar, ácido cítrico y productos farmacéuticos."
         },
         {
-          "title": "Ajuste de pH y adsorción",
-          "text": "Sosa cáustica y sosa calcinada para el control del pH, y carbón activado de cáscara de coco para eliminar color, olor y orgánicos."
+          "title": "Selección de producto y grado",
+          "text": "La gama actual también incluye Cloruro de amonio y Sulfato ferroso monohidrato. Confirme el proceso y el grado al consultar para cotizar según su especificación."
         }
       ]
     },
@@ -776,7 +695,7 @@
   "industry.aluminum-industry": {
     "name": "Industria del aluminio",
     "h1": "Productos químicos para fundición y procesamiento de aluminio",
-    "intro": "Fluoruros, fundentes y álcalis usados en la electrólisis de aluminio, fundición, soldadura fuerte, fabricación de abrasivos y producción de alúmina.",
+    "intro": "Criolita sintética y sales de fluoruro de potasio para electrólisis de aluminio, fundición, soldadura fuerte y fabricación de abrasivos aglomerados con resina.",
     "applications": {
       "h2": "Aplicaciones típicas",
       "items": [
@@ -785,12 +704,12 @@
           "text": "Criolita sintética como fundente y componente del electrolito, cotizada según contenido de flúor y relación de criolita."
         },
         {
-          "title": "Fundición, soldadura fuerte y blanda",
-          "text": "Fluoroborato de potasio y fluoroaluminato de potasio como fundentes para fundición y soldadura."
+          "title": "Fundición y soldadura",
+          "text": "Fluoroborato de potasio y Fluoroaluminato de potasio como fundentes para fundición de aluminio y magnesio, soldadura fuerte y blanda."
         },
         {
-          "title": "Abrasivos y producción de alúmina",
-          "text": "Fluoruros como cargas activas en abrasivos aglomerados con resina, y sosa cáustica para la producción de alúmina."
+          "title": "Abrasivos aglomerados con resina",
+          "text": "Los tres productos actuales se usan como cargas activas en abrasivos con resina; confirme ensayo y granulometría al consultar."
         }
       ]
     },
@@ -829,7 +748,7 @@
       "paragraphs": [
         "EDO es un proveedor comercial de productos químicos básicos en polvo y cristales, no un fabricante. Lo que ofrecemos al comprador no es una planta de producción, sino casi 20 años de experiencia práctica en la venta y exportación de estos productos: saber qué grado conviene a cada proceso, qué puntos de especificación determinan la aceptación y qué documentos exige el país de importación.",
         "Esa experiencia aporta valor donde más reduce su riesgo. Antes de cotizar confirmamos el ensayo, los límites de impurezas, el tamaño de partícula y el embalaje que realmente necesita, para que la oferta se base en su especificación y no en un grado de catálogo. Le indicamos qué documentos —COA, MSDS y TDS— están disponibles para ese grado y por escrito el precio, el MOQ, el plazo y las condiciones de pago, para que pueda comparar ofertas en igualdad de condiciones.",
-        "Suministramos para ocho áreas de aplicación —alimentación animal, procesamiento de alimentos, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera— y expedimos principalmente desde Shanghái, Qingdao, Ningbo y Tianjin. Si un dato o documento aún no está confirmado, lo decimos y lo confirmamos en la cotización. Preferimos resolver una pregunta difícil al inicio antes que sorprenderle después de confirmar el pedido."
+        "Suministramos para siete áreas de aplicación —alimentación animal, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera— y expedimos principalmente desde Shanghái, Qingdao, Ningbo y Tianjin. Si un dato o documento aún no está confirmado, lo decimos y lo confirmamos en la cotización. Preferimos resolver una pregunta difícil al inicio antes que sorprenderle después de confirmar el pedido."
       ]
     },
     "facts": {
@@ -1211,7 +1130,7 @@
     "lang_links_label": "Elija un idioma"
   },
   "footer": {
-    "tagline": "Productos químicos básicos para alimentación animal, alimentos, cuero, industria, agricultura, tratamiento de agua y aluminio.",
+    "tagline": "Productos químicos básicos para alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera.",
     "copyright": "© {{site.legal.copyright_year}} {{site.brand.legal_name}}. Todos los derechos reservados.",
     "nav_title": "Navegación",
     "contact_title": "Contacto",
@@ -1237,8 +1156,8 @@
       "description": "Consulte nuestra lista de productos químicos básicos por industria. Cada ficha muestra número CAS, aspecto, embalaje y parámetros de especificación."
     },
     "industries": {
-      "title": "Industrias a las que suministramos | Ocho áreas",
-      "description": "Ocho industrias y una sola vía de suministro: alimentación animal, alimentos, cuero, industrial, agricultura, agua, aluminio y perforación petrolera."
+      "title": "Industrias a las que suministramos | Siete áreas",
+      "description": "Siete industrias y una sola vía de suministro: alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera."
     },
     "about": {
       "title": "Sobre nosotros | Proveedor exportador de químicos básicos",
@@ -1257,32 +1176,28 @@
       "description": "Envíenos el producto, el grado y la cantidad que necesita. Respondemos con cotización de precio, cantidad mínima, plazo y documentos para ese grado."
     },
     "industry.feed-additives": {
-      "title": "Aditivos para pienso | Acidulantes y oligoelementos",
-      "description": "Formiato de calcio, sulfato de manganeso y bicarbonato de sodio para pienso compuesto y premezclas. Cotizados según su ensayo y límites de metales pesados."
-    },
-    "industry.food-additives": {
-      "title": "Aditivos alimentarios | Ácido cítrico y citrato",
-      "description": "Ácido cítrico monohidrato, citrato trisódico, hexametafosfato de sodio, alumbre potásico y bicarbonato para alimentos. Grado alimentario aparte."
+      "title": "Aditivos para pienso | Acidulantes y minerales",
+      "description": "Formiato de calcio, Diformiato de sodio y Fosfato dicálcico para acidificación, conservación y nutrición mineral. Límites por grado confirmados al cotizar."
     },
     "industry.leather-processing": {
-      "title": "Químicos para cuero | Encalado, curtido, tintura",
-      "description": "Formiato de potasio, formiato de sodio, alumbre potásico y cloruro de amonio para encalado, curtido y tintura de cuero. Cotizados según su ensayo y humedad."
+      "title": "Químicos para cuero | Encalado, curtido y tintura",
+      "description": "Formiato de potasio, Alumbre potásico y Acetato de sodio trihidratado para encalado, curtido y tamponado. Ácido oxálico y especificaciones al cotizar."
     },
     "industry.industrial-manufacturing": {
-      "title": "Químicos industriales | Álcalis, sales y coadyuvantes",
-      "description": "Sosa cáustica, sosa calcinada, formiatos, cloruro de calcio, EDTA y carburo de calcio para fabricación química, vidrio, detergentes, textiles y metalurgia."
+      "title": "Químicos industriales | Cloruros y oxalato",
+      "description": "Cloruro de calcio, cloruro de sodio, cloruro de magnesio y tetraoxalato de potasio para formulaciones, superficies y deshielo. Cotización por grado."
     },
     "industry.agriculture": {
-      "title": "Químicos agrícolas | Hierro quelado, boro y sales",
-      "description": "EDDHA-Fe 6 %, hierro quelado con ácido cítrico, octaborato de disodio, sulfato de manganeso y cloruro de amonio para fertilizantes y fertirrigación."
+      "title": "Químicos agrícolas | Nutrición vegetal y suelo",
+      "description": "Fosfato monopotásico (MKP), Sulfato de magnesio heptahidratado y Bórax decahidratado para fertirrigación y nutrición vegetal. Grado al cotizar."
     },
     "industry.water-treatment": {
-      "title": "Químicos para tratamiento de agua | Coagulantes",
-      "description": "Cloruro de polialuminio, poliacrilamida, sulfato de aluminio, EDTA y carbón activado para agua potable, aguas residuales y refrigeración."
+      "title": "Tratamiento de agua | Coagulantes y adsorbentes",
+      "description": "PAC, PAM, sulfato de aluminio, cloruro férrico y carbón activado de coco para coagulación, floculación, acondicionamiento de lodos y purificación de agua."
     },
     "industry.aluminum-industry": {
       "title": "Químicos para aluminio | Criolita y fundentes",
-      "description": "Criolita sintética, fluoroborato de potasio, fluoroaluminato de potasio y sosa cáustica para electrólisis de aluminio, fundición, soldadura fuerte y abrasivos."
+      "description": "Criolita sintética, Fluoroborato de potasio y Fluoroaluminato de potasio para electrólisis, fundición, soldadura fuerte y abrasivos con resina."
     },
     "privacy": {
       "title": "Política de privacidad | Cómo tratamos los datos de consulta",
@@ -1332,10 +1247,6 @@
       "title": "Sulfato de manganeso | CAS 10034-96-5",
       "description": "Sulfato de manganeso monohidrato para premezclas de pienso y fertilizantes micronutrientes. Cotizado según manganeso y metales pesados."
     },
-    "product.cobalt-sulphate-heptahydrate": {
-      "title": "Sulfato de cobalto | CAS 10026-24-1",
-      "description": "Sulfato de cobalto heptahidrato para precursores de cátodo, esmaltes cerámicos y galvanoplastia. Cotizado según contenido de cobalto."
-    },
     "product.potassium-carbonate": {
       "title": "Carbonato de potasio | CAS 584-08-7",
       "description": "Carbonato de potasio para vidrio óptico, sales de potasio y fertilizantes. Cotizado según ensayo, cloruro y sulfato."
@@ -1352,26 +1263,6 @@
       "title": "Hierro quelado cítrico | CAS 3522-50-7",
       "description": "Hierro quelado con ácido cítrico para fertilizantes solubles y foliares. Cotizado según contenido de hierro y solubilidad."
     },
-    "product.edta": {
-      "title": "EDTA | CAS 60-00-4",
-      "description": "EDTA para tratamiento de agua, textil, papel, galvanoplastia y detergentes. Cotizado según ensayo, pH y valor de quelación."
-    },
-    "product.eddha-fe-6": {
-      "title": "EDDHA-Fe 6 % | CAS 16455-61-1",
-      "description": "Quelato de hierro EDDHA-Fe 6 % para suelos alcalinos y calcáreos. Cotizado según hierro quelado e isómero orto-orto."
-    },
-    "product.disodium-octaborate-tetrahydrate": {
-      "title": "Octaborato de disodio | CAS 12280-03-4",
-      "description": "Octaborato de disodio tetrahidrato para fertilizantes de boro, conservación de madera y retardantes. Cotizado según su ensayo."
-    },
-    "product.sodium-hexametaphosphate": {
-      "title": "Hexametafosfato de sodio | CAS 10124-56-8",
-      "description": "Hexametafosfato de sodio para inhibición de incrustaciones, dispersión y textil. Uso alimentario en línea de grado aparte."
-    },
-    "product.caustic-soda-flakes": {
-      "title": "Sosa cáustica en escamas | CAS 1310-73-2",
-      "description": "Sosa cáustica en escamas para control de pH, saponificación, alúmina y tratamiento de agua. Cotizada según NaOH y carbonato."
-    },
     "product.aluminium-sulphate": {
       "title": "Sulfato de aluminio | CAS 10043-01-3",
       "description": "Sulfato de aluminio para coagulación de agua, encolado de papel y tintura textil. Cotizado según Al2O3 y basicidad."
@@ -1379,22 +1270,6 @@
     "product.potash-alum": {
       "title": "Alumbre potásico | CAS 7784-24-9",
       "description": "Alumbre potásico para clarificación de agua, encolado de papel, mordiente textil y curtido. Uso alimentario en línea aparte."
-    },
-    "product.citric-acid-monohydrate": {
-      "title": "Ácido cítrico monohidrato | CAS 5949-29-1",
-      "description": "Ácido cítrico monohidrato para bebidas, detergentes y desincrustación de metales. El uso alimentario exige línea de grado aparte."
-    },
-    "product.trisodium-citrate-dihydrate": {
-      "title": "Citrato trisódico | CAS 6132-04-3",
-      "description": "Citrato trisódico dihidrato para tampón de bebidas, queso fundido y detergentes. Cotizado según ensayo y pH."
-    },
-    "product.soda-ash": {
-      "title": "Sosa calcinada | CAS 497-19-8",
-      "description": "Sosa calcinada para vidrio, detergentes, metalurgia y ablandamiento de agua. Cotizada según álcali total, cloruro y sulfato."
-    },
-    "product.sodium-bicarbonate": {
-      "title": "Bicarbonato de sodio | CAS 144-55-8",
-      "description": "Bicarbonato de sodio para uso alimentario, de pienso, gases y detergentes. Uso alimentario y de pienso en líneas de grado aparte."
     },
     "product.ammonium-chloride": {
       "title": "Cloruro de amonio | CAS 12125-02-9",
@@ -1404,21 +1279,17 @@
       "title": "Carbón activado de coco | CAS 7440-44-0",
       "description": "Carbón activado de cáscara de coco para purificación de agua, decoloración y recuperación de oro. Cotizado según índice de yodo."
     },
-    "product.calcium-carbide": {
-      "title": "Carburo de calcio | CAS 75-20-7",
-      "description": "Carburo de calcio para producción de acetileno y desulfuración del acero. Cotizado según rendimiento de gas y contenido de finos."
-    },
     "product.sodium-molybdate": {
       "title": "Molibdato de sodio | CAS 10102-40-6",
       "description": "Molibdato de sodio dihidrato (Na₂MoO₄·2H₂O), riqueza ≥ 99 %, molibdeno ≥ 39.3 %. Polvo cristalino blanco para agricultura e industria."
     },
     "guides": {
       "title": "Guías de compra y exportación de químicos básicos | EDO",
-      "description": "Guías prácticas para especificar grados, preparar documentos de exportación y elegir envases de químicos básicos desde China. MOQ desde 1 TM, con COA / MSDS / TDS."
+      "description": "Guías para especificar grados, preparar documentos de exportación y elegir envases de químicos básicos desde China. MOQ desde 1 TM, con COA / MSDS / TDS."
     },
     "industry.oilfield-drilling": {
-      "title": "Productos Químicos para Perforación Petrolera | EDO",
-      "description": "Productos químicos básicos en polvo y cristales para perforación petrolera y fluidos, según especificación del comprador, con COA, MSDS y TDS."
+      "title": "Químicos para perforación | Salmueras y polímeros",
+      "description": "Formiato de potasio, cloruro de calcio, Cloruro de potasio y PAM para perforación y terminación. PAC y formiato de sodio según especificación."
     },
     "product.sodium-diformate": {
       "title": "Diformiato de sodio | CAS 90867-38-2",
@@ -1455,6 +1326,58 @@
     "product.potassium-sorbate": {
       "title": "Sorbato de potasio | CAS 24634-61-5",
       "description": "Sorbato de potasio como conservante para pienso y alimentos, 98,0–101,0% en base seca según GB 1886.39-2015. Inhibe mohos y levaduras."
+    },
+    "product.sodium-acetate-trihydrate": {
+      "title": "Acetato de sodio trihidratado | EDO",
+      "description": "Regulación del pH y apoyo al teñido del cuero, con especificación y embalaje confirmados en la cotización."
+    },
+    "product.oxalic-acid-dihydrate": {
+      "title": "Ácido oxálico dihidratado | EDO",
+      "description": "Ácido oxálico dihidratado de grado prémium para blanqueo y tratamiento del cuero, con pureza mínima del 99,6 %."
+    },
+    "product.glacial-acetic-acid": {
+      "title": "Ácido acético glacial | EDO",
+      "description": "Ácido acético glacial tipo I para descalado y ajuste del pH del cuero, con pureza mínima del 99,8 %."
+    },
+    "product.ferric-chloride-anhydrous": {
+      "title": "Cloruro férrico anhidro | EDO",
+      "description": "Cloruro férrico anhidro tipo II para agua industrial y aguas residuales, conforme a GB/T 1621-2023."
+    },
+    "product.monopotassium-phosphate": {
+      "title": "Fosfato monopotásico (MKP) | EDO",
+      "description": "MKP de grado fertilizante para nutrientes solubles, con al menos 51,0 % de P₂O₅ soluble y 33,8 % de K₂O."
+    },
+    "product.magnesium-sulphate-heptahydrate": {
+      "title": "Sulfato de magnesio heptahidratado | EDO",
+      "description": "Sulfato de magnesio heptahidratado agrícola, con Mg y S solubles declarados según GB/T 26568-2011."
+    },
+    "product.copper-sulphate-pentahydrate": {
+      "title": "Sulfato de cobre pentahidratado | EDO",
+      "description": "Sulfato de cobre pentahidratado para formulaciones de nutrientes agrícolas, con pureza y cobre confirmados por lote."
+    },
+    "product.potassium-humate": {
+      "title": "Humato de potasio | EDO",
+      "description": "Humato de potasio de origen mineral, una mezcla orgánica compleja, con ácido húmico soluble y K₂O declarados por lote."
+    },
+    "product.sodium-humate": {
+      "title": "Humato de sodio | EDO",
+      "description": "Humato de sodio de origen mineral, una mezcla orgánica compleja, con ácido húmico soluble e insolubles declarados por lote."
+    },
+    "product.borax-decahydrate": {
+      "title": "Bórax decahidratado | EDO",
+      "description": "Tetraborato de sodio decahidratado para formulaciones de boro, diferenciado del octaborato de disodio tetrahidratado."
+    },
+    "product.sodium-chloride": {
+      "title": "Cloruro de sodio | EDO",
+      "description": "Sal industrial seca refinada para cloro-álcali y procesos industriales, suministrada por separado de la sal alimentaria."
+    },
+    "product.magnesium-chloride-hexahydrate": {
+      "title": "Cloruro de magnesio hexahidratado | EDO",
+      "description": "Cloruro de magnesio hexahidratado en escamas blancas para procesos industriales, con MgCl₂ expresado como sal anhidra."
+    },
+    "product.potassium-chloride": {
+      "title": "Cloruro de potasio | EDO",
+      "description": "Cloruro de potasio industrial tipo I para salmueras de perforación, terminación y reparación, con K₂O declarado por lote."
     }
   },
   "product.calcium-formate": {
@@ -2258,79 +2181,6 @@
       "button": "Solicitar cotización de Sulfato de manganeso monohidrato"
     }
   },
-  "product.cobalt-sulphate-heptahydrate": {
-    "name": "Sulfato de cobalto heptahidrato",
-    "summary": "Cristales rojo rosa usados como precursor de cátodo, en esmaltes y pigmentos cerámicos y en galvanoplastia.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Bolsa PE 25 kg en saco jumbo",
-    "packaging_detail": "Bolsa sellada de PE de 25 kg dentro de saco jumbo",
-    "shelf_life": "24 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Cristales rojo rosa"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Material precursor de cátodo ternario",
-        "Esmalte y pigmento cerámico",
-        "Electrolito de galvanoplastia",
-        "Catalizador",
-        "Aditivo para pienso (grado separado)"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Sulfato de cobalto heptahidrato?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Sulfato de cobalto heptahidrato"
-    }
-  },
   "product.potassium-carbonate": {
     "name": "Carbonato de potasio",
     "summary": "Gránulos o polvo blancos para vidrio óptico y electrónico, sales de potasio, fármacos y fertilizantes.",
@@ -2623,369 +2473,6 @@
       "button": "Solicitar cotización de Hierro quelado con ácido cítrico"
     }
   },
-  "product.edta": {
-    "name": "EDTA (ácido etilendiaminotetraacético)",
-    "summary": "Polvo cristalino blanco usado como agente quelante en tratamiento de agua, textil, papel, galvanoplastia y detergentes.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco PP 25 kg / jumbo 500 kg",
-    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 500 kg",
-    "shelf_life": "24 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo cristalino blanco"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Agente quelante en tratamiento de agua y limpieza de calderas",
-        "Procesado textil y papelero",
-        "Galvanoplastia y acabado de metales",
-        "Coadyuvante para detergentes",
-        "Materia prima para sales de EDTA y micronutrientes quelados"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de EDTA (ácido etilendiaminotetraacético)?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de EDTA (ácido etilendiaminotetraacético)"
-    }
-  },
-  "product.eddha-fe-6": {
-    "name": "EDDHA-Fe 6 %",
-    "summary": "Microgránulos pardo rojizo oscuro a negros: quelato de hierro de alta estabilidad para suelos alcalinos.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Bolsa foil 1 / 5 / 20 / 25 kg",
-    "packaging_detail": "Bolsa con liner de foil de 1 kg / 5 kg / 20 kg / 25 kg",
-    "shelf_life": "36 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo, microgránulo o gránulo pardo rojizo oscuro a negro",
-      "solubility_in_water": "100 % soluble, solución rojo oscuro transparente"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Corrección de la clorosis férrica en cítricos, vid, frutales de hueso, aguacate y ornamentales",
-        "Fertirrigación y aplicación al suelo en suelos calcáreos",
-        "Césped y producción de vivero"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de EDDHA-Fe 6 %?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de EDDHA-Fe 6 %"
-    }
-  },
-  "product.disodium-octaborate-tetrahydrate": {
-    "name": "Octaborato de disodio tetrahidrato",
-    "summary": "Polvo cristalino blanco: fuente de boro soluble para aplicación foliar y fertirrigación, y conservante de madera.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
-    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
-    "shelf_life": "36 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo cristalino blanco, de flujo libre"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Fertilizante de boro para pulverización foliar y fertirrigación",
-        "Corrección de la deficiencia de boro en colza, algodón y frutales",
-        "Conservación de madera y control de insectos",
-        "Retardante de llama y formulación de vidrio"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Octaborato de disodio tetrahidrato?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Octaborato de disodio tetrahidrato"
-    }
-  },
-  "product.sodium-hexametaphosphate": {
-    "name": "Hexametafosfato de sodio",
-    "summary": "Polvo o gránulos blancos para inhibición de incrustaciones y dispersión. Uso alimentario: línea de grado aparte.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
-    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
-    "shelf_life": "24 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo o gránulos blancos",
-      "solubility_test": "Cumple"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Inhibición de incrustaciones y corrosión en agua de refrigeración y calderas",
-        "Dispersante en cerámica, lodo de perforación y estucado de papel",
-        "Secuestrante en procesado textil",
-        "Aditivo alimentario (línea de grado alimentario separada)"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Hexametafosfato de sodio?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Hexametafosfato de sodio"
-    }
-  },
-  "product.caustic-soda-flakes": {
-    "name": "Sosa cáustica en escamas",
-    "summary": "Escamas blancas usadas para control de pH, saponificación, producción de alúmina, tratamiento de agua y pasta de papel.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco PP 25 kg / jumbo / bidón acero",
-    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE, saco jumbo de 1000 kg, bidón de acero",
-    "shelf_life": "24 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Escamas blancas"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Neutralización y control de pH",
-        "Saponificación de jabón y detergente",
-        "Procesado de alúmina y metalurgia",
-        "Pasta, papel y mercerizado textil",
-        "Tratamiento de agua y regeneración de intercambio iónico"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Sosa cáustica en escamas?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Sosa cáustica en escamas"
-    }
-  },
   "product.aluminium-sulphate": {
     "name": "Sulfato de aluminio",
     "summary": "Escamas, gránulos o polvo blanco a amarillo claro usados para coagulación de agua, encolado de papel y tintura textil.",
@@ -3133,300 +2620,6 @@
       "button": "Solicitar cotización de Alumbre potásico"
     }
   },
-  "product.citric-acid-monohydrate": {
-    "name": "Ácido cítrico monohidrato",
-    "summary": "Cristales incoloros o blancos para bebidas, detergentes y desincrustación. Uso alimentario: línea de grado aparte.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco kraft 25 kg / jumbo 1000 kg",
-    "packaging_detail": "Saco de papel kraft de 25 kg con liner de PE / saco jumbo de 1000 kg",
-    "shelf_life": "24 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Cristales incoloros o blancos",
-      "water_insoluble_matter": "Membrana de filtro prácticamente sin cambios, no más de 3 partículas visibles"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Acidulante en bebidas, confitería y conservas",
-        "Agente quelante y tampón en detergentes y limpiadores",
-        "Desincrustación y pasivación de superficies metálicas",
-        "Formulación farmacéutica y cosmética",
-        "Retardador de fraguado del hormigón"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Ácido cítrico monohidrato?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Ácido cítrico monohidrato"
-    }
-  },
-  "product.trisodium-citrate-dihydrate": {
-    "name": "Citrato trisódico dihidrato",
-    "summary": "Polvo cristalino o gránulos blancos usados como tampón en bebidas, lácteos y queso fundido.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
-    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
-    "shelf_life": "24 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo cristalino o gránulos blancos",
-      "acidity_or_alkalinity": "Cumple el ensayo"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Agente tampón en bebidas y lácteos",
-        "Sal emulsionante en queso fundido",
-        "Agente quelante y coadyuvante en detergentes",
-        "Eliminación de óxido e incrustaciones",
-        "Fotografía, galvanoplastia y formulación farmacéutica"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Citrato trisódico dihidrato?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Citrato trisódico dihidrato"
-    }
-  },
-  "product.soda-ash": {
-    "name": "Carbonato de sodio (sosa calcinada)",
-    "summary": "Polvo o gránulos blancos usados en vidrio, detergentes, metalurgia, ablandamiento de agua y síntesis química.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco PP 25 / 50 kg, 1000 kg, granel",
-    "packaging_detail": "Saco tejido de PP de 25 kg / 50 kg, saco jumbo de 1000 kg, granel",
-    "shelf_life": "36 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo o gránulos blancos"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Vidrio plano y vidrio de envase",
-        "Fabricación de detergentes y jabón",
-        "Metalurgia de alúmina y no férrea",
-        "Ablandamiento de agua y ajuste de pH",
-        "Producción de silicato y fosfato de sodio"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Carbonato de sodio (sosa calcinada)?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Carbonato de sodio (sosa calcinada)"
-    }
-  },
-  "product.sodium-bicarbonate": {
-    "name": "Bicarbonato de sodio",
-    "summary": "Polvo cristalino blanco para uso alimentario, de pienso e industrial. Ambos usos se sirven en líneas de grado aparte.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Saco PP 25 / 50 kg, jumbo 1000 kg",
-    "packaging_detail": "Saco tejido de PP de 25 kg / 50 kg con liner de PE, saco jumbo de 1000 kg",
-    "shelf_life": "24 meses en envase cerrado, en lugar seco",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo cristalino blanco"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Fermentación y tampón alimentario (línea de grado alimentario)",
-        "Suplemento para pienso (línea de grado para pienso)",
-        "Desulfuración de gases de combustión",
-        "Detergentes y productos de cuidado personal",
-        "Antiácido farmacéutico"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Bicarbonato de sodio?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Bicarbonato de sodio"
-    }
-  },
   "product.ammonium-chloride": {
     "name": "Cloruro de amonio",
     "summary": "Cristales blancos para pilas secas, tratamiento de metales, fundente de soldadura, fertilizante, tintura y cuero.",
@@ -3571,77 +2764,6 @@
       "h2": "¿Necesita una cotización de Carbón activado (cáscara de coco)?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Carbón activado (cáscara de coco)"
-    }
-  },
-  "product.calcium-carbide": {
-    "name": "Carburo de calcio",
-    "summary": "Terrones grises a pardos usados para producir acetileno en soldadura y síntesis química, y en la fabricación de acero.",
-    "attributes": {
-      "appearance": "Aspecto",
-      "grade": "Grado",
-      "cas": "N.º CAS",
-      "hs_code": "Código SA",
-      "moq": "Cantidad mínima",
-      "packaging": "Embalaje",
-      "shelf_life": "Vida útil"
-    },
-    "packaging": "Bidón de acero 50-200 kg / 1 t granel",
-    "packaging_detail": "Bidón de acero de 50 kg / 100 kg / 200 kg con atmósfera de nitrógeno seco; contenedor de 1 t a granel",
-    "shelf_life": "12 meses, seco y sellado",
-    "specs": {
-      "h2": "Especificaciones",
-      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Terrones grises a pardos, sin finos"
-    },
-    "applications": {
-      "h2": "Aplicaciones",
-      "items": [
-        "Producción de acetileno para soldadura, corte y síntesis química",
-        "Desulfuración y desoxidación en la fabricación de acero",
-        "Producción de cianamida de calcio"
-      ]
-    },
-    "documents": {
-      "h2": "Documentos",
-      "coa": "COA — Certificado de análisis",
-      "msds": "MSDS — Hoja de datos de seguridad",
-      "tds": "TDS — Hoja de datos técnicos",
-      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
-    },
-    "order": {
-      "h2": "Cómo funciona el pedido",
-      "steps": [
-        {
-          "title": "Envíe su especificación",
-          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
-        },
-        {
-          "title": "Reciba la cotización",
-          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
-        },
-        {
-          "title": "Confirme el grado",
-          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
-        },
-        {
-          "title": "Producción y embalaje",
-          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
-        },
-        {
-          "title": "Documentos y salida",
-          "text": "El conjunto final de documentos se emite y se envía con el embarque."
-        }
-      ]
-    },
-    "related": {
-      "h2": "Productos relacionados"
-    },
-    "cta": {
-      "h2": "¿Necesita una cotización de Carburo de calcio?",
-      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
-      "button": "Solicitar cotización de Carburo de calcio"
     }
   },
   "product.sodium-molybdate": {
@@ -3814,27 +2936,27 @@
   "industry.oilfield-drilling": {
     "name": "Perforación Petrolera",
     "h1": "Productos químicos para perforación petrolera y fluidos",
-    "intro": "Productos químicos básicos en polvo y cristales, suministrados según la especificación del comprador para operaciones de perforación petrolera y fluidos relacionados. Indíquenos los parámetros que necesita y confirmaremos el grado, el embalaje y la documentación antes de cotizar.",
+    "intro": "Formiatos, cloruros, poliacrilamida y cloruro de polialuminio suministrados según la especificación del comprador para fluidos de perforación, terminación y reparación.",
     "applications": {
-      "h2": "Lo que el comprador confirma antes de pedir",
+      "h2": "Aplicaciones de fluidos y comprobaciones de compra",
       "items": [
         {
-          "title": "Parámetros del sistema de fluido",
-          "text": "La viscosidad, el control de filtración, el pH y la tolerancia a sólidos dependen del sistema de fluido y de la formación. Cotizamos según el ensayo y los límites que usted especifique."
+          "title": "Salmueras de formiato y cloruro",
+          "text": "Formiato de potasio, Cloruro de calcio dihidrato (Tipo IV, 74 %), Cloruro de calcio anhidro (Tipo I, 94 %) y Cloruro de potasio para salmueras de perforación, terminación y reparación."
         },
         {
-          "title": "Embalaje y manejo en obra",
-          "text": "El embalaje en saco o a granel, la protección contra la humedad y el etiquetado se acuerdan antes del pedido para que el material llegue listo para su uso en campo."
+          "title": "Poliacrilamida en fluidos de perforación",
+          "text": "Poliacrilamida aniónica y catiónica para perforación petrolera y recuperación mejorada, con grado y parámetros confirmados al cotizar."
         },
         {
-          "title": "Documentación de compra",
-          "text": "El COA, el MSDS y el TDS se entregan con la cotización del grado suministrado, junto con los Incoterms y el plazo acordados."
+          "title": "Gama y confirmación del pedido",
+          "text": "La gama actual también incluye Formiato de sodio y Cloruro de polialuminio (PAC). Confirme aplicación, grado, embalaje y documentos al consultar."
         }
       ]
     },
     "products": {
       "h2": "Productos para esta industria",
-      "intro": "Estamos incorporando los productos para Perforación Petrolera. Envíenos su especificación y destino y confirmaremos directamente el producto y el grado disponibles."
+      "intro": "Los productos siguientes se suministran para Perforación Petrolera. Abra la ficha de producto para ver el número CAS, el aspecto, el embalaje y los parámetros de especificación que confirmamos antes de cotizar. El código SA se confirma con la cotización."
     },
     "cta": {
       "h2": "Envíenos su especificación de perforación",
@@ -4505,6 +3627,916 @@
       "h2": "¿Necesita una cotización de Sorbato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sorbato de potasio"
+    }
+  },
+  "product.sodium-acetate-trihydrate": {
+    "name": "Acetato de sodio trihidratado",
+    "summary": "Regulación del pH y apoyo al teñido del cuero, con especificación y embalaje confirmados en la cotización.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Cristales incoloros o blancos"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Regulación del pH en procesos de cuero",
+        "Auxiliar de teñido y acabado"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Acetato de sodio trihidratado?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Acetato de sodio trihidratado"
+    }
+  },
+  "product.oxalic-acid-dihydrate": {
+    "name": "Ácido oxálico dihidratado",
+    "summary": "Ácido oxálico dihidratado de grado prémium para blanqueo y tratamiento del cuero, con pureza mínima del 99,6 %.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Cristales incoloros o blancos"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Blanqueo y limpieza del cuero",
+        "Tratamiento superficial y eliminación de óxido"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Ácido oxálico dihidratado?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Ácido oxálico dihidratado"
+    }
+  },
+  "product.glacial-acetic-acid": {
+    "name": "Ácido acético glacial",
+    "summary": "Ácido acético glacial tipo I para descalado y ajuste del pH del cuero, con pureza mínima del 99,8 %.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Bidón HDPE 25/250 kg / IBC 1000 kg",
+    "packaging_detail": "Bidón de HDPE de 25 kg o 250 kg / contenedor IBC de 1000 kg, embalaje apto para líquido corrosivo",
+    "shelf_life": "24 meses en envase cerrado, en lugar fresco y ventilado",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Líquido incoloro y transparente"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Descalado y ajuste del pH del cuero",
+        "Auxiliar de teñido y procesamiento químico"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Ácido acético glacial?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Ácido acético glacial"
+    }
+  },
+  "product.ferric-chloride-anhydrous": {
+    "name": "Cloruro férrico anhidro",
+    "summary": "Cloruro férrico anhidro tipo II para agua industrial y aguas residuales, conforme a GB/T 1621-2023.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo cristalino de verde a pardo rojizo"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Coagulación para tratamiento de agua industrial",
+        "Aguas residuales y acondicionamiento de lodos"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Cloruro férrico anhidro?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Cloruro férrico anhidro"
+    }
+  },
+  "product.monopotassium-phosphate": {
+    "name": "Fosfato monopotásico (MKP)",
+    "summary": "MKP de grado fertilizante para nutrientes solubles, con al menos 51,0 % de P₂O₅ soluble y 33,8 % de K₂O.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo cristalino blanco"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Fertilizante soluble y fertirrigación",
+        "Nutrición de cultivos con fósforo y potasio"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Fosfato monopotásico (MKP)?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Fosfato monopotásico (MKP)"
+    }
+  },
+  "product.magnesium-sulphate-heptahydrate": {
+    "name": "Sulfato de magnesio heptahidratado",
+    "summary": "Sulfato de magnesio heptahidratado agrícola, con Mg y S solubles declarados según GB/T 26568-2011.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Cristales incoloros o blancos"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Nutrición de cultivos con magnesio y azufre",
+        "Fertilizante soluble y fertirrigación"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Sulfato de magnesio heptahidratado?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Sulfato de magnesio heptahidratado"
+    }
+  },
+  "product.copper-sulphate-pentahydrate": {
+    "name": "Sulfato de cobre pentahidratado",
+    "summary": "Sulfato de cobre pentahidratado para formulaciones de nutrientes agrícolas, con pureza y cobre confirmados por lote.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Cristales o polvo cristalino azules"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Micronutriente de cobre para cultivos",
+        "Fuente de cobre para formulaciones fertilizantes"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Sulfato de cobre pentahidratado?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Sulfato de cobre pentahidratado"
+    }
+  },
+  "product.potassium-humate": {
+    "name": "Humato de potasio",
+    "summary": "Humato de potasio de origen mineral, una mezcla orgánica compleja, con ácido húmico soluble y K₂O declarados por lote.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Gránulos o polvo negro"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Acondicionamiento del suelo y fertilizantes",
+        "Fuente de potasio y ácido húmico para cultivos"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Humato de potasio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Humato de potasio"
+    }
+  },
+  "product.sodium-humate": {
+    "name": "Humato de sodio",
+    "summary": "Humato de sodio de origen mineral, una mezcla orgánica compleja, con ácido húmico soluble e insolubles declarados por lote.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Gránulos o polvo negro"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Acondicionamiento del suelo y fertilizantes",
+        "Fuente de humato de sodio para mezclas agrícolas"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Humato de sodio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Humato de sodio"
+    }
+  },
+  "product.borax-decahydrate": {
+    "name": "Bórax decahidratado",
+    "summary": "Tetraborato de sodio decahidratado para formulaciones de boro, diferenciado del octaborato de disodio tetrahidratado.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo cristalino blanco"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Fuente de boro para fertilizantes",
+        "Micronutriente de boro para cultivos"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Bórax decahidratado?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Bórax decahidratado"
+    }
+  },
+  "product.sodium-chloride": {
+    "name": "Cloruro de sodio",
+    "summary": "Sal industrial seca refinada para cloro-álcali y procesos industriales, suministrada por separado de la sal alimentaria.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Cristales blancos o polvo cristalino"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Materia prima para cloro-álcali y química",
+        "Procesos y formulaciones industriales"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Cloruro de sodio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Cloruro de sodio"
+    }
+  },
+  "product.magnesium-chloride-hexahydrate": {
+    "name": "Cloruro de magnesio hexahidratado",
+    "summary": "Cloruro de magnesio hexahidratado en escamas blancas para procesos industriales, con MgCl₂ expresado como sal anhidra.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Escamas blancas"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Fuente de magnesio para procesos industriales",
+        "Formulaciones y auxiliares industriales"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Cloruro de magnesio hexahidratado?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Cloruro de magnesio hexahidratado"
+    }
+  },
+  "product.potassium-chloride": {
+    "name": "Cloruro de potasio",
+    "summary": "Cloruro de potasio industrial tipo I para salmueras de perforación, terminación y reparación, con K₂O declarado por lote.",
+    "attributes": {
+      "appearance": "Aspecto",
+      "grade": "Grado",
+      "cas": "N.º CAS",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "packaging": "Saco PP 25 kg / jumbo 1000 kg",
+    "packaging_detail": "Saco tejido de PP de 25 kg con liner de PE / saco jumbo de 1000 kg",
+    "shelf_life": "24 meses en envase cerrado, en lugar seco",
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
+    },
+    "spec_value": {
+      "appearance": "Polvo, cristales o gránulos blancos"
+    },
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Salmueras de perforación y terminación",
+        "Fluidos de reparación y formulaciones de potasio"
+      ]
+    },
+    "documents": {
+      "h2": "Documentos",
+      "coa": "COA — Certificado de análisis",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos",
+      "available_on_request": "El COA, la MSDS y la TDS se entregan a petición junto con su cotización. Indíquenos el formato y el idioma que exige su destino."
+    },
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "cta": {
+      "h2": "¿Necesita una cotización de Cloruro de potasio?",
+      "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
+      "button": "Solicitar cotización de Cloruro de potasio"
     }
   }
 }
