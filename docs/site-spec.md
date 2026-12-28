@@ -3219,7 +3219,7 @@ HSTS 一旦下发，**在 `max-age` 内无法撤销**；`includeSubDomains` 会*
 | 单页体积 | 最大 `dist/ar/products/index.html` **79,701 B**；其余产品中心 67,082–71,715 B | ✅ 全部低于 80 KiB（81,920 B）红线 |
 | 视觉核验 | Chrome headless：英文 1440px 桌面表格、阿语 500px 移动卡片 | ✅ 表格列、移动标签、整行 CTA、RTL 均正常，无横向溢出 |
 | CSS | `app.eff2c244.css`（61,996 bytes） | ✅ 仅产品表标记/选择器优化 |
-| 公网 CI 部署 | 待提交推送后验收 | ⏳ 需核验五语饲料行业页、9 新品页面、sitemap 与 CSS 哈希 |
+| 公网 CI 部署 | ✅ 已验收（提交 `e723437`） | 五语相关页面 60/60 通过；饲料分类每语 12 产品；sitemap 285；llms.txt 40 产品；CSS `app.eff2c244.css` 生效。全站脚本 PASS 82 / FAIL 8，8 项均为既知裸域/重定向策略项，非本批回归 |
 
 ### 规则与总量状态
 
