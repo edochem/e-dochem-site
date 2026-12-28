@@ -2034,7 +2034,8 @@ HSTS 一旦下发，**在 `max-age` 内无法安全撤销**；`includeSubDomains
 
 | 项 | 现状 | 说明 |
 |---|---|---|
-| `flags.show_tbd_placeholder` | **已改为 `false`（正式模式）** | **第二十九批正式模式已重建实测通过（引自 `reports/build-summary.txt`，前端构建）**：阻断 **0**、HTML **316**、sitemap **315**、警告 **195**、占位 **53**、CSS `app.b1b72365.css`；315 页 canonical 与 JSON-LD 均无占位。第二十八批实测 291 / 290 / 178 仅作当时记录 |
+| `flags.show_tbd_placeholder` | **已改为 `false`（正式模式）** | **第二十九批正式模式已重建并通过公网验收（提交 `bedf3ec`）**：本地构建引自 `reports/build-summary.txt`（前端构建）——阻断 **0**、HTML **316**、sitemap **315**、警告 **195**、占位 **53**、CSS `app.b1b72365.css`；315 页 canonical 与 JSON-LD 均无占位。第二十八批实测 291 / 290 / 178 仅作当时记录 |
+| **第 29 批公网验收** | ✅ **已通过**（提交 `bedf3ec`） | `/tmp/verify-v29-public.mjs` **failureCount=0**：五语首页 **5/5** 含新 H1 `Your Spec. Our Standard.`、`20+` / `150+`、四步流程、8 场景卡（含 `food-additives.jpg`）、无 `quality-inspection.jpg` / `inspection-band`；en `Organization.knowsAbout` 含 `Food additives`；**40/40** 行业页计数与 67 行目录正确；**20/20** 恢复产品页 200；sitemap **315**、llms.txt **46 产品**、CSS `app.b1b72365.css`、CSP 完整、HSTS `max-age=31536000` |
 | `form.provider` / `form.endpoint` | **已回填** `"edgeone-functions"` / `"/api/inquiry"` | 端点由第三方服务改为自建函数，见 §5.6.8；V28 / W-CSP 对表单端点已不触发 |
 | `contact.phone` | **已回填** `+86 153 0165 8758` | 与 `contact.whatsapp` 同号 |
 | `contact.email` | **已回填** `info@e-dochem.com` | V28 对该字段已不触发 |
@@ -2065,7 +2066,7 @@ HSTS 一旦下发，**在 `max-age` 内无法安全撤销**；`includeSubDomains
 | ☑ | 地址 `contact.address` | 联系页、页脚、JSON-LD | 已回填 `Building 78, No. 4399 Wusi Road, Haiwan Town, Fengxian District, Shanghai, China`（2026-12-18 用户裁决用「78 幢 + 海湾镇」版本） | 信任 |
 | ☐ | 营业时间 `contact.channels.hours_value` | 联系页 | **仍缺（5 语全为 `[TBD]`）**；条件渲染整行不输出，访客看不到占位 | 低 |
 | ☑ | **表单 endpoint** `form.endpoint` | 联系页表单 | **第十二批已回填 `/api/inquiry`**（自建函数，同域相对路径）。V28 / W-CSP 已不触发。**此前「第三方表单服务 + `{{FORM_ENDPOINT}}`」的方案作废** | 转化致命 |
-| ☑ | **表单发信环境变量**（`RESEND_API_KEY` / `INQUIRY_TO_EMAIL` / `INQUIRY_FROM_EMAIL`） | — | **已在 EdgeOne 配置，密钥不入库**；函数端点已随正式站部署。浏览器提交与 `info@e-dochem.com` 实际收信仍需用户做一次端到端确认 | 转化致命 |
+| ☑ | **表单发信环境变量**（`RESEND_API_KEY` / `INQUIRY_TO_EMAIL` / `INQUIRY_FROM_EMAIL`） | — | **已在 EdgeOne 配置，密钥不入库**；函数端点已随正式站部署并通过第 29 批公网验收（提交 `bedf3ec`）。浏览器提交与 `info@e-dochem.com` 实际收信仍需用户做一次端到端确认 | 转化致命 |
 | ☐ | 社交链接 `social[]` | 页脚 | **LinkedIn 与 WeChat 外链配置仍为占位**，守卫跳过不渲染死链；微信号 `edochem` 已通过 `contact.wechat` 展示，不依赖 WeChat 外链 | 低 |
 | ☐ | 备案号 `legal.icp` | 页脚 | 空串，不渲染 | 合规（视地区） |
 
@@ -3316,7 +3317,7 @@ HSTS 一旦下发，**在 `max-age` 内无法安全撤销**；`includeSubDomains
 
 ### 磁盘现状核对（第二十九批，2026-12-28 21:38 核对时点）
 
-> 首核时点 2026-12-28 21:38（前端与内容侧并行落盘中）；**下表已并入 21:41 重建后的实测结果**（构建结果引自 `reports/build-summary.txt`，前端构建；独立复验由 v28-verifier 完成）。
+> 首核时点 2026-12-28 21:38（前端与内容侧并行落盘中）；**下表已并入 21:41 重建后的实测结果与第 29 批公网验收结果（提交 `bedf3ec`）**（构建结果引自 `reports/build-summary.txt`，前端构建；独立复验由 v28-verifier 完成）。
 
 | 项 | 现状 | 结论 |
 |---|---|---|
@@ -3328,8 +3329,9 @@ HSTS 一旦下发，**在 `max-age` 内无法安全撤销**；`includeSubDomains
 | 首页五语文案 | 五语 `home.h1` 均为 `Your Spec. Our Standard.` 对应本地化；`home.stats.items[]` 均为 `30+ / 20+ / 150+ / {{site.facts.annual_capacity}}`；`home.inspection` 均为 `{h2, text, steps[4], cta}` | ✅ 按 §3.1 与 §5.5.4 落盘 |
 | 首页四步流程与 8 卡片布局 | `src/build/pages/home.mjs` 实际拼装 **7 区块**：`hero + statsBar + specFlowBand + industries + products + valueProps + cta`；`dist/images/scenes/` 含 8 张行业场景图，不含 `quality-inspection.jpg` | ✅ 与 §3.1 一致 |
 | 构建产物与 CSS 哈希 | `reports/build-summary.txt`（2026-12-28T13:41:29Z）：阻断 **0** / HTML **316** / sitemap **315** / 警告 **195** / CSS `app.b1b72365.css`；**315 页 canonical 全部指向自身语言版本，315 页 JSON-LD 含占位为 0** | ✅ 与契约一致 |
-| HSTS / 品牌路径 | 沿用第二十八批已修状态：`Strict-Transport-Security: max-age=31536000`（不含 `includeSubDomains`）；`/images/brand/logo.png`、`logo-white.png`、`/favicon.png` | ✅ 按第 28 批已修状态保留 |
+| HSTS / 品牌路径 | 沿用第二十八批已修状态：`Strict-Transport-Security: max-age=31536000`（不含 `includeSubDomains`）；`/images/brand/logo.png`、`logo-white.png`、`/favicon.png` | ✅ 按第 28 批已修状态保留，公网验收复测通过 |
+| **公网 CI 部署** | **✅ 已验收（提交 `bedf3ec`）**：`/tmp/verify-v29-public.mjs` **failureCount=0**；五语首页 **5/5** 含新 H1 `Your Spec. Our Standard.`、`20+` / `150+`、四步流程、8 场景卡（含 `food-additives.jpg`）、无 `quality-inspection.jpg` / `inspection-band`；en `Organization.knowsAbout` 含 `Food additives`；**40/40** 行业页计数与 **67 行**目录正确；**20/20** 恢复产品页 200；sitemap **315**、llms.txt **46 产品**、CSS `app.b1b72365.css`、CSP 完整、HSTS `max-age=31536000` | ✅ 与契约一致 |
 
 ### 规则与总量状态
 
-**未新增、未重编规则编号**；产品 42 → **46**，行业 7 → **8**，行业展开行 55 → **67**，每语内容页 58 → **63**，HTML 291 → **316**，sitemap 290 → **315**，SEO page-key 每语 59 → **64**（合计 295 → **320 条 TDK**），占位 49 → **53**，JSON-LD 内容页 290 → **315** 且正式模式含占位为 **0**。本批契约同步**仅修改 `docs/site-spec.md`，未提交 git、未执行构建**；上表构建与实测结果引自前端 `reports/build-summary.txt` 与 v28-verifier 独立复验。
+**未新增、未重编规则编号**；产品 42 → **46**，行业 7 → **8**，行业展开行 55 → **67**，每语内容页 58 → **63**，HTML 291 → **316**，sitemap 290 → **315**，SEO page-key 每语 59 → **64**（合计 295 → **320 条 TDK**），占位 49 → **53**，JSON-LD 内容页 290 → **315** 且正式模式含占位为 **0**。本批契约同步**仅修改 `docs/site-spec.md`，未自行提交 git、未执行构建**；上表构建与实测结果引自前端 `reports/build-summary.txt` 与 v28-verifier 独立复验，**第 29 批公网验收已通过（提交 `bedf3ec`，`/tmp/verify-v29-public.mjs` failureCount=0）**。
