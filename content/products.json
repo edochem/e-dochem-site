@@ -299,7 +299,8 @@
     "slug": "polyacrylamide-anionic",
     "industries": [
       "water-treatment",
-      "oilfield-drilling"
+      "oilfield-drilling",
+      "gold-refining-metallurgy"
     ],
     "cas": "9003-05-8",
     "hs_code": "[TBD]",
@@ -364,7 +365,8 @@
     "slug": "polyacrylamide-cationic",
     "industries": [
       "water-treatment",
-      "oilfield-drilling"
+      "oilfield-drilling",
+      "gold-refining-metallurgy"
     ],
     "cas": "9003-05-8",
     "hs_code": "[TBD]",
@@ -429,7 +431,8 @@
     "slug": "polyaluminium-chloride",
     "industries": [
       "water-treatment",
-      "oilfield-drilling"
+      "oilfield-drilling",
+      "gold-refining-metallurgy"
     ],
     "cas": "1327-41-9",
     "hs_code": "[TBD]",
@@ -825,7 +828,8 @@
   {
     "slug": "potassium-carbonate",
     "industries": [
-      "agriculture"
+      "agriculture",
+      "gold-refining-metallurgy"
     ],
     "cas": "584-08-7",
     "hs_code": "[TBD]",
@@ -1112,8 +1116,7 @@
   {
     "slug": "potash-alum",
     "industries": [
-      "leather-processing",
-      "food-additives"
+      "leather-processing"
     ],
     "cas": "7784-24-9 / 10043-67-1 (anhydrous)",
     "hs_code": "[TBD]",
@@ -1239,7 +1242,8 @@
   {
     "slug": "activated-carbon-coconut-shell",
     "industries": [
-      "water-treatment"
+      "water-treatment",
+      "gold-refining-metallurgy"
     ],
     "cas": "7440-44-0 / 64365-11-3",
     "hs_code": "[TBD]",
@@ -1513,8 +1517,7 @@
   {
     "slug": "calcium-propionate",
     "industries": [
-      "feed-additives",
-      "food-additives"
+      "feed-additives"
     ],
     "cas": "4075-81-4",
     "hs_code": "[TBD]",
@@ -1903,8 +1906,7 @@
   {
     "slug": "potassium-sorbate",
     "industries": [
-      "feed-additives",
-      "food-additives"
+      "feed-additives"
     ],
     "cas": "24634-61-5",
     "hs_code": "[TBD]",
@@ -2445,7 +2447,8 @@
   {
     "slug": "borax-decahydrate",
     "industries": [
-      "agriculture"
+      "agriculture",
+      "gold-refining-metallurgy"
     ],
     "cas": "1303-96-4",
     "hs_code": "[TBD]",
@@ -2657,7 +2660,6 @@
     "slug": "sodium-hexametaphosphate",
     "industries": [
       "water-treatment",
-      "food-additives",
       "industrial-manufacturing"
     ],
     "cas": "10124-56-8",
@@ -2718,7 +2720,6 @@
   {
     "slug": "citric-acid-monohydrate",
     "industries": [
-      "food-additives",
       "industrial-manufacturing"
     ],
     "cas": "5949-29-1 / 77-92-9 (anhydrous)",
@@ -2803,7 +2804,6 @@
   {
     "slug": "trisodium-citrate-dihydrate",
     "industries": [
-      "food-additives",
       "industrial-manufacturing"
     ],
     "cas": "6132-04-3 / 68-04-2 (anhydrous)",
@@ -2889,7 +2889,6 @@
   {
     "slug": "sodium-bicarbonate",
     "industries": [
-      "food-additives",
       "industrial-manufacturing"
     ],
     "cas": "144-55-8",
@@ -2948,6 +2947,116 @@
     "moq": "20gp",
     "shelf_life": "24 months in unopened packaging, dry conditions",
     "order": 46,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "gold-leaching-agent",
+    "industries": [
+      "gold-refining-metallurgy"
+    ],
+    "cas": "[TBD]",
+    "hs_code": "[TBD]",
+    "formula": "[TBD]",
+    "molecular_weight": "[TBD]",
+    "standard": "[TBD]",
+    "appearance": "to_be_confirmed",
+    "grade": "to_be_confirmed",
+    "grades": [
+      "to_be_confirmed"
+    ],
+    "specs": [
+      {
+        "item": "composition_confirmation",
+        "value": "[TBD]"
+      },
+      {
+        "item": "application_grade_confirmation",
+        "value": "[TBD]"
+      }
+    ],
+    "moq": "to_be_confirmed",
+    "shelf_life": "[TBD]",
+    "order": 47,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "sodium-carbonate",
+    "industries": [
+      "gold-refining-metallurgy",
+      "industrial-manufacturing"
+    ],
+    "cas": "497-19-8",
+    "hs_code": "[TBD]",
+    "formula": "Na₂CO₃",
+    "molecular_weight": "105.99",
+    "standard": "[TBD]",
+    "appearance": "white_powder_or_granules",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "sodium_carbonate_na2co3_pct",
+        "value": "[TBD]"
+      },
+      {
+        "item": "moisture_pct",
+        "value": "[TBD]"
+      },
+      {
+        "item": "water_insoluble_matter_pct",
+        "value": "[TBD]"
+      },
+      {
+        "item": "bulk_density_confirmation",
+        "value": "[TBD]"
+      }
+    ],
+    "moq": "to_be_confirmed",
+    "shelf_life": "[TBD]",
+    "order": 48,
+    "featured": false,
+    "documents": [],
+    "status": "published"
+  },
+  {
+    "slug": "magnesium-oxide",
+    "industries": [
+      "gold-refining-metallurgy",
+      "industrial-manufacturing"
+    ],
+    "cas": "1309-48-4",
+    "hs_code": "[TBD]",
+    "formula": "MgO",
+    "molecular_weight": "40.30",
+    "standard": "[TBD]",
+    "appearance": "white_or_light_grey_powder",
+    "grade": "industrial_grade",
+    "grades": [
+      "industrial_grade"
+    ],
+    "specs": [
+      {
+        "item": "magnesium_oxide_mgo_pct",
+        "value": "[TBD]"
+      },
+      {
+        "item": "particle_size_confirmation",
+        "value": "[TBD]"
+      },
+      {
+        "item": "reactivity_confirmation",
+        "value": "[TBD]"
+      }
+    ],
+    "moq": "to_be_confirmed",
+    "shelf_life": "[TBD]",
+    "order": 49,
     "featured": false,
     "documents": [],
     "status": "published"

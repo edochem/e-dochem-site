@@ -5,9 +5,9 @@
     "icon": "feed"
   },
   {
-    "slug": "food-additives",
+    "slug": "gold-refining-metallurgy",
     "order": 2,
-    "icon": "food"
+    "icon": "metallurgy"
   },
   {
     "slug": "leather-processing",

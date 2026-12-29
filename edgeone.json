@@ -115,6 +115,31 @@
       "source": "/*/index.html",
       "destination": "/:splat/",
       "statusCode": 301
+    },
+    {
+      "source": "/industries/food-additives/",
+      "destination": "/industries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/industries/food-additives/",
+      "destination": "/es/industries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/industries/food-additives/",
+      "destination": "/ar/industries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ja/industries/food-additives/",
+      "destination": "/ja/industries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/industries/food-additives/",
+      "destination": "/ko/industries/",
+      "statusCode": 301
     }
   ]
 }

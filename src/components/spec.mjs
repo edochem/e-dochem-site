@@ -1,7 +1,7 @@
 // spec.mjs — 规格表（§7.7 三列）与属性速览（§7.20 九项 + HS 条件项）
 import { esc, fmt, valueType } from '../build/render.mjs';
 import { attrIcon, uiIcon } from '../build/icons.mjs';
-import { NUMERIC_VALUE_RE, ATTRIBUTE_KEYS } from '../build/contract.mjs';
+import { NUMERIC_VALUE_RE, ATTRIBUTE_KEYS, TBD } from '../build/contract.mjs';
 
 /**
  * 规格限值的**显示值**（site-spec §5.5 `product.<slug>.spec_value`，主理人 2026-12 指令）：
@@ -142,17 +142,17 @@ export function attrGrid(P, product, hsVisible) {
   const rest = grades.slice(1).map((g) => `<span class="chip">${dict.html('grade', g)}</span>`).join('');
   add('grade', main + (rest ? `<span class="grades">${rest}</span>` : ''));
   // CAS
-  add('cas', `<span class="mono cas" dir="ltr">${fmt(product.cas)}</span>`);
+  add('cas', `<span class="mono cas" dir="ltr">${product.cas === TBD ? dict.html('moq', 'to_be_confirmed') : fmt(product.cas)}</span>`);
   // HS（条件渲染）
   if (hsVisible) {
-    add('hs_code', `<span class="mono" dir="ltr">${fmt(product.hs_code)}</span>`);
+    add('hs_code', `<span class="mono" dir="ltr">${product.hs_code === TBD ? dict.html('moq', 'to_be_confirmed') : fmt(product.hs_code)}</span>`);
   }
   // 化学式（整体 dir="ltr" + isolate，含 <sub>）
-  add('formula', `<span class="mono" dir="ltr">${fmt(product.formula)}</span>`);
+  add('formula', `<span class="mono" dir="ltr">${product.formula === TBD ? dict.html('moq', 'to_be_confirmed') : fmt(product.formula)}</span>`);
   // 分子量
-  add('molecular_weight', `<span class="mono" dir="ltr">${fmt(product.molecular_weight)}</span>`);
+  add('molecular_weight', `<span class="mono" dir="ltr">${product.molecular_weight === TBD ? dict.html('moq', 'to_be_confirmed') : fmt(product.molecular_weight)}</span>`);
   // 依据标准：14px 非等宽，允许换行
-  add('standard', `<span class="standard" dir="ltr">${fmt(product.standard)}</span>`);
+  add('standard', `<span class="standard" dir="ltr">${product.standard === TBD ? dict.html('moq', 'to_be_confirmed') : fmt(product.standard)}</span>`);
   // MOQ
   add('moq', dict.html('moq', product.moq));
   // 包装：详情页用完整描述 packaging_detail

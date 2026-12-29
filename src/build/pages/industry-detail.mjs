@@ -8,7 +8,12 @@ export function industryDetailPage(P, ind) {
   const { i18n, routes, lang, data } = P;
   const key = `industry.${ind.slug}`;
   const I = i18n.get(key);
-  const rows = data.productsByIndustry[ind.slug] || [];
+  const rows = [...(data.productsByIndustry[ind.slug] || [])];
+  if (ind.slug === 'gold-refining-metallurgy') {
+    const rank = ['gold-leaching-agent', 'activated-carbon-coconut-shell', 'borax-decahydrate', 'potassium-carbonate', 'sodium-carbonate', 'polyacrylamide-anionic', 'polyacrylamide-cationic', 'polyaluminium-chloride', 'magnesium-oxide'];
+    const position = p => rank.includes(p.slug) ? rank.indexOf(p.slug) : rank.length;
+    rows.sort((a, b) => position(a) - position(b));
+  }
   const contactHref = `${routes.navPath('contact', lang)}?industry=${encodeURIComponent(ind.slug)}`;
 
   const applications = `<section class="section">

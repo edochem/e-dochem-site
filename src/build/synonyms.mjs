@@ -1,4 +1,4 @@
-// synonyms.mjs — 第 31 批产品搜索同义词表（46 个 slug 全覆盖）
+// synonyms.mjs — 产品搜索同义词表（49 个 slug 全覆盖）
 //
 // 用途：产品中心与首页搜索带的即时筛选 / URL ?q= 匹配。
 // 每个键对应 content/products.json 的一个 slug；同义词只包含该产品的英文名、
@@ -53,6 +53,9 @@ export const SYNONYMS = {
   'citric-acid-monohydrate': ['C6H8O7.H2O', 'citric acid 1 hydrate'],
   'trisodium-citrate-dihydrate': ['TSC', 'Na3C6H5O7.2H2O', 'trisodium citrate 2 hydrate'],
   'sodium-bicarbonate': ['NaHCO3', 'bicarbonate of soda', 'sodium hydrogencarbonate'],
+  'gold-leaching-agent': ['gold leaching agent', 'gold lixiviant', 'gold extraction reagent'],
+  'sodium-carbonate': ['soda ash', 'Na2CO3'],
+  'magnesium-oxide': ['magnesia', 'MgO'],
 };
 
 /**

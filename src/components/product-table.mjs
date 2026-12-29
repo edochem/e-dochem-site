@@ -49,11 +49,11 @@ export function productTable(P, rows, hsVisible, showRfq = false) {
       `<td role="cell"><a href="${esc(href)}">${fmt(name)}</a></td>`);
     cells.push(
       `<td role="cell" data-label="${label('cas')}">` +
-      `<span class="${casCls}" dir="ltr">${fmt(p.cas)}</span></td>`);
+      `<span class="${casCls}" dir="ltr">${p.cas === TBD ? dict.html('moq', 'to_be_confirmed') : fmt(p.cas)}</span></td>`);
     if (hsVisible) {
       cells.push(
         `<td class="cell-hs" role="cell" data-label="${label('hs_code')}">` +
-        `<span class="hs" dir="ltr">${fmt(p.hs_code)}</span></td>`);
+        `<span class="hs" dir="ltr">${p.hs_code === TBD ? dict.html('moq', 'to_be_confirmed') : fmt(p.hs_code)}</span></td>`);
     }
     cells.push(
       `<td role="cell" data-label="${label('appearance')}">${dict.html('appearance', p.appearance)}</td>`);
@@ -82,7 +82,6 @@ export function productTable(P, rows, hsVisible, showRfq = false) {
     return `<tr role="row" ${attrs}>${cells.join('')}</tr>`;
   }).join('');
 
-  void TBD;
   return `<div class="product-table-wrap">
   <table class="product-table" role="table" data-hs="${hsVisible ? 'visible' : 'hidden'}">
     <colgroup>${cols.map((c) => `<col class="${c}">`).join('')}</colgroup>

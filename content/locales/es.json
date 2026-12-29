@@ -49,7 +49,8 @@
       "colourless_clear_liquid": "Líquido incoloro y transparente",
       "white_to_slightly_yellow_powder_or_granules": "Polvo o gránulos blancos a ligeramente amarillos",
       "blue_crystals_or_crystalline_powder": "Cristales o polvo cristalino azules",
-      "white_powder_or_granules": "Polvo blanco o gránulos"
+      "white_powder_or_granules": "Polvo blanco o gránulos",
+      "to_be_confirmed": "Por confirmar al cotizar"
     },
     "grade": {
       "agricultural_grade": "Grado agrícola",
@@ -65,11 +66,13 @@
       "special_grade": "Calidad especial",
       "water_purification_grade": "Grado para purificación de agua",
       "water_treatment_grade": "Grado para tratamiento de agua",
-      "welding_grade": "Grado para soldadura"
+      "welding_grade": "Grado para soldadura",
+      "to_be_confirmed": "Por confirmar al cotizar"
     },
     "moq": {
       "20gp": "Un contenedor 20GP",
-      "one_tonne": "Una tonelada"
+      "one_tonne": "Una tonelada",
+      "to_be_confirmed": "Por confirmar al cotizar"
     },
     "spec_item": {
       "alkalinity_as_ca_oh_2_pct": "Alcalinidad (como Ca(OH)₂), %",
@@ -240,7 +243,13 @@
       "sulphated_ash_g_100_g": "Cenizas sulfatadas, g/100 g",
       "total_alkali_as_nahco3_pct": "Álcali total (como NaHCO₃), %",
       "total_phosphate_as_p2o5_pct": "Fosfato total (como P₂O₅), %",
-      "water_insoluble_matter": "Materia insoluble en agua"
+      "water_insoluble_matter": "Materia insoluble en agua",
+      "application_grade_confirmation": "Grado de aplicación",
+      "bulk_density_confirmation": "Densidad aparente",
+      "composition_confirmation": "Formulación e identidad",
+      "magnesium_oxide_mgo_pct": "Contenido de MgO",
+      "particle_size_confirmation": "Tamaño de partícula",
+      "reactivity_confirmation": "Reactividad"
     },
     "spec_unit_note": "Los valores se confirman por grado en la cotización; prevalece el COA del lote enviado.",
     "spec_col_item": "Ensayo",
@@ -276,17 +285,17 @@
     },
     "industries": {
       "h2": "Aplicaciones por industria",
-      "intro": "Ocho sectores de aplicación, de la alimentación a la perforación petrolera. Elija su sector y confirmamos el grado según su especificación.",
+      "intro": "Ocho sectores, desde refinación de oro y metalurgia hasta perforación petrolera. Elija su sector e indique el grado requerido.",
       "cta": "Ver los ocho sectores",
       "captions": {
         "feed-additives": "Nutrición mineral para alimentación animal",
-        "food-additives": "Ingredientes y auxiliares de grado alimenticio",
         "leather-processing": "Químicos para curtido y acabado",
         "industrial-manufacturing": "Materias primas para procesos industriales",
         "agriculture": "Nutrientes para cultivos y suelos",
         "water-treatment": "Coagulantes y floculantes para agua limpia",
         "aluminum-industry": "Químicos para la producción de aluminio",
-        "oilfield-drilling": "Químicos para fluidos de perforación"
+        "oilfield-drilling": "Químicos para fluidos de perforación",
+        "gold-refining-metallurgy": "Recuperación de oro, fundición y aguas mineras"
       }
     },
     "products": {
@@ -801,64 +810,59 @@
     }
   },
   "about": {
-    "h1": "Experiencia detrás de cada envío",
+    "h1": "Su socio en el suministro de materias primas químicas de China",
     "intro": "EDO es un proveedor comercial de productos químicos básicos. Apoyamos la preparación de documentos de exportación para el grado acordado e indicamos qué está disponible en la cotización; el despacho depende de la autoridad de destino y no se garantiza.",
     "story": {
-      "h2": "Casi 20 años en el sector, aplicados a su pedido",
+      "h2": "Quiénes somos",
       "paragraphs": [
-        "EDO es un proveedor comercial de productos químicos básicos en polvo y cristales, no un fabricante. Lo que ofrecemos al comprador no es una planta de producción, sino casi 20 años de experiencia práctica en la venta y exportación de estos productos: saber qué grado conviene a cada proceso, qué puntos de especificación determinan la aceptación y qué documentos exige el país de importación.",
-        "Esa experiencia aporta valor donde más reduce su riesgo. Antes de cotizar confirmamos el ensayo, los límites de impurezas, el tamaño de partícula y el embalaje que realmente necesita, para que la oferta se base en su especificación y no en un grado de catálogo. Le indicamos qué documentos —COA, MSDS y TDS— están disponibles para ese grado y por escrito el precio, el MOQ, el plazo y las condiciones de pago, para que pueda comparar ofertas en igualdad de condiciones.",
-        "Suministramos para ocho áreas de aplicación —aditivos alimentarios, alimentación animal, cuero, manufactura industrial, agricultura, tratamiento de agua, aluminio y perforación petrolera— y expedimos principalmente desde Shanghái, Qingdao, Ningbo y Tianjin. Si un dato o documento aún no está confirmado, lo decimos y lo confirmamos en la cotización. Preferimos resolver una pregunta difícil al inicio antes que sorprenderle después de confirmar el pedido."
+        "Con casi 20 años de experiencia práctica en la venta de productos químicos y el comercio internacional, nuestro equipo conoce la importancia de la calidad constante, las especificaciones precisas, el abastecimiento competitivo y la comunicación clara.",
+        "Conectamos a compradores internacionales con fuentes de suministro adecuadas en China. Ayudamos a seleccionar el grado del producto, confirmar los requisitos técnicos y coordinar la documentación de exportación y la logística. Como proveedor comercial, nos centramos en una solución de suministro acorde con sus requisitos."
       ]
     },
     "facts": {
-      "h2": "Datos del suministro",
+      "h2": "Resumen de suministro y exportación",
       "items": [
         {
-          "value": "{{site.facts.export_countries}}",
-          "label": "Países y regiones atendidos"
+          "label": "Empresa",
+          "value": "{{site.brand.legal_name}}"
         },
         {
-          "value": "{{site.facts.annual_capacity}}",
-          "label": "Capacidad anual (toneladas)"
+          "label": "Modelo de negocio",
+          "value": "Proveedor comercializador y exportador de productos químicos"
         },
         {
-          "value": "{{site.facts.employees}}",
-          "label": "Empleados"
+          "label": "Principales puertos de carga",
+          "value": "{{site.facts.main_ports}}"
         },
         {
-          "value": "{{site.facts.main_ports}}",
-          "label": "Principales puertos de carga"
-        },
-        {
-          "value": "{{site.facts.incoterms}}",
-          "label": "Incoterms admitidos"
+          "label": "Condiciones comerciales",
+          "value": "{{site.facts.incoterms}}"
         }
       ]
     },
     "capabilities": {
-      "h2": "Lo que el comprador nos pregunta antes de pedir",
+      "h2": "¿Por qué colaborar con EDO?",
       "items": [
         {
-          "title": "¿Coincidirá el grado con mi proceso?",
-          "text": "Casi 20 años de experiencia con el producto nos permiten acotar el grado adecuado y confirmar ensayo, impurezas y granulometría según su especificación antes de cotizar, no después de rechazar una muestra."
+          "title": "Abastecimiento según sus especificaciones",
+          "text": "Trabajamos con el grado, la pureza, los límites de impurezas y el embalaje requeridos para identificar materiales adecuados antes de cotizar."
         },
         {
-          "title": "¿Qué documentos de exportación están disponibles?",
-          "text": "Le indicamos de antemano qué COA, MSDS y TDS están disponibles para el grado y apoyamos la preparación del juego de documentos de exportación según los requisitos del destino. El despacho depende de la autoridad de destino y no se garantiza."
+          "title": "Calidad y documentación",
+          "text": "Confirmamos la disponibilidad del COA, SDS, TDS y los documentos justificativos pertinentes para el grado y destino acordados."
         },
         {
-          "title": "¿Podrá entregar en la fecha acordada?",
-          "text": "La mayoría de los artículos están en stock, con envío aproximadamente una semana después del pago. Expedimos desde Shanghái, Qingdao, Ningbo y Tianjin bajo EXW, FOB, CFR o CIF, e indicamos el plazo en la cotización."
+          "title": "Compras flexibles y apoyo a la exportación",
+          "text": "Coordinamos el abastecimiento, el embalaje y el envío según los requisitos del pedido, confirmando las condiciones comerciales y los plazos antes de realizarlo."
         },
         {
-          "title": "¿Con quién hablo si surge algo?",
-          "text": "Trata directamente con las personas que conocen el producto y la documentación de exportación, sin derivaciones a un centro de llamadas. Somos un proveedor comercial y decimos con claridad qué podemos y qué no podemos documentar."
+          "title": "Colaboración a largo plazo",
+          "text": "Valoramos la transparencia, la comunicación ágil y las soluciones prácticas durante todo el proceso de compra, desde la consulta inicial hasta el envío."
         }
       ]
     },
     "markets": {
-      "h2": "Mercados a los que servimos",
+      "h2": "Mercados internacionales",
       "items": [
         {
           "region": "Asia Oriental",
@@ -866,7 +870,7 @@
             "Japón",
             "Corea del Sur"
           ],
-          "text": "Compradores que comparan con detalle la especificación y el formato de los documentos."
+          "text": ""
         },
         {
           "region": "Asia Meridional",
@@ -874,7 +878,7 @@
             "Bangladés",
             "Pakistán"
           ],
-          "text": "Compradores de alimentación animal, agricultura e industria que trabajan con volúmenes de contenedor."
+          "text": ""
         },
         {
           "region": "Sudeste Asiático",
@@ -885,7 +889,7 @@
             "Tailandia",
             "Singapur"
           ],
-          "text": "Importadores y distribuidores que abastecen a usuarios de alimentación animal, tratamiento de agua e industria."
+          "text": ""
         },
         {
           "region": "Oceanía",
@@ -893,7 +897,7 @@
             "Australia",
             "Nueva Zelanda"
           ],
-          "text": "Compradores de agricultura, tratamiento de agua e industria con pedidos de contenedor mixto."
+          "text": ""
         },
         {
           "region": "Europa y Turquía",
@@ -902,21 +906,21 @@
             "Alemania",
             "Turquía"
           ],
-          "text": "Compradores con requisitos de documentación, etiquetado y registro que cumplir."
+          "text": ""
         },
         {
           "region": "Oriente Medio",
           "countries": [
             "Arabia Saudita"
           ],
-          "text": "Importadores y distribuidores que abastecen a usuarios de tratamiento de agua, agricultura e industria en toda la región."
+          "text": ""
         },
         {
           "region": "África",
           "countries": [
             "Tanzania"
           ],
-          "text": "Compradores que abastecen aplicaciones agrícolas, de tratamiento de agua e industriales."
+          "text": ""
         },
         {
           "region": "Américas",
@@ -924,28 +928,25 @@
             "Brasil",
             "México"
           ],
-          "text": "Compradores de alimentación animal, agricultura, cuero e industria que trabajan con volúmenes de contenedor."
+          "text": ""
         }
       ]
     },
     "cta": {
-      "h2": "Empiece con su especificación",
-      "text": "Envíenos el producto, el grado, la cantidad y el destino. Recibirá una cotización basada en su especificación y el juego de documentos disponible para ese grado.",
+      "h2": "Construyamos una relación de suministro fiable",
+      "text": "Envíenos sus requisitos de producto, cantidad y destino. Trabajaremos con usted para identificar una solución de suministro adecuada.",
       "button": "Solicitar cotización"
     },
     "founder": {
       "eyebrow": "PERFIL DEL FUNDADOR",
-      "h2": "Sr. Wang — Veinte años en la mesa de comercio",
-      "quote": "Un pedido químico no se gana por el precio más bajo en una hoja. Se gana cuando llega el grado correcto, pasan los documentos y el comprador nunca tiene que reclamar una respuesta.",
+      "h2": "La experiencia detrás de EDO",
       "paragraphs": [
-        "Durante casi 20 años, el Sr. Wang ha estado en ambos lados del comercio de productos químicos básicos: exportando grados en polvo y cristalinos a Australia, Tailandia, Indonesia, Alemania, Oriente Medio, México y Singapur. Ha visto qué separa un envío fluido de uno detenido: no un catálogo vistoso, sino acertar la especificación, la documentación y los detalles del puerto antes de confirmar el pedido.",
-        "Esos mercados no juegan con una sola regla. Un comprador de piensos en el Sudeste Asiático revisa el ensayo y los límites de impurezas; un importador europeo verifica documentación y etiquetado antes incluso de reservar el contenedor; un distribuidor de Oriente Medio necesita un juego de documentos que pase la aduana a la primera. Trabajar en todos ellos le enseñó a leer la necesidad real del comprador, no solo el nombre del producto en la consulta.",
-        "Fundó EDO para poner ese criterio directamente ante los compradores. No hay capas de gestores entre usted y quien conoce su grado: el Sr. Wang confirma la especificación, indica con franqueza qué COA, MSDS y TDS pueden suministrarse y responde por el pedido desde la primera cotización hasta el último conocimiento de embarque. EDO es un proveedor comercial, no un fabricante, y ese enfoque le permite dar una respuesta clara: el grado correcto, los documentos correctos, en la fecha acordada."
+        "El Sr. Wang, fundador de EDO, cuenta con casi 20 años de experiencia en la importación y exportación de productos químicos. Su enfoque consiste en aclarar pronto los requisitos técnicos y comerciales para que los compradores puedan comparar ofertas con confianza."
       ],
       "principles": [
-        "La especificación antes que el precio.",
-        "Los documentos antes del envío.",
-        "Un único interlocutor responsable, de la consulta a la entrega."
+        "Especificaciones antes de la cotización.",
+        "Documentación antes del envío.",
+        "Comunicación clara durante todo el pedido."
       ],
       "signature": "Sr. Wang · Fundador de EDO · Casi 20 años en importación y exportación de químicos básicos"
     }
@@ -1230,7 +1231,7 @@
     "lang_links_label": "Elija un idioma"
   },
   "footer": {
-    "tagline": "Productos químicos básicos para alimentos, alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera.",
+    "tagline": "Materias primas químicas para refinación de oro y metalurgia, piensos, cuero, industria, agricultura, agua, aluminio y perforación petrolera.",
     "copyright": "© {{site.legal.copyright_year}} {{site.brand.legal_name}}. Todos los derechos reservados.",
     "nav_title": "Navegación",
     "contact_title": "Contacto",
@@ -1257,11 +1258,11 @@
     },
     "industries": {
       "title": "Industrias a las que suministramos | Ocho áreas",
-      "description": "Ocho industrias y una sola vía de suministro: alimentos, alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera."
+      "description": "Ocho sectores: refinación de oro y metalurgia, piensos, cuero, industria, agricultura, agua, aluminio y perforación petrolera."
     },
     "about": {
-      "title": "Sobre nosotros | Proveedor exportador de químicos básicos",
-      "description": "Proveedor de químicos básicos con casi 20 años de experiencia del equipo en ventas y exportación. Cotización por especificación, COA/MSDS/TDS y cuatro puertos."
+      "title": "Sobre EDO | Proveedor de materias primas químicas de China",
+      "description": "Conozca EDO, proveedor y exportador de productos químicos de China: abastecimiento según especificaciones, documentación y envíos internacionales."
     },
     "quality": {
       "title": "Calidad y documentos | COA, MSDS, TDS a petición",
@@ -1495,9 +1496,21 @@
       "title": "Bicarbonato de sodio | CAS 144-55-8",
       "description": "Bicarbonato de sodio para uso alimentario, de pienso, gases y detergentes. Uso alimentario y de pienso en líneas de grado aparte."
     },
-    "industry.food-additives": {
-      "title": "Aditivos alimentarios | Ácido cítrico y conservantes",
-      "description": "Ácido cítrico monohidrato, citrato trisódico, sorbato de potasio, propionato de calcio y bicarbonato de sodio para alimentación. Grado confirmado al cotizar."
+    "industry.gold-refining-metallurgy": {
+      "description": "Químicos para oro y metalurgia: lixiviantes, carbón activado, bórax, carbonatos, PAM, PAC y óxido de magnesio.",
+      "title": "Químicos para recuperación de oro y metalurgia"
+    },
+    "product.gold-leaching-agent": {
+      "description": "Agente de lixiviación de oro para procesamiento mineral. Confirme formulación, grado, SDS y TDS antes del pedido.",
+      "title": "Agente de lixiviación de oro | EDO"
+    },
+    "product.magnesium-oxide": {
+      "description": "Óxido de magnesio para metalurgia y procesamiento mineral. Confirme contenido de MgO, tamaño y reactividad.",
+      "title": "Óxido de magnesio (MgO) | EDO"
+    },
+    "product.sodium-carbonate": {
+      "description": "Carbonato de sodio para metalurgia y fabricación. Confirme grado ligero o denso y especificación.",
+      "title": "Carbonato de sodio (soda ash) | EDO"
     }
   },
   "product.calcium-formate": {
@@ -1853,7 +1866,8 @@
         "Deshidratación de lodos",
         "Auxiliar de retención y resistencia en papel",
         "Perforación petrolífera y recuperación mejorada de petróleo",
-        "Procesamiento de minerales"
+        "Procesamiento de minerales",
+        "Tratamiento de aguas mineras y relaves (confirmar grado)"
       ]
     },
     "documents": {
@@ -1936,7 +1950,8 @@
         "Deshidratación de lodos",
         "Auxiliar de retención y resistencia en papel",
         "Perforación petrolífera y recuperación mejorada de petróleo",
-        "Procesamiento de minerales"
+        "Procesamiento de minerales",
+        "Tratamiento de aguas mineras y lodos (confirmar grado)"
       ]
     },
     "documents": {
@@ -2016,7 +2031,8 @@
         "Tratamiento de agua industrial y aguas residuales",
         "Acondicionamiento de lodos",
         "Encolado y retención en papel",
-        "Decoloración de efluentes textiles"
+        "Decoloración de efluentes textiles",
+        "Clarificación de aguas mineras y efluentes (confirmar grado)"
       ]
     },
     "documents": {
@@ -2418,7 +2434,8 @@
         "Materia prima para sales de potasio, fármacos y plaguicidas",
         "Absorción de dióxido de carbono",
         "Aditivos para caucho",
-        "Aditivo alimentario (grado separado)"
+        "Aditivo alimentario (grado separado)",
+        "Químicos de proceso metalúrgico (confirmar grado)"
       ]
     },
     "documents": {
@@ -2986,7 +3003,8 @@
         "Decoloración de azúcar, ácido cítrico y fármacos",
         "Purificación de aire y gases",
         "Recuperación de oro de lixiviado cianurado",
-        "Recuperación de disolventes y soporte de catalizadores"
+        "Recuperación de disolventes y soporte de catalizadores",
+        "Adsorción para recuperación de oro (confirmar grado)"
       ]
     },
     "documents": {
@@ -4709,7 +4727,8 @@
       "h2": "Aplicaciones",
       "items": [
         "Fuente de boro para fertilizantes",
-        "Micronutriente de boro para cultivos"
+        "Micronutriente de boro para cultivos",
+        "Fundente metalúrgico (confirmar grado)"
       ]
     },
     "documents": {
@@ -4994,54 +5013,6 @@
     "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
     "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
     "image_alt": "Imagen ilustrativa de categoría para Cloruro de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
-  },
-  "industry.food-additives": {
-    "name": "Aditivos alimentarios",
-    "h1": "Productos químicos para el procesamiento de alimentos y bebidas",
-    "intro": "Acidulantes, sales amortiguadoras, conservantes y auxiliares de proceso para bebidas, lácteos, panadería y confitería. La disponibilidad de grado alimentario se confirma por producto en la cotización.",
-    "applications": {
-      "h2": "Aplicaciones típicas",
-      "items": [
-        {
-          "title": "Bebidas y zumos",
-          "text": "Ácido cítrico monohidrato y citrato trisódico dihidrato para acidificación y amortiguación, cotizados según contenido y pH."
-        },
-        {
-          "title": "Lácteos, panadería y alimentos procesados",
-          "text": "Citrato trisódico dihidrato como sal emulsionante y bicarbonato de sodio para amortiguación y fermentación; confirme la línea de grado alimentario que adquiere."
-        },
-        {
-          "title": "Conservación, textura y auxiliares de proceso",
-          "text": "Sorbato de potasio y propionato de calcio para control de mohos, y alumbre potásico y hexametafosfato de sodio como auxiliares de proceso. Confirme el grado disponible al consultar."
-        }
-      ]
-    },
-    "products": {
-      "h2": "Productos para esta industria",
-      "intro": "Los productos siguientes se suministran para Aditivos alimentarios. Abra la ficha de producto para ver el número CAS, el aspecto, el embalaje y los parámetros de especificación que confirmamos antes de cotizar. El código SA se confirma con la cotización."
-    },
-    "why_us": {
-      "h2": "Por qué los compradores trabajan con nosotros",
-      "points": [
-        {
-          "title": "Primero la especificación",
-          "text": "Cotizamos según su especificación, no según un grado fijo de catálogo. El ensayo, los límites de impurezas, el tamaño de partícula y el embalaje se confirman antes de cerrar el pedido."
-        },
-        {
-          "title": "Los documentos son parte de la entrega",
-          "text": "El COA, la MSDS y la TDS se tratan como parte del producto. En la cotización le indicamos qué documentos están disponibles para el grado que compra."
-        },
-        {
-          "title": "Condiciones comerciales por delante",
-          "text": "El precio, la cantidad mínima, el plazo y las condiciones de pago figuran en la cotización, para que pueda comparar ofertas sobre la misma base."
-        }
-      ]
-    },
-    "cta": {
-      "h2": "Indíquenos los parámetros de grado alimentario que necesita",
-      "text": "Envíenos la norma contra la que compra y el embalaje. Confirmaremos si podemos suministrar ese grado y lo cotizaremos.",
-      "button": "Solicitar cotización de Aditivos alimentarios"
-    }
   },
   "product.sodium-hexametaphosphate": {
     "name": "Hexametafosfato de sodio",
@@ -5368,5 +5339,293 @@
     "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
     "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
     "image_alt": "Imagen ilustrativa de categoría para Bicarbonato de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
+  },
+  "industry.gold-refining-metallurgy": {
+    "applications": {
+      "h2": "Aplicaciones típicas",
+      "items": [
+        {
+          "title": "Recuperación de oro",
+          "text": "Agentes de lixiviación de oro y carbón activado de cáscara de coco. Confirme la formulación y el grado de carbón con su equipo técnico."
+        },
+        {
+          "title": "Fundentes y químicos metalúrgicos",
+          "text": "Bórax, carbonato de potasio, carbonato de sodio y óxido de magnesio para procesos metalúrgicos aplicables; confirme el grado y uso previsto."
+        },
+        {
+          "title": "Aguas mineras y relaves",
+          "text": "Poliacrilamida (PAM) aniónica y catiónica y policloruro de aluminio (PAC), según los requisitos del tratamiento de agua."
+        }
+      ]
+    },
+    "cta": {
+      "button": "Solicitar cotización",
+      "h2": "Solicite una cotización de químicos mineros",
+      "text": "Indique producto, aplicación, especificación, cantidad y puerto de destino. Confirmaremos disponibilidad y documentos."
+    },
+    "h1": "Químicos para recuperación de oro y metalurgia",
+    "intro": "Suministro de químicos para minas de oro, plantas de procesamiento mineral, fundiciones y refinerías. Indique la aplicación y el grado requerido para confirmar la idoneidad, documentación y condiciones comerciales.",
+    "name": "Refinación de oro y metalurgia",
+    "products": {
+      "h2": "Productos para esta industria",
+      "intro": "Compare los productos y solicite una cotización por grado. Las especificaciones existentes son de referencia; confirme por separado la idoneidad para minería."
+    },
+    "why_us": {
+      "h2": "Por qué los compradores trabajan con nosotros",
+      "points": [
+        {
+          "title": "Primero la especificación",
+          "text": "Cotizamos según su especificación, no según un grado fijo de catálogo. El ensayo, los límites de impurezas, el tamaño de partícula y el embalaje se confirman antes de cerrar el pedido."
+        },
+        {
+          "title": "Los documentos son parte de la entrega",
+          "text": "El COA, la MSDS y la TDS se tratan como parte del producto. En la cotización le indicamos qué documentos están disponibles para el grado que compra."
+        },
+        {
+          "title": "Condiciones comerciales por delante",
+          "text": "El precio, la cantidad mínima, el plazo y las condiciones de pago figuran en la cotización, para que pueda comparar ofertas sobre la misma base."
+        }
+      ]
+    }
+  },
+  "product.gold-leaching-agent": {
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Recuperación industrial de oro (requiere aprobación técnica)",
+        "Confirmación del grado y formulación antes de comprar"
+      ]
+    },
+    "attributes": {
+      "appearance": "Aspecto",
+      "cas": "N.º CAS",
+      "grade": "Grado",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "cta": {
+      "button": "Solicitar cotización",
+      "h2": "Solicite una cotización de químicos mineros",
+      "text": "Indique producto, aplicación, especificación, cantidad y puerto de destino. Confirmaremos disponibilidad y documentos."
+    },
+    "documents": {
+      "available_on_request": "Solicite COA, SDS y TDS del grado. Confirmaremos disponibilidad e idoneidad antes del pedido.",
+      "coa": "COA — Certificado de análisis",
+      "h2": "Documentos",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos"
+    },
+    "name": "Agente de lixiviación de oro",
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "packaging": "Por confirmar al cotizar",
+    "packaging_detail": "Por confirmar al cotizar",
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "shelf_life": "Por confirmar al cotizar",
+    "spec_value": {
+      "application_grade_confirmation": "Por confirmar al cotizar",
+      "composition_confirmation": "Por confirmar al cotizar"
+    },
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Por confirmar al cotizar"
+    },
+    "summary": "Reactivo para consultas de procesamiento industrial de minerales. La formulación, composición, clasificación de seguridad e idoneidad dependen del producto; confirme su SDS y TDS.",
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Agente de lixiviación de oro; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
+  },
+  "product.magnesium-oxide": {
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Procesos metalúrgicos",
+        "Aplicaciones minerales y refractarias industriales"
+      ]
+    },
+    "attributes": {
+      "appearance": "Aspecto",
+      "cas": "N.º CAS",
+      "grade": "Grado",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "cta": {
+      "button": "Solicitar cotización",
+      "h2": "Solicite una cotización de químicos mineros",
+      "text": "Indique producto, aplicación, especificación, cantidad y puerto de destino. Confirmaremos disponibilidad y documentos."
+    },
+    "documents": {
+      "available_on_request": "Solicite COA, SDS y TDS del grado. Confirmaremos disponibilidad e idoneidad antes del pedido.",
+      "coa": "COA — Certificado de análisis",
+      "h2": "Documentos",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos"
+    },
+    "name": "Óxido de magnesio (MgO)",
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "packaging": "Por confirmar al cotizar",
+    "packaging_detail": "Por confirmar al cotizar",
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "shelf_life": "Por confirmar al cotizar",
+    "spec_value": {
+      "magnesium_oxide_mgo_pct": "Por confirmar al cotizar",
+      "particle_size_confirmation": "Por confirmar al cotizar",
+      "reactivity_confirmation": "Por confirmar al cotizar"
+    },
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Por confirmar al cotizar"
+    },
+    "summary": "Óxido de magnesio industrial para usos metalúrgicos y procesamiento mineral aplicables. El contenido de MgO, tamaño de partícula y reactividad dependen del grado.",
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Óxido de magnesio (MgO); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
+  },
+  "product.sodium-carbonate": {
+    "applications": {
+      "h2": "Aplicaciones",
+      "items": [
+        "Procesos metalúrgicos",
+        "Fabricación industrial de vidrio y químicos"
+      ]
+    },
+    "attributes": {
+      "appearance": "Aspecto",
+      "cas": "N.º CAS",
+      "grade": "Grado",
+      "hs_code": "Código SA",
+      "moq": "Cantidad mínima",
+      "packaging": "Embalaje",
+      "shelf_life": "Vida útil"
+    },
+    "cta": {
+      "button": "Solicitar cotización",
+      "h2": "Solicite una cotización de químicos mineros",
+      "text": "Indique producto, aplicación, especificación, cantidad y puerto de destino. Confirmaremos disponibilidad y documentos."
+    },
+    "documents": {
+      "available_on_request": "Solicite COA, SDS y TDS del grado. Confirmaremos disponibilidad e idoneidad antes del pedido.",
+      "coa": "COA — Certificado de análisis",
+      "h2": "Documentos",
+      "msds": "MSDS — Hoja de datos de seguridad",
+      "tds": "TDS — Hoja de datos técnicos"
+    },
+    "name": "Carbonato de sodio (soda ash)",
+    "order": {
+      "h2": "Cómo funciona el pedido",
+      "steps": [
+        {
+          "title": "Envíe su especificación",
+          "text": "Indíquenos producto, grado, ensayo, embalaje y puerto de destino."
+        },
+        {
+          "title": "Reciba la cotización",
+          "text": "Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado."
+        },
+        {
+          "title": "Confirme el grado",
+          "text": "Se pueden enviar muestras antes del primer pedido para que su laboratorio verifique el material."
+        },
+        {
+          "title": "Producción y embalaje",
+          "text": "El material se prepara según la especificación acordada, se embala y se inspecciona antes de la carga."
+        },
+        {
+          "title": "Documentos y salida",
+          "text": "El conjunto final de documentos se emite y se envía con el embarque."
+        }
+      ]
+    },
+    "packaging": "Por confirmar al cotizar",
+    "packaging_detail": "Por confirmar al cotizar",
+    "related": {
+      "h2": "Productos relacionados"
+    },
+    "shelf_life": "Por confirmar al cotizar",
+    "spec_value": {
+      "bulk_density_confirmation": "Por confirmar al cotizar",
+      "moisture_pct": "Por confirmar al cotizar",
+      "sodium_carbonate_na2co3_pct": "Por confirmar al cotizar",
+      "water_insoluble_matter_pct": "Por confirmar al cotizar"
+    },
+    "specs": {
+      "h2": "Especificaciones",
+      "note": "Por confirmar al cotizar"
+    },
+    "summary": "Carbonato de sodio industrial para procesos metalúrgicos y fabricación general. Grado ligero o denso y especificación por confirmar al cotizar.",
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Carbonato de sodio (soda ash); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   }
 }

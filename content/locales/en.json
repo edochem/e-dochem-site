@@ -49,7 +49,8 @@
       "colourless_clear_liquid": "Colourless clear liquid",
       "white_to_slightly_yellow_powder_or_granules": "White to slightly yellow powder or granules",
       "blue_crystals_or_crystalline_powder": "Blue crystals or crystalline powder",
-      "white_powder_or_granules": "White powder or granules"
+      "white_powder_or_granules": "White powder or granules",
+      "to_be_confirmed": "To be confirmed at quotation"
     },
     "grade": {
       "agricultural_grade": "Agricultural grade",
@@ -65,11 +66,13 @@
       "special_grade": "Special grade",
       "water_purification_grade": "Water-purification grade",
       "water_treatment_grade": "Water-treatment grade",
-      "welding_grade": "Welding grade"
+      "welding_grade": "Welding grade",
+      "to_be_confirmed": "To be confirmed at quotation"
     },
     "moq": {
       "20gp": "One 20GP container",
-      "one_tonne": "One tonne"
+      "one_tonne": "One tonne",
+      "to_be_confirmed": "To be confirmed at quotation"
     },
     "spec_item": {
       "free_boric_acid_h3bo3_pct": "Free boric acid (H₃BO₃), %",
@@ -240,7 +243,13 @@
       "sulphated_ash_g_100_g": "Sulphated ash, g/100 g",
       "total_alkali_as_nahco3_pct": "Total alkali (as NaHCO₃), %",
       "total_phosphate_as_p2o5_pct": "Total phosphate (as P₂O₅), %",
-      "water_insoluble_matter": "Water-insoluble matter"
+      "water_insoluble_matter": "Water-insoluble matter",
+      "application_grade_confirmation": "Application grade",
+      "bulk_density_confirmation": "Bulk density",
+      "composition_confirmation": "Formulation / product identity",
+      "magnesium_oxide_mgo_pct": "MgO content",
+      "particle_size_confirmation": "Particle size",
+      "reactivity_confirmation": "Reactivity"
     },
     "spec_unit_note": "Values are confirmed per grade at quotation; the COA of the shipped batch prevails.",
     "spec_col_item": "Test item",
@@ -276,17 +285,17 @@
     },
     "industries": {
       "h2": "Applications by industry",
-      "intro": "Eight application industries, from food and feed to oilfield drilling. Choose your industry and we confirm the grade against your specification.",
+      "intro": "Eight application industries, from gold refining and metallurgy to oilfield drilling. Choose your industry and tell us your required grade.",
       "cta": "See all eight industries",
       "captions": {
         "feed-additives": "Mineral nutrition for animal feed",
-        "food-additives": "Food-grade ingredients and processing aids",
         "leather-processing": "Tanning and finishing process chemicals",
         "industrial-manufacturing": "Raw materials for industrial processes",
         "agriculture": "Nutrients for crop and soil management",
         "water-treatment": "Coagulants and flocculants for clean water",
         "aluminum-industry": "Process chemicals for aluminium production",
-        "oilfield-drilling": "Chemicals for drilling fluid systems"
+        "oilfield-drilling": "Chemicals for drilling fluid systems",
+        "gold-refining-metallurgy": "Gold recovery, smelting and mine-water treatment"
       }
     },
     "products": {
@@ -801,64 +810,59 @@
     }
   },
   "about": {
-    "h1": "Experience behind every shipment",
+    "h1": "Your Chemical Sourcing Partner in China",
     "intro": "EDO is a trading supplier of basic chemicals. We support preparation of export documents for the agreed grade and state what is available at quotation; customs clearance depends on the destination authority and is not guaranteed.",
     "story": {
-      "h2": "Nearly 20 years in the market, applied to your order",
+      "h2": "Who We Are",
       "paragraphs": [
-        "EDO is a trading supplier of powder and crystalline basic chemicals, not a manufacturer. What we bring to a buyer is not a factory floor but nearly 20 years of hands-on experience in selling and exporting these products — knowing which grade fits which process, which specification points decide acceptance, and which documents an importing country will ask for.",
-        "That experience matters most where it reduces your risk. Before we quote, we confirm the assay, impurity limits, particle size and packaging you actually need, so the offer is built on your specification rather than a catalogue grade. We tell you which of COA, MSDS and TDS are available for that grade, and we set out price, MOQ, lead time and payment terms in writing so you can compare offers on the same basis.",
-        "We supply for eight application areas — food additives, animal feed, leather, industrial manufacture, agriculture, water treatment, aluminium and oilfield drilling — and ship mainly from Shanghai, Qingdao, Ningbo and Tianjin. If a figure or document is not yet confirmed, we say so and confirm it at quotation. We would rather answer a hard question early than surprise you after an order is placed."
+        "With nearly 20 years of hands-on experience in chemical sales and international trade, our team understands the importance of consistent quality, accurate specifications, competitive sourcing and clear communication.",
+        "We connect global buyers with suitable Chinese supply sources, helping them select the right product grade, confirm technical requirements and coordinate export documentation and logistics. As a trading supplier, we focus on aligning the supply solution with your requirements."
       ]
     },
     "facts": {
-      "h2": "Supply at a glance",
+      "h2": "Export & Supply at a Glance",
       "items": [
         {
-          "value": "{{site.facts.export_countries}}",
-          "label": "Countries and regions served"
+          "label": "Company",
+          "value": "{{site.brand.legal_name}}"
         },
         {
-          "value": "{{site.facts.annual_capacity}}",
-          "label": "Annual capacity (tonnes)"
+          "label": "Business model",
+          "value": "Chemical trading & export supplier"
         },
         {
-          "value": "{{site.facts.employees}}",
-          "label": "Employees"
+          "label": "Main loading ports",
+          "value": "{{site.facts.main_ports}}"
         },
         {
-          "value": "{{site.facts.main_ports}}",
-          "label": "Main loading ports"
-        },
-        {
-          "value": "{{site.facts.incoterms}}",
-          "label": "Incoterms supported"
+          "label": "Trade terms",
+          "value": "{{site.facts.incoterms}}"
         }
       ]
     },
     "capabilities": {
-      "h2": "What buyers ask us before ordering",
+      "h2": "Why Partner with EDO?",
       "items": [
         {
-          "title": "Will the grade match my process?",
-          "text": "Nearly 20 years of product experience lets us narrow down the right grade and confirm assay, impurities and particle size against your specification before we quote — not after a rejected sample."
+          "title": "Specification-Driven Sourcing",
+          "text": "We work with your required grade, purity, impurity limits and packaging to identify suitable materials before quotation."
         },
         {
-          "title": "Which export documents are available?",
-          "text": "We tell you up front which COA, MSDS and TDS are available for the grade and support preparation of the export document set for the destination. Customs clearance is decided by the destination authority and is not guaranteed."
+          "title": "Quality & Documentation",
+          "text": "We confirm the availability of COA, SDS, TDS and relevant supporting documents for the agreed grade and destination."
         },
         {
-          "title": "Can you deliver on the agreed date?",
-          "text": "Most items are ex-stock, with shipment around one week after payment. We ship from Shanghai, Qingdao, Ningbo and Tianjin under EXW, FOB, CFR or CIF, and state the lead time in the quotation."
+          "title": "Flexible Procurement & Export Support",
+          "text": "We coordinate sourcing, packaging and shipping according to your order requirements, with commercial terms and lead times confirmed before order placement."
         },
         {
-          "title": "Who do I deal with if something needs sorting?",
-          "text": "You work directly with the people who know the products and the export paperwork — no call-centre hand-offs. We are a trading supplier, and we say plainly what we can and cannot document."
+          "title": "Long-Term Partnership",
+          "text": "We value transparency, responsive communication and practical solutions throughout the purchasing process, from initial inquiry to shipment."
         }
       ]
     },
     "markets": {
-      "h2": "Markets we serve",
+      "h2": "International Markets",
       "items": [
         {
           "region": "East Asia",
@@ -866,7 +870,7 @@
             "Japan",
             "South Korea"
           ],
-          "text": "Buyers who compare specification detail and document formats closely."
+          "text": ""
         },
         {
           "region": "South Asia",
@@ -874,7 +878,7 @@
             "Bangladesh",
             "Pakistan"
           ],
-          "text": "Feed, agriculture and industrial buyers working on container-load volumes."
+          "text": ""
         },
         {
           "region": "Southeast Asia",
@@ -885,7 +889,7 @@
             "Thailand",
             "Singapore"
           ],
-          "text": "Importers and distributors supplying feed, water treatment and industrial users."
+          "text": ""
         },
         {
           "region": "Oceania",
@@ -893,7 +897,7 @@
             "Australia",
             "New Zealand"
           ],
-          "text": "Agriculture, water treatment and industrial buyers on mixed-container orders."
+          "text": ""
         },
         {
           "region": "Europe & Turkey",
@@ -902,21 +906,21 @@
             "Germany",
             "Turkey"
           ],
-          "text": "Buyers with documentation, labelling and registration requirements to satisfy."
+          "text": ""
         },
         {
           "region": "Middle East",
           "countries": [
             "Saudi Arabia"
           ],
-          "text": "Importers and distributors supplying water treatment, agriculture and industrial users across the region."
+          "text": ""
         },
         {
           "region": "Africa",
           "countries": [
             "Tanzania"
           ],
-          "text": "Buyers sourcing for agriculture, water treatment and industrial applications."
+          "text": ""
         },
         {
           "region": "Americas",
@@ -924,28 +928,25 @@
             "Brazil",
             "Mexico"
           ],
-          "text": "Feed, agriculture, leather and industrial buyers working on container-load volumes."
+          "text": ""
         }
       ]
     },
     "cta": {
-      "h2": "Start with your specification",
-      "text": "Send us the product, grade, quantity and destination. You will get a quotation built on your specification, with the document set available for that grade.",
+      "h2": "Let's Build a Reliable Supply Partnership",
+      "text": "Send us your product requirements, quantity and destination. We will work with you to identify a suitable supply solution.",
       "button": "Request a quotation"
     },
     "founder": {
       "eyebrow": "FOUNDER'S PROFILE",
-      "h2": "Mr Wang — Twenty Years at the Trading Table",
-      "quote": "A chemical order is not won by the lowest price on a sheet. It is won when the grade arrives, the documents clear, and the buyer never has to chase an answer.",
+      "h2": "Experience Behind EDO",
       "paragraphs": [
-        "For close to 20 years, Mr Wang has lived on the buying and selling side of basic chemicals — exporting powder and crystalline grades to Australia, Thailand, Indonesia, Germany, the Middle East, Mexico and Singapore. He has seen what separates a smooth shipment from a stalled one: not a glossy catalogue, but getting the specification, the paperwork and the port details right before the order is confirmed.",
-        "Those markets do not play by one rule. A feed buyer in Southeast Asia checks assay and impurity limits; a European importer verifies documentation and labelling before the container is even booked; a Middle Eastern distributor needs a document set that clears customs on the first submission. Working across all of them taught him to read a buyer's real requirement — not just the product name on an inquiry.",
-        "He founded EDO to put that judgement directly in front of buyers. There are no layers of account managers between you and the person who knows your grade: Mr Wang confirms the specification, states plainly which COA, MSDS and TDS can be supplied, and stays accountable from the first quotation to the final bill of lading. EDO is a trading supplier, not a manufacturer — and that focus lets him give one clear answer: the right grade, the right documents, on the agreed date."
+        "Mr Wang, founder of EDO, brings nearly 20 years of experience in chemical import and export. His approach is to clarify technical and commercial requirements early, so buyers can compare offers with confidence."
       ],
       "principles": [
-        "Specification before price.",
-        "Documents before dispatch.",
-        "One accountable contact from inquiry to delivery."
+        "Specification before quotation.",
+        "Documentation before dispatch.",
+        "Clear communication throughout the order."
       ],
       "signature": "Mr Wang · Founder, EDO · Close to 20 years in basic chemical import & export"
     }
@@ -1230,7 +1231,7 @@
     "lang_links_label": "Choose a language"
   },
   "footer": {
-    "tagline": "Basic chemicals for food, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling.",
+    "tagline": "Chemical raw materials for gold refining and metallurgy, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling.",
     "copyright": "© {{site.legal.copyright_year}} {{site.brand.legal_name}}. All rights reserved.",
     "nav_title": "Navigation",
     "contact_title": "Contact",
@@ -1257,11 +1258,11 @@
     },
     "industries": {
       "title": "Industries We Supply | Eight Application Areas",
-      "description": "Eight industries, one supply route: food additives, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling."
+      "description": "Eight industries: gold refining and metallurgy, feed, leather, manufacturing, agriculture, water treatment, aluminium and oilfield drilling."
     },
     "about": {
-      "title": "About Us | Experienced Basic Chemical Supplier & Exporter",
-      "description": "Trading supplier of basic chemicals with close to 20 years of team sales and export experience. Spec-first quoting, COA/MSDS/TDS, four loading ports."
+      "title": "About EDO | Chemical Raw Materials Supplier in China",
+      "description": "Meet EDO, a China-based chemical trading and export supplier. We support specification-driven sourcing, documentation and international shipping."
     },
     "quality": {
       "title": "Quality & Documents | COA, MSDS, TDS on Request",
@@ -1495,9 +1496,21 @@
       "title": "Sodium Bicarbonate | CAS 144-55-8",
       "description": "Sodium bicarbonate for food, feed, flue-gas and detergent use. Food and feed supplied from separate grade lines."
     },
-    "industry.food-additives": {
-      "title": "Food Additives | Citric Acid, Citrate, Preservatives",
-      "description": "Citric acid monohydrate, trisodium citrate, potassium sorbate, calcium propionate and sodium bicarbonate for food processing. Grade confirmed at quotation."
+    "industry.gold-refining-metallurgy": {
+      "description": "Gold recovery and metallurgy chemicals: leaching agents, activated carbon, borax, soda ash, potassium carbonate, PAM, PAC and magnesium oxide.",
+      "title": "Chemicals for Gold Recovery & Metallurgy"
+    },
+    "product.gold-leaching-agent": {
+      "description": "Gold leaching agent for industrial mineral processing. Confirm formulation, grade, SDS and TDS before ordering.",
+      "title": "Gold Leaching Agent | EDO"
+    },
+    "product.magnesium-oxide": {
+      "description": "Magnesium oxide for metallurgy and mineral processing. Confirm MgO content, particle size and reactivity.",
+      "title": "Magnesium Oxide (MgO) | EDO"
+    },
+    "product.sodium-carbonate": {
+      "description": "Sodium carbonate (soda ash) for metallurgy and manufacturing. Confirm light or dense grade and required specification.",
+      "title": "Sodium Carbonate (Soda Ash) | EDO"
     }
   },
   "product.calcium-formate": {
@@ -1853,7 +1866,8 @@
         "Sludge dewatering",
         "Paper retention and strength aid",
         "Oilfield drilling and enhanced oil recovery",
-        "Mineral processing"
+        "Mineral processing",
+        "Mine-water and tailings treatment (confirm grade)"
       ]
     },
     "documents": {
@@ -1936,7 +1950,8 @@
         "Sludge dewatering",
         "Paper retention and strength aid",
         "Oilfield drilling and enhanced oil recovery",
-        "Mineral processing"
+        "Mineral processing",
+        "Mine-water and sludge treatment (confirm grade)"
       ]
     },
     "documents": {
@@ -2016,7 +2031,8 @@
         "Industrial water and wastewater treatment",
         "Sludge conditioning",
         "Paper sizing and retention",
-        "Textile effluent decolourisation"
+        "Textile effluent decolourisation",
+        "Mine-water and effluent clarification (confirm grade)"
       ]
     },
     "documents": {
@@ -2418,7 +2434,8 @@
         "Raw material for potassium salts, pharmaceuticals and pesticides",
         "Carbon dioxide absorption",
         "Rubber additives",
-        "Food additive (separate grade)"
+        "Food additive (separate grade)",
+        "Metallurgical process chemicals (confirm grade)"
       ]
     },
     "documents": {
@@ -2986,7 +3003,8 @@
         "Decolourisation of sugar, citric acid and pharmaceuticals",
         "Air and gas purification",
         "Gold recovery from cyanide leach liquor",
-        "Solvent recovery and catalyst support"
+        "Solvent recovery and catalyst support",
+        "Gold recovery adsorption (confirm gold-recovery grade)"
       ]
     },
     "documents": {
@@ -4709,7 +4727,8 @@
       "h2": "Applications",
       "items": [
         "Boron source for fertilizer formulations",
-        "Boron micronutrient for crop nutrition"
+        "Boron micronutrient for crop nutrition",
+        "Metallurgical flux applications (confirm grade)"
       ]
     },
     "documents": {
@@ -4994,54 +5013,6 @@
     "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
     "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
     "image_alt": "Illustrative category image for Potassium Chloride — not a real product or packaging photograph. Actual photos are available on request."
-  },
-  "industry.food-additives": {
-    "name": "Food Additives",
-    "h1": "Chemicals for food and beverage processing",
-    "intro": "Acidulants, buffering salts, preservatives and processing aids for beverages, dairy, bakery and confectionery. Food-grade availability is confirmed per product and grade at quotation.",
-    "applications": {
-      "h2": "Typical applications",
-      "items": [
-        {
-          "title": "Beverage and juice processing",
-          "text": "Citric acid monohydrate and trisodium citrate dihydrate for acidification and buffering, quoted against your assay and pH."
-        },
-        {
-          "title": "Dairy, bakery and processed foods",
-          "text": "Trisodium citrate dihydrate as an emulsifying salt, and sodium bicarbonate for buffering and leavening; confirm the food-grade line you buy against."
-        },
-        {
-          "title": "Preservation, texture and processing aids",
-          "text": "Potassium sorbate and calcium propionate for mould control, potash alum and sodium hexametaphosphate for processing and texture. Confirm the grade available for your application at inquiry."
-        }
-      ]
-    },
-    "products": {
-      "h2": "Products for this industry",
-      "intro": "The products below are supplied for Food Additives. Open a product page for the CAS number, appearance, packaging and the specification points we confirm before quoting. The HS code is confirmed with your quotation."
-    },
-    "why_us": {
-      "h2": "Why buyers work with us",
-      "points": [
-        {
-          "title": "Specification first",
-          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
-        },
-        {
-          "title": "Documents are part of the delivery",
-          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
-        },
-        {
-          "title": "Commercial terms stated up front",
-          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
-        }
-      ]
-    },
-    "cta": {
-      "h2": "Tell us the food-grade parameters you need",
-      "text": "Send the standard you buy against and the packaging. We will confirm whether we can supply that grade and quote it.",
-      "button": "Request a Food Additives quote"
-    }
   },
   "product.sodium-hexametaphosphate": {
     "name": "Sodium Hexametaphosphate",
@@ -5368,5 +5339,293 @@
     "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
     "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
     "image_alt": "Illustrative category image for Sodium Bicarbonate — not a real product or packaging photograph. Actual photos are available on request."
+  },
+  "industry.gold-refining-metallurgy": {
+    "applications": {
+      "h2": "Typical applications",
+      "items": [
+        {
+          "title": "Gold recovery",
+          "text": "Gold leaching agents and coconut-shell activated carbon. Confirm the exact reagent formulation and carbon grade with your technical team."
+        },
+        {
+          "title": "Metallurgical fluxes and process chemicals",
+          "text": "Borax, potassium carbonate, sodium carbonate (soda ash) and magnesium oxide for applicable metallurgical processes; confirm grade and intended use."
+        },
+        {
+          "title": "Mine-water and tailings treatment",
+          "text": "Anionic and cationic polyacrylamide (PAM) and polyaluminium chloride (PAC), selected against your water-treatment requirements."
+        }
+      ]
+    },
+    "cta": {
+      "button": "Request a quote",
+      "h2": "Request a mining chemicals quotation",
+      "text": "Send the product, application, required specification, quantity and destination port. We will confirm grade availability and documents."
+    },
+    "h1": "Chemicals for Gold Recovery & Metallurgy",
+    "intro": "Chemical sourcing for gold mines, mineral processing plants, smelters and refiners. Specify your application and required grade so we can confirm suitability, documentation and commercial terms.",
+    "name": "Gold Refining & Metallurgy",
+    "products": {
+      "h2": "Products for this industry",
+      "intro": "Compare the products below, then request a grade-specific quotation. Existing specifications are reference grades; mining-grade suitability must be confirmed separately."
+    },
+    "why_us": {
+      "h2": "Why buyers work with us",
+      "points": [
+        {
+          "title": "Specification first",
+          "text": "We quote against your specification, not against a fixed catalogue grade. Assay, impurity limits, particle size and packaging are confirmed before an order is placed."
+        },
+        {
+          "title": "Documents are part of the delivery",
+          "text": "COA, MSDS and TDS are treated as part of the product. We tell you at quotation which documents are available for the grade you are buying."
+        },
+        {
+          "title": "Commercial terms stated up front",
+          "text": "Price, MOQ, lead time and payment terms are set out in the quotation so you can compare offers on the same basis."
+        }
+      ]
+    }
+  },
+  "product.gold-leaching-agent": {
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Gold recovery in industrial mineral processing (technical approval required)",
+        "Grade and formulation confirmation before purchase"
+      ]
+    },
+    "attributes": {
+      "appearance": "Appearance",
+      "cas": "CAS No.",
+      "grade": "Grade",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "cta": {
+      "button": "Request a quote",
+      "h2": "Request a mining chemicals quotation",
+      "text": "Send the product, application, required specification, quantity and destination port. We will confirm grade availability and documents."
+    },
+    "documents": {
+      "available_on_request": "Request the grade-specific COA, SDS and TDS. Availability and suitability will be confirmed before ordering.",
+      "coa": "COA — Certificate of Analysis",
+      "h2": "Documents",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet"
+    },
+    "name": "Gold Leaching Agent",
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "packaging": "To be confirmed at quotation",
+    "packaging_detail": "To be confirmed at quotation",
+    "related": {
+      "h2": "Related products"
+    },
+    "shelf_life": "To be confirmed at quotation",
+    "spec_value": {
+      "application_grade_confirmation": "To be confirmed at quotation",
+      "composition_confirmation": "To be confirmed at quotation"
+    },
+    "specs": {
+      "h2": "Specifications",
+      "note": "To be confirmed at quotation"
+    },
+    "summary": "Gold leaching reagent for industrial mineral processing enquiries. Formulation, composition, safety classification and suitability depend on the selected product; confirm with its SDS and TDS.",
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Gold Leaching Agent — not a real product or packaging photograph. Actual photos are available on request."
+  },
+  "product.magnesium-oxide": {
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Metallurgical process applications",
+        "Industrial mineral and refractory applications"
+      ]
+    },
+    "attributes": {
+      "appearance": "Appearance",
+      "cas": "CAS No.",
+      "grade": "Grade",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "cta": {
+      "button": "Request a quote",
+      "h2": "Request a mining chemicals quotation",
+      "text": "Send the product, application, required specification, quantity and destination port. We will confirm grade availability and documents."
+    },
+    "documents": {
+      "available_on_request": "Request the grade-specific COA, SDS and TDS. Availability and suitability will be confirmed before ordering.",
+      "coa": "COA — Certificate of Analysis",
+      "h2": "Documents",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet"
+    },
+    "name": "Magnesium Oxide (MgO)",
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "packaging": "To be confirmed at quotation",
+    "packaging_detail": "To be confirmed at quotation",
+    "related": {
+      "h2": "Related products"
+    },
+    "shelf_life": "To be confirmed at quotation",
+    "spec_value": {
+      "magnesium_oxide_mgo_pct": "To be confirmed at quotation",
+      "particle_size_confirmation": "To be confirmed at quotation",
+      "reactivity_confirmation": "To be confirmed at quotation"
+    },
+    "specs": {
+      "h2": "Specifications",
+      "note": "To be confirmed at quotation"
+    },
+    "summary": "Industrial magnesium oxide for applicable metallurgical and mineral-processing uses. MgO content, particle size and reactivity depend on grade.",
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Magnesium Oxide (MgO) — not a real product or packaging photograph. Actual photos are available on request."
+  },
+  "product.sodium-carbonate": {
+    "applications": {
+      "h2": "Applications",
+      "items": [
+        "Metallurgical process applications",
+        "Industrial glass and chemical manufacturing"
+      ]
+    },
+    "attributes": {
+      "appearance": "Appearance",
+      "cas": "CAS No.",
+      "grade": "Grade",
+      "hs_code": "HS Code",
+      "moq": "MOQ",
+      "packaging": "Packaging",
+      "shelf_life": "Shelf life"
+    },
+    "cta": {
+      "button": "Request a quote",
+      "h2": "Request a mining chemicals quotation",
+      "text": "Send the product, application, required specification, quantity and destination port. We will confirm grade availability and documents."
+    },
+    "documents": {
+      "available_on_request": "Request the grade-specific COA, SDS and TDS. Availability and suitability will be confirmed before ordering.",
+      "coa": "COA — Certificate of Analysis",
+      "h2": "Documents",
+      "msds": "MSDS — Safety Data Sheet",
+      "tds": "TDS — Technical Data Sheet"
+    },
+    "name": "Sodium Carbonate (Soda Ash)",
+    "order": {
+      "h2": "How ordering works",
+      "steps": [
+        {
+          "title": "Send your specification",
+          "text": "Tell us the product, grade, assay, packaging and destination port."
+        },
+        {
+          "title": "Receive a quotation",
+          "text": "We reply with price, MOQ, lead time and the document set available for that grade."
+        },
+        {
+          "title": "Confirm the grade",
+          "text": "Samples can be arranged before the first order so your lab can verify the material."
+        },
+        {
+          "title": "Production and packing",
+          "text": "Material is prepared against the agreed specification, packed and inspected before loading."
+        },
+        {
+          "title": "Documents and departure",
+          "text": "The final document set is issued and sent with the shipment."
+        }
+      ]
+    },
+    "packaging": "To be confirmed at quotation",
+    "packaging_detail": "To be confirmed at quotation",
+    "related": {
+      "h2": "Related products"
+    },
+    "shelf_life": "To be confirmed at quotation",
+    "spec_value": {
+      "bulk_density_confirmation": "To be confirmed at quotation",
+      "moisture_pct": "To be confirmed at quotation",
+      "sodium_carbonate_na2co3_pct": "To be confirmed at quotation",
+      "water_insoluble_matter_pct": "To be confirmed at quotation"
+    },
+    "specs": {
+      "h2": "Specifications",
+      "note": "To be confirmed at quotation"
+    },
+    "summary": "Industrial sodium carbonate for metallurgical process chemicals and general manufacturing. Light or dense grade and specification are confirmed at quotation.",
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Carbonate (Soda Ash) — not a real product or packaging photograph. Actual photos are available on request."
   }
 }

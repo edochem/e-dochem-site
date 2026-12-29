@@ -242,7 +242,7 @@ export function productCard(P, p) {
   const name = i18n.t(`product.${p.slug}.name`);
   const href = routes.path('product_detail', { slug: p.slug }, lang);
   const summary = i18n.t(`product.${p.slug}.summary`);
-  const cas = p.cas;
+  const cas = p.cas === '[TBD]' ? dict.text('moq', 'to_be_confirmed') : p.cas;
   const pack = i18n.t(`product.${p.slug}.packaging`);
   return `<article class="card product-card">
   <h3 class="product-card__name"><a href="${esc(href)}">${fmt(name)}</a></h3>

@@ -3,7 +3,7 @@ import { esc, fmt } from '../render.mjs';
 import { ctaBar, steps, breadcrumb, productCard } from '../../components/blocks.mjs';
 import { specTable, specDisplay, attrLabel, industryChips } from '../../components/spec.mjs';
 import { docIcon, uiIcon } from '../icons.mjs';
-import { DOC_STATUSES } from '../contract.mjs';
+import { DOC_STATUSES, TBD } from '../contract.mjs';
 import * as S from '../schema.mjs';
 
 /**
@@ -159,7 +159,7 @@ export function productDetailPage(P, product) {
       <h1 class="product-hero__title">${fmt(i18n.t(`${key}.name`))}</h1>
       <p class="lead">${fmt(i18n.t(`${key}.summary`))}</p>
       <dl class="product-hero__facts">
-        ${fact('cas', `<span class="mono bidi-ltr" dir="ltr">${fmt(product.cas)}</span>`)}
+        ${fact('cas', product.cas === TBD ? dict.html('moq', 'to_be_confirmed') : `<span class="mono bidi-ltr" dir="ltr">${fmt(product.cas)}</span>`)}
         ${fact('grade', gradeFact)}
         ${fact('appearance', dict.html('appearance', product.appearance))}
         ${fact('moq', dict.html('moq', product.moq))}
@@ -254,7 +254,7 @@ ${ctaBar(P, PR.cta, contactHref)}`;
 
   const primaryIndustry = product.industries[0];
   // JSON-LD 的 additionalProperty 与页面显示值保持一致（本地化覆盖同样生效）
-  const specsForLd = (product.specs || []).map((s) => ({
+  const specsForLd = (product.specs || []).filter(s => s.value !== TBD).map((s) => ({
     label: dict.text('spec_item', s.item),
     value: specDisplay(P, product, s).value,
   }));

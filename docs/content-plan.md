@@ -1,6 +1,8 @@
 # 内容策划书 content-plan.md
 
-> **v31 现行版。** 本文档的现行产品、行业、页面文案与五语 TDK 由 `content/products.json`、`content/industries.json`、`content/locales/{en,es,ar,ja,ko}.json` 机械提取；这些 JSON 是唯一权威源。
+> 2026-12-29 待审阅增量：[黄金提炼与冶金分类更新](metallurgy-update.md)。本增量涉及行业枚举、图标与场景映射、产品目录和五语口径；旧批次记录作为历史保留。
+
+> **v32 评审合并版（v31 采购转化 + 黄金冶金替换食品 + About 五语重写）。** 本文档的现行产品、行业、页面文案与五语 TDK 由 `content/products.json`、`content/industries.json`、`content/locales/{en,es,ar,ja,ko}.json` 机械提取；这些 JSON 是唯一权威源。与前文历史批次记录冲突时以 JSON 与 §9 v32 变更记录为准。
 > 站点类型：B2B 基础化工品外贸企业官网；默认语言 en，五语 en / es / ar（RTL）/ ja / ko。改线上文案必须改语言包，再同步本文档。
 > 当前范围：**46 个 published 产品、8 个行业、67 条行业归属、HTML 316 页、sitemap 315 条、每语 64 个 SEO page-key、五语合计 320 条 TDK**。v28 的 42 产品 / 7 行业与食品行业删除记录仅属历史；§9 已分层说明。v31 采购转化新增键与现行母版见 §2.13，与前文 §2.1 / §2.2 / §2.5 / §2.7 / §2.10 冲突时以 §2.13 与五语 JSON 为准。
 
@@ -2139,6 +2141,8 @@ Food Additives 下 7 个产品归类合理性及建议：
 | v29 | **恢复食品行业与 4 个产品，现行目录变为 46 产品 / 8 行业**：恢复 `food-additives`（order 2）与 `sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate`；`potash-alum` / `calcium-propionate` / `potassium-sorbate` 追加食品归属。行业展开 67 行、HTML 316 / sitemap 315；五语各 64 个 SEO 键、合计 320 条 TDK；字典扩为 169 spec_item / 24 appearance / 14 grade / 2 moq；首页 H1 改为 `Your Spec. Our Standard.`，stats 改为 20+ / 150+，`home.inspection` 改为四步规格确认流程，首页与行业卡改为八行业。指南 Schema 保持实际 `WebPage / FAQPage / BreadcrumbList`，无 Article | 产品与五语语言包已先落盘；本次只同步本文档，不提交 |
 
 | v31 | **采购转化五语同步（46 产品 / 8 行业 / 全部 URL 不变）**：五语新增 `home.search` 9 键、`home.hero.tagline`、`products.*` 11 键（含筛选栏重置按钮 `products.filter_reset`）、46 个产品各 8 个标量键、`quality.process` 4 步、`contact.form` 19 键；`home.h1` / `seo.home` / `seo.quality` 五语重写；`home.value_props.items[0].title` 改为 `Export Documentation Support`，`home.quality` / `quality` / `about` 统一为 trading supplier 与「不保证目的国清关」口径；修正阿语食品行业卡 `معتمدة` 虚构认证词；`content/site.json → form.fields[]` 新增 7 个可选字段。五语叶子键各 2367 个零差异，320 条 TDK 与本文档机械比对零差异；新增 §2.13 现行母版、多等级产品核查报告与待确认量化声明清单。不改 `products.json` / `industries.json` / `src/` / `docs/site-spec.md`，不提交 | 第 31 批采购转化优化；严守真实边界，不引入未经核实数字 |
+
+| v32 | **评审合并版（v31 采购转化 + 黄金冶金替换食品 + About 五语重写）**：按用户拍板，行业 order 2 由 `food-additives` 改为 `gold-refining-metallurgy`（8 行业不变，icon `metallurgy`，五语 `/industries/food-additives/` 301 至各自行业总览）；产品 46 → 49，新增 `gold-leaching-agent`、`sodium-carbonate`、`magnesium-oxide`，6 个既有产品追加冶金归属、4 个产品移除食品归属；About 五语按新补丁重写（每语 15 键），保留 v31 的合规 `about.intro`（不保证清关结果），facts 移除未核实量化数字；`home.hero.sub` 沿用 v31 合规版。五语叶子键零差异，331 HTML / 330 sitemap / 202 警告 / 57 占位，0 阻断。本批仅独立评审分支，未推送、未上线 | 合并 `EDOCHEM-黄金提炼与冶金-评审包.zip` 与 `EDOCHEM-About-五语.patch`；未虚构浸出剂配方、CAS、规格或认证 | 
 
 ## 文案关键取舍
 
