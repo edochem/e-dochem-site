@@ -1,5 +1,30 @@
 # 上线前检查清单 · chem-export-site
 
+## 现行状态 · 第三十二批（v32，2026-12-29 已上线）
+
+**正式域名**：`https://www.e-dochem.com/`
+**上线提交**：`3448bf5`（`main`，由 `review/metallurgy-about-merge` 合并）；检查记录见本文件首部与文末第三十二批增量
+**部署状态**：✅ 已推送 GitHub `edochem/e-dochem-site` 并由 EdgeOne Pages Git CI 发布，公网验收 `failureCount=0`（`/tmp/verify-v32-public.mjs`）
+
+| 项 | 当前真实状态 | 证据 / 说明 |
+|---|---|---|
+| 目录规模 | **49 个 published 产品 / 8 个行业 / 331 HTML / sitemap 330 条** | 行业 order 2 为 `gold-refining-metallurgy`（黄金提炼与冶金）；原 46 产品全部保留，新增 `gold-leaching-agent`、`sodium-carbonate`、`magnesium-oxide`；五语各 49 个产品页 |
+| 最新构建 | `2026-12-29T14:48:58.201Z`：HTML 331 / sitemap 330 / 警告 **202** / 阻断 **0** / 占位标记 **57** | CSS `app.4d332748.css`（71,571 B）、JS `app.a3f9b323.js`（22,929 B）；`dist/` 354 文件 / 11,901,735 B；V35 / V41 / V27 / CSP 渲染后校验全过 |
+| 57 处占位标记口径 | 49 `hs_code` + 1 `gold-leaching-agent.cas` + 5 `contact.channels.hours_value` + 2 `social[].href` | 全部为「报价时确认」或守卫跳过项；渲染 HTML / sitemap / llms.txt 中 `[TBD]`、`{{}}`、`GB 1886`、`food grade` **0 命中** |
+| food grade 全量删除 | ✅ 已完成 | 4 产品 `food_grade` 枚举、五语 `dict.grade.food_grade`、78 处 summary/SEO、45 条食品用途应用项、西语表单 2 处占位符清除；3 个含食品级国标产品的 `standard` 与 `specs[].value` 改为「报价时确认」，`method` 留空（隐藏方法列） |
+| 301 重定向 | ✅ 公网实测通过 | 五语 `/industries/food-additives/` 均 301 至各自 `/industries/` |
+| 安全响应头 | ✅ 公网实测通过 | CSP `default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'`；HSTS `max-age=31536000` |
+| 五语与视觉 | ✅ 已验收 | 五语叶子键零差异；11 张 1440 / 375 / 阿语 RTL 真实视口截图横向溢出全为 0（`output/v32-review/`） |
+| 询盘与身份 | ✅ 保持真实边界 | `info@e-dochem.com` / Resend + EdgeOne Cloud Functions 未改；EDO 为 trading supplier，不宣称自有工厂或认证；附件仅本地校验不上传 |
+
+**待运营补齐（非上线阻断项）**：黄金浸出剂化学名称/CAS/SDS 与 3 个新品的实测规格；矿用等级确认与专用场景图；真实产品/包装照片；真实询盘投递至 `info@e-dochem.com` 收信确认与附件上传契约；量化声明依据（20,000 MT、30+ 国家、150+ 客户、20+ 年经验等）；Google Search Console / Bing 提交 sitemap。
+
+---
+
+> ### 历史快照 · 2026-12-17 首次静态审计（下文原文保留，数字对应旧构建）
+>
+> 下文 A/B 部分与增量记录为各批次当时的审计快照，**不代表当前线上状态**；当前状态以上表为准。
+
 **检查对象**：`dist/` —— **对应构建 `2026-12-17T02:12:43.844Z`（本地 10:12:43）**
 `reports/build-summary.txt`：HTML 226 页 / 警告 **140** / 阻断 0
 **审计时间**：`2026-12-17T02:20:29.003Z`（复跑）；审计脚本已内建校验「构建后被改动的 dist 文件数 = **0** ✅」，
