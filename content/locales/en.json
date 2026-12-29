@@ -249,7 +249,11 @@
       "composition_confirmation": "Formulation / product identity",
       "magnesium_oxide_mgo_pct": "MgO content",
       "particle_size_confirmation": "Particle size",
-      "reactivity_confirmation": "Reactivity"
+      "reactivity_confirmation": "Reactivity",
+      "active_ingredient_content_pct": "Active ingredient content, %",
+      "optimal_ph_value": "Optimal pH value",
+      "recommended_dosage_kg_per_ton": "Standard dosage, kg/ton ore",
+      "auxiliary_reagents_ph_adjustment": "Auxiliary reagents (pH adjustment)"
     },
     "spec_unit_note": "Values are confirmed per grade at quotation; the COA of the shipped batch prevails.",
     "spec_col_item": "Test item",
@@ -5392,8 +5396,9 @@
     "applications": {
       "h2": "Applications",
       "items": [
-        "Gold recovery in industrial mineral processing (technical approval required)",
-        "Grade and formulation confirmation before purchase"
+        "Oxide ores, coarse ores, sulfur (S)-bearing and arsenic (As)-bearing ores (suitability confirmed by lab test)",
+        "Direct replacement in existing leaching circuits; equipment change not required (confirm with your process engineer)",
+        "Grade, formulation and dosage confirmed before ordering"
       ]
     },
     "attributes": {
@@ -5451,13 +5456,14 @@
     "shelf_life": "To be confirmed at quotation",
     "spec_value": {
       "application_grade_confirmation": "To be confirmed at quotation",
-      "composition_confirmation": "To be confirmed at quotation"
+      "composition_confirmation": "To be confirmed at quotation",
+      "auxiliary_reagents_ph_adjustment": "Not required at standard dosage; maintains pH 10–11 when dosed at 6–7 kg/ton."
     },
     "specs": {
       "h2": "Specifications",
       "note": "To be confirmed at quotation"
     },
-    "summary": "Gold leaching reagent for industrial mineral processing enquiries. Formulation, composition, safety classification and suitability depend on the selected product; confirm with its SDS and TDS.",
+    "summary": "Gold leaching reagent for mineral processing enquiries. Reference technical data: active ingredient min. 38%, optimal pH 11 (±1), standard dosage 6–7 kg/ton ore. Chemical identity, CAS, grade, safety classification and ore-specific performance are confirmed against your test and the grade-specific COA / SDS / TDS.",
     "hero_quote": "Request a Quote",
     "hero_coasds": "Request COA / SDS / TDS",
     "hero_sample": "Request a Sample",

@@ -249,7 +249,11 @@
       "composition_confirmation": "Formulación e identidad",
       "magnesium_oxide_mgo_pct": "Contenido de MgO",
       "particle_size_confirmation": "Tamaño de partícula",
-      "reactivity_confirmation": "Reactividad"
+      "reactivity_confirmation": "Reactividad",
+      "active_ingredient_content_pct": "Contenido de ingrediente activo, %",
+      "optimal_ph_value": "Valor de pH óptimo",
+      "recommended_dosage_kg_per_ton": "Dosis estándar, kg/tonelada de mineral",
+      "auxiliary_reagents_ph_adjustment": "Reactivos auxiliares (ajuste de pH)"
     },
     "spec_unit_note": "Los valores se confirman por grado en la cotización; prevalece el COA del lote enviado.",
     "spec_col_item": "Ensayo",
@@ -5392,8 +5396,9 @@
     "applications": {
       "h2": "Aplicaciones",
       "items": [
-        "Recuperación industrial de oro (requiere aprobación técnica)",
-        "Confirmación del grado y formulación antes de comprar"
+        "Minerales oxidados, gruesos, con azufre (S) y con arsénico (As) (idoneidad confirmada mediante ensayo de laboratorio)",
+        "Sustitución directa en circuitos de lixiviación existentes sin cambiar el equipo (confirmar con su ingeniero de proceso)",
+        "Grado, formulación y dosis se confirman antes del pedido"
       ]
     },
     "attributes": {
@@ -5450,14 +5455,15 @@
     },
     "shelf_life": "Por confirmar al cotizar",
     "spec_value": {
-      "application_grade_confirmation": "Por confirmar al cotizar",
-      "composition_confirmation": "Por confirmar al cotizar"
+      "application_grade_confirmation": "Confirmar a petición",
+      "composition_confirmation": "Confirmar a petición",
+      "auxiliary_reagents_ph_adjustment": "No se requieren a la dosis estándar; mantiene un pH de 10–11 con 6–7 kg/tonelada."
     },
     "specs": {
       "h2": "Especificaciones",
       "note": "Por confirmar al cotizar"
     },
-    "summary": "Reactivo para consultas de procesamiento industrial de minerales. La formulación, composición, clasificación de seguridad e idoneidad dependen del producto; confirme su SDS y TDS.",
+    "summary": "Reactivo de lixiviación de oro para consultas de procesamiento mineral. Datos técnicos de referencia: ingrediente activo mín. 38%, pH óptimo 11 (±1), dosis estándar 6–7 kg/tonelada de mineral. La identidad química, CAS, grado, clasificación de seguridad y el rendimiento por tipo de mineral se confirman con su ensayo y el COA / SDS / TDS del grado.",
     "hero_quote": "Solicitar cotización",
     "hero_coasds": "Solicitar COA / SDS / TDS",
     "hero_sample": "Solicitar muestra",

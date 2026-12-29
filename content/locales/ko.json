@@ -249,7 +249,11 @@
       "composition_confirmation": "제형 및 제품 식별",
       "magnesium_oxide_mgo_pct": "MgO 함량",
       "particle_size_confirmation": "입자 크기",
-      "reactivity_confirmation": "반응성"
+      "reactivity_confirmation": "반응성",
+      "active_ingredient_content_pct": "유효성분 함량(%)",
+      "optimal_ph_value": "최적 pH 값",
+      "recommended_dosage_kg_per_ton": "표준 투입량(광석 톤당 kg)",
+      "auxiliary_reagents_ph_adjustment": "보조 시약(pH 조정)"
     },
     "spec_unit_note": "기준값은 등급별로 견적 시 확정하며, 출하 로트의 COA가 우선합니다.",
     "spec_col_item": "검사항목",
@@ -5392,8 +5396,9 @@
     "applications": {
       "h2": "용도",
       "items": [
-        "산업용 금 회수(기술 승인 필요)",
-        "구매 전 등급 및 제형 확인"
+        "산화광, 조광, 황(S) 함유광, 비소(As) 함유광(적합성은 실험실 시험으로 확인)",
+        "기존 침출 공정에 직접 대체 가능, 설비 변경 불필요(공정 담당자와 확인)",
+        "등급·배합·투입량은 주문 전 확인"
       ]
     },
     "attributes": {
@@ -5451,13 +5456,14 @@
     "shelf_life": "견적 시 확인",
     "spec_value": {
       "application_grade_confirmation": "견적 시 확인",
-      "composition_confirmation": "견적 시 확인"
+      "composition_confirmation": "견적 시 확인",
+      "auxiliary_reagents_ph_adjustment": "표준 투입량에서는 불필요하며 6–7 kg/톤 투입 시 pH 10–11을 유지합니다."
     },
     "specs": {
       "h2": "사양",
       "note": "견적 시 확인"
     },
-    "summary": "산업용 광물 처리를 위한 금 침출제 문의를 받습니다. 제형, 성분, 안전 분류 및 적합성은 선택 제품에 따라 달라지므로 SDS와 TDS로 확인합니다.",
+    "summary": "광석 처리용 금 침출제 문의용 제품입니다. 참고 기술 데이터: 유효성분 최소 38%, 최적 pH 11(±1), 표준 투입량 6–7 kg/광석 톤. 화학적 정체성·CAS·등급·안전 분류 및 광석별 성능은 고객사 시험과 등급별 COA / SDS / TDS로 확인합니다.",
     "hero_quote": "견적 요청",
     "hero_coasds": "COA / SDS / TDS 요청",
     "hero_sample": "샘플 요청",

@@ -249,7 +249,11 @@
       "composition_confirmation": "組成・製品の特定",
       "magnesium_oxide_mgo_pct": "MgO含有量",
       "particle_size_confirmation": "粒径",
-      "reactivity_confirmation": "反応性"
+      "reactivity_confirmation": "反応性",
+      "active_ingredient_content_pct": "有効成分含有量（%）",
+      "optimal_ph_value": "最適 pH 値",
+      "recommended_dosage_kg_per_ton": "標準使用量（kg/鉱石トン）",
+      "auxiliary_reagents_ph_adjustment": "補助試薬（pH 調整）"
     },
     "spec_unit_note": "規格値はグレードごとに見積時に確定します。出荷ロットの COA が優先します。",
     "spec_col_item": "検査項目",
@@ -5392,8 +5396,9 @@
     "applications": {
       "h2": "用途",
       "items": [
-        "工業的な金回収（技術承認が必要）",
-        "購入前のグレード・組成確認"
+        "酸化鉱、粗鉱、硫黄（S）含有鉱、ヒ素（As）含有鉱（適合性は試験室テストで確認）",
+        "既存の浸出回路へ直接置換可能・設備変更不要（プロセス担当者と確認）",
+        "等級・配合・使用量は発注前に確認"
       ]
     },
     "attributes": {
@@ -5451,13 +5456,14 @@
     "shelf_life": "見積時に確認",
     "spec_value": {
       "application_grade_confirmation": "見積時に確認",
-      "composition_confirmation": "見積時に確認"
+      "composition_confirmation": "見積時に確認",
+      "auxiliary_reagents_ph_adjustment": "標準使用量では不要。6–7 kg/ton の投入で pH 10–11 を維持します。"
     },
     "specs": {
       "h2": "仕様",
       "note": "見積時に確認"
     },
-    "summary": "鉱物処理向けの金浸出剤に関するお問い合わせを承ります。組成、安全分類、適合性は製品ごとに異なり、SDS・TDSで確認します。",
+    "summary": "鉱石処理向け金浸出剤の照会用製品です。参考技術データ：有効成分 38% 以上、最適 pH 11（±1）、標準使用量 6–7 kg/鉱石トン。化学物質名・CAS・等級・安全分類および鉱石ごとの性能は、貴社での試験と等級別 COA / SDS / TDS により確認します。",
     "hero_quote": "見積を依頼",
     "hero_coasds": "COA / SDS / TDS を依頼",
     "hero_sample": "サンプルを依頼",

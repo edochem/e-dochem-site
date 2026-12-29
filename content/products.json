@@ -2968,6 +2968,22 @@
     ],
     "specs": [
       {
+        "item": "active_ingredient_content_pct",
+        "value": "Min. 38%"
+      },
+      {
+        "item": "optimal_ph_value",
+        "value": "pH 11 (±1)"
+      },
+      {
+        "item": "recommended_dosage_kg_per_ton",
+        "value": "6–7 kg/ton"
+      },
+      {
+        "item": "auxiliary_reagents_ph_adjustment",
+        "value": "Not required at standard dosage"
+      },
+      {
         "item": "composition_confirmation",
         "value": "[TBD]"
       },
