@@ -1405,7 +1405,7 @@
     },
     "product.calcium-propionate": {
       "title": "Calcium Propionate | CAS 4075-81-4",
-      "description": "Calcium propionate feed preservative, 98% dry basis to GB 1886.356-2022. Mould inhibition for feed, silage and grain."
+      "description": "Calcium propionate feed preservative for mould inhibition in feed, silage and grain. Grade, assay and documents confirmed at quotation."
     },
     "product.formic-acid": {
       "title": "Formic Acid 85% | CAS 64-18-6",
@@ -1429,7 +1429,7 @@
     },
     "product.potassium-sorbate": {
       "title": "Potassium Sorbate | CAS 24634-61-5",
-      "description": "Potassium sorbate feed preservative, 98.0–101.0% dry basis to GB 1886.39-2015. Inhibits mould and yeast in feed."
+      "description": "Potassium sorbate feed preservative inhibiting mould and yeast in feed. Grade, assay and documents confirmed at quotation."
     },
     "product.sodium-acetate-trihydrate": {
       "title": "Sodium Acetate Trihydrate Supplier | EDO",
@@ -3442,7 +3442,7 @@
   },
   "product.calcium-propionate": {
     "name": "Calcium Propionate",
-    "summary": "Feed preservative that inhibits mould in feed, silage and grain, conforming to GB 1886.356-2022.",
+    "summary": "Feed preservative that inhibits mould in feed, silage and grain. Grade, assay and supply documents are confirmed at quotation.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -3458,9 +3458,6 @@
     "specs": {
       "h2": "Specifications",
       "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
-    },
-    "spec_value": {
-      "appearance": "White crystalline powder or granules"
     },
     "applications": {
       "h2": "Applications",
@@ -3921,7 +3918,7 @@
   },
   "product.potassium-sorbate": {
     "name": "Potassium Sorbate",
-    "summary": "Feed preservative, 98.0–101.0% on a dry basis to GB 1886.39-2015, inhibiting mould and yeast.",
+    "summary": "Feed preservative that inhibits mould and yeast. Grade, assay and supply documents are confirmed at quotation.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -3937,9 +3934,6 @@
     "specs": {
       "h2": "Specifications",
       "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
-    },
-    "spec_value": {
-      "appearance": "White to light yellow flakes, granules or powder"
     },
     "applications": {
       "h2": "Applications",
@@ -5192,10 +5186,6 @@
     "specs": {
       "h2": "Specifications",
       "note": "Values are confirmed per grade at quotation. Send us your required assay and impurity limits and we will quote against them."
-    },
-    "spec_value": {
-      "appearance": "White crystalline powder or granules",
-      "acidity_or_alkalinity": "Passes test"
     },
     "applications": {
       "h2": "Applications",

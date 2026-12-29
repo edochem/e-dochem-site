@@ -63,9 +63,11 @@ export function specTable(P, product) {
     const d = specDisplay(P, product, s);
     // data-value-type 只由 §7.7.2 的正则对**显示值**判定，与 spec_value 是否存在无关
     const type = valueType(d.value, NUMERIC_VALUE_RE);
-    const valueHtml = d.localized
-      ? fmt(d.value)
-      : `<span class="bidi-ltr" dir="ltr">${fmt(d.value)}</span>`;
+    const valueHtml = d.value === TBD
+      ? dict.html('moq', 'to_be_confirmed')
+      : d.localized
+        ? fmt(d.value)
+        : `<span class="bidi-ltr" dir="ltr">${fmt(d.value)}</span>`;
     const methodHtml = hasMethod(s)
       ? `<span class="method-text" dir="ltr">${fmt(s.method)}</span>`
       : '';

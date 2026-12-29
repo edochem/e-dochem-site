@@ -67,7 +67,7 @@ export function searchKeywords(product, i18n) {
   const extra = SYNONYMS[product.slug] || [];
   const name = i18n.t(`product.${product.slug}.name`);
   return [product.slug, name, product.cas, ...extra]
-    .filter((v) => typeof v === 'string' && v !== '')
+    .filter((v) => typeof v === 'string' && v !== '' && v !== '[TBD]')
     .join(' ')
     .toLowerCase()
     .replace(/\s+/g, ' ');

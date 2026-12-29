@@ -1405,7 +1405,7 @@
     },
     "product.calcium-propionate": {
       "title": "Propionato de calcio | CAS 4075-81-4",
-      "description": "Propionato de calcio como conservante para pienso, 98% en base seca según GB 1886.356-2022. Antimoho para pienso, ensilaje y grano."
+      "description": "Propionato de calcio como conservante para pienso, ensilaje y grano. Grado, ensayo y documentos se confirman al cotizar."
     },
     "product.formic-acid": {
       "title": "Ácido fórmico 85% | CAS 64-18-6",
@@ -1429,7 +1429,7 @@
     },
     "product.potassium-sorbate": {
       "title": "Sorbato de potasio | CAS 24634-61-5",
-      "description": "Sorbato de potasio como conservante para pienso, 98,0–101,0% en base seca según GB 1886.39-2015. Inhibe mohos y levaduras."
+      "description": "Sorbato de potasio como conservante para pienso frente a mohos y levaduras. Grado, ensayo y documentos se confirman al cotizar."
     },
     "product.sodium-acetate-trihydrate": {
       "title": "Acetato de sodio trihidratado | EDO",
@@ -3442,7 +3442,7 @@
   },
   "product.calcium-propionate": {
     "name": "Propionato de calcio",
-    "summary": "Conservante para pienso que inhibe los mohos en pienso, ensilaje y grano, conforme a GB 1886.356-2022.",
+    "summary": "Conservante para pienso que inhibe los mohos en pienso, ensilaje y grano. Grado, ensayo y documentos se confirman al cotizar.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -3458,9 +3458,6 @@
     "specs": {
       "h2": "Especificaciones",
       "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo o gránulos cristalinos blancos"
     },
     "applications": {
       "h2": "Aplicaciones",
@@ -3921,7 +3918,7 @@
   },
   "product.potassium-sorbate": {
     "name": "Sorbato de potasio",
-    "summary": "Conservante para pienso, 98,0–101,0% en base seca según GB 1886.39-2015, que inhibe mohos y levaduras.",
+    "summary": "Conservante para pienso que inhibe mohos y levaduras. Grado, ensayo y documentos se confirman al cotizar.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -3937,9 +3934,6 @@
     "specs": {
       "h2": "Especificaciones",
       "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Escamas, gránulos o polvo blancos a amarillo claro"
     },
     "applications": {
       "h2": "Aplicaciones",
@@ -5192,10 +5186,6 @@
     "specs": {
       "h2": "Especificaciones",
       "note": "Los valores se confirman por grado en la cotización. Envíenos el ensayo y los límites de impurezas que requiere y cotizaremos según ellos."
-    },
-    "spec_value": {
-      "appearance": "Polvo cristalino o gránulos blancos",
-      "acidity_or_alkalinity": "Cumple el ensayo"
     },
     "applications": {
       "h2": "Aplicaciones",

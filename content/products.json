@@ -1522,7 +1522,7 @@
     "hs_code": "[TBD]",
     "formula": "C₆H₁₀CaO₄",
     "molecular_weight": "186.22",
-    "standard": "GB 1886.356-2022",
+    "standard": "[TBD]",
     "appearance": "white_crystalline_powder_or_granules",
     "grade": "feed_grade",
     "grades": [
@@ -1531,48 +1531,48 @@
     "specs": [
       {
         "item": "appearance",
-        "value": "White crystalline powder or granules",
-        "method": "Visual"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "calcium_propionate_dry_basis_pct",
-        "value": "≥ 98.0",
-        "method": "GB 1886.356-2022, Appendix A"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "loss_on_drying_pct",
-        "value": "≤ 9.5",
-        "method": "Loss on drying"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "water_insoluble_matter_pct",
-        "value": "≤ 0.30",
-        "method": "Gravimetric"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "free_acid_or_free_alkali",
-        "value": "Passes test",
-        "method": "GB 1886.356-2022"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "arsenic_as_mg_kg",
-        "value": "≤ 3.0",
-        "method": "GB 5009.76"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "heavy_metals_as_pb_mg_kg",
-        "value": "≤ 10.0",
-        "method": "GB 5009.74"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "fluorine_f_mg_kg",
-        "value": "≤ 30.0",
-        "method": "Ion-selective electrode"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "iron_fe_mg_kg",
-        "value": "≤ 50.0",
-        "method": "Atomic absorption"
+        "value": "[TBD]",
+        "method": ""
       }
     ],
     "moq": "20gp",
@@ -1910,7 +1910,7 @@
     "hs_code": "[TBD]",
     "formula": "C₆H₇KO₂",
     "molecular_weight": "150.22",
-    "standard": "GB 1886.39-2015",
+    "standard": "[TBD]",
     "appearance": "white_to_light_yellow_flakes_granules_or_powder",
     "grade": "feed_grade",
     "grades": [
@@ -1919,53 +1919,53 @@
     "specs": [
       {
         "item": "appearance",
-        "value": "White to light yellow flakes, granules or powder",
-        "method": "Visual"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "potassium_sorbate_dry_basis_pct",
-        "value": "98.0 – 101.0",
-        "method": "GB 1886.39-2015, Appendix A.4"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "loss_on_drying_pct",
-        "value": "≤ 1.0",
-        "method": "GB 1886.39-2015, Appendix A.5"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "chloride_as_cl_pct",
-        "value": "≤ 0.018",
-        "method": "GB 1886.39-2015"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "sulphate_as_so4_pct",
-        "value": "≤ 0.038",
-        "method": "GB 1886.39-2015"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "aldehyde_as_hcho_pct",
-        "value": "≤ 0.1",
-        "method": "GB 1886.39-2015"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "heavy_metals_as_pb_mg_kg",
-        "value": "≤ 10.0",
-        "method": "GB 5009.74"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "arsenic_as_mg_kg",
-        "value": "≤ 3.0",
-        "method": "GB 5009.76"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "lead_pb_mg_kg",
-        "value": "≤ 2.0",
-        "method": "GB 5009.75"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "clarity_and_free_alkali",
-        "value": "Passes test",
-        "method": "GB 1886.39-2015"
+        "value": "[TBD]",
+        "method": ""
       }
     ],
     "moq": "20gp",
@@ -2807,7 +2807,7 @@
     "hs_code": "[TBD]",
     "formula": "C₆H₅Na₃O₇·2H₂O",
     "molecular_weight": "294.10",
-    "standard": "GB 1886.25—2016",
+    "standard": "[TBD]",
     "appearance": "white_crystalline_powder_or_granules",
     "grade": "industrial_grade",
     "grades": [
@@ -2816,63 +2816,63 @@
     "specs": [
       {
         "item": "appearance",
-        "value": "White crystalline powder or granules",
-        "method": "Visual"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "assay_on_dry_basis_pct",
-        "value": "99.0 – 100.5",
-        "method": "Anhydrous citric acid titration"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "light_transmittance_pct",
-        "value": "≥ 95.0",
-        "method": "Spectrophotometric"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "moisture_pct",
-        "value": "10.0 – 13.0",
-        "method": "Loss on drying / Karl Fischer"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "acidity_or_alkalinity",
-        "value": "Passes test",
-        "method": "Indicator test"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "chloride_pct",
-        "value": "≤ 0.005",
-        "method": "Turbidimetric"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "sulphate_pct",
-        "value": "≤ 0.01",
-        "method": "Turbidimetric"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "oxalate_pct",
-        "value": "≤ 0.01",
-        "method": "Colorimetric"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "calcium_salt_pct",
-        "value": "≤ 0.02",
-        "method": "Titration"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "iron_salt_mg_kg",
-        "value": "≤ 5",
-        "method": "Spectrophotometric"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "lead_pb_mg_kg",
-        "value": "≤ 2.0",
-        "method": "GB 5009.12"
+        "value": "[TBD]",
+        "method": ""
       },
       {
         "item": "arsenic_as_mg_kg",
-        "value": "≤ 1.0",
-        "method": "GB 5009.11"
+        "value": "[TBD]",
+        "method": ""
       }
     ],
     "moq": "20gp",
