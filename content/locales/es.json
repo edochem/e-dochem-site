@@ -58,7 +58,6 @@
       "cationic": "Catiónico",
       "feed_grade": "Grado para alimentación animal",
       "first_grade": "Primera calidad",
-      "food_grade": "Grado alimentario",
       "industrial_grade": "Grado industrial",
       "premium_grade": "Calidad superior",
       "reagent_grade": "Grado reactivo",
@@ -1107,7 +1106,7 @@
       "honeypot_label": "Deje este campo vacío",
       "product_placeholder": "Seleccione un producto",
       "quantity_placeholder": "p. ej. 25 TM",
-      "grade_or_spec_placeholder": "p. ej. grado alimenticio para animales, ensayo a consultar",
+      "grade_or_spec_placeholder": "p. ej. grado para alimentación animal, ensayo a consultar",
       "message_placeholder": "Puerto de destino, preferencia de embalaje, documentos requeridos y cualquier otra información que debamos saber.",
       "quantity_hint": "Una cantidad aproximada es suficiente para una primera cotización.",
       "grade_or_spec_hint": "Si tiene una especificación o un COA de un proveedor anterior, describa los parámetros principales.",
@@ -1139,7 +1138,7 @@
       "request_documents": "Documentos solicitados",
       "request_sample": "Solicitar muestra",
       "attachment": "Archivo adjunto (solo validación local)",
-      "grade_placeholder": "p. ej. grado alimenticio, grado industrial o su especificación",
+      "grade_placeholder": "p. ej. grado industrial, grado técnico o su especificación",
       "destination_port_placeholder": "p. ej. Hamburgo, Jebel Ali, Busan",
       "packaging_preference_placeholder": "p. ej. saco de 25 kg, saco jumbo o según cotización",
       "attachment_hint": "Solo PDF / JPG / PNG, hasta 5 MB.",
@@ -1374,7 +1373,7 @@
     },
     "product.potash-alum": {
       "title": "Alumbre potásico | CAS 7784-24-9",
-      "description": "Alumbre potásico para clarificación de agua, encolado de papel, mordiente textil y curtido. Uso alimentario en línea aparte."
+      "description": "Alumbre potásico para clarificación de agua, encolado de papel, mordiente textil y curtido. Grado y documentos se confirman al cotizar."
     },
     "product.ammonium-chloride": {
       "title": "Cloruro de amonio | CAS 12125-02-9",
@@ -1406,7 +1405,7 @@
     },
     "product.calcium-propionate": {
       "title": "Propionato de calcio | CAS 4075-81-4",
-      "description": "Propionato de calcio como conservante para pienso y alimentos, 98% en base seca según GB 1886.356-2022. Antimoho para pienso y panadería."
+      "description": "Propionato de calcio como conservante para pienso, 98% en base seca según GB 1886.356-2022. Antimoho para pienso, ensilaje y grano."
     },
     "product.formic-acid": {
       "title": "Ácido fórmico 85% | CAS 64-18-6",
@@ -1430,7 +1429,7 @@
     },
     "product.potassium-sorbate": {
       "title": "Sorbato de potasio | CAS 24634-61-5",
-      "description": "Sorbato de potasio como conservante para pienso y alimentos, 98,0–101,0% en base seca según GB 1886.39-2015. Inhibe mohos y levaduras."
+      "description": "Sorbato de potasio como conservante para pienso, 98,0–101,0% en base seca según GB 1886.39-2015. Inhibe mohos y levaduras."
     },
     "product.sodium-acetate-trihydrate": {
       "title": "Acetato de sodio trihidratado | EDO",
@@ -1474,7 +1473,7 @@
     },
     "product.sodium-chloride": {
       "title": "Cloruro de sodio | EDO",
-      "description": "Sal industrial seca refinada para cloro-álcali y procesos industriales, suministrada por separado de la sal alimentaria."
+      "description": "Sal industrial seca refinada para cloro-álcali y procesos industriales."
     },
     "product.magnesium-chloride-hexahydrate": {
       "title": "Cloruro de magnesio hexahidratado | EDO",
@@ -1486,19 +1485,19 @@
     },
     "product.sodium-hexametaphosphate": {
       "title": "Hexametafosfato de sodio | CAS 10124-56-8",
-      "description": "Hexametafosfato de sodio para inhibición de incrustaciones, dispersión y textil. Uso alimentario en línea de grado aparte."
+      "description": "Hexametafosfato de sodio para inhibición de incrustaciones, dispersión y textil."
     },
     "product.citric-acid-monohydrate": {
       "title": "Ácido cítrico monohidrato | CAS 5949-29-1",
-      "description": "Ácido cítrico monohidrato para bebidas, detergentes y desincrustación de metales. El uso alimentario exige línea de grado aparte."
+      "description": "Ácido cítrico monohidrato para detergentes, desincrustación de metales y formulaciones industriales de limpieza."
     },
     "product.trisodium-citrate-dihydrate": {
       "title": "Citrato trisódico | CAS 6132-04-3",
-      "description": "Citrato trisódico dihidrato para tampón de bebidas, queso fundido y detergentes. Cotizado según ensayo y pH."
+      "description": "Citrato trisódico dihidrato para amortiguación industrial, detergentes y desincrustación. Cotizado según ensayo y pH."
     },
     "product.sodium-bicarbonate": {
       "title": "Bicarbonato de sodio | CAS 144-55-8",
-      "description": "Bicarbonato de sodio para uso alimentario, de pienso, gases y detergentes. Uso alimentario y de pienso en líneas de grado aparte."
+      "description": "Bicarbonato de sodio para pienso, desulfuración de gases de combustión, detergentes y uso industrial."
     },
     "industry.gold-refining-metallurgy": {
       "description": "Químicos para oro y metalurgia: lixiviantes, carbón activado, bórax, carbonatos, PAM, PAC y óxido de magnesio.",
@@ -2438,7 +2437,6 @@
         "Materia prima para sales de potasio, fármacos y plaguicidas",
         "Absorción de dióxido de carbono",
         "Aditivos para caucho",
-        "Aditivo alimentario (grado separado)",
         "Químicos de proceso metalúrgico (confirmar grado)"
       ]
     },
@@ -2844,8 +2842,7 @@
         "Clarificación y decoloración de agua",
         "Encolado con colofonia en papel",
         "Mordiente en tintura y estampación textil",
-        "Curtido de cuero",
-        "Aditivo alimentario (línea de grado alimentario)"
+        "Curtido de cuero"
       ]
     },
     "documents": {
@@ -3445,7 +3442,7 @@
   },
   "product.calcium-propionate": {
     "name": "Propionato de calcio",
-    "summary": "Conservante para pienso y alimentos que inhibe los mohos en pienso, ensilaje y grano, conforme a GB 1886.356-2022.",
+    "summary": "Conservante para pienso que inhibe los mohos en pienso, ensilaje y grano, conforme a GB 1886.356-2022.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -3470,7 +3467,6 @@
       "items": [
         "Conservante y antimoho para pienso",
         "Protección de ensilaje y grano almacenado",
-        "Conservante para panadería y alimentos procesados (E282)",
         "Fuente de calcio en nutrición animal"
       ]
     },
@@ -3925,7 +3921,7 @@
   },
   "product.potassium-sorbate": {
     "name": "Sorbato de potasio",
-    "summary": "Conservante para pienso y alimentos, 98,0–101,0% en base seca según GB 1886.39-2015, que inhibe mohos y levaduras.",
+    "summary": "Conservante para pienso, 98,0–101,0% en base seca según GB 1886.39-2015, que inhibe mohos y levaduras.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -3949,9 +3945,7 @@
       "h2": "Aplicaciones",
       "items": [
         "Conservante del pienso frente a mohos y levaduras",
-        "Conservante alimentario para panadería y bebidas (E202)",
-        "Prolongación de la vida útil en pienso húmedo y alimento para mascotas",
-        "Conservante en lácteos y alimentos procesados"
+        "Prolongación de la vida útil en pienso húmedo y alimento para mascotas"
       ]
     },
     "documents": {
@@ -4786,7 +4780,7 @@
   },
   "product.sodium-chloride": {
     "name": "Cloruro de sodio",
-    "summary": "Sal industrial seca refinada para cloro-álcali y procesos industriales, suministrada por separado de la sal alimentaria.",
+    "summary": "Sal industrial seca refinada para cloro-álcali y procesos industriales.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -5020,7 +5014,7 @@
   },
   "product.sodium-hexametaphosphate": {
     "name": "Hexametafosfato de sodio",
-    "summary": "Polvo o gránulos blancos para inhibición de incrustaciones y dispersión. Uso alimentario: línea de grado aparte.",
+    "summary": "Polvo o gránulos blancos para inhibición de incrustaciones y dispersión.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -5046,8 +5040,7 @@
       "items": [
         "Inhibición de incrustaciones y corrosión en agua de refrigeración y calderas",
         "Dispersante en cerámica, lodo de perforación y estucado de papel",
-        "Secuestrante en procesado textil",
-        "Aditivo alimentario (línea de grado alimentario separada)"
+        "Secuestrante en procesado textil"
       ]
     },
     "documents": {
@@ -5101,7 +5094,7 @@
   },
   "product.citric-acid-monohydrate": {
     "name": "Ácido cítrico monohidrato",
-    "summary": "Cristales incoloros o blancos para bebidas, detergentes y desincrustación. Uso alimentario: línea de grado aparte.",
+    "summary": "Cristales incoloros o blancos para detergentes, desincrustación de metales y formulaciones industriales de limpieza.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -5183,7 +5176,7 @@
   },
   "product.trisodium-citrate-dihydrate": {
     "name": "Citrato trisódico dihidrato",
-    "summary": "Polvo cristalino o gránulos blancos usados como tampón en bebidas, lácteos y queso fundido.",
+    "summary": "Polvo cristalino o gránulos blancos para amortiguación industrial, formulaciones detergentes y desincrustación de metales.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -5207,8 +5200,6 @@
     "applications": {
       "h2": "Aplicaciones",
       "items": [
-        "Agente tampón en bebidas y lácteos",
-        "Sal emulsionante en queso fundido",
         "Agente quelante y coadyuvante en detergentes",
         "Eliminación de óxido e incrustaciones",
         "Fotografía, galvanoplastia y formulación farmacéutica"
@@ -5265,7 +5256,7 @@
   },
   "product.sodium-bicarbonate": {
     "name": "Bicarbonato de sodio",
-    "summary": "Polvo cristalino blanco para uso alimentario, de pienso e industrial. Ambos usos se sirven en líneas de grado aparte.",
+    "summary": "Polvo cristalino blanco para pienso, desulfuración de gases de combustión, detergentes y uso industrial.",
     "attributes": {
       "appearance": "Aspecto",
       "grade": "Grado",
@@ -5288,7 +5279,6 @@
     "applications": {
       "h2": "Aplicaciones",
       "items": [
-        "Fermentación y tampón alimentario (línea de grado alimentario)",
         "Suplemento para pienso (línea de grado para pienso)",
         "Desulfuración de gases de combustión",
         "Detergentes y productos de cuidado personal",

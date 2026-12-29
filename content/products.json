@@ -1126,8 +1126,7 @@
     "appearance": "colourless_or_white_crystals_or_crystalline_powder",
     "grade": "industrial_grade",
     "grades": [
-      "industrial_grade",
-      "food_grade"
+      "industrial_grade"
     ],
     "specs": [
       {
@@ -1527,8 +1526,7 @@
     "appearance": "white_crystalline_powder_or_granules",
     "grade": "feed_grade",
     "grades": [
-      "feed_grade",
-      "food_grade"
+      "feed_grade"
     ],
     "specs": [
       {
@@ -1916,8 +1914,7 @@
     "appearance": "white_to_light_yellow_flakes_granules_or_powder",
     "grade": "feed_grade",
     "grades": [
-      "feed_grade",
-      "food_grade"
+      "feed_grade"
     ],
     "specs": [
       {
@@ -2812,9 +2809,8 @@
     "molecular_weight": "294.10",
     "standard": "GB 1886.25—2016",
     "appearance": "white_crystalline_powder_or_granules",
-    "grade": "food_grade",
+    "grade": "industrial_grade",
     "grades": [
-      "food_grade",
       "industrial_grade"
     ],
     "specs": [

@@ -58,7 +58,6 @@
       "cationic": "Cationic",
       "feed_grade": "Feed grade",
       "first_grade": "First grade",
-      "food_grade": "Food grade",
       "industrial_grade": "Industrial grade",
       "premium_grade": "Premium grade",
       "reagent_grade": "Reagent grade",
@@ -1374,7 +1373,7 @@
     },
     "product.potash-alum": {
       "title": "Potash Alum | CAS 7784-24-9",
-      "description": "Potash alum for water clarification, paper sizing, textile mordant and leather tanning. Food use from a separate grade line."
+      "description": "Potash alum for water clarification, paper sizing, textile mordant and leather tanning. Grade and documents confirmed at quotation."
     },
     "product.ammonium-chloride": {
       "title": "Ammonium Chloride | CAS 12125-02-9",
@@ -1406,7 +1405,7 @@
     },
     "product.calcium-propionate": {
       "title": "Calcium Propionate | CAS 4075-81-4",
-      "description": "Calcium propionate preservative for feed and food, 98% dry basis to GB 1886.356-2022. Mould inhibition for feed, silage and bakery."
+      "description": "Calcium propionate feed preservative, 98% dry basis to GB 1886.356-2022. Mould inhibition for feed, silage and grain."
     },
     "product.formic-acid": {
       "title": "Formic Acid 85% | CAS 64-18-6",
@@ -1430,7 +1429,7 @@
     },
     "product.potassium-sorbate": {
       "title": "Potassium Sorbate | CAS 24634-61-5",
-      "description": "Potassium sorbate preservative for feed and food, 98.0–101.0% dry basis to GB 1886.39-2015. Inhibits mould and yeast in feed and bakery."
+      "description": "Potassium sorbate feed preservative, 98.0–101.0% dry basis to GB 1886.39-2015. Inhibits mould and yeast in feed."
     },
     "product.sodium-acetate-trihydrate": {
       "title": "Sodium Acetate Trihydrate Supplier | EDO",
@@ -1474,7 +1473,7 @@
     },
     "product.sodium-chloride": {
       "title": "Sodium Chloride Supplier | EDO",
-      "description": "Refined dry industrial salt for chlor-alkali and general industrial processing, supplied separately from food-grade salt."
+      "description": "Refined dry industrial salt for chlor-alkali and general industrial processing."
     },
     "product.magnesium-chloride-hexahydrate": {
       "title": "Magnesium Chloride Hexahydrate Supplier | EDO",
@@ -1486,19 +1485,19 @@
     },
     "product.sodium-hexametaphosphate": {
       "title": "Sodium Hexametaphosphate | CAS 10124-56-8",
-      "description": "Sodium hexametaphosphate for scale inhibition, dispersing and textile sequestering. Food use supplied from a separate grade line."
+      "description": "Sodium hexametaphosphate for scale inhibition, dispersing and textile sequestering."
     },
     "product.citric-acid-monohydrate": {
       "title": "Citric Acid Monohydrate | CAS 5949-29-1",
-      "description": "Citric acid monohydrate for beverages, detergents and metal descaling. Food use requires a separate food-grade line."
+      "description": "Citric acid monohydrate for detergents, metal descaling and industrial cleaning formulations."
     },
     "product.trisodium-citrate-dihydrate": {
       "title": "Trisodium Citrate Dihydrate | CAS 6132-04-3",
-      "description": "Trisodium citrate dihydrate for beverage buffering, processed cheese and detergents. Quoted against your assay and pH."
+      "description": "Trisodium citrate dihydrate for industrial buffering, detergents and metal descaling. Quoted against your assay and pH."
     },
     "product.sodium-bicarbonate": {
       "title": "Sodium Bicarbonate | CAS 144-55-8",
-      "description": "Sodium bicarbonate for food, feed, flue-gas and detergent use. Food and feed supplied from separate grade lines."
+      "description": "Sodium bicarbonate for feed, flue-gas desulphurisation, detergents and industrial use."
     },
     "industry.gold-refining-metallurgy": {
       "description": "Gold recovery and metallurgy chemicals: leaching agents, activated carbon, borax, soda ash, potassium carbonate, PAM, PAC and magnesium oxide.",
@@ -2438,7 +2437,6 @@
         "Raw material for potassium salts, pharmaceuticals and pesticides",
         "Carbon dioxide absorption",
         "Rubber additives",
-        "Food additive (separate grade)",
         "Metallurgical process chemicals (confirm grade)"
       ]
     },
@@ -2818,7 +2816,7 @@
   },
   "product.potash-alum": {
     "name": "Potash Alum",
-    "summary": "Colourless or white crystals for water clarification, paper sizing, textile mordant, leather tanning and food use.",
+    "summary": "Colourless or white crystals for water clarification, paper sizing, textile mordant and leather tanning.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -2844,8 +2842,7 @@
         "Water clarification and decolourisation",
         "Paper rosin sizing",
         "Mordant in textile dyeing and printing",
-        "Leather tanning",
-        "Food additive (food-grade line)"
+        "Leather tanning"
       ]
     },
     "documents": {
@@ -3445,7 +3442,7 @@
   },
   "product.calcium-propionate": {
     "name": "Calcium Propionate",
-    "summary": "Feed and food preservative that inhibits mould in feed, silage and grain, conforming to GB 1886.356-2022.",
+    "summary": "Feed preservative that inhibits mould in feed, silage and grain, conforming to GB 1886.356-2022.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -3470,7 +3467,6 @@
       "items": [
         "Feed preservative and mould inhibitor",
         "Silage and grain storage protection",
-        "Bakery and processed-food preservative (E282)",
         "Calcium source in animal nutrition"
       ]
     },
@@ -3925,7 +3921,7 @@
   },
   "product.potassium-sorbate": {
     "name": "Potassium Sorbate",
-    "summary": "Preservative for feed and food, 98.0–101.0% on a dry basis to GB 1886.39-2015, inhibiting mould and yeast.",
+    "summary": "Feed preservative, 98.0–101.0% on a dry basis to GB 1886.39-2015, inhibiting mould and yeast.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -3949,9 +3945,7 @@
       "h2": "Applications",
       "items": [
         "Feed preservative against mould and yeast",
-        "Food preservative for bakery and beverages (E202)",
-        "Shelf-life extension in moist feed and pet food",
-        "Preservative in dairy and processed foods"
+        "Shelf-life extension in moist feed and pet food"
       ]
     },
     "documents": {
@@ -4786,7 +4780,7 @@
   },
   "product.sodium-chloride": {
     "name": "Sodium Chloride",
-    "summary": "Refined dry industrial salt for chlor-alkali and general industrial processing, supplied separately from food-grade salt.",
+    "summary": "Refined dry industrial salt for chlor-alkali and general industrial processing.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -5020,7 +5014,7 @@
   },
   "product.sodium-hexametaphosphate": {
     "name": "Sodium Hexametaphosphate",
-    "summary": "White powder or granules for scale inhibition and dispersing. Food use is supplied from a separate food-grade line.",
+    "summary": "White powder or granules for scale inhibition and dispersing.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -5046,8 +5040,7 @@
       "items": [
         "Scale and corrosion inhibition in cooling water and boilers",
         "Dispersant in ceramics, drilling mud and paper coating",
-        "Sequestrant in textile processing",
-        "Food additive (separate food-grade line)"
+        "Sequestrant in textile processing"
       ]
     },
     "documents": {
@@ -5101,7 +5094,7 @@
   },
   "product.citric-acid-monohydrate": {
     "name": "Citric Acid Monohydrate",
-    "summary": "Colourless or white crystals for beverages, detergents and metal descaling. Food use needs a separate food-grade line.",
+    "summary": "Colourless or white crystals for detergents, metal descaling and industrial cleaning formulations.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -5183,7 +5176,7 @@
   },
   "product.trisodium-citrate-dihydrate": {
     "name": "Trisodium Citrate Dihydrate",
-    "summary": "White crystalline powder or granules used as a buffering agent in beverages, dairy and processed cheese.",
+    "summary": "White crystalline powder or granules for industrial buffering, detergent formulations and metal descaling.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -5207,8 +5200,6 @@
     "applications": {
       "h2": "Applications",
       "items": [
-        "Buffering agent in beverages and dairy",
-        "Emulsifying salt in processed cheese",
         "Chelating and builder agent in detergents",
         "Rust and scale removal",
         "Photography, electroplating and pharmaceutical formulation"
@@ -5265,7 +5256,7 @@
   },
   "product.sodium-bicarbonate": {
     "name": "Sodium Bicarbonate",
-    "summary": "White crystalline powder for food, feed and industrial use. Food and feed uses come from separate grade lines.",
+    "summary": "White crystalline powder for feed, flue-gas desulphurisation, detergents and industrial use.",
     "attributes": {
       "appearance": "Appearance",
       "grade": "Grade",
@@ -5288,7 +5279,6 @@
     "applications": {
       "h2": "Applications",
       "items": [
-        "Food leavening and buffering (food-grade line)",
         "Animal feed supplement (feed-grade line)",
         "Flue-gas desulphurisation",
         "Detergent and personal-care products",
