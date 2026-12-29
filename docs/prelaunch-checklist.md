@@ -952,3 +952,18 @@ CSP 自洽（0 处内联样式与脚本）、部署配置合法性（12 条 head
 | 典型值检查边界 | ⚠️ 覆盖范围已明确 | `check:typical` 仅覆盖 21 个已映射源文档的产品；其余 23 个未映射产品不宣称由该脚本验证，最终规格、报价与批次 COA 仍需运营复核，不展示虚构认证或典型值 |
 | 独立验收 | ✅ 可提交 | 本地产物与规范一致性通过，无新增阻断项；历史批次记录按当时状态保留 |
 | 公网 CI 部署 | ✅ 已验收（提交 `bedf3ec`） | 证据 `/tmp/verify-v29-public.mjs`，`failureCount=0`：五语首页 5/5、四步 5/5、8 场景卡 5/5、40 行业页、产品中心 5/5 共 67 行、20 恢复产品页、sitemap 315、`llms.txt` 46 产品、CSP 与 HSTS 正常 |
+
+---
+
+## 增量 · 第三十二批（v32 评审合并：采购转化 + 黄金冶金替换食品 + About 五语重写 + food grade 全量删除，2026-12-29）
+
+对应提交 `3448bf5`（合并 `review/metallurgy-about-merge` 至 `main`）。经用户明确批准上线。
+
+| 项 | 状态 | 证据 |
+|---|---|---|
+| 范围与用户决策 | ✅ 已确认 | 冶金替换食品（8 行业、order 2 = `gold-refining-metallurgy`）；49 产品（原 46 全部保留 + 3 新品）；About `intro` 保留第 31 批合规版；按「只保留技术参数」录入黄金浸出剂；按「报价时确认」清除食品级国标 |
+| food grade 全量删除 | ✅ 0 残留 | 删 4 产品 `food_grade`、五语 `dict.grade.food_grade`、78 处 summary/SEO、45 条食品用途应用项、西语表单 2 处；3 个含 GB 1886 国标产品的 `standard` / `specs[].value` → `[TBD]`、`method` 留空；331 HTML + sitemap + llms.txt 中 `food grade` / `GB 1886` / `GB 5009` / `[TBD]` 全 0 命中 |
+| 构建校验 | ✅ 阻断 0 / HTML 331 / sitemap 330 / 警告 202 / 占位 57 | V35 / V41 / V27 / CSP 全过；CSS `app.4d332748.css`、JS `app.a3f9b323.js`；严格 CSP 与 HSTS `max-age=31536000` |
+| 真实视口视觉 | ✅ 11 张 CDP 截图 | 1440 / 375 / 阿语 RTL 全部 `scrollWidth - clientWidth = 0`；预览在 `output/v32-review/` |
+| 公网 CI 部署 | ✅ 已验收（提交 `3448bf5`） | `/tmp/verify-v32-public.mjs`，`failureCount=0`：五语首页、黄金冶金行业页、产品中心均 200；5 条旧食品行业 URL 均 301 至各自 `/industries/`；sitemap 330、CSS/JS 版本正确；6 个变更产品 × 5 语无 `[TBD]` / `GB 1886` / food grade 残留 |
+| 待运营补齐 | ⚠️ 未闭环 | 黄金浸出剂化学名称/CAS/SDS 与 3 新品实测规格；矿用等级确认与专用场景图；真实产品/包装照片；真实询盘送达与附件上传契约；量化声明依据；Google Search Console / Bing 收录提交 |
