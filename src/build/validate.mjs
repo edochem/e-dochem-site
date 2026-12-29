@@ -764,7 +764,7 @@ function validateLocales(ctx, locales, site, products, industries) {
       }
     }
 
-    // contact.form 38 键
+    // contact.form 57 键（第 31 批扩展）
     const formKeys = Object.keys(L.contact?.form || {});
     const missForm = CONTACT_FORM_KEYS.filter((k) => !formKeys.includes(k));
     if (missForm.length) {

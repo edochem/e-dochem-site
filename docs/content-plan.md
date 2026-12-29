@@ -1,8 +1,8 @@
 # 内容策划书 content-plan.md
 
-> **v29 现行版。** 本文档的现行产品、行业、页面文案与五语 TDK 由 `content/products.json`、`content/industries.json`、`content/locales/{en,es,ar,ja,ko}.json` 机械提取；这些 JSON 是唯一权威源。
+> **v31 现行版。** 本文档的现行产品、行业、页面文案与五语 TDK 由 `content/products.json`、`content/industries.json`、`content/locales/{en,es,ar,ja,ko}.json` 机械提取；这些 JSON 是唯一权威源。
 > 站点类型：B2B 基础化工品外贸企业官网；默认语言 en，五语 en / es / ar（RTL）/ ja / ko。改线上文案必须改语言包，再同步本文档。
-> 当前范围：**46 个 published 产品、8 个行业、67 条行业归属、HTML 316 页、sitemap 315 条、每语 64 个 SEO page-key、五语合计 320 条 TDK**。v28 的 42 产品 / 7 行业与食品行业删除记录仅属历史；§9 已分层说明。
+> 当前范围：**46 个 published 产品、8 个行业、67 条行业归属、HTML 316 页、sitemap 315 条、每语 64 个 SEO page-key、五语合计 320 条 TDK**。v28 的 42 产品 / 7 行业与食品行业删除记录仅属历史；§9 已分层说明。v31 采购转化新增键与现行母版见 §2.13，与前文 §2.1 / §2.2 / §2.5 / §2.7 / §2.10 冲突时以 §2.13 与五语 JSON 为准。
 
 ## 0. 交付物与当前数据契约
 
@@ -12,7 +12,7 @@
 |---|---|
 | `content/products.json` | 46 个 published 产品；366 行规格；`order` 1–46 |
 | `content/industries.json` | 8 个行业：`feed-additives`、`food-additives`、`leather-processing`、`industrial-manufacturing`、`agriculture`、`water-treatment`、`aluminum-industry`、`oilfield-drilling` |
-| `content/locales/*.json` | 五语各 69 个顶层键、2780 个叶子节点；五语 key 结构一致 |
+| `content/locales/*.json` | 五语各 69 个顶层键、2367 个叶子节点；五语 key 结构一致 |
 | `seo` | 64 个 page-key：63 个五语页面键 + 英文 404；含 `guides`、8 个行业键与 46 个产品键 |
 | 页面与索引 | 五语 63 页 × 5 + 英文 404 = HTML 316 页；sitemap 315 条 |
 | 字典 | `dict.spec_item` 169 项、`dict.appearance` 24 项、`dict.grade` 14 项、`dict.moq` 2 项 |
@@ -160,22 +160,23 @@
 
 ### 2.1 首页 `/`
 
-- **title**：`Basic Chemicals Supplier & Exporter in China | EDO`
-- **description**：`EDO exports powder & crystalline basic chemicals from China to your specification, with COA, MSDS and TDS. 20,000 MT/yr capacity, MOQ from 1 MT.`
-- **H1**：Your Spec. Our Standard.
-- **主词**：basic chemicals supplier China
+- **title**：`Chemical Raw Materials Supplier in China | E-DOCHEM`
+- **description**：`China-based chemical raw materials supplier. Send your grade and specification; we confirm the grade, export document support and commercial terms at quotation.`
+- **H1**：Chemical Raw Materials Supplier & Exporter from China
+- **hero.tagline**：Your Spec. Our Standard.
+- **主词**：chemical raw materials supplier China
 
 **五语首页 H1（与语言包逐字一致）**
 
 | en | es | ar | ja | ko |
 |---|---|---|---|---|
-| Your Spec. Our Standard. | Su especificación, nuestro estándar. | مواصفتكم، معيارنا. | ご指定の規格が、当社の基準です。 | 고객의 사양이 우리의 기준입니다. |
+| Chemical Raw Materials Supplier & Exporter from China | Proveedor y Exportador de Materias Primas Químicas desde China | مورّد ومصدّر المواد الخام الكيميائية من الصين | 中国からの化学原料サプライヤー・輸出 | 중국 화학 원료 공급업체·수출 |
 
 **区块 1：首屏**（主张 → 八行业覆盖 → 文件 → 行动入口）
 
-- 副标题：Powder and crystalline basic chemicals for food, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. Grade, samples and documents confirmed before we quote.
-- 主按钮：**Request a quotation** → `/contact/`
-- 次按钮：**View products** → `/products/`
+- 副标题：Chemical raw materials in powder and crystalline form, supplied to your specification with export documentation support.
+- 主按钮：**Find Products** → `/products/`
+- 次按钮：**Request a Quote** → `/contact/`
 - WhatsApp：**Chat on WhatsApp** → 打开 WhatsApp 对话
 
 | trust value | label |
@@ -236,7 +237,7 @@
 
 | title | text | icon |
 |---|---|---|
-| Documents that clear customs | COA, MSDS / SDS and TDS for the agreed grade, plus invoice, packing list and bill of lading. We state the available document set in the quotation. | documents |
+| Export Documentation Support | We support preparation of COA, MSDS / SDS, TDS and standard export documents for the agreed grade. We state what is available at quotation; customs clearance depends on the destination authority and is not guaranteed. | documents |
 | Free samples for your lab | Send us your specification and we arrange free samples so your lab can verify the grade before the first order. | samples |
 | Flexible MOQ, fast dispatch | One 20GP for most products, 1 MT for sodium molybdate. Most grades are in stock and ship about one week after payment. | supply |
 
@@ -1291,6 +1292,98 @@
 
 ---
 
+### 2.13 第 31 批采购转化现行母版（v31，与前文冲突时以本节及五语 JSON 为准）
+
+> 本节为采购转化改版的唯一现行英文母版；五语逐字文案以 `content/locales/{en,es,ar,ja,ko}.json` 为准。信息层级：快速找产品 → 验证规格与供应商身份 → 提交有效 RFQ。严守真实边界：不虚构 CAS、纯度、认证、监管许可、工厂与真实产品照片；不暗示拥有工厂或自有实验室；出口文件仅支持准备，不保证目的国清关结果。
+
+**首页顺序**：Hero → 产品搜索带 → 精选产品 → 行业应用 → 质量文件（`home.quality`）→ 供应优势（`home.value_props`）→ 询价区（`home.cta`）。`home.stats` 与 `home.inspection` 仅保留键以避免破坏其它引用，首页不再渲染。
+
+| 区块 / 键 | 英文现行文案 |
+|---|---|
+| `home.h1` | Chemical Raw Materials Supplier & Exporter from China |
+| `home.hero.tagline` | Your Spec. Our Standard. |
+| `home.hero.sub` | Chemical raw materials in powder and crystalline form, supplied to your specification with export documentation support. |
+| `home.hero.cta_primary` | Find Products → `/products/` |
+| `home.hero.cta_secondary` | Request a Quote → `/contact/` |
+| `home.hero.cta_whatsapp` | Chat on WhatsApp（辅助入口） |
+| `home.search.h2` | Find the grade you need |
+| `home.search.intro` | Search by product name, synonym or CAS number, then filter by application industry and grade. |
+| `home.search.q_label` / `q_placeholder` | Product name, synonym or CAS / Enter a product name, synonym or CAS number |
+| `home.search.industry_label` / `grade_label` / `submit` | Application industry / Grade / Search products |
+| `home.search.result_count` / `empty` | `{{count}} products found` / No products match your search. Try a different name, synonym or CAS number. |
+| `home.products.intro` | Browse core grades with CAS, packaging and specification points. Tell us the grade you buy and we quote against it. |
+| `home.value_props.items[0].title` | Export Documentation Support（原 Documents that clear customs 已废止） |
+| `home.value_props.items[0].text` | We support preparation of COA, MSDS / SDS, TDS and standard export documents for the agreed grade. We state what is available at quotation; customs clearance depends on the destination authority and is not guaranteed. |
+| `home.value_props.items[1]` | Samples for Lab Verification / Tell us your specification and we confirm sample availability, quantity and dispatch so your lab can verify the grade before an order. |
+| `home.value_props.items[2]` | Flexible MOQ & Dispatch / Minimum order quantity, stock availability and dispatch timing are confirmed for each product in the quotation. |
+| `home.quality.h2` | Export documents your QA team and destination customs ask for |
+| `home.quality.intro` | As a trading supplier, we support preparation of export documents and confirm what is available for the agreed grade at quotation. |
+| `home.quality.points[1].text` | Confirmed on request for the agreed grade, in the language and format the destination requires where available. |
+| `home.quality.points[3].text` | Standard export documents confirmed for the agreed order in the quotation. |
+| `about.intro` | EDO is a trading supplier of basic chemicals. We support preparation of export documents for the agreed grade and state what is available at quotation; customs clearance depends on the destination authority and is not guaranteed. |
+| `about.capabilities.items[1]` | Which export documents are available? / We tell you up front which COA, MSDS and TDS are available for the grade and support preparation of the export document set for the destination. Customs clearance is decided by the destination authority and is not guaranteed. |
+
+**产品中心新增 11 键**：`products.search_label` = Search products；`search_placeholder` = Product name, synonym or CAS number；`search_hint` = Search by product name, synonym or CAS number.；`filter_industry` = Application industry；`filter_grade` = Grade；`filter_all` = All（下拉选项）；`filter_reset` = Clear filters（筛选栏重置按钮，与下拉 `All` 区分）；`results_count` = `{{count}} products`；`no_results` = No products match your filters. Try another keyword or clear the filters.；`core_specs` = Core specifications；`rfq` = Request a Quote。
+
+**46 个产品页统一新增 8 键（标量字符串，非对象）**：
+
+| 键 | 英文现行文案（`{NAME}` 替换为产品名） |
+|---|---|
+| `hero_quote` | Request a Quote |
+| `hero_coasds` | Request COA / SDS / TDS |
+| `hero_sample` | Request a Sample |
+| `grade_note` | The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request. |
+| `confirm_on_request` | Confirm on request |
+| `packaging_storage` | Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation. |
+| `delivery_terms` | Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here. |
+| `image_alt` | Illustrative category image for {NAME} — not a real product or packaging photograph. Actual photos are available on request. |
+
+**质量页**：`quality.certifications.intro` = Certification and registration requirements differ by product and destination market. As a trading supplier, we do not claim certifications as a general statement. Tell us what your market requires and we will confirm what documentation is available for the grade you buy.；`quality.documents.h2` = Export documents we can support；三条 `items[].text` 明确「按批次检测 / 按等级提供 / 物性与规格限值」，不承诺持证或自有实验室。新增 `quality.process = {h2, items[×4]}`：`Batch testing confirmation` / `Supplier coordination` / `Packaging inspection` / `Document verification`，对应 `'How we control the order'` 及四条动作说明。
+
+**RFQ 表单**：保留原 38 键不动，新增 19 个键（`grade`、`quantity` 原名已存在故无需新增）、`destination_port`、`incoterms`、`packaging_preference`、`request_documents`、`request_sample`、`attachment`、`grade_placeholder`、`destination_port_placeholder`、`packaging_preference_placeholder`、`attachment_hint`、`attachment_privacy`、`option_coa`、`option_sds`、`option_tds`、`error_destination_port`、`error_attachment`、`error_attachment_type`、`error_attachment_size`。附件只在浏览器本地校验（PDF / JPG / PNG，≤5 MB），不上传、不进邮件正文。`content/site.json → form.fields[]` 同步新增 7 个全部可选的字段定义（含 `incoterms` 字面选项 `EXW/FOB/CFR/CIF`、`request_documents` 的 COA/SDS/TDS 选项、`attachment` 的 accept/max_size_mb），必填项仍仅 `name / company / country / email / message / consent`。
+
+#### 产品归类核查报告（只报告，不改 `products.json`）
+
+多等级产品（`grades.length > 1`）共 10 条，全部 `documents[]` 为空，页面统一以 `Confirm on request` 标注未提供的等级专属数据；**不得用一套规格冒充全部等级**：
+
+| 产品 | 等级 | 当前标准字段 | 需匹配真实 COA / TDS 的等级 |
+|---|---|---|---|
+| `calcium-formate` | feed_grade, industrial_grade | GB 7300.806—2025 | 两个等级均需独立 COA/TDS；当前标准仅指向饲料级 |
+| `potassium-tetraoxalate-dihydrate` | reagent_grade, industrial_grade | Reagent / industrial enterprise standard | 试剂级与工业级各需独立 COA/TDS |
+| `potash-alum` | industrial_grade, food_grade | HG/T 2565—2007（工业） | 食品级需对应食品级标准与 COA/TDS，当前仅有工业标准 |
+| `ammonium-chloride` | industrial_grade, premium_grade | GB/T 2946—2018 | 两个等级均需独立 COA/TDS |
+| `calcium-propionate` | feed_grade, food_grade | GB 1886.356-2022（食品） | 饲料级需独立 COA/TDS，当前仅有食品标准 |
+| `formic-acid` | feed_grade, industrial_grade | NY/T 930-2006（饲料） | 工业级需独立 COA/TDS，当前仅有饲料标准 |
+| `potassium-sorbate` | feed_grade, food_grade | GB 1886.39-2015（食品） | 饲料级需独立 COA/TDS，当前仅有食品标准 |
+| `sodium-hexametaphosphate` | industrial_grade, first_grade | HG/T 2519—2017（工业） | 涉及食品归属时须提供食品级 COA/TDS；当前仅工业标准 |
+| `trisodium-citrate-dihydrate` | food_grade, industrial_grade | GB 1886.25—2016（食品） | 工业级需独立 COA/TDS，当前仅有食品标准 |
+| `sodium-bicarbonate` | industrial_grade, premium_grade | GB/T 1606—2025 | 涉及食品归属时须提供食品级 COA/TDS；当前仅工业标准 |
+
+Food Additives 下 7 个产品归类合理性及建议：
+
+| 产品 | 当前 industries | 当前等级 | 判断与建议 |
+|---|---|---|---|
+| `potash-alum` | leather-processing, food-additives | industrial_grade, food_grade | 食品级仅作待确认，需真实食品级 COA/TDS 方可落在食品线；工业级不应在食品行业页暗示食品用途 |
+| `calcium-propionate` | feed-additives, food-additives | feed_grade, food_grade | 归类合理，但饲料级与食品级须分开标注对应 COA/TDS |
+| `potassium-sorbate` | feed-additives, food-additives | feed_grade, food_grade | 归类合理，同上 |
+| `sodium-hexametaphosphate` | water-treatment, food-additives, industrial-manufacturing | industrial_grade, first_grade | **归类风险最高**：等级枚举无 `food_grade`、标准为 HG/T 2519—2017 工业标准；在用户提供食品级等级与 COA/TDS 前，建议暂不归入 `food-additives` |
+| `citric-acid-monohydrate` | food-additives, industrial-manufacturing | premium_grade | 等级枚举未区分食品/工业；需 COA/TDS 明确等级归属后再分别落点 |
+| `trisodium-citrate-dihydrate` | food-additives, industrial-manufacturing | food_grade, industrial_grade | 归类合理，但两等级须分别匹配 COA/TDS |
+| `sodium-bicarbonate` | food-additives, industrial-manufacturing | industrial_grade, premium_grade | **归类风险**：等级枚举无 `food_grade`；在用户提供食品级 COA/TDS 前，建议暂不归入 `food-additives` |
+
+#### 待确认量化声明清单（本批修改段落未新增任何未经核实数字）
+
+| 声明 | 当前落点 | 状态 |
+|---|---|---|
+| 年产能 20,000 MT | `site.json → facts.annual_capacity`；`home.stats[3]`；`about.facts[1]` | 贸易供应商口径下「产能」表述待用户确认，建议改为「年供货量」或删除 |
+| 30+ 国家 / 150+ 客户 / 20+ 年经验 | `home.stats[0..2]`（保留键，首页不渲染） | 待用户提供可核验依据 |
+| 近 / 约 20 年团队与创始人经验 | `about.story.h2`、paragraphs[0]、`about.capabilities.items[0]`、`about.founder.*`、`seo.about.description` | 待用户确认起算年份与口径 |
+| 员工 5–15 人 | `site.json → facts.employees`；`about.facts[2]` | 待用户确认 |
+| 款到后 7 天 / 约一周发货、大部分现货 | `site.json → facts.lead_time`；`home.hero.trust_strip[1]`、`home.inspection.steps[3]`、`about.capabilities.items[2]`、`faq.items[6]`、`guides.*` | 待用户确认；现货比例不得泛化为承诺 |
+| 免费样品 | `site.json → facts.sample_policy`；`home.inspection.steps[1]`、`guides.articles[2].points[3]`、`faq.items[0]` | 待用户确认是否全品免费；现行 v31 新文案统一改为「确认样品可用性与数量」 |
+| MOQ 20GP / 钼酸钠 1 MT | `products.json → moq`；`site.json → facts.moq_default`；`guides.*`、`faq.items[3]` | 待用户确认；v31 产品页新文案统一改为「报价时确认」 |
+| 出口地区列表 | `site.json → facts.export_countries` | 待用户确认实际出口地区 |
+
 ## 3. 五语 TDK 表
 
 ### 3.1 长度约束与完整性
@@ -1307,11 +1400,11 @@
 
 | page-key | URL | title | description |
 |---|---|---|---|
-| `home` | / | Basic Chemicals Supplier & Exporter in China \| EDO | EDO exports powder & crystalline basic chemicals from China to your specification, with COA, MSDS and TDS. 20,000 MT/yr capacity, MOQ from 1 MT. |
+| `home` | / | Chemical Raw Materials Supplier in China \| E-DOCHEM | China-based chemical raw materials supplier. Send your grade and specification; we confirm the grade, export document support and commercial terms at quotation. |
 | `products` | /products/ | Product List \| Basic Chemicals by Application | Browse our basic chemical product list by industry. Each product page shows CAS number, appearance, packaging and specification points. |
 | `industries` | /industries/ | Industries We Supply \| Eight Application Areas | Eight industries, one supply route: food additives, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. |
 | `about` | /about/ | About Us \| Experienced Basic Chemical Supplier & Exporter | Trading supplier of basic chemicals with close to 20 years of team sales and export experience. Spec-first quoting, COA/MSDS/TDS, four loading ports. |
-| `quality` | /quality/ | Quality & Documents \| COA, MSDS, TDS on Request | See which documents we can provide with each shipment: certificate of analysis, safety data sheet, technical data sheet, packing list and origin certificate. |
+| `quality` | /quality/ | Quality & Documents \| COA, MSDS, TDS on Request | As a trading supplier, we confirm available export documents at quotation: COA, MSDS / SDS, TDS, packing list and origin certificate. |
 | `faq` | /faq/ | FAQ \| Samples, MOQ, Packaging, Export Terms | Answers on samples, COA and MSDS, minimum order quantity, packaging, payment, lead time and export markets for our basic chemical products. |
 | `contact` | /contact/ | Contact & Inquiry \| Request a Quotation | Send us the product, grade and quantity you need. We reply with a quotation covering price, MOQ, lead time and the documents available for that grade. |
 | `privacy` | /privacy/ | Privacy Policy \| How We Handle Inquiry Data | What personal data we collect through the inquiry form, why we collect it, how long we keep it, which processors are involved and what rights you have. |
@@ -1376,11 +1469,11 @@
 
 | page-key | URL | title | description |
 |---|---|---|---|
-| `home` | / | Proveedor y Exportador de Químicos Básicos en China \| EDO | EDO exporta químicos básicos en polvo y cristales desde China a su especificación, con COA, MSDS y TDS. Capacidad 20.000 t/año, MOQ desde 1 TM. |
+| `home` | / | Proveedor de Materias Primas Químicas en China \| E-DOCHEM | Proveedor comercial de materias primas químicas en China. Envíe su grado y especificación; confirmamos el grado, el apoyo documental y condiciones al cotizar. |
 | `products` | /products/ | Lista de productos \| Químicos básicos por aplicación | Consulte nuestra lista de productos químicos básicos por industria. Cada ficha muestra número CAS, aspecto, embalaje y parámetros de especificación. |
 | `industries` | /industries/ | Industrias a las que suministramos \| Ocho áreas | Ocho industrias y una sola vía de suministro: alimentos, alimentación animal, cuero, industria, agricultura, agua, aluminio y perforación petrolera. |
 | `about` | /about/ | Sobre nosotros \| Proveedor exportador de químicos básicos | Proveedor de químicos básicos con casi 20 años de experiencia del equipo en ventas y exportación. Cotización por especificación, COA/MSDS/TDS y cuatro puertos. |
-| `quality` | /quality/ | Calidad y documentos \| COA, MSDS, TDS a petición | Documentos que facilitamos con cada embarque: certificado de análisis, hoja de datos de seguridad, hoja técnica, lista de embalaje y certificado de origen. |
+| `quality` | /quality/ | Calidad y documentos \| COA, MSDS, TDS a petición | Como proveedor comercial, confirmamos en la cotización los documentos disponibles: COA, MSDS / SDS, TDS, lista de embalaje y certificado de origen. |
 | `faq` | /faq/ | Preguntas frecuentes \| Muestras, mínimo y exportación | Respuestas sobre muestras, COA y MSDS, cantidad mínima de pedido, embalaje, pago, plazo y mercados de exportación de nuestros químicos básicos. |
 | `contact` | /contact/ | Contacto y consulta \| Solicitar una cotización | Envíenos el producto, el grado y la cantidad que necesita. Respondemos con cotización de precio, cantidad mínima, plazo y documentos para ese grado. |
 | `privacy` | /privacy/ | Política de privacidad \| Cómo tratamos los datos de consulta | Qué datos personales recogemos en el formulario de consulta, por qué los recogemos, cuánto tiempo los conservamos y qué derechos tiene. |
@@ -1445,11 +1538,11 @@
 
 | page-key | URL | title | description |
 |---|---|---|---|
-| `home` | / | مورّد ومصدّر مواد كيميائية أساسية في الصين \| EDO | تصدّر EDO مواد كيميائية أساسية مسحوقة وبلورية من الصين بمواصفاتكم مع شهادة التحليل وورقة السلامة. طاقة 20.000 طن/سنة، حد أدنى من طن واحد. |
+| `home` | / | مورّد المواد الخام الكيميائية في الصين \| E-DOCHEM | مورّد تجاري للمواد الخام الكيميائية في الصين. أرسل درجتك ومواصفتك، ونؤكد الدرجة ودعم المستندات والشروط عند عرض السعر. |
 | `products` | /products/ | قائمة المنتجات \| مواد كيميائية أساسية حسب التطبيق | تصفّح قائمة منتجاتنا من المواد الكيميائية الأساسية حسب القطاع. تعرض كل صفحة رقم CAS والمظهر والتعبئة ومعايير المواصفة. |
 | `industries` | /industries/ | القطاعات التي نورّدها \| ثمانية مجالات تطبيق | ثمانية قطاعات ومسار توريد واحد: الأغذية والأعلاف والجلود والصناعة والزراعة ومعالجة المياه والألمنيوم وحفر النفط. تعرّف على المنتجات المناسبة لعمليتك. |
 | `about` | /about/ | من نحن \| مورد ومصدّر مواد كيميائية أساسية | مورد تجاري للمواد الكيميائية الأساسية بخبرة فريق تقارب 20 عامًا في البيع والتصدير. تسعير حسب المواصفة، مع شهادة التحليل وورقة السلامة وورقة البيانات. |
-| `quality` | /quality/ | الجودة والمستندات \| شهادة تحليل وورقة سلامة عند الطلب | تعرّف على المستندات التي يمكننا توفيرها مع كل شحنة: شهادة التحليل وورقة بيانات السلامة وورقة البيانات الفنية وقائمة التعبئة وشهادة المنشأ. |
+| `quality` | /quality/ | الجودة والمستندات \| شهادة تحليل وورقة سلامة عند الطلب | بصفتنا مورّداً تجارياً، نؤكد في عرض السعر المستندات المتاحة: شهادة التحليل وورقة السلامة والورقة الفنية وقائمة التعبئة وشهادة المنشأ. |
 | `faq` | /faq/ | الأسئلة الشائعة \| عينات، حد أدنى، تعبئة، تصدير | إجابات حول العينات وشهادة التحليل وورقة بيانات السلامة والحد الأدنى للطلب والتعبئة والدفع ومدة التسليم وأسواق التصدير لمنتجاتنا الكيميائية الأساسية. |
 | `contact` | /contact/ | اتصل بنا واطلب عرض سعر | أرسل المنتج والدرجة والكمية التي تحتاجها. نردّ بعرض سعر يغطي السعر والحد الأدنى للطلب ومدة التسليم والمستندات المتاحة لتلك الدرجة. |
 | `privacy` | /privacy/ | سياسة الخصوصية \| كيف نتعامل مع بيانات الاستفسار | ما البيانات الشخصية التي نجمعها عبر نموذج الاستفسار، ولماذا نجمعها، ومدة الاحتفاظ بها، وأي جهات تعالجها، وما حقوقك. |
@@ -1514,11 +1607,11 @@
 
 | page-key | URL | title | description |
 |---|---|---|---|
-| `home` | / | 中国の基礎化学品サプライヤー・輸出 \| EDO | EDO はご仕様に合わせた粉末・結晶状基礎化学品を中国から輸出。COA・MSDS・TDS 対応、年間能力 2万トン、最少ロット 1MT から。 |
+| `home` | / | 中国の化学原料サプライヤー・輸出 \| E-DOCHEM | 中国の化学原料商社。ご指定のグレードと規格をお知らせください。グレード確認、輸出書類の準備支援、取引条件を見積時に確認します。 |
 | `products` | /products/ | 製品リスト \| 用途別の基礎化学品 | 業界別に基礎化学品の製品リストをご覧いただけます。各製品ページに CAS番号、外観、包装、仕様項目を掲載。 |
 | `industries` | /industries/ | 供給業界 \| 8つの用途分野 | 食品、飼料、皮革、工業、農業、水処理、アルミニウム、油田掘削の8分野を一つの供給ルートで対応。工程に合う製品を確認できます。 |
 | `about` | /about/ | 会社概要 \| 基礎化学品の輸出サプライヤー EDO | 約20年の販売・輸出経験を持つチームの基礎化学品商社。仕様に応じた見積、COA・MSDS・TDS 対応、4つの積出港からの供給。 |
-| `quality` | /quality/ | 品質と書類 \| COA・MSDS・TDS をご請求により提出 | 出荷ごとに提出できる書類：分析証明書、安全データシート、技術データシート、パッキングリスト、原産地証明書。 |
+| `quality` | /quality/ | 品質と書類 \| COA・MSDS・TDS をご請求により提出 | 商社として見積時に確認できる書類：分析証明書、安全データシート、技術データシート、パッキングリスト、原産地証明書。 |
 | `faq` | /faq/ | よくある質問 \| サンプル・最小発注量・包装・輸出 | サンプル、COA・MSDS、最小発注量、包装、支払、納期、輸出市場に関する質問への回答。 |
 | `contact` | /contact/ | お問い合わせ・見積依頼 | 必要な製品、グレード、数量をお送りください。価格、最小発注量、納期、そのグレードで提出できる書類を含む見積をご回答します。 |
 | `privacy` | /privacy/ | プライバシーポリシー｜問い合わせデータの取り扱い | 問い合わせフォームで収集する個人データ、その目的、保管期間、関与する処理事業者、およびお客様の権利について説明します。 |
@@ -1583,11 +1676,11 @@
 
 | page-key | URL | title | description |
 |---|---|---|---|
-| `home` | / | 중국 기초화학품 공급업체·수출 \| EDO | EDO는 고객 사양에 맞춘 분말·결정 기초화학품을 중국에서 수출합니다. COA·MSDS·TDS 제공, 연간 2만톤, 최소 1MT부터. |
+| `home` | / | 중국 화학 원료 공급업체·수출 \| E-DOCHEM | 중국 화학 원료 무역 공급업체. 등급과 사양을 보내 주시면 등급 확인, 수출 서류 준비 지원, 거래 조건을 견적 시 확정합니다. |
 | `products` | /products/ | 제품 목록 \| 적용 분야별 기초화학품 | 산업별로 기초화학품 제품 목록을 확인하세요. 각 제품 페이지에 CAS 번호, 외관, 포장, 사양 항목이 있습니다. |
 | `industries` | /industries/ | 공급 산업 \| 8개 적용 분야 | 식품, 사료, 가죽, 산업, 농업, 수처리, 알루미늄, 유전 시추의 8개 산업에 하나의 공급 경로로 대응합니다. 공정에 맞는 제품을 확인하세요. |
 | `about` | /about/ | 회사 소개 \| 기초화학품 수출 공급업체 EDO | 약 20년의 판매·수출 경험을 가진 팀의 기초화학품 무역 공급업체. 사양 기준 견적, COA·MSDS·TDS 제공, 4개 선적항 대응. |
-| `quality` | /quality/ | 품질 및 서류 \| COA·MSDS·TDS 요청 시 제출 | 출하마다 제출 가능한 서류: 분석성적서, 물질안전보건자료, 기술자료, 패킹리스트, 원산지증명서. |
+| `quality` | /quality/ | 품질 및 서류 \| COA·MSDS·TDS 요청 시 제출 | 무역 공급업체로서 견적 시 확인 가능한 서류: 분석성적서, 물질안전보건자료, 기술자료, 패킹리스트, 원산지증명서. |
 | `faq` | /faq/ | 자주 묻는 질문 \| 샘플·최소주문수량·포장·수출 | 기초화학품의 샘플, COA·MSDS, 최소주문수량, 포장, 결제, 납기, 수출 시장에 대한 답변. |
 | `contact` | /contact/ | 문의 및 견적 요청 | 필요한 제품, 등급, 수량을 보내 주십시오. 가격, 최소주문수량, 납기, 해당 등급에서 제출 가능한 서류를 담은 견적을 회신합니다. |
 | `privacy` | /privacy/ | 개인정보 처리방침 \| 문의 데이터 처리 방식 | 문의 양식에서 수집하는 개인정보, 수집 목적, 보관 기간, 관여하는 처리 사업자 및 귀하의 권리에 대해 설명합니다. |
@@ -2021,7 +2114,7 @@
 
 ## 9. 变更记录（历史归档，不是现行计划）
 
-> **阅读边界**：v1–v16 与 v28 只描述当时状态，产品数、行业数、行业名称、产品 slug、MOQ 与推荐位均不得当作当前依据；v17–v27 未逐条回写。**v29 是当前唯一有效版本**，现行状态只看 §0–§8 与磁盘 JSON。
+> **阅读边界**：v1–v16 与 v28 只描述当时状态，产品数、行业数、行业名称、产品 slug、MOQ 与推荐位均不得当作当前依据；v17–v27 未逐条回写。**v31 是当前唯一有效版本**，现行状态只看 §0–§8（其中 §2.13 覆盖前文冲突区块）与磁盘 JSON。
 
 | 版本 | 变更 | 原因 |
 |---|---|---|
@@ -2045,6 +2138,8 @@
 | v28 | **按当前 JSON 全面重置现行内容策划**：42 个 published 产品、7 个行业、59 个 SEO page-key（含 guides 与英文 404）、五语 295 条 TDK；删除食品行业现行页面/关键词/素材计划；移除下架产品 `cobalt-sulphate-heptahydrate`、`edta`、`eddha-fe-6`、`disodium-octaborate-tetrahydrate`、`sodium-hexametaphosphate`、`caustic-soda-flakes`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`soda-ash`、`sodium-bicarbonate`、`calcium-carbide`；纳入 13 个新品与油田钻井页；行业计数改为 feed 12 / leather 8 / industrial 5 / agriculture 11 / water 8 / aluminium 3 / oilfield 8；MOQ 改为 41 条 20gp + 钼酸钠 1 吨；规格规模改为 327 行 / 147 标签。明确 Typical result 不公开，规格限值不等于批次典型值或批次保证 | 独立验收发现旧策划仍停留在 v16 的 30 产品口径；首轮只改本文档；复核后获授权重写五语 7 个行业 intro / applications / SEO，并将 guides Schema 校正为实际 WebPage / FAQPage / BreadcrumbList |
 | v29 | **恢复食品行业与 4 个产品，现行目录变为 46 产品 / 8 行业**：恢复 `food-additives`（order 2）与 `sodium-hexametaphosphate`、`citric-acid-monohydrate`、`trisodium-citrate-dihydrate`、`sodium-bicarbonate`；`potash-alum` / `calcium-propionate` / `potassium-sorbate` 追加食品归属。行业展开 67 行、HTML 316 / sitemap 315；五语各 64 个 SEO 键、合计 320 条 TDK；字典扩为 169 spec_item / 24 appearance / 14 grade / 2 moq；首页 H1 改为 `Your Spec. Our Standard.`，stats 改为 20+ / 150+，`home.inspection` 改为四步规格确认流程，首页与行业卡改为八行业。指南 Schema 保持实际 `WebPage / FAQPage / BreadcrumbList`，无 Article | 产品与五语语言包已先落盘；本次只同步本文档，不提交 |
 
+| v31 | **采购转化五语同步（46 产品 / 8 行业 / 全部 URL 不变）**：五语新增 `home.search` 9 键、`home.hero.tagline`、`products.*` 11 键（含筛选栏重置按钮 `products.filter_reset`）、46 个产品各 8 个标量键、`quality.process` 4 步、`contact.form` 19 键；`home.h1` / `seo.home` / `seo.quality` 五语重写；`home.value_props.items[0].title` 改为 `Export Documentation Support`，`home.quality` / `quality` / `about` 统一为 trading supplier 与「不保证目的国清关」口径；修正阿语食品行业卡 `معتمدة` 虚构认证词；`content/site.json → form.fields[]` 新增 7 个可选字段。五语叶子键各 2367 个零差异，320 条 TDK 与本文档机械比对零差异；新增 §2.13 现行母版、多等级产品核查报告与待确认量化声明清单。不改 `products.json` / `industries.json` / `src/` / `docs/site-spec.md`，不提交 | 第 31 批采购转化优化；严守真实边界，不引入未经核实数字 |
+
 ## 文案关键取舍
 
 1. **现行计划只认 JSON，不从旧文档递推。** 46 个产品、8 个行业、67 条归属关系、64 个 SEO page-key 均机械提取，历史 v28 的 42/7 口径不混入现行章节。
@@ -2052,7 +2147,7 @@
 3. **五语不另写“近似译文”。** 产品名、行业名、正文与 320 条 TDK 直接取语言包；策划文档只同步，不擅自改线上承诺。
 4. **典型值与规格限值严格分开。** 页面只展示规格限值和检验方法，食品用途必须对应食品级等级线；实际批次结果以出货 COA 为准。
 5. **缺失信息不包装成卖点。** 46 条 HS 全待确认即隐藏；documents 为空即不显示下载卡；认证为空即不声称持证。
-6. **数字与流程按真实语言包呈现。** 首页 20+ 年经验、150+ 客户、四步规格确认流程与八行业卡片全部逐字同步，不沿用旧数字条或旧流程。
+6. **v31 采购转化优先于旧营销数字。** 新写或改写的段落一律不引入未经核实数字，已有数字改为「报价时确认」口径并列入 §2.13 待确认清单；首页 `home.stats` / `home.inspection` 仅保留键不渲染。
 
 ## 必须由用户提供的真实信息清单
 
@@ -2066,8 +2161,12 @@
 | 6 | 真实产品、工厂、实验室、团队与应用场景素材 | 产品与行业图片位 | 无真实授权素材则不放假照片 |
 | 7 | 五语产品译名与商务承诺的目标市场复核 | 五语 locales | 当前与语言包一致，市场确认后统一修订 |
 | 8 | 品牌、地址、联系方式或表单配置变更 | `site.json` / `contact` 文案 | 当前策划不改这些真实配置；变更需同步全站 |
+| 9 | 10 个多等级产品的等级专属 COA / TDS 与食品级标准依据 | `products.json → grades[] / standard / specs[]` | 全部 `documents[]` 为空；页面统一 `Confirm on request`，详见 §2.13 |
+| 10 | §2.13 待确认量化声明（20,000 MT、30+/150+/20+、近 20 年、5–15 人、7 天、免费样品、MOQ） | `site.json → facts`、五语 `home.stats` / `about` / `guides` / `faq` | 待用户提供可核验依据，本批新文案未新增数字 |
 
 ## 需要用户拍板的决策
 
 1. **HS 与规格公开边界**：请确认 46 条 HS 的 6/8/10 位口径与真实编码，并确认当前 366 行 Specification 限值是否全部可公开；Typical result 仍不公开。
 2. **行业映射与食品级口径**：请确认 §2.4 / §2.5 的 46 条行业归属和主等级，尤其是 7 个食品行业产品的食品级线与五语译名是否符合目标市场采购习惯。
+3. **食品行业归因收紧**：`sodium-hexametaphosphate` 与 `sodium-bicarbonate` 当前等级枚举无 `food_grade`、标准字段为工业标准；请拍板「提供食品级 COA/TDS 后保留」还是「先移出 food-additives」。
+4. **量化声明口径**：请拍板 20,000 MT 是否改称「年供货量」、以及 `home.stats`（30+/150+/20+）在保留键的前提下是否永久不渲染。

@@ -7,13 +7,15 @@
 import { esc, fmt } from '../build/render.mjs';
 import { isMultiCas } from '../build/render.mjs';
 import { TBD } from '../build/contract.mjs';
+import { searchKeywords } from '../build/synonyms.mjs';
 
 /**
  * @param {object} P 页面上下文
  * @param {object[]} rows 产品数组（已按 order 升序）
  * @param {boolean} hsVisible 全局 HS 列可见性
+ * @param {boolean} showRfq 产品中心表格末列是否追加 Request a Quote（行业页保持原形态）
  */
-export function productTable(P, rows, hsVisible) {
+export function productTable(P, rows, hsVisible, showRfq = false) {
   const { i18n, routes, lang, dict } = P;
   const T = (k) => i18n.t(`products.table.${k}`);
   const label = (k) => esc(T(k));
@@ -61,10 +63,23 @@ export function productTable(P, rows, hsVisible) {
       `<td role="cell" data-label="${label('moq')}">${dict.html('moq', p.moq)}</td>`);
     cells.push(
       `<td role="cell" data-label="${label('packaging')}">${fmt(i18n.t(`product.${p.slug}.packaging`))}</td>`);
-    cells.push(
-      `<td role="cell"><a href="${esc(href)}">${fmt(rowCta)}</a></td>`);
+    if (showRfq) {
+      const rfqHref = `${routes.navPath('contact', lang)}?product=${encodeURIComponent(p.slug)}`;
+      cells.push(
+        `<td role="cell"><span class="product-table__ctas">` +
+        `<a href="${esc(href)}">${fmt(rowCta)}</a>` +
+        `<a class="product-table__rfq" href="${esc(rfqHref)}">${fmt(i18n.t('products.rfq'))}</a>` +
+        `</span></td>`);
+    } else {
+      cells.push(
+        `<td role="cell"><a href="${esc(href)}">${fmt(rowCta)}</a></td>`);
+    }
 
-    return `<tr role="row">${cells.join('')}</tr>`;
+    const attrs = `data-search="${esc(searchKeywords(p, i18n))}"` +
+      ` data-industries="${esc(p.industries.join(','))}"` +
+      ` data-grades="${esc((p.grades || [p.grade]).join(','))}"`;
+
+    return `<tr role="row" ${attrs}>${cells.join('')}</tr>`;
   }).join('');
 
   void TBD;

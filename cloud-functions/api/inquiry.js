@@ -27,7 +27,17 @@
 const RESEND_ENDPOINT = 'https://api.resend.com/emails';
 
 // 单字段长度上限（防止超长内容撑爆邮件，也防止被当作存储型滥用）
-const MAX_LEN = { default: 500, message: 10000 };
+const MAX_LEN = {
+  default: 500,
+  message: 10000,
+  // 第 31 批新增可选字段
+  grade: 120,
+  destination_port: 80,
+  incoterms: 20,
+  packaging_preference: 160,
+  request_documents: 40,
+  request_sample: 8,
+};
 // 请求体总上限：远超正常询盘（1–3 KB），但远低于平台 6 MB 上限
 const MAX_BODY_BYTES = 64 * 1024;
 
@@ -37,7 +47,11 @@ const REQUIRED = ['name', 'company', 'country', 'email', 'message', 'consent'];
 /** honeypot 字段名：非空即判定为机器人 */
 const HONEYPOT = 'website';
 
-/** 邮件里展示的字段顺序与标签（内部通知邮件，标签用英文即可） */
+/**
+ * 邮件里展示的字段顺序与标签（内部通知邮件，标签用英文即可）。
+ * 第 31 批新增 6 个可选字段；**`attachment` 故意不在此列** ——
+ * 附件仅在浏览器本地做格式/体积校验，不上传、不存储、不进邮件。
+ */
 const MAIL_FIELDS = [
   ['name', 'Contact name'],
   ['company', 'Company'],
@@ -48,6 +62,12 @@ const MAIL_FIELDS = [
   ['quantity', 'Quantity'],
   ['grade_or_spec', 'Grade / specification'],
   ['message', 'Message'],
+  ['grade', 'Grade'],
+  ['destination_port', 'Destination port'],
+  ['incoterms', 'Incoterms'],
+  ['packaging_preference', 'Packaging preference'],
+  ['request_documents', 'Documents requested'],
+  ['request_sample', 'Request a sample'],
   ['_lang', 'Page language'],
   ['_source_page', 'Source page'],
   ['_source_industry', 'Source industry'],

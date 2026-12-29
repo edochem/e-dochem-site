@@ -169,6 +169,73 @@ export function specFlowBand(P, flow, contactHref) {
 </section>`;
 }
 
+/**
+ * 首页紧凑产品搜索带（第 31 批，design-spec v21 §3.1）：
+ * 原生 GET 表单到产品中心，参数 q / industry / grade；零 JS 可提交、JS 下由产品中心即时筛选。
+ * 键名全部来自冻结的 home.search.*，不再使用 opt() 兜底。
+ */
+export function quickSearch(P) {
+  const { i18n, routes, lang, data, dict } = P;
+  const S = (k) => i18n.t(`home.search.${k}`);
+  const action = routes.navPath('products', lang);
+  const industries = data.industriesByOrder.map((ind) =>
+    `<option value="${esc(ind.slug)}">${esc(i18n.t(`industry.${ind.slug}.name`))}</option>`).join('');
+  const grades = [];
+  const seen = new Set();
+  for (const p of data.publishedProducts) {
+    for (const g of p.grades || [p.grade]) {
+      if (seen.has(g)) continue;
+      seen.add(g);
+      grades.push(`<option value="${esc(g)}">${esc(dict.text('grade', g))}</option>`);
+    }
+  }
+  return `<section class="section section--surface quick-search">
+  <div class="container">
+    <div class="section__head quick-search__head">
+      <h2>${fmt(S('h2'))}</h2>
+      <p>${fmt(S('intro'))}</p>
+    </div>
+    <form class="quick-search__form" method="get" action="${esc(action)}" role="search">
+      <div class="field quick-search__field quick-search__field--keyword">
+        <label class="field__label" for="qs-keyword">${fmt(S('q_label'))}</label>
+        <input class="field__control" id="qs-keyword" type="search" name="q" placeholder="${esc(S('q_placeholder'))}">
+      </div>
+      <div class="field quick-search__field quick-search__field--industry">
+        <label class="field__label" for="qs-industry">${fmt(S('industry_label'))}</label>
+        <div class="select-wrap"><select class="field__control" id="qs-industry" name="industry">
+          <option value="">${esc(i18n.t('products.filter_all'))}</option>${industries}
+        </select></div>
+      </div>
+      <div class="field quick-search__field quick-search__field--grade">
+        <label class="field__label" for="qs-grade">${fmt(S('grade_label'))}</label>
+        <div class="select-wrap"><select class="field__control" id="qs-grade" name="grade">
+          <option value="">${esc(i18n.t('products.filter_all'))}</option>${grades.join('')}
+        </select></div>
+      </div>
+      <button class="btn btn--primary quick-search__submit" type="submit">${fmt(S('submit'))}</button>
+    </form>
+  </div>
+</section>`;
+}
+
+/** 首页质量文件带（第 31 批）：读取 home.quality = { h2, intro, cta, points[×4] } */
+export function qualityDocsBand(P, qualityHref) {
+  const Q = P.i18n.get('home.quality');
+  const points = (Q.points || []).map((it) =>
+    `<article class="point quality-docs__point"><h3 class="point__title">${fmt(it.title)}</h3>` +
+    `<p class="point__text">${fmt(it.text)}</p></article>`).join('');
+  return `<section class="section section--surface quality-docs">
+  <div class="container">
+    <div class="section__head">
+      <h2>${fmt(Q.h2)}</h2>
+      <p>${fmt(Q.intro)}</p>
+    </div>
+    <div class="quality-docs__list">${points}</div>
+    <p class="faq__more"><a href="${esc(qualityHref)}">${fmt(Q.cta)}</a></p>
+  </div>
+</section>`;
+}
+
 /** 产品卡片（首页主推 / 相关产品） */
 export function productCard(P, p) {
   const { i18n, routes, lang, dict } = P;

@@ -53,7 +53,7 @@ export const DOCUMENTS_KEYS = ['download', 'updated_label', 'status_template', '
 /** §5.5.6 product.<slug>.documents 固定 5 键 */
 export const PRODUCT_DOCUMENTS_KEYS = ['h2', 'coa', 'msds', 'tds', 'available_on_request'];
 
-/** §5.5.8 contact.form 固定 38 键 */
+/** §5.5.8 contact.form 固定 57 键（第 31 批新增 19 个可选字段/提示/错误键，原 38 键一字不删） */
 export const CONTACT_FORM_KEYS = [
   // 字段标签 11
   'name', 'company', 'country', 'email', 'phone_or_whatsapp', 'product', 'quantity',
@@ -72,6 +72,16 @@ export const CONTACT_FORM_KEYS = [
   'error_message', 'error_consent',
   // 成功后操作 1
   'send_another',
+  // 第 31 批：新增字段标签 7
+  'grade', 'destination_port', 'incoterms', 'packaging_preference',
+  'request_documents', 'request_sample', 'attachment',
+  // 第 31 批：占位/提示 5
+  'grade_placeholder', 'destination_port_placeholder', 'packaging_preference_placeholder',
+  'attachment_hint', 'attachment_privacy',
+  // 第 31 批：文档选项 3
+  'option_coa', 'option_sds', 'option_tds',
+  // 第 31 批：字段级错误 4
+  'error_destination_port', 'error_attachment', 'error_attachment_type', 'error_attachment_size',
 ];
 
 /** §5.2.1 facts 键白名单（9 个，不多不少；2026-12-24 移除 founded_year，全站不展示公司成立年份） */
@@ -80,11 +90,28 @@ export const FACTS_KEYS = [
   'sample_policy', 'payment_terms', 'incoterms', 'main_ports', 'moq_default',
 ];
 
-/** §5.6.1 表单字段名集合（11 个，含 honeypot） */
+/** §5.6.1 表单字段名集合（18 个，含 honeypot；与 site.form.fields[] 一一对应） */
 export const FORM_FIELD_NAMES = [
   'name', 'company', 'country', 'email', 'phone_or_whatsapp', 'product',
   'quantity', 'grade_or_spec', 'message', 'consent', 'website',
+  // 第 31 批新增 7 个可选字段（全部 required:false）
+  'grade', 'destination_port', 'incoterms', 'packaging_preference',
+  'request_documents', 'request_sample', 'attachment',
 ];
+
+/**
+ * 第 31 批新增可选字段中会被提交到 /api/inquiry 的 6 个。
+ * 渲染顺序按 v21 §6 放在「必填字段之后」的独立分组，不插队、不改提交按钮位置。
+ * `attachment` 故意不在此列 —— 仅本地校验，不上传、不进 payload、不进邮件。
+ */
+export const OPTIONAL_FORM_FIELDS = [
+  'grade', 'destination_port', 'incoterms', 'packaging_preference',
+  'request_documents', 'request_sample',
+];
+
+/** 附件仅本地校验：格式白名单与 5 MB 上限（不上传服务器） */
+export const ATTACHMENT_EXTENSIONS = ['.pdf', '.jpg', '.jpeg', '.png'];
+export const ATTACHMENT_MAX_BYTES = 5 * 1024 * 1024;
 
 /** §5.4.5 非翻译技术字段（RTL 下必须 dir="ltr" + isolate） */
 export const NON_TRANSLATED_FIELDS = ['cas', 'hs_code', 'formula', 'molecular_weight', 'standard'];
@@ -155,4 +182,12 @@ export const FIELD_RULES = {
   grade_or_spec: { required: false, max: 120 },
   message: { required: true, min: 10, max: 2000 },
   consent: { required: true, type: 'checkbox' },
+  // 第 31 批新增可选字段（全部 required:false）
+  grade: { required: false, max: 120 },
+  destination_port: { required: false, max: 80 },
+  incoterms: { required: false, max: 20 },
+  packaging_preference: { required: false, max: 160 },
+  request_documents: { required: false, type: 'checkbox_group' },
+  request_sample: { required: false, type: 'checkbox' },
+  attachment: { required: false, type: 'file' },
 };

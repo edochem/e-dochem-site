@@ -248,11 +248,11 @@
     "spec_col_method": "Método de ensayo"
   },
   "home": {
-    "h1": "Su especificación, nuestro estándar.",
+    "h1": "Proveedor y Exportador de Materias Primas Químicas desde China",
     "hero": {
-      "sub": "Productos químicos básicos en polvo y cristales para alimentación, piensos, cuero, industria, agricultura, tratamiento de agua, aluminio y perforación petrolera. Grado, muestras y documentación confirmados antes de cotizar.",
-      "cta_primary": "Solicitar cotización",
-      "cta_secondary": "Ver productos",
+      "sub": "Materias primas químicas en polvo y cristales, suministradas según su especificación con apoyo en documentación de exportación.",
+      "cta_primary": "Buscar productos",
+      "cta_secondary": "Solicitar cotización",
       "trust_strip": [
         {
           "value": "{{site.facts.export_countries}}",
@@ -271,7 +271,8 @@
           "label": "Condiciones de pago"
         }
       ],
-      "cta_whatsapp": "Escribir por WhatsApp"
+      "cta_whatsapp": "Chat en WhatsApp",
+      "tagline": "Su especificación, nuestro estándar."
     },
     "industries": {
       "h2": "Aplicaciones por industria",
@@ -290,12 +291,12 @@
     },
     "products": {
       "h2": "Productos representativos",
-      "intro": "46 productos con CAS, envase y límites de especificación. Indíquenos el grado que compra y cotizamos contra él.",
+      "intro": "Consulte grados principales con CAS, envase y especificaciones. Indíquenos el grado que compra y cotizamos contra él.",
       "cta": "Ver la lista completa de productos"
     },
     "quality": {
-      "h2": "La documentación que exigen calidad y aduanas",
-      "intro": "Tratamos la documentación como parte de la entrega, no como una solicitud posterior.",
+      "h2": "Documentos de exportación que exigen su control de calidad y la aduana de destino",
+      "intro": "Como proveedor comercial, apoyamos la preparación de documentos de exportación y confirmamos qué está disponible para el grado acordado en la cotización.",
       "cta": "Ver cómo gestionamos los documentos",
       "points": [
         {
@@ -304,7 +305,7 @@
         },
         {
           "title": "MSDS / SDS — Hoja de datos de seguridad",
-          "text": "Se emite a petición con su cotización, en el idioma y el formato que exige su destino."
+          "text": "Se confirma a petición para el grado acordado, en el idioma y formato que exija el destino cuando estén disponibles."
         },
         {
           "title": "TDS — Hoja de datos técnicos",
@@ -312,7 +313,7 @@
         },
         {
           "title": "Factura, lista de embalaje, conocimiento de embarque",
-          "text": "Documentos de exportación estándar preparados para cada embarque."
+          "text": "Documentos de exportación estándar confirmados para el pedido acordado en la cotización."
         }
       ]
     },
@@ -374,18 +375,18 @@
       "h2": "Por qué los compradores trabajan con nosotros",
       "items": [
         {
-          "title": "Documentación lista para el despacho",
-          "text": "COA, MSDS / SDS y TDS del grado acordado, junto con factura, lista de embalaje y conocimiento de embarque. Indicamos en la cotización qué documentos están disponibles.",
+          "title": "Apoyo en documentación de exportación",
+          "text": "Preparamos COA, MSDS / SDS, TDS y documentos de exportación estándar para el grado acordado. Indicamos en la cotización qué está disponible; el despacho depende de la autoridad de destino y no se garantiza.",
           "icon": "documents"
         },
         {
-          "title": "Muestras gratuitas para su laboratorio",
-          "text": "Envíenos su especificación y coordinamos muestras gratuitas para que su laboratorio verifique el grado antes del primer pedido.",
+          "title": "Muestras para verificación en laboratorio",
+          "text": "Envíenos su especificación y confirmamos la disponibilidad, cantidad y envío de muestras para que su laboratorio verifique el grado antes del pedido.",
           "icon": "samples"
         },
         {
-          "title": "MOQ flexible y envío rápido",
-          "text": "Un contenedor 20GP para la mayoría de los productos y 1 tonelada para el molibdato de sodio. La mayoría de los grados están en stock y se envían unos siete días después del pago.",
+          "title": "MOQ y envío flexibles",
+          "text": "La cantidad mínima, la disponibilidad en stock y el plazo de envío se confirman por producto en la cotización.",
           "icon": "supply"
         }
       ]
@@ -435,6 +436,17 @@
         }
       ],
       "cta": "Enviar su especificación para cotizar"
+    },
+    "search": {
+      "h2": "Encuentre el grado que necesita",
+      "intro": "Busque por nombre del producto, sinónimo o número CAS y filtre por sector y grado.",
+      "q_label": "Nombre, sinónimo o CAS",
+      "q_placeholder": "Escriba un nombre, sinónimo o número CAS",
+      "industry_label": "Sector de aplicación",
+      "grade_label": "Grado",
+      "submit": "Buscar productos",
+      "result_count": "{{count}} productos encontrados",
+      "empty": "Ningún producto coincide con su búsqueda. Pruebe otro nombre, sinónimo o número CAS."
     }
   },
   "products": {
@@ -476,7 +488,18 @@
       "updated_label": "Actualizado",
       "status_template": "Plantilla de referencia: no es un documento final",
       "count_template": "{{count}} documentos"
-    }
+    },
+    "search_label": "Buscar productos",
+    "search_placeholder": "Nombre, sinónimo o número CAS",
+    "search_hint": "Busque por nombre del producto, sinónimo o número CAS.",
+    "filter_industry": "Sector de aplicación",
+    "filter_grade": "Grado",
+    "filter_all": "Todos",
+    "filter_reset": "Borrar filtros",
+    "results_count": "{{count}} productos",
+    "no_results": "Ningún producto coincide con los filtros. Pruebe otra palabra o borre los filtros.",
+    "core_specs": "Especificaciones principales",
+    "rfq": "Solicitar cotización"
   },
   "industries": {
     "h1": "Industrias a las que suministramos",
@@ -779,7 +802,7 @@
   },
   "about": {
     "h1": "Experiencia detrás de cada envío",
-    "intro": "Nuestro equipo aporta cerca de 20 años de experiencia práctica en venta y exportación de productos químicos básicos. Usamos esa experiencia para responder primero a lo que el comprador realmente pregunta: ¿coincidirá el grado con mi especificación, pasarán los documentos la aduana y llegará el envío según lo acordado?",
+    "intro": "EDO es un proveedor comercial de productos químicos básicos. Apoyamos la preparación de documentos de exportación para el grado acordado e indicamos qué está disponible en la cotización; el despacho depende de la autoridad de destino y no se garantiza.",
     "story": {
       "h2": "Casi 20 años en el sector, aplicados a su pedido",
       "paragraphs": [
@@ -821,8 +844,8 @@
           "text": "Casi 20 años de experiencia con el producto nos permiten acotar el grado adecuado y confirmar ensayo, impurezas y granulometría según su especificación antes de cotizar, no después de rechazar una muestra."
         },
         {
-          "title": "¿Pasarán los documentos la aduana?",
-          "text": "Le indicamos de antemano qué COA, MSDS y TDS están disponibles para el grado y preparamos el juego de documentos de exportación según los requisitos del destino."
+          "title": "¿Qué documentos de exportación están disponibles?",
+          "text": "Le indicamos de antemano qué COA, MSDS y TDS están disponibles para el grado y apoyamos la preparación del juego de documentos de exportación según los requisitos del destino. El despacho depende de la autoridad de destino y no se garantiza."
         },
         {
           "title": "¿Podrá entregar en la fecha acordada?",
@@ -932,7 +955,7 @@
     "intro": "Los compradores de productos químicos básicos juzgan a un proveedor por la especificación y por la documentación. Esta página indica qué documentos podemos facilitar y cómo se confirman los valores de especificación.",
     "certifications": {
       "h2": "Certificación y registro",
-      "intro": "Los requisitos de certificación y registro varían según el producto y el mercado, por lo que no incluimos certificaciones en este sitio como afirmación general. Indíquenos qué exige su mercado — por ejemplo un registro de aditivo alimentario, un registro de aditivo para alimentación animal o un requisito relacionado con REACH — y confirmaremos qué está disponible para el producto que compra."
+      "intro": "Los requisitos de certificación y registro varían según el producto y el mercado de destino. Como proveedor comercial, no declaramos certificaciones de forma general. Indíquenos lo que exige su mercado y confirmaremos qué documentación está disponible para el grado que compra."
     },
     "testing": {
       "h2": "Cómo se confirman los valores de especificación",
@@ -956,19 +979,19 @@
       ]
     },
     "documents": {
-      "h2": "Documentos que podemos facilitar",
+      "h2": "Documentos de exportación que podemos gestionar",
       "items": [
         {
           "title": "COA — Certificado de análisis",
-          "text": "Resultados por lote del ensayo y de los parámetros de impurezas de la especificación acordada."
+          "text": "Resultados por lote del contenido y los parámetros de impurezas de la especificación acordada, coordinados con el proveedor para el lote asignado."
         },
         {
           "title": "MSDS / SDS — Hoja de datos de seguridad",
-          "text": "Se emite a petición con su cotización, en el idioma y el formato que exige el destino."
+          "text": "Se facilitan a petición para el grado acordado, en el idioma y formato que exija el destino cuando estén disponibles."
         },
         {
           "title": "TDS — Hoja de datos técnicos",
-          "text": "Propiedades físicas, límites de especificación, orientación de manipulación y almacenamiento."
+          "text": "Propiedades físicas, límites de especificación y orientación de manejo y almacenamiento para el grado acordado."
         }
       ]
     },
@@ -980,6 +1003,27 @@
       "h2": "Pregunte qué documentos acompañan a su grado",
       "text": "Indíquenos el producto y el destino, y confirmaremos el conjunto de documentos disponible para ese grado.",
       "button": "Consultar por documentos"
+    },
+    "process": {
+      "h2": "Cómo controlamos el pedido",
+      "items": [
+        {
+          "title": "Confirmación de ensayos por lote",
+          "text": "Confirmamos el contenido y los límites de impurezas frente a la documentación del lote asignado."
+        },
+        {
+          "title": "Coordinación con proveedores",
+          "text": "Como proveedor comercial, coordinamos la producción o la asignación de stock con nuestros proveedores según su especificación acordada."
+        },
+        {
+          "title": "Inspección del embalaje",
+          "text": "Comprobamos el tipo de envase, el etiquetado y el sellado según lo acordado en la cotización antes del envío."
+        },
+        {
+          "title": "Verificación documental",
+          "text": "Verificamos la factura, la lista de embalaje, el conocimiento de embarque y los documentos solicitados antes de liberar el envío."
+        }
+      ]
     }
   },
   "faq": {
@@ -1082,7 +1126,26 @@
       "error_phone": "Introduzca un número de teléfono válido o deje el campo vacío.",
       "error_message": "Escriba un mensaje de al menos 10 caracteres.",
       "error_consent": "Confirme que podemos ponernos en contacto con usted en relación con esta consulta.",
-      "send_another": "Enviar otra consulta"
+      "send_another": "Enviar otra consulta",
+      "grade": "Grado",
+      "destination_port": "Puerto de destino",
+      "incoterms": "Incoterms",
+      "packaging_preference": "Preferencia de embalaje",
+      "request_documents": "Documentos solicitados",
+      "request_sample": "Solicitar muestra",
+      "attachment": "Archivo adjunto (solo validación local)",
+      "grade_placeholder": "p. ej. grado alimenticio, grado industrial o su especificación",
+      "destination_port_placeholder": "p. ej. Hamburgo, Jebel Ali, Busan",
+      "packaging_preference_placeholder": "p. ej. saco de 25 kg, saco jumbo o según cotización",
+      "attachment_hint": "Solo PDF / JPG / PNG, hasta 5 MB.",
+      "attachment_privacy": "Los archivos se validan localmente en su navegador y no se suben a nuestro servidor. Para enviar una especificación o un COA, mándelo por correo por separado.",
+      "option_coa": "COA",
+      "option_sds": "MSDS / SDS",
+      "option_tds": "TDS",
+      "error_destination_port": "Indique el puerto de destino o deje el campo vacío.",
+      "error_attachment": "Revise el archivo seleccionado.",
+      "error_attachment_type": "Solo se aceptan archivos PDF, JPG y PNG.",
+      "error_attachment_size": "El archivo debe tener 5 MB o menos."
     },
     "channels": {
       "h2": "Otras vías de contacto",
@@ -1185,8 +1248,8 @@
       "description": "La página solicitada no existe o se ha movido. Use los enlaces de esta página para volver al sitio."
     },
     "home": {
-      "title": "Proveedor y Exportador de Químicos Básicos en China | EDO",
-      "description": "EDO exporta químicos básicos en polvo y cristales desde China a su especificación, con COA, MSDS y TDS. Capacidad 20.000 t/año, MOQ desde 1 TM."
+      "title": "Proveedor de Materias Primas Químicas en China | E-DOCHEM",
+      "description": "Proveedor comercial de materias primas químicas en China. Envíe su grado y especificación; confirmamos el grado, el apoyo documental y condiciones al cotizar."
     },
     "products": {
       "title": "Lista de productos | Químicos básicos por aplicación",
@@ -1202,7 +1265,7 @@
     },
     "quality": {
       "title": "Calidad y documentos | COA, MSDS, TDS a petición",
-      "description": "Documentos que facilitamos con cada embarque: certificado de análisis, hoja de datos de seguridad, hoja técnica, lista de embalaje y certificado de origen."
+      "description": "Como proveedor comercial, confirmamos en la cotización los documentos disponibles: COA, MSDS / SDS, TDS, lista de embalaje y certificado de origen."
     },
     "faq": {
       "title": "Preguntas frecuentes | Muestras, mínimo y exportación",
@@ -1507,7 +1570,15 @@
       "h2": "¿Necesita una cotización de Formiato de calcio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Formiato de calcio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Formiato de calcio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-formate": {
     "name": "Formiato de potasio",
@@ -1580,7 +1651,15 @@
       "h2": "¿Necesita una cotización de Formiato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Formiato de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Formiato de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.sodium-formate": {
     "name": "Formiato de sodio",
@@ -1652,7 +1731,15 @@
       "h2": "¿Necesita una cotización de Formiato de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Formiato de sodio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Formiato de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-tetraoxalate-dihydrate": {
     "name": "Tetraoxalato de potasio dihidrato",
@@ -1725,7 +1812,15 @@
       "h2": "¿Necesita una cotización de Tetraoxalato de potasio dihidrato?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Tetraoxalato de potasio dihidrato"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Tetraoxalato de potasio dihidrato; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.polyacrylamide-anionic": {
     "name": "Poliacrilamida (PAM) aniónica",
@@ -1800,7 +1895,15 @@
       "h2": "¿Necesita una cotización de Poliacrilamida (PAM) aniónica?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Poliacrilamida (PAM) aniónica"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Poliacrilamida (PAM) aniónica; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.polyacrylamide-cationic": {
     "name": "Poliacrilamida (PAM) catiónica",
@@ -1875,7 +1978,15 @@
       "h2": "¿Necesita una cotización de Poliacrilamida (PAM) catiónica?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Poliacrilamida (PAM) catiónica"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Poliacrilamida (PAM) catiónica; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.polyaluminium-chloride": {
     "name": "Cloruro de polialuminio (PAC)",
@@ -1947,7 +2058,15 @@
       "h2": "¿Necesita una cotización de Cloruro de polialuminio (PAC)?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro de polialuminio (PAC)"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro de polialuminio (PAC); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-fluoroborate": {
     "name": "Fluoroborato de potasio",
@@ -2019,7 +2138,15 @@
       "h2": "¿Necesita una cotización de Fluoroborato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Fluoroborato de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Fluoroborato de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.synthetic-cryolite": {
     "name": "Criolita sintética",
@@ -2092,7 +2219,15 @@
       "h2": "¿Necesita una cotización de Criolita sintética?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Criolita sintética"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Criolita sintética; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-fluoroaluminate": {
     "name": "Fluoroaluminato de potasio",
@@ -2164,7 +2299,15 @@
       "h2": "¿Necesita una cotización de Fluoroaluminato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Fluoroaluminato de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Fluoroaluminato de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.manganese-sulphate-monohydrate": {
     "name": "Sulfato de manganeso monohidrato",
@@ -2236,7 +2379,15 @@
       "h2": "¿Necesita una cotización de Sulfato de manganeso monohidrato?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sulfato de manganeso monohidrato"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Sulfato de manganeso monohidrato; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-carbonate": {
     "name": "Carbonato de potasio",
@@ -2309,7 +2460,15 @@
       "h2": "¿Necesita una cotización de Carbonato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Carbonato de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Carbonato de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.calcium-chloride-dihydrate": {
     "name": "Cloruro de calcio dihidrato (Tipo IV, 74 %)",
@@ -2382,7 +2541,15 @@
       "h2": "¿Necesita una cotización de Cloruro de calcio dihidrato (Tipo IV, 74 %)?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro de calcio dihidrato (Tipo IV, 74 %)"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro de calcio dihidrato (Tipo IV, 74 %); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.calcium-chloride-anhydrous": {
     "name": "Cloruro de calcio anhidro (Tipo I, 94 %)",
@@ -2455,7 +2622,15 @@
       "h2": "¿Necesita una cotización de Cloruro de calcio anhidro (Tipo I, 94 %)?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro de calcio anhidro (Tipo I, 94 %)"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro de calcio anhidro (Tipo I, 94 %); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.citric-acid-chelated-iron": {
     "name": "Hierro quelado con ácido cítrico",
@@ -2528,7 +2703,15 @@
       "h2": "¿Necesita una cotización de Hierro quelado con ácido cítrico?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Hierro quelado con ácido cítrico"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Hierro quelado con ácido cítrico; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.aluminium-sulphate": {
     "name": "Sulfato de aluminio",
@@ -2602,7 +2785,15 @@
       "h2": "¿Necesita una cotización de Sulfato de aluminio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sulfato de aluminio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Sulfato de aluminio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potash-alum": {
     "name": "Alumbre potásico",
@@ -2675,7 +2866,15 @@
       "h2": "¿Necesita una cotización de Alumbre potásico?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Alumbre potásico"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Alumbre potásico; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.ammonium-chloride": {
     "name": "Cloruro de amonio",
@@ -2748,7 +2947,15 @@
       "h2": "¿Necesita una cotización de Cloruro de amonio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro de amonio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro de amonio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.activated-carbon-coconut-shell": {
     "name": "Carbón activado (cáscara de coco)",
@@ -2821,7 +3028,15 @@
       "h2": "¿Necesita una cotización de Carbón activado (cáscara de coco)?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Carbón activado (cáscara de coco)"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Carbón activado (cáscara de coco); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.sodium-molybdate": {
     "name": "Molibdato de sodio",
@@ -2892,7 +3107,15 @@
       "h2": "¿Necesita una cotización de Molibdato de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Molibdato de sodio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Molibdato de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "guides": {
     "h1": "Guías de compra y exportación de químicos básicos",
@@ -3108,7 +3331,15 @@
       "h2": "¿Necesita una cotización de Diformiato de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Diformiato de sodio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Diformiato de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-diformate": {
     "name": "Diformiato de potasio",
@@ -3180,7 +3411,15 @@
       "h2": "¿Necesita una cotización de Diformiato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Diformiato de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Diformiato de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.calcium-propionate": {
     "name": "Propionato de calcio",
@@ -3252,7 +3491,15 @@
       "h2": "¿Necesita una cotización de Propionato de calcio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Propionato de calcio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Propionato de calcio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.formic-acid": {
     "name": "Ácido fórmico (85%)",
@@ -3324,7 +3571,15 @@
       "h2": "¿Necesita una cotización de Ácido fórmico (85%)?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Ácido fórmico (85%)"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Ácido fórmico (85%); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.ferrous-sulphate-monohydrate": {
     "name": "Sulfato ferroso monohidrato",
@@ -3396,7 +3651,15 @@
       "h2": "¿Necesita una cotización de Sulfato ferroso monohidrato?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sulfato ferroso monohidrato"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Sulfato ferroso monohidrato; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.zinc-sulphate-monohydrate": {
     "name": "Sulfato de zinc monohidrato",
@@ -3468,7 +3731,15 @@
       "h2": "¿Necesita una cotización de Sulfato de zinc monohidrato?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sulfato de zinc monohidrato"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Sulfato de zinc monohidrato; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.dicalcium-phosphate": {
     "name": "Fosfato dicálcico",
@@ -3540,7 +3811,15 @@
       "h2": "¿Necesita una cotización de Fosfato dicálcico?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Fosfato dicálcico"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Fosfato dicálcico; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.calcium-carbonate": {
     "name": "Carbonato de calcio",
@@ -3612,7 +3891,15 @@
       "h2": "¿Necesita una cotización de Carbonato de calcio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Carbonato de calcio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Carbonato de calcio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-sorbate": {
     "name": "Sorbato de potasio",
@@ -3684,7 +3971,15 @@
       "h2": "¿Necesita una cotización de Sorbato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sorbato de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Sorbato de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.sodium-acetate-trihydrate": {
     "name": "Acetato de sodio trihidratado",
@@ -3754,7 +4049,15 @@
       "h2": "¿Necesita una cotización de Acetato de sodio trihidratado?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Acetato de sodio trihidratado"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Acetato de sodio trihidratado; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.oxalic-acid-dihydrate": {
     "name": "Ácido oxálico dihidratado",
@@ -3824,7 +4127,15 @@
       "h2": "¿Necesita una cotización de Ácido oxálico dihidratado?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Ácido oxálico dihidratado"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Ácido oxálico dihidratado; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.glacial-acetic-acid": {
     "name": "Ácido acético glacial",
@@ -3894,7 +4205,15 @@
       "h2": "¿Necesita una cotización de Ácido acético glacial?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Ácido acético glacial"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Ácido acético glacial; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.ferric-chloride-anhydrous": {
     "name": "Cloruro férrico anhidro",
@@ -3964,7 +4283,15 @@
       "h2": "¿Necesita una cotización de Cloruro férrico anhidro?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro férrico anhidro"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro férrico anhidro; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.monopotassium-phosphate": {
     "name": "Fosfato monopotásico (MKP)",
@@ -4034,7 +4361,15 @@
       "h2": "¿Necesita una cotización de Fosfato monopotásico (MKP)?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Fosfato monopotásico (MKP)"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Fosfato monopotásico (MKP); no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.magnesium-sulphate-heptahydrate": {
     "name": "Sulfato de magnesio heptahidratado",
@@ -4104,7 +4439,15 @@
       "h2": "¿Necesita una cotización de Sulfato de magnesio heptahidratado?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sulfato de magnesio heptahidratado"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Sulfato de magnesio heptahidratado; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.copper-sulphate-pentahydrate": {
     "name": "Sulfato de cobre pentahidratado",
@@ -4174,7 +4517,15 @@
       "h2": "¿Necesita una cotización de Sulfato de cobre pentahidratado?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Sulfato de cobre pentahidratado"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Sulfato de cobre pentahidratado; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-humate": {
     "name": "Humato de potasio",
@@ -4244,7 +4595,15 @@
       "h2": "¿Necesita una cotización de Humato de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Humato de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Humato de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.sodium-humate": {
     "name": "Humato de sodio",
@@ -4314,7 +4673,15 @@
       "h2": "¿Necesita una cotización de Humato de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Humato de sodio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Humato de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.borax-decahydrate": {
     "name": "Bórax decahidratado",
@@ -4384,7 +4751,15 @@
       "h2": "¿Necesita una cotización de Bórax decahidratado?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Bórax decahidratado"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Bórax decahidratado; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.sodium-chloride": {
     "name": "Cloruro de sodio",
@@ -4454,7 +4829,15 @@
       "h2": "¿Necesita una cotización de Cloruro de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro de sodio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.magnesium-chloride-hexahydrate": {
     "name": "Cloruro de magnesio hexahidratado",
@@ -4524,7 +4907,15 @@
       "h2": "¿Necesita una cotización de Cloruro de magnesio hexahidratado?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro de magnesio hexahidratado"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro de magnesio hexahidratado; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.potassium-chloride": {
     "name": "Cloruro de potasio",
@@ -4594,7 +4985,15 @@
       "h2": "¿Necesita una cotización de Cloruro de potasio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Cloruro de potasio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Cloruro de potasio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "industry.food-additives": {
     "name": "Aditivos alimentarios",
@@ -4715,7 +5114,15 @@
       "h2": "¿Necesita una cotización de Hexametafosfato de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Hexametafosfato de sodio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Hexametafosfato de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.citric-acid-monohydrate": {
     "name": "Ácido cítrico monohidrato",
@@ -4789,7 +5196,15 @@
       "h2": "¿Necesita una cotización de Ácido cítrico monohidrato?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Ácido cítrico monohidrato"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Ácido cítrico monohidrato; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.trisodium-citrate-dihydrate": {
     "name": "Citrato trisódico dihidrato",
@@ -4863,7 +5278,15 @@
       "h2": "¿Necesita una cotización de Citrato trisódico dihidrato?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Citrato trisódico dihidrato"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Citrato trisódico dihidrato; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   },
   "product.sodium-bicarbonate": {
     "name": "Bicarbonato de sodio",
@@ -4936,6 +5359,14 @@
       "h2": "¿Necesita una cotización de Bicarbonato de sodio?",
       "text": "Envíenos el grado, la cantidad, el embalaje y el destino. Respondemos con precio, cantidad mínima, plazo y el conjunto de documentos disponible para ese grado.",
       "button": "Solicitar cotización de Bicarbonato de sodio"
-    }
+    },
+    "hero_quote": "Solicitar cotización",
+    "hero_coasds": "Solicitar COA / SDS / TDS",
+    "hero_sample": "Solicitar muestra",
+    "grade_note": "Las especificaciones mostradas corresponden al grado confirmado en la cotización. Los datos de otros grados se confirman a petición.",
+    "confirm_on_request": "Confirmar a petición",
+    "packaging_storage": "El envase y las condiciones de almacenamiento se confirman para el grado y la cantidad acordados en la cotización.",
+    "delivery_terms": "El puerto de carga, los Incoterms, el pago y el plazo se confirman en la cotización; aquí no se promete una fecha fija de salida.",
+    "image_alt": "Imagen ilustrativa de categoría para Bicarbonato de sodio; no es una foto real del producto ni de su embalaje. Fotos reales disponibles a petición."
   }
 }

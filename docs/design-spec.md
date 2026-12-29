@@ -3864,3 +3864,219 @@ CSS 规范里 `min-height` **不适用于 `display: table-row`**，所以实现�
 - **旧样式可保留但首页不再引用**：`.section--tint`、`.section.inspection-band`、`.inspection-band__inner` / `__media` / `__img` / `__body` / `__points` 及 `inspectionBand(P)` 函数、`/images/scenes/quality-inspection.jpg` 资产均可留在代码库中（零回归风险），**但首页 `home.mjs` 不再调用 `inspectionBand`，不再输出 `quality-inspection.jpg`**。本次不做死代码清理。
 - **`.section--tint` 不由 `spec-flow` 使用**：`spec-flow` 用的是 `.section--surface`（`--color-surface`），不复用旧 band 的 `--color-brand-tint` 浅青底。
 - **未改动**：§3.1–§3.6 全部色值与对比度、§4 字体阶梯、§5 间距刻度与栅格、§6 全局断点、§7 其余全部组件尺寸、§8 线框、§9 RTL 基线、§10 无障碍基线、§11 图形母题、§12 全部既有 token 值、§13 开放问题、§14–§21 及 v7–v19 补充段 —— **全部保持不变**。**零新增 token、零硬编码色值、零新增全局断点。**
+
+## v21 补充：采购转化视觉规范（2026-12-29，分支 `review/procurement-conversion`）
+
+> **性质**：为首页 Hero 缩短、产品搜索/筛选、产品详情首屏、多等级规格表与 `Confirm on request`、RFQ 表单可选字段冻结视觉令牌、类名建议与响应式规则。保留 **46 产品、8 行业与全部现有 URL**，不改既有内容层级。
+> **范围**：只追加本节，**v20 及之前历史正文一字不改**，不改 `tokens.css` 数值、**零新增 token、零硬编码色值、零新增全局断点**。所有新类名只是建议，前端可等价命名，但**尺寸、令牌、断点、无障碍硬项必须一致**。
+> **编号说明**：本系列「补充」段承接 v20；前文 §14–§21 是 v2–v9 变更记录，两套编号互不冲突。
+
+### 1. 统一基线：按钮尺寸与令牌引用
+
+**全站按钮统一尺寸（v21 新增/改造的所有 CTA 一律执行）**
+
+| 属性 | 值 | 令牌 |
+|---|---|---|
+| 最小高度 | **48px** | `var(--btn-h-lg)` |
+| 水平内边距 | **24px** | `var(--space-6)` |
+| 字号 / 字重 | **16px / 600** | `var(--text-body-size)` |
+| 圆角 | **4px** | `var(--radius-md)` |
+| 边框 | **1px solid** | 深蓝主按钮同 `--color-brand`；次按钮 `--color-border-strong`；深底反白按钮 `--color-on-brand` |
+| 图标间距 | **8px** | `var(--space-2)` |
+| 按钮组间距 | **12px** | `var(--space-3)` |
+| 焦点环 | **2px `--color-focus` + offset 2px** | `.btn:focus-visible`（深底 CTA 条内改为 `--color-focus-on-brand`） |
+| 禁用态 | 底 `--color-surface`、字 `--color-disabled-text`、边框 `--color-border` | `.btn[disabled]` / `[aria-disabled="true"]` |
+
+- **只用 `.btn` 基类的 48px 档**（可加语义修饰类 `.btn--lg` 作显式标记，映射到 `--btn-h-lg`）；**`--btn-h-md: 44px` 不用于 v21 新增按钮**（仍供既有卡片内 CTA 与语言切换器使用）。
+- **不设 `white-space: nowrap`**：长文案（如 `Request COA·SDS·TDS` 的阿语/西语译法）允许 2 行，`min-height: 48px` 保证不因换行变矮；移动端 `<480px` 按钮组纵向堆叠、按钮宽 100%（沿用 `.btn-group` 既有规则）。
+- **色彩边界（§3.5 不变）**：主按钮 `--color-brand` 白字（11.34:1），次按钮白底深蓝字，WhatsApp 入口 `--color-accent` 白字（5.47:1）；**语义色 success/warning/danger/info 一律不得做按钮底色**；`--color-accent` 不得作为深蓝底上的文字色（2.07:1）。
+
+**v21 引用的全部既有令牌（无新值）**
+
+| 类别 | 令牌 |
+|---|---|
+| 背景与表面 | `--color-bg`、`--color-surface`、`--color-surface-2`、`--color-brand-tint` |
+| 文字 | `--color-text`、`--color-text-2`、`--color-text-3`、`--color-on-brand`、`--color-on-brand-2`、`--color-on-brand-3`、`--color-disabled-text` |
+| 品牌与强调 | `--color-brand`、`--color-brand-strong`、`--color-accent`、`--color-accent-strong`、`--color-focus` |
+| 边框与语义 | `--color-border`、`--color-border-strong`、`--color-danger` |
+| 字体 | `--text-h1-*`、`--text-h4-*`、`--text-lead-*`、`--text-body-*`、`--text-small-*`、`--text-label-*`、`--text-caption-*`、`--text-mono-*` |
+| 间距与尺寸 | `--space-1`…`--space-9`、`--container-max`、`--container-prose`、`--grid-gutter`、`--page-gutter`、`--btn-h-lg`、`--input-h`、`--input-px`、`--input-border-w`、`--card-pad`、`--chip-h`、`--tap-min`、`--radius-md`、`--icon-md` |
+
+### 2. 首页 Hero 缩短（桌面 360–420px / 移动 ~300px）
+
+延续现有 `.hero--visual` 全幅背景 + 功能遮罩（`rgba(9,30,52,.90/.76/.86)`），新增 `.hero--compact` 修饰类，**不改遮罩、不改 `hero-bg.jpg`**。
+
+| 元素 | 类名建议 | 样式数值（令牌） | 对比度 |
+|---|---|---|---|
+| 区块高度 | `.hero--compact` | ≥1024px `min-height: 380px`；≥1280px `min-height: 420px`；≤1023px `min-height: 300px`；≤639px `min-height: 300px` + `padding-block: var(--space-8)`（40px）；≥1024px `padding-block: var(--space-9)`（48px） | — |
+| 品牌标语 eyebrow | `.hero__eyebrow` | `--text-label-size` 13px / 1.4 / 600 / 0.04em；`--color-on-brand-3`；`margin-block-end: var(--space-2)`（8px）；`text-transform: uppercase` 仅 en/es | **5.87:1**（对 `--color-brand`，对深色遮罩更高） |
+| 标题 | `.hero__title` | `--text-h1-size` 44px / 1.15 / 700 / -0.02em（ar/ja/ko 40px，移动 32px）；`--color-on-brand`；`max-width: var(--container-prose)` | **11.34:1** |
+| 副标题 | `.hero__sub` | `--text-lead-size` 18px / 1.7（移动 17px）；`--color-on-brand-2`；`margin-block-start: var(--space-4)`（16px） | **7.51:1** |
+| 双主 CTA | `.hero__actions .btn` | `.btn--on-brand`（`Find Products`，白底深蓝字）+ `.btn--hero-ghost`（`Request a Quote`，透明底白字 + `--color-on-brand-2` 1px 描边）；**均 48px 高**，`margin-block-start: var(--space-6)`（24px），`gap: var(--space-3)`（12px） | 11.34:1 / ≥7.51:1 |
+| WhatsApp 辅助入口 | `.hero__wa-link` | 文字链接 + 20px 线性图标（`--icon-md`），`--color-on-brand-2`，下划线 offset 3px，`margin-block-start: var(--space-3)`（12px）；`::after { inset: -11px 0 }` 撑 44px 点击区 | **7.51:1** |
+
+- **`min-height` 是下限不是固定高度**：禁止 `height` 定死与 `overflow: hidden` 裁切；阿语 `--text-h1-lh: 1.35` 与日韩 40px 标题可能使区块自然超过 420px，这是允许的自然增高。
+- **WhatsApp 不作第三枚 48px 按钮**：以「双主 CTA + 辅助文字入口」形成 2+1 层级，避免三个等重按钮抢夺视线；青绿仍只出现在辅助入口与 `.btn--whatsapp`（若保留）的既有边界内。
+- 内容侧提供 eyebrow / 新 H1 / 双 CTA / WhatsApp 文案，本规范不代写；CTA 目标沿用现有路由（产品中心、联系页、WhatsApp 外链 `rel="noopener noreferrer"`）。
+
+### 3. 首页紧凑产品搜索带与产品中心实时筛选栏
+
+**3.1 首页紧凑产品搜索带（`.quick-search`）**
+
+```html
+<section class="section section--surface quick-search">
+  <div class="container">
+    <form class="quick-search__form" role="search" action="...">
+      <div class="field quick-search__field quick-search__field--keyword">
+        <label class="field__label" for="qs-keyword">...</label>
+        <input class="field__control" id="qs-keyword" type="search" name="q">
+      </div>
+      <div class="field quick-search__field quick-search__field--industry">...</div>
+      <div class="field quick-search__field quick-search__field--grade">...</div>
+      <button class="btn btn--primary quick-search__submit" type="submit">...</button>
+    </form>
+  </div>
+</section>
+```
+
+| 元素 | 样式数值（令牌） |
+|---|---|
+| 区块 | `background-color: var(--color-surface)`；`.section.quick-search { padding-block: var(--space-6); }`（24px，特异性 0,2,0 覆盖 `.section + .section` 的首侧归零，须写在 `layout.css` 之后） |
+| 表单栅格 | ≥1024px `display: grid; grid-template-columns: 4fr 3fr 3fr 2fr; gap: var(--space-3)`（12px）；640–1023px `repeat(2, minmax(0, 1fr))`；≤639px `minmax(0, 1fr)` 单列 |
+| 字段对齐 | `.quick-search__submit { align-self: end; min-width: 0; }`（与输入框底边齐平；桌面按钮宽约 180px，容纳 48px 高 + 24px 内边距） |
+| 控件 | 复用 `.field` / `.field__label` / `.field__control`：`--input-h` 48px、`--input-px` 14px、1px `--color-border-strong`（4.27:1）；键盘标签由 `<label for>` 绑定，**禁止仅靠 placeholder 充当标签** |
+| 提交按钮 | `.btn--primary` 48px，`--color-brand` 底白字 11.34:1；移动端宽 100% |
+
+**3.2 产品中心实时搜索/筛选栏（`.filter-bar`）**
+
+```html
+<form class="filter-bar" role="search" aria-label="...">
+  <div class="field filter-bar__search">...</div>
+  <div class="field filter-bar__select">...</div>
+  <div class="field filter-bar__select">...</div>
+  <button type="button" class="btn btn--secondary filter-bar__reset">...</button>
+  <p class="filter-bar__count" aria-live="polite">...</p>
+</form>
+```
+
+- ≥1024px：`grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: var(--space-3); align-items: end;`；`.filter-bar__count { grid-column: 1 / -1; margin-block-start: var(--space-2); font-size: var(--text-small-size); color: var(--color-text-3); }`（14px / 5.62:1）。
+- 640–1023px：`repeat(2, minmax(0, 1fr))`，count 仍跨全宽；≤639px：**单列堆叠**，`filter-bar__reset` 宽 100%。
+- 实时筛选在 `input` / `change` 事件触发，**不重建表单 DOM、不抢焦点**；`aria-live="polite"` 只播报结果条数，不播报整张表。下拉框沿用 `.select-wrap` 与 `--color-brand` 箭头。
+
+### 4. 产品详情首屏双栏与三按钮
+
+```html
+<section class="section product-hero">
+  <div class="container product-hero__grid">
+    <div class="product-hero__visual">
+      <div class="product-hero__figure">/* 抽象示意 SVG（§11 母题 M1/M2/M3） */</div>
+      <p class="product-hero__visual-note">/* 真实照片可索取 */</p>
+    </div>
+    <div class="product-hero__body">
+      <h1 class="product-hero__title">...</h1>
+      <dl class="product-hero__facts">/* CAS / Grade / Purity / MOQ / Packaging */</dl>
+      <div class="btn-group product-hero__actions">/* 3 个 48px 按钮 */</div>
+    </div>
+  </div>
+</section>
+```
+
+| 区域 | 样式数值（令牌） |
+|---|---|
+| 双栏栅格 | ≥1024px `grid-template-columns: 5fr 7fr; gap: var(--space-9)`（48px）；<1024px 单列、视觉区在上，`gap: var(--space-7)`（32px） |
+| 左·视觉框 | `aspect-ratio: 4 / 3; background-color: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); display: grid; place-items: center;` |
+| 左·抽象示意 | 仅用 §11 的 M1 晶格 / M2 颗粒 / M3 六边形母题，`--color-brand` / `--color-brand-tint` 描边与中性钢灰（`--stroke-icon` 1.5 / `--stroke-icon-industry` 2），**不填充白色晶体、不表达产品颜色、不暗示实拍** |
+| 左·说明文字 | `.product-hero__visual-note`：`--text-caption-size` 12px / 1.5 / 500，`--color-text-3`（5.62:1 对白、`5.19:1` 对 surface），`margin-block-start: var(--space-2)`（8px）；文案表明「真实产品与包装照片可索取」，**禁止虚构实拍、禁止给抽象图加 `alt` 描述成实物照片**（抽象示意 `alt=""` + `aria-hidden="true"`，说明由 note 文本承载） |
+| 右·标题 | `.product-hero__title` `--text-h1-size` 44px / 700（移动 32px，ar/ja/ko 40px），`--color-text` 17.59:1 |
+| 右·事实列表 | `.product-hero__facts` ≥640px `repeat(2, minmax(0, 1fr))`、≤639px 单列，`gap: var(--space-4) var(--space-6)`；`<dt>` `--text-label` 13px/600 `--color-text-3`（5.62:1），`<dd>` `--text-body` 16px `--color-text`；CAS 与 HS/技术串整体 `dir="ltr"` + `unicode-bidi: isolate` + `--font-mono` 15px（§9.3）；`margin-block: var(--space-6)`（24px） |
+| 右·三按钮 | `Request a Quote` → `.btn--primary`；`Request COA·SDS·TDS` → `.btn--secondary`；`Request a Sample` → `.btn--secondary`；**三者均为 48px 高、24px 水平内边距、16px/600**，`.btn-group` 间距 12px；均带产品上下文跳联系页；`<480px` 纵向堆叠、宽 100% |
+
+- **事实项只展示已确认字段**：缺失/未确认值按 §7.20 回退链处理，不得填入虚构 CAS / Purity / 包装描述；`[TBD]` 仍按 warning 语义族展示，不得用 `--color-accent` 或 `--color-success`。
+
+### 5. 多等级规格表与 `Confirm on request` 标记
+
+- **等级切换（`.grade-tabs`）**：沿用 `.chip-row` + `.chip--link` 形态，`--chip-h` 24px、圆角 `--radius-md`、选中态底 `--color-brand` 字 `--color-on-brand`（11.34:1）；`::after { inset: -10px 0 }` 保证 44px 点击区（只上下外扩）。使用 `<button type="button" aria-pressed="true|false">`，**不引入半成品 `role="tablist"`**；切换只替换 `<tbody>` 行，不重建 `<table>` 与表头。
+- **表格结构不变**：沿用 §7.7 三列 `.spec-table`（`col-item` 32% / `col-value` 34% / `col-method` 34%，`table-layout: fixed`，表头键 `dict.spec_col_item` / `dict.spec_col_value` / `dict.spec_col_method`），`<1024px` 走既有 table→card 降级，不新增横向滚动。
+- **`Confirm on request` 样式（`.spec-table .is-on-request`）**：
+
+| 属性 | 值 | 理由 |
+|---|---|---|
+| 文字色 | `--color-text-3` `#5A697A` | **5.62:1**（对 `--color-bg`）/ **5.19:1**（对 `--color-surface`），低调中性、达标可读 |
+| 字号 / 字重 | `--text-small-size` 14px / 400 | 与限值列其余文本同级，不靠字号抢眼 |
+| 背景 / 边框 / 图标 | **无**（透明底、无边框、无图标） | 与检测值同排但不伪装成「合格 / 通过」徽章 |
+| 禁止色 | 不得用 `--color-success`、`--color-accent`、`--color-warning`、`--color-tbd-*` | 成功色冒充检测结论；`.is-tbd` 虚线是「内容缺失」语义，而 `Confirm on request` 是明确的商业确认状态 |
+| 语义与构建标记 | `data-value-type="text"`；`aria-hidden` **不加**（读屏需朗读完整短语）；相邻 `method` 列留空时不填「—」以外的占位 | 与 §7.7.2 数值/文本分流一致，不参与数值比较 |
+
+### 6. RFQ 表单可选字段与附件本地校验提示
+
+**必填项全部保持不变**：字段顺序、名称、标签、`required` / `aria-required` 与校验规则不动；新增可选字段以独立分组**追加在必填字段之后**，不插队、不改提交按钮位置。
+
+| 元素 | 类名建议 | 样式与布局 |
+|---|---|---|
+| 可选分组 | `.field-group` / `.field-group__title` / `.field-group__note` | `border-block-start: 1px solid var(--color-border); padding-block-start: var(--space-6); margin-block-end: var(--space-6);`；标题 `--text-h4-size` 19px/600 `--color-text`；说明 `--text-small-size` 14px `--color-text-3` |
+| 可选字段 | `.inquiry-form .field` + `.field__opt` | Grade、Quantity、Destination Port、Incoterms、Packaging Preference 各占 1 格（≥640px 两列，≤639px 单列）；Packaging Preference 若文案可长则加 `.field--full`；标签右侧 `(optional)` 用 `--text-label` 13px `--color-text-3`（5.62:1） |
+| 文件/样品勾选 | `.checkbox-group` + `.checkbox-label` | 复用既有 `.checkbox-label`（`min-height: var(--tap-min)` 44px、20px 复选框、`accent-color: var(--color-brand)`）；`.checkbox-group { grid-column: 1 / -1; display: grid; gap: var(--space-2); }` |
+| 附件选择 | `.file-field` / `.file-field__control` / `.file-field__hint` / `.file-field__error` | `.file-field { grid-column: 1 / -1; }`；**原生 `<input type="file">`**，不造假按钮；`min-height: var(--input-h)` 48px、`padding-inline: var(--input-px)` 14px、1px solid `--color-border-strong`（4.27:1）、`--radius-md`；`.file-field__hint` 14px `--color-text-3`；错误态套用 `.field--invalid`（2px `--color-danger`）+ `.field__error` 14px `--color-danger`（6.54:1） |
+| 本地校验提示 | `.file-field__error` / `.file-field__hint` | 位置在控件下方 6px，错误**追加在 hint 之后而不替换 hint**（§7.3）；`aria-describedby` 指向 hint + error，`aria-invalid="true"`；`role="alert"` 或 `aria-live="polite"` 播报；**格式白名单与体积上限由后端契约决定**，设计侧只冻结样式与位置，禁止在浏览器端静默放行或仅靠 `accept` 属性兜底 |
+
+- **所有控件尺寸一致**：`--input-h` 48px、`--input-px` 14px、`--input-border-w` 1px；`:focus` 2px `--color-brand` 内环 + `:focus-visible` 2px `--color-focus` 外环 offset 2px；375px 视口下 `.inquiry-form` 与所有 `.field-group` 一律**单列**。
+
+### 7. 375 / 768 / 1440 三断点规则与不溢出约束
+
+全局断点仍是 **480 / 640 / 1024 / 1280**（§6.1），三个验收视口落点如下（不新增全局断点）：
+
+| 组件 | **375px**（≤639px，移动） | **768px**（640–1023px，平板） | **1440px**（≥1280px，桌面） |
+|---|---|---|---|
+| 导航 | 汉堡按钮 + `.mobile-nav` 全屏下拉面板（`max-block-size: calc(100dvh - var(--header-h))`、`overflow-y: auto`） | 同左（桌面导航 1024px 才出现；西语 1200px 才出现） | 桌面横排 `.site-nav`（西语 ≥1200px）； Spanish 1024–1199px 仍走汉堡 |
+| Hero | `min-height: 300px`；eyebrow + H1 32px + 双 CTA 纵向堆叠、宽 100% + WhatsApp 辅助入口 | `min-height: 300px`；H1 44px（ar/ja/ko 40px）；双 CTA 横排 + WhatsApp 入口 | `min-height: 420px`；H1 44px；双 CTA 横排 + WhatsApp 入口 |
+| 首页搜索带 | 4 个字段单列堆叠，按钮宽 100% | 2×2 栅格，按钮底边对齐 | 4 列 `4fr 3fr 3fr 2fr` 横排，按钮底边对齐 |
+| 产品中心筛选栏 | 单列堆叠，重置按钮宽 100% | 2 列栅格 | 4 列 `2fr 1fr 1fr auto` 横排 + 结果数跨行 |
+| 详情首屏 | 单列（视觉区在上），事实列表单列，3 按钮纵向堆叠宽 100% | 单列（视觉区在上），事实列表 2 列，3 按钮横排 | 双栏 `5fr 7fr`，gap 48px；事实列表 2 列；3 按钮横排 |
+| 规格表 | `<1024px` table→card 降级（同 DOM + `data-label`），等级 chip 换行 | 同左 | 三列表格 32/34/34，`table-layout: fixed` |
+| RFQ 表单 | `.inquiry-form` 单列，可选字段单列，勾选/附件各跨全宽 | 2 列，勾选/附件 `.field--full` 跨行 | 2 列（`contact-layout` 7fr 5fr 内的表单区） |
+
+**不溢出硬约束（site-spec F16）**
+
+- 所有新栅格轨道用 `minmax(0, 1fr)` 或 `minmax(0, Nfr)`，每个 grid/flex 子项加 `min-width: 0`；长词依赖 `body { overflow-wrap: break-word }`，CAS / HS / 标准号仍按 §9.3 用 `dir="ltr"` + `isolate` 单独换行，**不对全表加 `white-space: nowrap`**。
+- 禁止用 `overflow-x: auto` 掩盖表格溢出；表格窄屏降级与菜单折叠是唯一手段。
+- 导航链接不设 `white-space: nowrap`；西语 1024–1199px 维持 §7.9 的 1200px 断点与紧凑内边距，不在此处重构。
+
+### 8. 无障碍、焦点与对比度验收硬项
+
+**实测对比度（相对亮度公式，全部达标）**
+
+| 前景 / 背景 | 对比度 | 判定 |
+|---|---|---|
+| `--color-on-brand` / `--color-brand`（Hero 主标题、主按钮文字） | **11.34:1** | ✅ ≥ 4.5:1 |
+| `--color-on-brand-2` / `--color-brand`（Hero 副标题、辅助入口） | **7.51:1** | ✅ |
+| `--color-on-brand-3` / `--color-brand`（Hero eyebrow） | **5.87:1** | ✅ |
+| `--color-text` / `--color-bg`（详情标题、事实值） | **17.59:1** | ✅ |
+| `--color-text-3` / `--color-bg`（`Confirm on request`、可选标记、说明） | **5.62:1** | ✅ |
+| `--color-text-3` / `--color-surface`（`Confirm on request` 在浅灰底） | **5.19:1** | ✅ |
+| `--color-border-strong` / `--color-bg` · `--color-surface`（输入/次按钮/文件控件边界） | **4.27:1** · **3.95:1** | ✅ ≥ 3:1 |
+| `--color-danger` / `--color-bg`（必填 `*`、错误文字） | **6.54:1** | ✅ |
+| `--color-focus` / `--color-bg`（焦点环） | **11.34:1** | ✅ ≥ 3:1 |
+
+**前端验收清单（硬项）**
+
+1. 每个输入/下拉/文件控件有 `<label for>` 绑定；`placeholder` 不作标签；必填用 `required` + `aria-required`，`*` 仅视觉（§7.3）。
+2. 所有交互元素键盘可达；`:focus-visible` 为 **2px 实线 outline + offset 2px**（`--color-focus`，深底反白 `--color-focus-on-brand`）；**禁止 `outline: none` 无替代、禁止用 `box-shadow` 代替 outline**。
+3. 所有按钮/链接/复选框/等级 chip 的点击区 ≥ **44×44px**（chip 用 `::after { inset: -10px 0 }`，Hero WhatsApp 入口用 `::after { inset: -11px 0 }`，只上下外扩不横向外扩）。
+4. 语义标签：Hero 用 `<section>` + `<h1>`；搜索/筛选用 `<form role="search">`；等级按钮 `<button aria-pressed>`；事实列表 `<dl>/<dt>/<dd>`；规格表 `<table>` + 既有 ARIA 角色；结果条数 `aria-live="polite"`；表单错误汇总 `role="alert"`。
+5. 抽象示意 SVG `alt=""` + `aria-hidden="true"`；`product-hero__visual-note` 以普通文本说明「真实照片可索取」，**禁止给示意图写实物 `alt`**；不虚构实拍、不暗示工厂或客户现场。
+6. 禁止 `style=` 属性与 `<style>` 元素（CSP `style-src 'self'`）；SVG 用 presentation attributes；禁止正数 `tabindex` 与非交互元素 `tabindex="0"`。
+7. `prefers-reduced-motion: reduce` 下动效由全局 token 降级；筛选与等级切换不依赖动画传达状态。
+
+### 9. RTL（阿拉伯语）要点
+
+- **全部逻辑属性**：`margin-block-*`、`margin-inline-*`、`padding-inline-*`、`inset-inline-*`、`text-align: start/end`、`border-block-start`、`grid-column: 1 / -1`；禁止 `margin-left/right`、`padding-left/right`、`left/right`。
+- **不改 DOM、不写 `dir="rtl"` 覆盖**：`.hero__wa-link`、`.quick-search__form`、`.filter-bar`、`.product-hero__grid`、`.grade-tabs`、`.inquiry-form` 在 `html[lang="ar"]` 下自动从右向左排布；`--text-h1-lh: 1.35`、`--text-body-lh: 1.9`、`--text-small-lh: 1.75` 继续生效。
+- **禁止 `flex-direction: row-reverse` 与镜像箭头**：本轮组件无方向性连接符；若后续新增箭头图标，统一加 `.icon--directional` 走 `[dir="rtl"] .icon--directional { transform: scaleX(-1); }`（§9.4）。
+- **技术字段隔离**：CAS、HS、Incoterms 代码、标准号、化学式整体 `<span class="bidi-ltr" dir="ltr">` + `unicode-bidi: isolate`；纯 `01–04` 编号与 `Confirm on request` 短语按页面方向排版，不额外隔离（§9.3）。
+- 阿语 `text-transform: uppercase` 与 `letter-spacing` 一律归零（§4.4），hero eyebrow 的 0.04em 字距只对 en/es 生效。
+
+### 10. 未改动确认
+
+- **v20 及之前历史正文一字不改**；不做旧图名全局替换；不新增全局断点、不新增 token、不改既有 token 数值、零硬编码色值。
+- 不改 46 产品 / 8 行业数据、不改现有 URL、不改 RFQ 必填字段与提交契约、不改 §3.5 强调色与语义色边界、不改 `hero-bg.jpg` 与 `.hero--visual::before` 遮罩。
+- 本轮只冻结视觉规范；类名与实现由前端按本节数值落地，文案由内容侧提供，附件格式/体积上限以后端契约为准。

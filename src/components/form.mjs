@@ -1,7 +1,7 @@
-// form.mjs — 询盘表单（site-spec §5.6 / design-spec §7.4）
+// form.mjs — 询盘表单（site-spec §5.6 / design-spec §7.4 / v21 §6）
 import { esc, fmt } from '../build/render.mjs';
 import { uiIcon } from '../build/icons.mjs';
-import { FIELD_RULES } from '../build/contract.mjs';
+import { FIELD_RULES, ATTACHMENT_EXTENSIONS, ATTACHMENT_MAX_BYTES } from '../build/contract.mjs';
 
 const isPlaceholder = (v) => typeof v === 'string' && /\{\{[A-Z][A-Z0-9_]*\}\}$/.test(v);
 
@@ -58,21 +58,21 @@ export function inquiryForm(P) {
   const indNames = data.industries
     .map((i) => ` data-industry-name-${esc(i.slug)}="${esc(i18n.t(`industry.${i.slug}.name`))}"`)
     .join('');
+  const gradeNames = [...new Set(data.publishedProducts.flatMap((p) => p.grades || [p.grade]))]
+    .map((g) => ` data-grade-name-${esc(g)}="${esc(i18n.t(`dict.grade.${g}`))}"`)
+    .join('');
 
   function fieldWrap(name, inner, full) {
     const f = fieldByName[name];
-    const rule = FIELD_RULES[name] || {};
     const id = `f-${name}`;
     const labelText = i18n.t(f.label_key);
     const req = f.required
       ? `<span class="field__req" aria-hidden="true">${esc(t('required_mark'))}</span>`
       : `<span class="field__opt">${esc(t('optional_mark'))}</span>`;
-    const errKey = f.error_key ? f.error_key.split('.').pop() : `error_${name}`;
-    const errId = `${id}-error`;
     return `<div class="field${full ? ' field--full' : ''}">
   <label class="field__label" for="${esc(id)}">${fmt(labelText)}${req}</label>
   ${inner}
-  <p class="field__error" id="${esc(errId)}" hidden>${uiIcon('alert-circle', 16)}<span data-error-text></span></p>
+  <p class="field__error" id="${esc(id)}-error" hidden>${uiIcon('alert-circle', 16)}<span data-error-text></span></p>
 </div>`;
   }
 
@@ -104,12 +104,12 @@ export function inquiryForm(P) {
     return `<p class="field__hint">${fmt(i18n.t(f.hint_key))}</p>`;
   }
 
-  const textField = (name) => {
+  const textField = (name, full = false) => {
     const f = fieldByName[name];
     const dir = name === 'email' || name === 'phone_or_whatsapp' ? ' dir="ltr"' : '';
     return fieldWrap(name,
       `<input class="field__control" type="${esc(f.type)}"${dir} ${controlAttrs(name)}${placeholder(name)}>` +
-      hint(name));
+      hint(name), full);
   };
 
   const selectField = () => fieldWrap('product',
@@ -130,6 +130,69 @@ export function inquiryForm(P) {
   <p class="field__error" id="f-consent-error" hidden>${uiIcon('alert-circle', 16)}<span data-error-text></span></p>
 </div>`;
   };
+
+  /* ---- 第 31 批：追加在必填字段之后的可选分组（v21 §6） ---- */
+  const incotermsField = () => {
+    const f = fieldByName.incoterms;
+    const opts = (f.options || []).map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join('');
+    return fieldWrap('incoterms',
+      `<div class="select-wrap"><select class="field__control" ${controlAttrs('incoterms')}>` +
+      `<option value="">${esc(t('optional_mark'))}</option>${opts}</select></div>`);
+  };
+
+  const documentsGroup = () => {
+    const f = fieldByName.request_documents;
+    const id = 'f-request_documents';
+    const opts = (f.options || []).map((o) =>
+      `<label class="checkbox-label"><input type="checkbox" name="request_documents" value="${esc(o.value)}">` +
+      `<span>${esc(i18n.t(o.label_key))}</span></label>`).join('');
+    return `<div class="checkbox-group field">
+  <p class="field__label" id="${esc(id)}-label">${fmt(i18n.t(f.label_key))}<span class="field__opt">${esc(t('optional_mark'))}</span></p>
+  ${opts}
+</div>`;
+  };
+
+  const sampleCheckbox = () => {
+    const f = fieldByName.request_sample;
+    return `<div class="checkbox-group field">
+  <label class="checkbox-label" for="f-request_sample">
+    <input type="checkbox" id="f-request_sample" name="request_sample" value="yes">
+    <span>${esc(i18n.t(f.label_key))}<span class="field__opt">${esc(t('optional_mark'))}</span></span>
+  </label>
+</div>`;
+  };
+
+  /**
+   * 附件仅本地校验：**不设 name 属性**，因此既不会被 buildPayload() 收集，
+   * 也不会提交到 /api/inquiry 或写进邮件。提示与错误同时保留（错误追加在 hint 之后）。
+   */
+  const attachmentField = () => {
+    const f = fieldByName.attachment;
+    const accept = f.accept || ATTACHMENT_EXTENSIONS.join(',');
+    const maxMb = f.max_size_mb || Math.round(ATTACHMENT_MAX_BYTES / (1024 * 1024));
+    return `<div class="field file-field field--full">
+  <label class="field__label" for="f-attachment">${fmt(i18n.t(f.label_key))}` +
+    `<span class="field__opt">${esc(t('optional_mark'))}</span></label>
+  <input class="file-field__control" type="file" id="f-attachment" accept="${esc(accept)}"` +
+    ` data-accept="${esc(accept)}" data-max-bytes="${ATTACHMENT_MAX_BYTES}"` +
+    ` data-error-key="error_attachment" data-label="${esc(plain(i18n.raw(f.label_key), f.label_key))}"` +
+    ` aria-describedby="f-attachment-hint f-attachment-error">
+  <p class="field__hint file-field__hint" id="f-attachment-hint">${fmt(i18n.t(f.hint_key))}</p>
+  <p class="field__error file-field__error" id="f-attachment-error" role="alert" aria-live="polite" hidden>` +
+    `${uiIcon('alert-circle', 16)}<span data-error-text></span></p>
+  <p class="field__hint file-field__privacy">${fmt(i18n.t(f.privacy_key))}</p>
+</div>`;
+  };
+
+  const optionalGroup = `<div class="field-group">
+  ${textField('grade')}
+  ${textField('destination_port')}
+  ${incotermsField()}
+  ${textField('packaging_preference', true)}
+  ${documentsGroup()}
+  ${sampleCheckbox()}
+  ${attachmentField()}
+</div>`;
 
   const hpName = F.honeypot || 'website';
   const honeypot = `<div class="hp" aria-hidden="true">
@@ -165,7 +228,7 @@ export function inquiryForm(P) {
   data-industries="${esc(data.industries.map((i) => i.slug).join(','))}"
   data-msg-context-product="${ctxTpl('contact.context.product_template', '%PRODUCT%')}"
   data-msg-context-industry="${ctxTpl('contact.context.industry_template', '%INDUSTRY%')}"
-  ${indNames}${msgAttrs}>
+  ${indNames}${gradeNames}${msgAttrs}>
   <input type="hidden" name="_subject" value="">
   <input type="hidden" name="_next" value="${esc(successRedirect)}">
   <input type="hidden" name="_lang" value="${esc(lang)}">
@@ -183,6 +246,7 @@ export function inquiryForm(P) {
   ${textField('grade_or_spec')}
   ${textareaField()}
   ${consentField()}
+  ${optionalGroup}
   <div class="form-actions">
     <button type="submit" class="btn btn--primary" data-submit aria-busy="false">
       <span class="btn-spinner" aria-hidden="true"></span>

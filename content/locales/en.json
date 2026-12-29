@@ -248,11 +248,11 @@
     "spec_col_method": "Test method"
   },
   "home": {
-    "h1": "Your Spec. Our Standard.",
+    "h1": "Chemical Raw Materials Supplier & Exporter from China",
     "hero": {
-      "sub": "Powder and crystalline basic chemicals for food, feed, leather, industry, agriculture, water treatment, aluminium and oilfield drilling. Grade, samples and documents confirmed before we quote.",
-      "cta_primary": "Request a quotation",
-      "cta_secondary": "View products",
+      "sub": "Chemical raw materials in powder and crystalline form, supplied to your specification with export documentation support.",
+      "cta_primary": "Find Products",
+      "cta_secondary": "Request a Quote",
       "trust_strip": [
         {
           "value": "{{site.facts.export_countries}}",
@@ -271,7 +271,8 @@
           "label": "Payment terms"
         }
       ],
-      "cta_whatsapp": "Chat on WhatsApp"
+      "cta_whatsapp": "Chat on WhatsApp",
+      "tagline": "Your Spec. Our Standard."
     },
     "industries": {
       "h2": "Applications by industry",
@@ -290,12 +291,12 @@
     },
     "products": {
       "h2": "Representative products",
-      "intro": "46 products with CAS, packaging and specification limits. Tell us the grade you buy and we quote against it.",
+      "intro": "Browse core grades with CAS, packaging and specification points. Tell us the grade you buy and we quote against it.",
       "cta": "See the full product list"
     },
     "quality": {
-      "h2": "The paperwork your QA and customs teams ask for",
-      "intro": "We treat documentation as part of the delivery, not as a follow-up request.",
+      "h2": "Export documents your QA team and destination customs ask for",
+      "intro": "As a trading supplier, we support preparation of export documents and confirm what is available for the agreed grade at quotation.",
       "cta": "See how we handle documents",
       "points": [
         {
@@ -304,7 +305,7 @@
         },
         {
           "title": "MSDS / SDS — Safety Data Sheet",
-          "text": "Issued on request with your quotation, in the language and format your destination requires."
+          "text": "Confirmed on request for the agreed grade, in the language and format the destination requires where available."
         },
         {
           "title": "TDS — Technical Data Sheet",
@@ -312,7 +313,7 @@
         },
         {
           "title": "Invoice, packing list, bill of lading",
-          "text": "Standard export documents prepared for each shipment."
+          "text": "Standard export documents confirmed for the agreed order in the quotation."
         }
       ]
     },
@@ -374,18 +375,18 @@
       "h2": "Why buyers work with us",
       "items": [
         {
-          "title": "Documents that clear customs",
-          "text": "COA, MSDS / SDS and TDS for the agreed grade, plus invoice, packing list and bill of lading. We state the available document set in the quotation.",
+          "title": "Export Documentation Support",
+          "text": "We support preparation of COA, MSDS / SDS, TDS and standard export documents for the agreed grade. We state what is available at quotation; customs clearance depends on the destination authority and is not guaranteed.",
           "icon": "documents"
         },
         {
-          "title": "Free samples for your lab",
-          "text": "Send us your specification and we arrange free samples so your lab can verify the grade before the first order.",
+          "title": "Samples for Lab Verification",
+          "text": "Tell us your specification and we confirm sample availability, quantity and dispatch so your lab can verify the grade before an order.",
           "icon": "samples"
         },
         {
-          "title": "Flexible MOQ, fast dispatch",
-          "text": "One 20GP for most products, 1 MT for sodium molybdate. Most grades are in stock and ship about one week after payment.",
+          "title": "Flexible MOQ & Dispatch",
+          "text": "Minimum order quantity, stock availability and dispatch timing are confirmed for each product in the quotation.",
           "icon": "supply"
         }
       ]
@@ -435,6 +436,17 @@
         }
       ],
       "cta": "Send your specification for a quote"
+    },
+    "search": {
+      "h2": "Find the grade you need",
+      "intro": "Search by product name, synonym or CAS number, then filter by application industry and grade.",
+      "q_label": "Product name, synonym or CAS",
+      "q_placeholder": "Enter a product name, synonym or CAS number",
+      "industry_label": "Application industry",
+      "grade_label": "Grade",
+      "submit": "Search products",
+      "result_count": "{{count}} products found",
+      "empty": "No products match your search. Try a different name, synonym or CAS number."
     }
   },
   "products": {
@@ -476,7 +488,18 @@
       "updated_label": "Updated",
       "status_template": "Reference template — not a final document",
       "count_template": "{{count}} documents"
-    }
+    },
+    "search_label": "Search products",
+    "search_placeholder": "Product name, synonym or CAS number",
+    "search_hint": "Search by product name, synonym or CAS number.",
+    "filter_industry": "Application industry",
+    "filter_grade": "Grade",
+    "filter_all": "All",
+    "filter_reset": "Clear filters",
+    "results_count": "{{count}} products",
+    "no_results": "No products match your filters. Try another keyword or clear the filters.",
+    "core_specs": "Core specifications",
+    "rfq": "Request a Quote"
   },
   "industries": {
     "h1": "Industries we supply",
@@ -779,7 +802,7 @@
   },
   "about": {
     "h1": "Experience behind every shipment",
-    "intro": "Our team brings close to 20 years of hands-on experience in basic chemical sales and export. We use that experience to answer the questions buyers actually ask first: will the grade match my specification, will the documents clear customs, and will the shipment arrive as agreed.",
+    "intro": "EDO is a trading supplier of basic chemicals. We support preparation of export documents for the agreed grade and state what is available at quotation; customs clearance depends on the destination authority and is not guaranteed.",
     "story": {
       "h2": "Nearly 20 years in the market, applied to your order",
       "paragraphs": [
@@ -821,8 +844,8 @@
           "text": "Nearly 20 years of product experience lets us narrow down the right grade and confirm assay, impurities and particle size against your specification before we quote — not after a rejected sample."
         },
         {
-          "title": "Will the documents pass customs?",
-          "text": "We tell you up front which COA, MSDS and TDS are available for the grade, and prepare the export document set to the destination's requirements."
+          "title": "Which export documents are available?",
+          "text": "We tell you up front which COA, MSDS and TDS are available for the grade and support preparation of the export document set for the destination. Customs clearance is decided by the destination authority and is not guaranteed."
         },
         {
           "title": "Can you deliver on the agreed date?",
@@ -932,7 +955,7 @@
     "intro": "Buyers of basic chemicals judge a supplier by the specification and the paperwork. This page sets out which documents we can provide and how specification values are confirmed.",
     "certifications": {
       "h2": "Certification and registration",
-      "intro": "Certification and registration requirements differ by product and by market, so we do not list certifications on this site as a general claim. Tell us what your market requires — for example a food additive registration, a feed additive registration or a REACH-related requirement — and we will confirm what is available for the product you are buying."
+      "intro": "Certification and registration requirements differ by product and destination market. As a trading supplier, we do not claim certifications as a general statement. Tell us what your market requires and we will confirm what documentation is available for the grade you buy."
     },
     "testing": {
       "h2": "How specification values are confirmed",
@@ -956,19 +979,19 @@
       ]
     },
     "documents": {
-      "h2": "Documents we can provide",
+      "h2": "Export documents we can support",
       "items": [
         {
           "title": "COA — Certificate of Analysis",
-          "text": "Batch-specific results for assay and the impurity parameters in the agreed specification."
+          "text": "Batch-specific results for assay and the impurity parameters in the agreed specification, coordinated with the supplier for the allocated batch."
         },
         {
           "title": "MSDS / SDS — Safety Data Sheet",
-          "text": "Issued on request with your quotation, in the language and format the destination requires."
+          "text": "Provided on request for the agreed grade, in the language and format the destination requires where available."
         },
         {
           "title": "TDS — Technical Data Sheet",
-          "text": "Physical properties, specification limits, handling and storage guidance."
+          "text": "Physical properties, specification limits, handling and storage guidance for the agreed grade."
         }
       ]
     },
@@ -980,6 +1003,27 @@
       "h2": "Ask which documents come with your grade",
       "text": "Tell us the product and destination, and we will confirm the document set available for that grade.",
       "button": "Ask about documents"
+    },
+    "process": {
+      "h2": "How we control the order",
+      "items": [
+        {
+          "title": "Batch testing confirmation",
+          "text": "We confirm the assay and impurity limits against the batch documentation for the grade being allocated."
+        },
+        {
+          "title": "Supplier coordination",
+          "text": "As a trading supplier, we coordinate production or stock allocation with our source suppliers against your agreed specification."
+        },
+        {
+          "title": "Packaging inspection",
+          "text": "We check packaging type, labelling and sealing against the terms agreed in the quotation before dispatch."
+        },
+        {
+          "title": "Document verification",
+          "text": "We verify the invoice, packing list, bill of lading and any requested COA, MSDS / SDS or TDS before release."
+        }
+      ]
     }
   },
   "faq": {
@@ -1082,7 +1126,26 @@
       "error_phone": "Please enter a valid phone number, or leave the field empty.",
       "error_message": "Please enter a message of at least 10 characters.",
       "error_consent": "Please confirm that we may contact you regarding this inquiry.",
-      "send_another": "Send another inquiry"
+      "send_another": "Send another inquiry",
+      "grade": "Grade",
+      "destination_port": "Destination port",
+      "incoterms": "Incoterms",
+      "packaging_preference": "Packaging preference",
+      "request_documents": "Documents requested",
+      "request_sample": "Request a sample",
+      "attachment": "Attachment (local check only)",
+      "grade_placeholder": "e.g. feed grade, industrial grade, or your specification",
+      "destination_port_placeholder": "e.g. Hamburg, Jebel Ali, Busan",
+      "packaging_preference_placeholder": "e.g. 25 kg bag, jumbo bag, or as quoted",
+      "attachment_hint": "PDF / JPG / PNG only, up to 5 MB.",
+      "attachment_privacy": "Files are validated locally in your browser and are not uploaded to our server. To send a specification or COA, please email it separately.",
+      "option_coa": "COA",
+      "option_sds": "MSDS / SDS",
+      "option_tds": "TDS",
+      "error_destination_port": "Please enter the destination port, or leave the field empty.",
+      "error_attachment": "Please check the selected file.",
+      "error_attachment_type": "Only PDF, JPG and PNG files are accepted.",
+      "error_attachment_size": "The file must be 5 MB or smaller."
     },
     "channels": {
       "h2": "Other ways to reach us",
@@ -1185,8 +1248,8 @@
       "description": "The page you requested does not exist or has moved. Use the links on this page to return to the site."
     },
     "home": {
-      "title": "Basic Chemicals Supplier & Exporter in China | EDO",
-      "description": "EDO exports powder & crystalline basic chemicals from China to your specification, with COA, MSDS and TDS. 20,000 MT/yr capacity, MOQ from 1 MT."
+      "title": "Chemical Raw Materials Supplier in China | E-DOCHEM",
+      "description": "China-based chemical raw materials supplier. Send your grade and specification; we confirm the grade, export document support and commercial terms at quotation."
     },
     "products": {
       "title": "Product List | Basic Chemicals by Application",
@@ -1202,7 +1265,7 @@
     },
     "quality": {
       "title": "Quality & Documents | COA, MSDS, TDS on Request",
-      "description": "See which documents we can provide with each shipment: certificate of analysis, safety data sheet, technical data sheet, packing list and origin certificate."
+      "description": "As a trading supplier, we confirm available export documents at quotation: COA, MSDS / SDS, TDS, packing list and origin certificate."
     },
     "faq": {
       "title": "FAQ | Samples, MOQ, Packaging, Export Terms",
@@ -1507,7 +1570,15 @@
       "h2": "Need a quotation for Calcium Formate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Calcium Formate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Calcium Formate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-formate": {
     "name": "Potassium Formate",
@@ -1580,7 +1651,15 @@
       "h2": "Need a quotation for Potassium Formate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Formate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Formate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.sodium-formate": {
     "name": "Sodium Formate",
@@ -1652,7 +1731,15 @@
       "h2": "Need a quotation for Sodium Formate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Formate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Formate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-tetraoxalate-dihydrate": {
     "name": "Potassium Tetraoxalate Dihydrate",
@@ -1725,7 +1812,15 @@
       "h2": "Need a quotation for Potassium Tetraoxalate Dihydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Tetraoxalate Dihydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Tetraoxalate Dihydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.polyacrylamide-anionic": {
     "name": "Polyacrylamide (PAM), Anionic",
@@ -1800,7 +1895,15 @@
       "h2": "Need a quotation for Polyacrylamide (PAM), Anionic?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Polyacrylamide (PAM), Anionic"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Polyacrylamide (PAM), Anionic — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.polyacrylamide-cationic": {
     "name": "Polyacrylamide (PAM), Cationic",
@@ -1875,7 +1978,15 @@
       "h2": "Need a quotation for Polyacrylamide (PAM), Cationic?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Polyacrylamide (PAM), Cationic"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Polyacrylamide (PAM), Cationic — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.polyaluminium-chloride": {
     "name": "Polyaluminium Chloride (PAC)",
@@ -1947,7 +2058,15 @@
       "h2": "Need a quotation for Polyaluminium Chloride (PAC)?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Polyaluminium Chloride (PAC)"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Polyaluminium Chloride (PAC) — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-fluoroborate": {
     "name": "Potassium Fluoroborate",
@@ -2019,7 +2138,15 @@
       "h2": "Need a quotation for Potassium Fluoroborate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Fluoroborate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Fluoroborate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.synthetic-cryolite": {
     "name": "Synthetic Cryolite",
@@ -2092,7 +2219,15 @@
       "h2": "Need a quotation for Synthetic Cryolite?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Synthetic Cryolite"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Synthetic Cryolite — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-fluoroaluminate": {
     "name": "Potassium Fluoroaluminate",
@@ -2164,7 +2299,15 @@
       "h2": "Need a quotation for Potassium Fluoroaluminate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Fluoroaluminate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Fluoroaluminate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.manganese-sulphate-monohydrate": {
     "name": "Manganese Sulphate Monohydrate",
@@ -2236,7 +2379,15 @@
       "h2": "Need a quotation for Manganese Sulphate Monohydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Manganese Sulphate Monohydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Manganese Sulphate Monohydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-carbonate": {
     "name": "Potassium Carbonate",
@@ -2309,7 +2460,15 @@
       "h2": "Need a quotation for Potassium Carbonate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Carbonate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Carbonate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.calcium-chloride-dihydrate": {
     "name": "Calcium Chloride Dihydrate (Type IV, 74%)",
@@ -2382,7 +2541,15 @@
       "h2": "Need a quotation for Calcium Chloride Dihydrate (Type IV, 74%)?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Calcium Chloride Dihydrate (Type IV, 74%)"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Calcium Chloride Dihydrate (Type IV, 74%) — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.calcium-chloride-anhydrous": {
     "name": "Calcium Chloride Anhydrous (Type I, 94%)",
@@ -2455,7 +2622,15 @@
       "h2": "Need a quotation for Calcium Chloride Anhydrous (Type I, 94%)?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Calcium Chloride Anhydrous (Type I, 94%)"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Calcium Chloride Anhydrous (Type I, 94%) — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.citric-acid-chelated-iron": {
     "name": "Citric Acid Chelated Iron",
@@ -2528,7 +2703,15 @@
       "h2": "Need a quotation for Citric Acid Chelated Iron?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Citric Acid Chelated Iron"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Citric Acid Chelated Iron — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.aluminium-sulphate": {
     "name": "Aluminium Sulphate",
@@ -2602,7 +2785,15 @@
       "h2": "Need a quotation for Aluminium Sulphate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Aluminium Sulphate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Aluminium Sulphate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potash-alum": {
     "name": "Potash Alum",
@@ -2675,7 +2866,15 @@
       "h2": "Need a quotation for Potash Alum?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potash Alum"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potash Alum — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.ammonium-chloride": {
     "name": "Ammonium Chloride",
@@ -2748,7 +2947,15 @@
       "h2": "Need a quotation for Ammonium Chloride?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Ammonium Chloride"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Ammonium Chloride — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.activated-carbon-coconut-shell": {
     "name": "Activated Carbon (Coconut Shell)",
@@ -2821,7 +3028,15 @@
       "h2": "Need a quotation for Activated Carbon (Coconut Shell)?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Activated Carbon (Coconut Shell)"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Activated Carbon (Coconut Shell) — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.sodium-molybdate": {
     "name": "Sodium Molybdate",
@@ -2892,7 +3107,15 @@
       "h2": "Need a quotation for Sodium Molybdate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Molybdate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Molybdate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "guides": {
     "h1": "Basic chemicals buying and export guides",
@@ -3108,7 +3331,15 @@
       "h2": "Need a quotation for Sodium Diformate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Diformate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Diformate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-diformate": {
     "name": "Potassium Diformate",
@@ -3180,7 +3411,15 @@
       "h2": "Need a quotation for Potassium Diformate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Diformate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Diformate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.calcium-propionate": {
     "name": "Calcium Propionate",
@@ -3252,7 +3491,15 @@
       "h2": "Need a quotation for Calcium Propionate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Calcium Propionate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Calcium Propionate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.formic-acid": {
     "name": "Formic Acid (85%)",
@@ -3324,7 +3571,15 @@
       "h2": "Need a quotation for Formic Acid (85%)?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Formic Acid (85%)"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Formic Acid (85%) — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.ferrous-sulphate-monohydrate": {
     "name": "Ferrous Sulphate Monohydrate",
@@ -3396,7 +3651,15 @@
       "h2": "Need a quotation for Ferrous Sulphate Monohydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Ferrous Sulphate Monohydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Ferrous Sulphate Monohydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.zinc-sulphate-monohydrate": {
     "name": "Zinc Sulphate Monohydrate",
@@ -3468,7 +3731,15 @@
       "h2": "Need a quotation for Zinc Sulphate Monohydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Zinc Sulphate Monohydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Zinc Sulphate Monohydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.dicalcium-phosphate": {
     "name": "Dicalcium Phosphate",
@@ -3540,7 +3811,15 @@
       "h2": "Need a quotation for Dicalcium Phosphate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Dicalcium Phosphate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Dicalcium Phosphate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.calcium-carbonate": {
     "name": "Calcium Carbonate",
@@ -3612,7 +3891,15 @@
       "h2": "Need a quotation for Calcium Carbonate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Calcium Carbonate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Calcium Carbonate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-sorbate": {
     "name": "Potassium Sorbate",
@@ -3684,7 +3971,15 @@
       "h2": "Need a quotation for Potassium Sorbate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Sorbate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Sorbate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.sodium-acetate-trihydrate": {
     "name": "Sodium Acetate Trihydrate",
@@ -3754,7 +4049,15 @@
       "h2": "Need a quotation for Sodium Acetate Trihydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Acetate Trihydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Acetate Trihydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.oxalic-acid-dihydrate": {
     "name": "Oxalic Acid Dihydrate",
@@ -3824,7 +4127,15 @@
       "h2": "Need a quotation for Oxalic Acid Dihydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Oxalic Acid Dihydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Oxalic Acid Dihydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.glacial-acetic-acid": {
     "name": "Glacial Acetic Acid",
@@ -3894,7 +4205,15 @@
       "h2": "Need a quotation for Glacial Acetic Acid?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Glacial Acetic Acid"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Glacial Acetic Acid — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.ferric-chloride-anhydrous": {
     "name": "Ferric Chloride Anhydrous",
@@ -3964,7 +4283,15 @@
       "h2": "Need a quotation for Ferric Chloride Anhydrous?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Ferric Chloride Anhydrous"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Ferric Chloride Anhydrous — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.monopotassium-phosphate": {
     "name": "Monopotassium Phosphate (MKP)",
@@ -4034,7 +4361,15 @@
       "h2": "Need a quotation for Monopotassium Phosphate (MKP)?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Monopotassium Phosphate (MKP)"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Monopotassium Phosphate (MKP) — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.magnesium-sulphate-heptahydrate": {
     "name": "Magnesium Sulphate Heptahydrate",
@@ -4104,7 +4439,15 @@
       "h2": "Need a quotation for Magnesium Sulphate Heptahydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Magnesium Sulphate Heptahydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Magnesium Sulphate Heptahydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.copper-sulphate-pentahydrate": {
     "name": "Copper Sulphate Pentahydrate",
@@ -4174,7 +4517,15 @@
       "h2": "Need a quotation for Copper Sulphate Pentahydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Copper Sulphate Pentahydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Copper Sulphate Pentahydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-humate": {
     "name": "Potassium Humate",
@@ -4244,7 +4595,15 @@
       "h2": "Need a quotation for Potassium Humate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Humate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Humate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.sodium-humate": {
     "name": "Sodium Humate",
@@ -4314,7 +4673,15 @@
       "h2": "Need a quotation for Sodium Humate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Humate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Humate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.borax-decahydrate": {
     "name": "Borax Decahydrate",
@@ -4384,7 +4751,15 @@
       "h2": "Need a quotation for Borax Decahydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Borax Decahydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Borax Decahydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.sodium-chloride": {
     "name": "Sodium Chloride",
@@ -4454,7 +4829,15 @@
       "h2": "Need a quotation for Sodium Chloride?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Chloride"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Chloride — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.magnesium-chloride-hexahydrate": {
     "name": "Magnesium Chloride Hexahydrate",
@@ -4524,7 +4907,15 @@
       "h2": "Need a quotation for Magnesium Chloride Hexahydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Magnesium Chloride Hexahydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Magnesium Chloride Hexahydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.potassium-chloride": {
     "name": "Potassium Chloride",
@@ -4594,7 +4985,15 @@
       "h2": "Need a quotation for Potassium Chloride?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Potassium Chloride"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Potassium Chloride — not a real product or packaging photograph. Actual photos are available on request."
   },
   "industry.food-additives": {
     "name": "Food Additives",
@@ -4715,7 +5114,15 @@
       "h2": "Need a quotation for Sodium Hexametaphosphate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Hexametaphosphate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Hexametaphosphate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.citric-acid-monohydrate": {
     "name": "Citric Acid Monohydrate",
@@ -4789,7 +5196,15 @@
       "h2": "Need a quotation for Citric Acid Monohydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Citric Acid Monohydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Citric Acid Monohydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.trisodium-citrate-dihydrate": {
     "name": "Trisodium Citrate Dihydrate",
@@ -4863,7 +5278,15 @@
       "h2": "Need a quotation for Trisodium Citrate Dihydrate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Trisodium Citrate Dihydrate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Trisodium Citrate Dihydrate — not a real product or packaging photograph. Actual photos are available on request."
   },
   "product.sodium-bicarbonate": {
     "name": "Sodium Bicarbonate",
@@ -4936,6 +5359,14 @@
       "h2": "Need a quotation for Sodium Bicarbonate?",
       "text": "Send us the grade, quantity, packaging and destination. We reply with price, MOQ, lead time and the document set available for that grade.",
       "button": "Request a quote for Sodium Bicarbonate"
-    }
+    },
+    "hero_quote": "Request a Quote",
+    "hero_coasds": "Request COA / SDS / TDS",
+    "hero_sample": "Request a Sample",
+    "grade_note": "The specifications shown correspond to the grade confirmed at quotation. Data for other grades is confirmed on request.",
+    "confirm_on_request": "Confirm on request",
+    "packaging_storage": "Packaging and storage conditions are confirmed for the agreed grade and quantity in the quotation.",
+    "delivery_terms": "Loading port, Incoterms, payment terms and lead time are confirmed in the quotation; no fixed sailing date is promised here.",
+    "image_alt": "Illustrative category image for Sodium Bicarbonate — not a real product or packaging photograph. Actual photos are available on request."
   }
 }

@@ -187,6 +187,63 @@
         "hint_key": "contact.form.grade_or_spec_hint"
       },
       {
+        "name": "grade",
+        "type": "text",
+        "required": false,
+        "label_key": "contact.form.grade",
+        "placeholder_key": "contact.form.grade_placeholder"
+      },
+      {
+        "name": "destination_port",
+        "type": "text",
+        "required": false,
+        "label_key": "contact.form.destination_port",
+        "placeholder_key": "contact.form.destination_port_placeholder",
+        "error_key": "contact.form.error_destination_port"
+      },
+      {
+        "name": "incoterms",
+        "type": "select",
+        "required": false,
+        "label_key": "contact.form.incoterms",
+        "options": ["EXW", "FOB", "CFR", "CIF"]
+      },
+      {
+        "name": "packaging_preference",
+        "type": "text",
+        "required": false,
+        "label_key": "contact.form.packaging_preference",
+        "placeholder_key": "contact.form.packaging_preference_placeholder"
+      },
+      {
+        "name": "request_documents",
+        "type": "checkbox_group",
+        "required": false,
+        "label_key": "contact.form.request_documents",
+        "options": [
+          { "value": "COA", "label_key": "contact.form.option_coa" },
+          { "value": "SDS", "label_key": "contact.form.option_sds" },
+          { "value": "TDS", "label_key": "contact.form.option_tds" }
+        ]
+      },
+      {
+        "name": "request_sample",
+        "type": "checkbox",
+        "required": false,
+        "label_key": "contact.form.request_sample"
+      },
+      {
+        "name": "attachment",
+        "type": "file",
+        "required": false,
+        "label_key": "contact.form.attachment",
+        "hint_key": "contact.form.attachment_hint",
+        "privacy_key": "contact.form.attachment_privacy",
+        "accept": ".pdf,.jpg,.jpeg,.png",
+        "max_size_mb": 5,
+        "error_key": "contact.form.error_attachment"
+      },
+      {
         "name": "message",
         "type": "textarea",
         "required": true,
